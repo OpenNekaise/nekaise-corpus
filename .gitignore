@@ -1,6 +1,7 @@
 # Downloaded bytes + derived text — fetch your own copy with the loader; respect each source's
 # license. These hold copyrighted content under mixed licenses and must NEVER be committed.
-# raw/ = original bytes (sha256 anchor) · text/ = verbatim extraction · corpus/ = cleaned output
+# raw/ = download spool (originals are deleted once extracted) · text/ = verbatim extraction ·
+# corpus/ = cleaned output
 raw/
 text/
 corpus/

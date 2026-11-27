@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Write a verified, dated archive of every CLEANED view + provenance to a mounted backup drive.
+"""Write a verified, dated archive of the extracted text, every CLEANED view and the provenance
+to a mounted backup drive.
 
-Scope (operator, 2026-09-25): the external SSD stores the cleaned corpus only — the default
-corpus/ view, every classified view collection/<class>/corpus/ (restricted-use classes are
-backed up exactly like default content), and the provenance metadata (registry, manifest,
-blocklist, requirements.lock). raw/ and text/ (and the rebuildable collection/<class>/{raw,text}
-link views) are NOT archived here: their durability is an open question for the stage-5
-content-addressed / object store (docs/decisions/0001-storage-architecture.md).
+Scope (operator, 2026-11-27): raw originals are not stored, so the verbatim extraction text/ is
+the only substrate the corpus can be re-cleaned from, and it is archived here with everything
+derived from it: text/ (every class's canonical text), the default corpus/ view, every classified
+view collection/<class>/corpus/ (restricted-use classes are backed up exactly like default
+content), and the provenance metadata (registry, manifest, blocklist, requirements.lock). The
+manifest in the archive is the provenance of the text beside it. raw/ is not archived (nothing
+is kept there), nor are the rebuildable collection/<class>/{raw,text} link views.
 
-Each archive directory carries SCOPE.json (format 2, scope "cleaned-views", the views it holds
-and the classification-policy version); backup_schedule.py only counts such archives as fresh.
+Each archive directory carries SCOPE.json (format 3, scope "text-and-cleaned-views", the text
+directory and the views it holds, and the classification-policy version); backup_schedule.py only
+counts such archives as fresh, so an older cleaned-views-only archive never satisfies freshness.
 A capacity guard refuses to write unless the drive keeps a safety margin free afterwards (the
 SSD also holds the PostgreSQL WAL and base backups)."""
 from __future__ import annotations
@@ -36,8 +39,9 @@ DEFAULT_MOUNT = Path("/media/zengp/ssd")
 # the tracked provenance layout the file store owns, and the dependency lock (with the views)
 PROVENANCE = (*store.TRACKED_PATHS, "requirements.lock")
 CHUNK = 4 * 1024 * 1024
-SCOPE_FORMAT = 2
-SCOPE = "cleaned-views"
+SCOPE_FORMAT = 3
+SCOPE = "text-and-cleaned-views"
+TEXT_DIR = "text"   # the verbatim extraction: every use class's canonical text lives here
 # Free space that must REMAIN on the drive after the archive is written: the SSD is shared with
 # the PostgreSQL WAL archive and base backups, which must never be starved by a corpus backup.
 SAFETY_MARGIN_BYTES = 64 * 2**30
@@ -56,8 +60,18 @@ def views(root: Path) -> list[str]:
     return out
 
 
+def text_dirs(root: Path) -> list[str]:
+    """The verbatim extraction to archive. It must exist: an archive without it would count as
+    covering the text while holding none of it."""
+    if not (root / TEXT_DIR).is_dir():
+        raise RuntimeError(f"{TEXT_DIR}/ is missing; refusing to write a backup of this scope "
+                           "without the extracted text")
+    return [TEXT_DIR]
+
+
 def contents(root: Path) -> tuple[str, ...]:
-    return (*views(root), *PROVENANCE)
+    # text/ first: a reader that needs only the text (purge_raw.backup_inventory) meets it first
+    return (*text_dirs(root), *views(root), *PROVENANCE)
 
 
 def safety_margin(mount: Path) -> int:
@@ -158,7 +172,8 @@ def backup(root: Path, mount: Path, *, dry_run: bool = False,
     if ruleset.startswith("IN-PROGRESS"):
         raise RuntimeError("Corpus cleaning is incomplete; finish cleaning before backing up")
     names = contents(root)
-    print(f"Measuring the cleaned views ({', '.join(views(root))}) and provenance…", flush=True)
+    print(f"Measuring the extracted text ({TEXT_DIR}), the cleaned views "
+          f"({', '.join(views(root))}) and provenance…", flush=True)
     count, required = inventory(root, names)
     free = shutil.disk_usage(mount).free
     margin = safety_margin(mount)
@@ -197,18 +212,23 @@ def backup(root: Path, mount: Path, *, dry_run: bool = False,
     import registry
     held = views(root)
     ops.atomic_write_text(partial / "SCOPE.json", json.dumps({
-        "format": SCOPE_FORMAT, "scope": SCOPE, "views": held,
+        "format": SCOPE_FORMAT, "scope": SCOPE, "text": text_dirs(root), "views": held,
         "class_policy": registry.CLASS_POLICY_VERSION, "ruleset": ruleset.strip(),
-        "not_included": "raw/, text/ and collection/<class>/{raw,text}/ (the SSD holds the "
-                        "cleaned corpus only; see ADR 0001, raw/text durability)"},
+        "not_included": "raw/ (raw originals are not stored: operator decision 2026-11-27) "
+                        "and the rebuildable collection/<class>/{raw,text}/ link views"},
         indent=2, sort_keys=True) + "\n")
     ops.atomic_write_text(partial / "RESTORE.txt",
                           "Verify from this directory: sha256sum -c SHA256SUMS\n"
                           "Restore into an empty directory: tar -xzf corpus.tar.gz -C /path/to/restore\n"
-                          "Contains the default cleaned view corpus/ (including .ruleset), every "
-                          "classified cleaned view collection/<class>/corpus/ listed in "
-                          "SCOPE.json, manifest/, registry/, pruned_urls.txt and "
-                          "requirements.lock. raw/ and text/ are not included.\n"
+                          "Contains the verbatim extraction text/ (every use class; the "
+                          "substrate corpus/ is cleaned from), the default cleaned view corpus/ "
+                          "(including .ruleset), every classified cleaned view "
+                          "collection/<class>/corpus/ listed in SCOPE.json, manifest/, "
+                          "registry/, pruned_urls.txt and requirements.lock. Raw originals are "
+                          "not stored and not included; the manifest records their sha256.\n"
+                          "Check a restored text file against its manifest row: its sha256 is "
+                          "the row's text_sha256 (rows fetched before that field existed record "
+                          "none).\n"
                           "A training run reads corpus/ only; collection/<class>/corpus/ holds "
                           "restricted-use classes (registry.use_class). Before training, review "
                           "the restored eligibility policy against current "

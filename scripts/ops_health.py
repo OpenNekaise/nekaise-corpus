@@ -12,8 +12,8 @@ Checks (each: ok | warning | critical, with its facts):
   the newest restore drill (its verdict, its measured RTO against 60 min, its age); capacity of
   the backup disk (free space and the projected 35-day WAL volume) and of the data disk;
 * payload backups — reported SEPARATELY (backup_schedule's status): the metadata RPO says nothing
-  about raw/text/artifact bytes, whose durability is stage 5's; original-byte coverage is also
-  reported separately from cleaned-backup freshness;
+  about text/artifact bytes; whether the newest archive holds the extracted text (the only local
+  copy of a document: raw originals are not stored) is reported apart from its freshness;
 * file-authority shadow verification — the last daily verdict at its recorded watermark,
   including failures and stale receipts, without another full-corpus scan;
 * the staged lifecycle (only where a PostgreSQL schema has runs): stalled open/frozen runs,
@@ -249,10 +249,13 @@ def payload_check(now: float, path: Path | None = None) -> dict:
 
 
 def payload_scope_check(path: Path | None = None) -> dict:
-    """Expose original-byte coverage separately from a fresh cleaned-view backup.
+    """Expose coverage of the extracted text separately from a fresh payload backup.
 
-    No existing backup format proves raw/text coverage. Unknown or future scopes remain
-    unverified until they have an explicit coverage and restore-verification contract.
+    Raw originals are not stored (operator decision 2026-11-27), so text/ is the only substrate
+    the corpus can be re-cleaned from: an archive of scope "text-and-cleaned-views" that names
+    text/ covers it. The older "cleaned-views" scope does not, and unknown or future scopes remain
+    unverified until they have an explicit coverage and restore-verification contract. The
+    check keeps its name (`original_backup`) so existing alert history stays comparable.
     """
     path = PAYLOAD_STATUS if path is None else path
     try:
@@ -263,15 +266,22 @@ def payload_scope_check(path: Path | None = None) -> dict:
         scope = json.loads((Path(latest) / "SCOPE.json").read_text())
         if not isinstance(scope, dict):
             raise ValueError("backup scope is not an object")
-        cleaned = scope.get("scope") == "cleaned-views"
+        name, text = scope.get("scope"), scope.get("text")
+        if name == "text-and-cleaned-views" and isinstance(text, list) and "text" in text:
+            return _check("original_backup", "ok",
+                          "backup covers the extracted text and the cleaned views; raw "
+                          "originals are not stored",
+                          scope=name, not_included=scope.get("not_included"),
+                          text_covered=True, originals_verified=False, latest=latest)
         return _check("original_backup", "warning",
-                      "backup covers cleaned views; raw/text originals are excluded" if cleaned
-                      else "original-byte backup coverage and restore verification are unknown",
-                      scope=scope.get("scope"), not_included=scope.get("not_included"),
-                      originals_verified=False, latest=latest)
+                      "backup covers cleaned views only; the extracted text is excluded"
+                      if name == "cleaned-views"
+                      else "extracted-text backup coverage and restore verification are unknown",
+                      scope=name, not_included=scope.get("not_included"),
+                      text_covered=False, originals_verified=False, latest=latest)
     except FileNotFoundError:
         return _check("original_backup", "warning",
-                      "no backup scope evidence; original-byte recovery is unverified")
+                      "no backup scope evidence; recovery of the extracted text is unverified")
     except Exception as exc:
         return _error("original_backup", exc)
 

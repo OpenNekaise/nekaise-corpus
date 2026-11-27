@@ -124,10 +124,11 @@ def test_retention_ignores_symlinks_and_unknown_contents(setup):
 
 def test_forced_schedule_uses_real_backup_pipeline(setup, monkeypatch):
     root, mount, config = setup
-    for name in ("corpus", "manifest", "registry", "scripts"):
+    for name in ("corpus", "text", "manifest", "registry", "scripts"):
         (root / name).mkdir()
     (root / "corpus/.ruleset").write_text("none\n")
     (root / "corpus/sample.md").write_text("Concrete structures\n")
+    (root / "text/sample.md").write_text("# t\n\nsource: x\n\n---\n\nConcrete structures\n")
     (root / "scripts/clean_corpus.py").write_text("raise SystemExit(0)\n")
     (root / "pruned_urls.txt").write_text("")
     (root / "requirements.lock").write_text("")

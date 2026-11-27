@@ -8,7 +8,6 @@ never goes stale. No-op (leaves README untouched) if the sentinels are missing.
 from __future__ import annotations
 
 import argparse
-import subprocess
 import sys
 from pathlib import Path
 
@@ -21,14 +20,6 @@ HERE = Path(__file__).resolve().parents[1]  # repo root (this file lives in scri
 README = HERE / "README.md"
 START = "<!-- STATS:START -->"
 END = "<!-- STATS:END -->"
-
-
-def du(path: str) -> str:
-    try:
-        return subprocess.run(["du", "-sh", path], capture_output=True, text=True,
-                              cwd=HERE, timeout=120).stdout.split()[0]
-    except Exception:
-        return "?"
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -84,7 +75,7 @@ def main(argv: list[str] | None = None) -> None:
 | **Training tokens** | **≈{big(ctok)}** (cleaned, training-ready) |
 | **Documents** | **{ok_count:,}** |
 | **Extracted text** | ≈{big(tok)} tokens (~{big(chars)} chars) |
-| **Raw originals** | ~{du('raw')} (PDF / HTML / source code) |
+| **Raw originals** | not stored: deleted after extraction; the manifest keeps each sha256 |
 | **Topics** | {len(topics)} |
 
 **By topic:** {by_topic}.

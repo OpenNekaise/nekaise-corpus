@@ -32,7 +32,7 @@ python scripts/clean_corpus.py --check
 
 Reads each eligible manifest row's `text/` file, applies the enabled rules, writes `corpus/<id>.md`,
 and records `corpus_path` / `corpus_chars` in the manifest. `registry/eligibility.json` exclusions
-retain registry/manifest plus raw/text provenance but are moved out of the training directory.
+retain registry/manifest plus text provenance but are moved out of the training directory.
 Incremental — only new/changed docs are rewritten, unless the ruleset changed.
 
 Run this **after every load and after every prune**, so `corpus/` mirrors the manifest. `--check` must

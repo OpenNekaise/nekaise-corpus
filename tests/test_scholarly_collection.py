@@ -153,8 +153,9 @@ def test_discovered_classes_reach_only_their_training_views(tmp_path, monkeypatc
         cls = classes[sid]
         prefix = "corpus" if cls == "open" else f"collection/{cls}/corpus"
         assert row["status"] == "ok" and row["corpus_path"] == f"{prefix}/{sid}.md"
-        for key in ("raw_path", "text_path", "corpus_path"):
+        for key in ("text_path", "corpus_path"):
             assert (root / row[key]).is_file()
+        assert not (root / row["raw_path"]).exists()  # released once the text was committed
     open_ids = {sid for sid, cls in classes.items() if cls == "open"}
     assert {p.stem for p in (root / "corpus").glob("*.md")} == open_ids
     with store.open(root=root).read() as v:

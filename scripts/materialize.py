@@ -29,10 +29,14 @@ Views (collect-all directive 2026-09-25). A materialization is of one VIEW and o
 
 * corpus stage: the default view corpus/ (the open use class — what a training run reads, as
   before) or a classified view collection/<class>/corpus/ (registry.is_corpus_view_member);
-* raw / text stages: collection/<class>/{raw,text}/…, rebuildable views over the canonical
-  originals (every row of the class holding that payload), hard links only — they never
-  duplicate payload storage, and on a file-authoritative store they resolve the canonical
-  raw/ and text/ files (no generation: always a full refresh).
+* text stage: collection/<class>/text/…, a rebuildable view over the canonical extracted text
+  (every row of the class holding that payload), hard links only — it never duplicates payload
+  storage, and on a file-authoritative store it resolves the canonical text/ files (no
+  generation: always a full refresh).
+
+There is no raw stage: raw originals are not stored (operator decision 2026-11-27), so a view of
+them could never be complete. Raw artifact versions of a staged run are a transient input of
+extraction, not something a consumer reads.
 
 The stamp names view, stage, the classification-policy version (registry.CLASS_POLICY_VERSION),
 the dataset, the generation and the pinned configuration digest; acquire() checks all of them.
@@ -58,7 +62,7 @@ import registry
 import store
 
 STAMP = ".materialization.json"
-STAGES = ("corpus", "raw", "text")
+STAGES = ("corpus", "text")
 LOCK = ".materialization.lock"
 FORMAT = 1
 _TMP = ".mat-"
@@ -194,7 +198,7 @@ def _committed_provenance(view) -> dict:
 
 
 def _file_provenance(view) -> dict:
-    """A file-authoritative store has no generations: its raw/text class views are always
+    """A file-authoritative store has no generations: its text class views are always
     refreshed in full against the current view (generation None)."""
     import hashlib
     digests = view.config_get().digests
@@ -224,8 +228,8 @@ class _Refresh:
                 return None
         elif registry.use_class(row, self.restrictions) != self.target:
             return None
-        elif self.stage == "text" and row.get("status") != "ok":
-            return None   # a raw original counts even when its extraction failed
+        elif row.get("status") != "ok":
+            return None   # only a successful row holds an extraction
         return artifact_store.claim(row, self.stage)
 
     def _dst(self, sid: str, row: dict | None = None) -> Path:
@@ -252,7 +256,7 @@ class _Refresh:
         if legacy is None or not legacy.is_file():
             return None
         if not isinstance(sha, str) or self.stage != "corpus":
-            # a legacy claim without an identity, or a canonical original (raw/text views are
+            # a legacy claim without an identity, or the canonical text (text views are
             # aliases of the canonical files, never re-versioned here): the path is the locator
             return legacy
         art = self.local.adopt("corpus", legacy)
@@ -261,7 +265,7 @@ class _Refresh:
 
     def _preserve(self, dst: Path) -> None:
         """Keep the bytes of a file about to be replaced or removed as an immutable version.
-        A raw/text view entry is an alias of a canonical file that stays; only a sole copy
+        A text view entry is an alias of a canonical file that stays; only a sole copy
         (link count 1) is preserved."""
         if self.stage != "corpus" and dst.stat().st_nlink > 1:
             return
@@ -295,7 +299,7 @@ class _Refresh:
         if c is None:
             if self.stage == "corpus":
                 self._remove(self._dst(sid))
-            # a raw/text entry lives under its row's path; the sweep removes non-members
+            # a text entry lives under its row's path; the sweep removes non-members
             elif row is not None and (rel := registry.collection_view_path(
                     row, self.stage, self.target)):
                 self._remove(self.root / rel)
@@ -382,7 +386,7 @@ class _Refresh:
 
 
 def _id_of(path: Path, stage: str) -> str:
-    """The row id a view file belongs to: <id>.md, raw/<source>/<id>.<ext>, text/<id>.md."""
+    """The row id a view file belongs to: <id>.md (corpus and text views)."""
     name = path.name
     return name[:-3] if name.endswith(".md") else name.rsplit(".", 1)[0]
 
@@ -484,7 +488,7 @@ def main(argv: list[str] | None = None) -> int:
     import argparse
     ap = argparse.ArgumentParser(description="refresh a materialized view")
     ap.add_argument("--view", default=registry.DEFAULT_VIEW,
-                    help="default or a use class (raw/text views: a use class)")
+                    help="default or a use class (text views: a use class)")
     ap.add_argument("--stage", default="corpus", choices=STAGES)
     ap.add_argument("--full", action="store_true")
     ap.add_argument("--timeout", type=float, default=0)

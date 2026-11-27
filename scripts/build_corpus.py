@@ -8,11 +8,17 @@ manifest is the REPRODUCIBILITY record: a fresh clone runs this to fetch the SAM
 run reports how many reproduced exactly (sha256 matches the manifest) vs drifted (the source
 changed upstream) vs new.
 
+Raw originals are NOT stored (operator decision 2026-11-27). raw/ is a download spool: once a
+document's text is extracted and its manifest row is committed, the raw file is deleted
+(release_raw). The row keeps raw_path, sha256 and bytes as the record of what was fetched. A
+document that yielded no text keeps its raw file, because that file is its only payload.
+
   python scripts/build_corpus.py            # fetch missing; report reproduced / drifted / new vs manifest
   python scripts/build_corpus.py --force    # re-fetch everything
+  python scripts/build_corpus.py --force --fresh-extract   # ... and extract it all again
   python scripts/build_corpus.py --only controls_bas
   python scripts/build_corpus.py --workers 16 --extract-workers 8
-  python scripts/build_corpus.py --verify   # no download: re-hash local raw files against the manifest
+  python scripts/build_corpus.py --verify   # no download: re-hash held text (and any held raw) against the manifest
 
 Idempotent, dedups identical bytes by sha256, checkpoints the manifest every 25 fetches — each
 checkpoint one short store transaction holding exactly the rows recorded since the previous one
@@ -24,7 +30,9 @@ respect each source's license (see README.md).
 
 text/ is the VERBATIM extraction and stays that way — the cleaned, training-ready copy is built
 from it by the next stage, scripts/clean_corpus.py, into corpus/. Keeping the two separate is what
-lets an improved cleaning ruleset be re-applied in minutes instead of re-extracting 104k PDFs.
+lets an improved cleaning ruleset be re-applied in minutes. With no raw originals held, text/ is
+also the only local substrate: a better EXTRACTOR needs a re-fetch (--force --fresh-extract),
+which the manifest sha256 checks for upstream drift.
 """
 from __future__ import annotations
 
@@ -39,6 +47,7 @@ import multiprocessing
 import os
 import re
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
@@ -72,6 +81,9 @@ import store_broker
 HERE = Path(__file__).resolve().parents[1]  # repo root (this file lives in scripts/)
 RAW = HERE / "raw"
 TEXT = HERE / "text"
+# The provenance header extract_downloaded writes ends with this rule; it fits well inside the probe.
+TEXT_HEADER_END = b"\n---\n\n"
+TEXT_HEADER_PROBE = 64 * 1024
 # Payload access of a versioned staged run (ADR 0001 stage 4 step 3), set by run() for its
 # duration: new raw and text bytes become immutable versions under artifacts/ and raw/ and text/
 # are never written. None: the legacy file-authoritative behaviour (writes raw/ and text/).
@@ -1061,12 +1073,16 @@ class Checkpoints:
     store transaction (upsert_manifest of exactly the rows recorded since the previous one), named
     ckpt-0001, ckpt-0002, ... within the step — "<round>.fetch.ckpt-NNNN" through the round's
     broker — so an interrupted run loses fewer than CHECKPOINT_EVERY results and a lost reply
-    can be retried exactly. Nothing is written when nothing was recorded."""
+    can be retried exactly. Nothing is written when nothing was recorded.
 
-    def __init__(self, session, prefix: str = "ckpt"):
+    `after_commit(rows)` runs once the transaction holding `rows` has committed (the loader
+    releases their raw originals there, never before their rows are durable)."""
+
+    def __init__(self, session, prefix: str = "ckpt", after_commit=None):
         self.session, self.prefix = session, prefix
         self.pending: dict[str, dict] = {}
         self.count = 0
+        self.after_commit = after_commit
 
     def record(self, rec: dict) -> None:
         self.pending[rec["id"]] = rec
@@ -1097,6 +1113,167 @@ class Checkpoints:
                 b.upsert_entries(updates)
             b.upsert_manifest(rows)
         self.pending.clear()
+        if self.after_commit is not None:
+            self.after_commit(rows)
+
+
+def is_spool_path(rel) -> bool:
+    """Whether `rel` is a safe repository-relative path of a file below raw/ (the only place a
+    raw original is ever deleted from)."""
+    if not isinstance(rel, str) or not rel or os.path.isabs(rel):
+        return False
+    parts = Path(rel).parts
+    return len(parts) >= 2 and parts[0] == RAW.name and ".." not in parts
+
+
+def text_verdict(path: Path, expected_sha256: str | None = None, *,
+                 durable: bool = False) -> tuple[str | None, str | None]:
+    """Judge the extracted text at `path`: (sha256 of its bytes, None) when it is a regular file
+    that opens with the loader's provenance header, has a non-empty body and — when
+    `expected_sha256` is given — hashes to it; else (sha256 or None, the reason it fails).
+    `durable`: also fsync the file, so the verdict holds across a power loss. Never follows a
+    symbolic link. This is the one rule for "this document's text is held" wherever a raw
+    original is about to be deleted (release_raw, scripts/purge_raw.py)."""
+    try:
+        fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW)
+    except FileNotFoundError:
+        return None, "text file missing"
+    except OSError as exc:  # ELOOP: a symbolic link
+        return None, f"text unreadable: {exc.strerror or exc}"
+    try:
+        info = os.fstat(fd)
+        if not stat.S_ISREG(info.st_mode):
+            return None, "text is not a regular file"
+        if info.st_size <= 0:
+            return None, "text file empty"
+        digest = hashlib.sha256()
+        head, header, body_seen = b"", None, False
+        while chunk := os.read(fd, 1 << 20):
+            digest.update(chunk)
+            if header is None and head is not None:
+                head += chunk
+                cut = head.find(TEXT_HEADER_END)
+                if cut >= 0:
+                    header = head[:cut + 1]
+                    body_seen = bool(head[cut + len(TEXT_HEADER_END):].strip())
+                    head = None
+                elif len(head) >= TEXT_HEADER_PROBE:
+                    head = None  # no header rule within the probe
+            elif header is not None and not body_seen:
+                body_seen = bool(chunk.strip())
+        got = digest.hexdigest()
+        if header is None or not header.startswith(b"# ") or b"\nsource: " not in header:
+            return got, "text has no provenance header"
+        if not body_seen:
+            return got, "text has an empty body"
+        if expected_sha256 and got != expected_sha256:
+            return got, "text does not hash to text_sha256"
+        if durable:
+            os.fsync(fd)
+        return got, None
+    except OSError as exc:
+        return None, f"text unreadable: {exc.strerror or exc}"
+    finally:
+        os.close(fd)
+
+
+def _fsync_dir(path: Path) -> None:
+    fd = os.open(path, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
+def release_raw(rows, root: Path | None = None) -> int:
+    """Delete the raw original of every row in `rows` whose extracted text is held (operator
+    decision 2026-11-27: raw originals are not stored). Call it only AFTER the manifest
+    transaction that records these rows has committed. Returns the number of files deleted.
+
+    Order, per row: the text is read back and must verify (text_verdict: a regular file, the
+    provenance header, a non-empty body, and the row's text_sha256 when it records one); the text
+    file and then its directory are fsynced; only then is the raw file unlinked. So a crash at
+    any point leaves the raw file or a durable, verified text, never neither. Idempotent: a raw
+    file that is already gone is skipped, and a run killed before the unlink is completed by the
+    next run (settle_spool) or by scripts/purge_raw.py.
+
+    A document that yielded no text keeps its raw file (its only payload; --reextract can still
+    read it, and the pruner removes it with the row). A raw path that is not a regular file below
+    raw/ is never touched. The row is not changed: raw_path, sha256 and bytes stay as the record
+    of what was fetched; they do not say the bytes are held.
+
+    File authority only. A versioned staged run (ACCESS) writes its raw bytes as an immutable
+    version that its artifact gate must still read; nothing is released there."""
+    if ACCESS is not None:
+        return 0
+    root = HERE if root is None else Path(root)
+    verified: list[Path] = []
+    text_dirs: set[Path] = set()
+    for row in rows:
+        raw_rel, text_rel = row.get("raw_path"), row.get("text_path")
+        if row.get("status") != "ok" or not text_rel or not is_spool_path(raw_rel):
+            continue
+        raw = root / raw_rel
+        try:
+            if not stat.S_ISREG(os.lstat(raw).st_mode):
+                continue  # a link or special file is never unlinked here
+        except OSError:
+            continue  # already released
+        text = root / text_rel
+        sha = row.get("text_sha256")
+        _, why = text_verdict(text, sha if isinstance(sha, str) and sha else None, durable=True)
+        if why is not None:
+            if why != "text file missing":
+                print(f"  raw original kept: {row.get('id')}: {why}", flush=True)
+            continue  # no verified text held: the raw file is the only payload, keep it
+        verified.append(raw)
+        text_dirs.add(text.parent)
+    for directory in text_dirs:
+        _fsync_dir(directory)  # the text files' names are durable before any raw file goes
+    released = 0
+    for raw in verified:
+        try:
+            raw.unlink()
+            released += 1
+        except FileNotFoundError:
+            pass
+    return released
+
+
+# Raw files a start-of-run sweep will settle. More than this is not the debris of an interrupted
+# run but a machine that fetched under the old policy: that is scripts/purge_raw.py's job (it
+# writes a per-file record), never a side effect of a load.
+SPOOL_SWEEP_MAX = 5000
+
+
+def settle_spool(manifest: dict) -> None:
+    """Complete what an earlier run could not: release the raw originals still under raw/ whose
+    row is ok and whose text verifies (a run killed between its checkpoint and the unlink).
+    Files no row claims, and documents without extracted text, stay; they are reported. Bounded
+    (SPOOL_SWEEP_MAX), file authority only."""
+    if ACCESS is not None or not RAW.is_dir():
+        return
+    found: list[Path] = []
+    for dirpath, _dirs, files in os.walk(RAW):
+        found.extend(Path(dirpath) / name for name in files)
+        if len(found) > SPOOL_SWEEP_MAX:
+            print(f"raw spool: more than {SPOOL_SWEEP_MAX:,} files under {RAW.name}/ — not "
+                  "settled by a load; run scripts/purge_raw.py (dry run first)")
+            return
+    rows = []
+    for path in found:
+        rel = f"{RAW.name}/{path.relative_to(RAW).as_posix()}"
+        row = manifest.get(path.stem)
+        if row and row.get("raw_path") == rel:
+            rows.append(row)
+    released = release_raw(rows, root=RAW.parent)
+    if released:
+        print(f"raw spool: released {released} raw originals an earlier run left behind "
+              "(their text is held)")
+    if len(found) > released:
+        print(f"raw spool: {len(found) - released} files stay under {RAW.name}/ (documents "
+              "without extracted text, or leftovers no row claims; scripts/purge_raw.py lists "
+              "them)")
 
 
 CHECKPOINT_EVERY = 25
@@ -1722,16 +1899,21 @@ def reextract_selector(sources: str = "", formats: str = "", ids_from: str = "")
 
 def reextract(manifest: dict, restrictions: dict, selection: dict | None = None,
               topics: set[str] | None = None,
-              touched: list | None = None) -> tuple[int, int]:
+              touched: list | None = None, extracted: list | None = None) -> tuple[int, int]:
     """Re-extract text/ (and manifest text metadata) for SELECTED eligible rows from their raw
     bytes. All given filters must match (AND). Returns (docs re-extracted, total ok chars over
     the selected rows). Never downloads; rows without raw bytes are skipped. The rows it changed
-    (in place) are appended to `touched`."""
+    (in place) are appended to `touched`, and those whose text this call wrote to `extracted`
+    (a failed or empty re-extraction keeps its raw original for another attempt).
+
+    Raw originals are released once their text is held (release_raw), so only rows that still
+    hold a raw file can be re-extracted: a document that yielded no text, or one fetched by an
+    interrupted run. Re-extracting any other row needs a re-fetch (--force --fresh-extract)."""
     selection = selection or {}
     access = ACCESS
     if access is None:
         TEXT.mkdir(parents=True, exist_ok=True)
-    # every held raw original, across licence classes (re-extraction never downloads)
+    # every raw original still held, across licence classes (re-extraction never downloads)
     chosen = [
         r for r in manifest.values()
         if all(r.get(key) in values for key, values in selection.items())
@@ -1766,6 +1948,8 @@ def reextract(manifest: dict, restrictions: dict, selection: dict | None = None,
             r["text_sha256"] = sha256_bytes((header + txt).encode())
             r["extractor_version"] = EXTRACTOR_VERSION
             r["quality"] = metrics_for(r, txt)
+            if extracted is not None:
+                extracted.append(r)
         done += 1
         if touched is not None:
             touched.append(r)
@@ -1776,6 +1960,9 @@ def reextract(manifest: dict, restrictions: dict, selection: dict | None = None,
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="re-fetch everything")
+    ap.add_argument("--fresh-extract", action="store_true",
+                    help="extract every fetched document again; never reuse a held extraction "
+                         "of identical bytes (with --force: re-fetch and re-extract)")
     ap.add_argument("--workers", type=int, default=16,
                     help="parallel downloads (host-specific caps still apply; default 16)")
     ap.add_argument(
@@ -1786,7 +1973,7 @@ def main() -> None:
     )
     ap.add_argument("--only", default="", help="comma-separated topics to limit to")
     ap.add_argument("--reextract", action="store_true",
-                    help="re-extract text from existing raw files; no download")
+                    help="re-extract text from the raw files still held; no download")
     ap.add_argument("--source", default="",
                     help="with --reextract: comma-separated source tags to limit to")
     ap.add_argument("--format", default="",
@@ -1794,7 +1981,8 @@ def main() -> None:
     ap.add_argument("--ids-from", default="",
                     help="with --reextract: file of document ids, one per line ('#' comments)")
     ap.add_argument("--verify", action="store_true",
-                    help="re-hash local raw files against the manifest sha256; no download")
+                    help="re-hash held text (and any held raw file) against the manifest; "
+                         "no download")
     ap.add_argument("--lock-timeout", type=float, default=30,
                     help="standalone runs wait this long for the round lock (default 30 s)")
     args = ap.parse_args()
@@ -1839,7 +2027,53 @@ def _have(row: dict, stage: str) -> bool:
     if ACCESS is not None:
         return ACCESS.exists(row, stage)
     rel = row.get("raw_path" if stage == "raw" else "text_path")
-    return bool(rel) and (HERE / rel).exists()
+    if not rel:
+        return False
+    try:
+        info = os.lstat(HERE / rel)
+    except OSError:
+        return False
+    # a payload is a regular file; an empty text file holds no extraction
+    return stat.S_ISREG(info.st_mode) and (stage == "raw" or info.st_size > 0)
+
+
+def _file_sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def verify_held(rows) -> dict:
+    """Re-hash the payloads this machine holds for the ok rows of `rows` (read-only): text
+    against text_sha256, and a raw original against sha256 where one is still held. Prints one
+    line per mismatch; returns the counts."""
+    c = Counter(text_match=0, text_mismatch=0, text_unhashed=0, text_missing=0,
+                raw_match=0, raw_mismatch=0)
+    for r in rows:
+        if r.get("status") != "ok":
+            continue
+        if r.get("text_path"):
+            if not _have(r, "text"):
+                c["text_missing"] += 1
+            elif not r.get("text_sha256"):
+                c["text_unhashed"] += 1
+            else:
+                held = ACCESS.path(r, "text") if ACCESS is not None else HERE / r["text_path"]
+                if _file_sha256(held) == r["text_sha256"]:
+                    c["text_match"] += 1
+                else:
+                    c["text_mismatch"] += 1
+                    print(f"  MISMATCH text {r['id']}")
+        if r.get("sha256") and r.get("raw_path") and _have(r, "raw"):
+            held = ACCESS.path(r, "raw") if ACCESS is not None else HERE / r["raw_path"]
+            if _file_sha256(held) == r["sha256"]:
+                c["raw_match"] += 1
+            else:
+                c["raw_mismatch"] += 1
+                print(f"  MISMATCH raw {r['id']}")
+    return dict(c)
 
 
 def _run(view, session, args, only: set[str], selection: dict) -> None:
@@ -1871,35 +2105,37 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
 
     if args.reextract:
         touched: list[dict] = []
-        done, tot = reextract(manifest, restrictions, selection, only, touched)
+        fresh: list[dict] = []
+        done, tot = reextract(manifest, restrictions, selection, only, touched, fresh)
         by_id = {r["id"]: r for r in touched}
+        fresh_ids = {r["id"] for r in fresh}
         for n, chunk in enumerate(store_broker.shard_batches(by_id, REEXTRACT_BATCH_ROWS), 1):
             with session.batch(f"reextract-{n:04d}") as b:
                 b.upsert_manifest([registry.single_line(by_id[sid]) for sid in chunk])
+            # committed: the rows this call extracted hold their text now
+            release_raw([by_id[sid] for sid in chunk if sid in fresh_ids])
         print(f"re-extracted {done} docs | total text {tot / 1e6:.2f} M chars")
         return
 
     if args.verify:
-        # reproducibility check: re-hash local raw files against the committed manifest sha256.
-        match = miss = mismatch = 0
-        for r in manifest.values():
-            if r.get("status") != "ok" or not r.get("sha256"):
-                continue
-            rp = r.get("raw_path")
-            if not rp or not _have(r, "raw"):
-                miss += 1
-                continue
-            raw_file = ACCESS.path(r, "raw") if ACCESS is not None else HERE / rp
-            if sha256_bytes(raw_file.read_bytes()) == r["sha256"]:
-                match += 1
-            else:
-                mismatch += 1
-                print(f"  MISMATCH {r['id']}")
+        # integrity check: re-hash the held payloads against the committed manifest. The text
+        # (text_sha256) is what this machine keeps; a raw original (sha256) is checked only
+        # where one is still held (a document that yielded no text, or one not yet released).
+        counts = verify_held(manifest.values())
         n_ok = sum(1 for r in manifest.values() if r.get("status") == "ok")
-        print(f"verify: {match} match | {mismatch} sha256 MISMATCH | {miss} not downloaded "
-              f"(of {n_ok} ok docs in manifest)")
+        print(f"verify: text {counts['text_match']} match | {counts['text_mismatch']} sha256 "
+              f"MISMATCH | {counts['text_unhashed']} held without a recorded hash | "
+              f"{counts['text_missing']} not held (of {n_ok} ok docs in manifest)")
+        print(f"verify: raw originals still held: {counts['raw_match']} match | "
+              f"{counts['raw_mismatch']} sha256 MISMATCH")
+        if counts["text_mismatch"] or counts["raw_mismatch"]:
+            raise SystemExit(1)  # an integrity failure is never a successful check
         return
 
+    settle_spool(manifest)  # complete an earlier run's interrupted release, before any decision
+    # the ok rows whose extracted text this machine holds (one stat per row, reused below)
+    held_text = {sid for sid, r in manifest.items()
+                 if r.get("status") == "ok" and _have(r, "text")}
     todo = []
     suspended: dict[str, int] = defaultdict(int)
     for s in srcs:
@@ -1907,7 +2143,10 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
             continue
         cur = manifest.get(s["id"])
         if cur and cur.get("status") == "ok" and not args.force:
-            if cur.get("raw_path") and _have(cur, "raw"):
+            # held: its text or, failing that, its raw original. Raw originals are released once
+            # their text is held, so a missing raw file alone never means "fetch again"; a row
+            # holding neither (a fresh clone) is fetched. Raw without text is repaired below.
+            if cur["id"] in held_text or _have(cur, "raw"):
                 continue
         if host_policy.suspended(s["url"], policy) or host_policy.suspended_redirect(cur, policy):
             # Fetch suspension: never requested, no failure row, nothing ages toward pruning.
@@ -1918,35 +2157,41 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
         print(f"host fetch suspended by registry/host_policy.json (not requested): "
               f"{dict(suspended)}")
 
-    # a held programme row whose raw bytes are here but whose text is missing is REPAIRED by
-    # local re-extraction (no network, no review needed); it is never "unavailable"
+    # a row whose raw bytes are here but whose text is missing is REPAIRED by local
+    # re-extraction before anything is fetched (no network, no review needed): a held programme
+    # row (never "unavailable"), and any other row that claims a text payload. A row with no
+    # text claim yielded no text; its raw original just stays.
     repair = sorted(r["id"] for r in manifest.values()
-                    if is_programme_row(r["id"]) and r.get("status") == "ok"
+                    if r.get("status") == "ok" and r["id"] not in held_text
+                    and (is_programme_row(r["id"]) or r.get("text_path"))
                     and registry.is_collection_eligible(r, restrictions)
-                    and _have(r, "raw") and not _have(r, "text"))
+                    and _have(r, "raw"))
     if repair and not args.force:
         touched: list[dict] = []
-        done_repair, _ = reextract(manifest, restrictions, {"id": set(repair)}, None, touched)
+        fresh: list[dict] = []
+        done_repair, _ = reextract(manifest, restrictions, {"id": set(repair)}, None, touched,
+                                   fresh)
         if touched:
             with session.batch("repair-text") as b:
                 b.upsert_manifest([registry.single_line(dict(r)) for r in touched])
-        print(f"compliance programme: re-extracted {done_repair} held documents whose text "
-              "was missing locally")
+            release_raw(fresh)  # committed: a repaired row holds its text now
+            held_text.update(r["id"] for r in fresh if _have(r, "text"))
+        print(f"repair: re-extracted {done_repair} held documents whose text was missing "
+              "locally (from their raw original, no network)")
 
     # the committed manifest's sha256 = what WE fetched; compare to detect upstream drift.
     expected = {sid: r.get("sha256") for sid, r in manifest.items() if r.get("sha256")}
-    extraction_templates = {
+    # --fresh-extract: every fetched document is extracted again by the current extractor (with
+    # --force, the way to re-extract documents whose raw originals were released). Without it a
+    # held extraction of byte-identical content is reused — the document's own included.
+    extraction_templates = {} if args.fresh_extract else {
         row["sha256"]: row
         for row in manifest.values()
-        if (
-            row.get("sha256")
-            and row.get("status") == "ok"
-            and row.get("text_path")
-            and _have(row, "text")
-        )
+        if row.get("sha256") and row["id"] in held_text
     }
     repro = drift = new = done = 0
-    checkpoints = Checkpoints(session)
+    # raw originals are released only after the checkpoint holding their rows has committed
+    checkpoints = Checkpoints(session, after_commit=release_raw)
     print(
         f"sources: {len(srcs)} total, {len(todo)} to fetch "
         f"({'forced' if args.force else 'missing only'}, {args.workers} download workers, "
@@ -1955,9 +2200,9 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
 
     def settle_held(rec: dict) -> dict | None:
         """A HELD programme row's refresh/restoration is recorded only when it produced text:
-        otherwise its successful row (and held raw) stay, the failure is logged and cooled down,
-        and the row is handed to the pruner as deferred. Staged bytes of a success replace the
-        held raw file now."""
+        otherwise its successful row (and held text) stay, the failure is logged and cooled down,
+        and the row is handed to the pruner as deferred. Staged bytes of a success become the
+        raw file now; it is released after the checkpoint that records the row."""
         incoming, final = rec.pop("_incoming", None), rec.pop("_final_raw", None)
         if rec["id"] in HELD_OK_IDS and not rec.get("text_path"):
             if incoming:

@@ -159,7 +159,6 @@ def _readme_for(monkeypatch, tmp_path, held: int) -> str:
     import pipeline_repo
     pipeline_repo.pin_policy(root, policy=POLICY)  # the stats read their view's pinned policy
     monkeypatch.setattr(urs, "README", readme)
-    monkeypatch.setattr(urs, "du", lambda _path: "1G")  # disk usage is not a manifest statistic
     urs.main([])
     return readme.read_text()
 

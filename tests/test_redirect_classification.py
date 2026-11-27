@@ -134,8 +134,10 @@ def test_changed_copy_pipeline_classifies_registry_manifest_and_cleaned_view(tmp
     assert not registry.is_default_corpus_eligible(rec, {})
     assert registry.is_collection_eligible(rec, {})
     assert rec["corpus_path"] == f"collection/unverified/corpus/{rec['id']}.md"
-    for stage, digest in [("raw", "sha256"), ("text", "text_sha256"), ("corpus", "corpus_sha256")]:
+    for stage, digest in [("text", "text_sha256"), ("corpus", "corpus_sha256")]:
         assert hashlib.sha256((root / rec[f"{stage}_path"]).read_bytes()).hexdigest() == rec[digest]
+    # the raw original was released once its text was committed; its identity stays recorded
+    assert not (root / rec["raw_path"]).exists() and len(rec["sha256"]) == 64
     assert not list((root / "corpus").glob("*.md"))
     monkeypatch.setattr(sys, "argv", ["clean_corpus.py", "--check"])
     clean_corpus.main()

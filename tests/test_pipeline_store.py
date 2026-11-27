@@ -2,8 +2,10 @@
 
 Equivalence: for the same inputs each step leaves the tracked files (registry, manifest,
 blocklist, prune ledger) byte-identical to its legacy path (tests/legacy_pipeline.py, the scripts
-at 8dde58e2ba) — the store journal being the only new tracked metadata — and the same raw/,
-text/ and corpus/ artifacts (cleaned artifact hashes unchanged). Also: transaction identities,
+at 8dde58e2ba) — the store journal being the only new tracked metadata — and the same text/
+and corpus/ artifacts (cleaned artifact hashes unchanged). The one intended difference since
+2026-11-27: the loader releases a raw original once its text is committed, where the legacy
+loader kept it (`held`/`raw_of` below). Also: transaction identities,
 crash/failure recovery for each step, the prune quarantine inside a real round broker, an
 architectural guard against direct file writers, and (with a test database) the same steps
 against the PostgreSQL store."""
@@ -44,6 +46,16 @@ _FIXED = time.gmtime(1_790_000_000)
 def clock(monkeypatch):
     """Every timestamp (fetched_at, pruned_at, run ids, journal) from one fixed instant."""
     monkeypatch.setattr(time, "strftime", lambda fmt, t=None: _REAL_STRFTIME(fmt, _FIXED))
+
+
+def raw_of(files: dict) -> dict:
+    """The raw originals among `files` (pipeline_repo.artifacts)."""
+    return {k: v for k, v in files.items() if k.startswith("raw/")}
+
+
+def held(files: dict) -> dict:
+    """What a machine keeps of `files`: everything but raw originals (text, cleaned views)."""
+    return {k: v for k, v in files.items() if not k.startswith("raw/")}
 
 
 def twins(tmp_path, build) -> tuple[Path, Path]:
@@ -588,8 +600,11 @@ def test_load_matches_the_legacy_loader(tmp_path, monkeypatch, clock, capsys):
     run_load(monkeypatch, b)
     out = capsys.readouterr().out
 
-    assert tracked(a) == tracked(b)
-    assert artifacts(a) == artifacts(b)
+    assert tracked(a) == tracked(b)   # the rows are the legacy rows: raw_path, sha256, bytes stay
+    assert held(artifacts(a)) == held(artifacts(b))   # the same text, byte for byte
+    # every document produced text, so the store loader released every raw original (the one
+    # held from before too, by its start-of-run sweep) where the legacy loader kept them all
+    assert len(raw_of(artifacts(a))) == 36 and raw_of(artifacts(b)) == {}
     assert (a / "workspace" / "fetch-deferred.json").read_bytes() == \
         (b / "workspace" / "fetch-deferred.json").read_bytes()
     rows = manifest_rows(b)
@@ -620,7 +635,9 @@ def test_reextract_writes_bounded_batches_with_the_legacy_bytes(tmp_path, monkey
     legacy_pipeline.legacy_load(reextract=True, fmt="html")
     monkeypatch.setattr(build_corpus, "REEXTRACT_BATCH_ROWS", 2)
     run_load(monkeypatch, b, "--reextract", "--format", "html")
-    assert tracked(a) == tracked(b) and artifacts(a) == artifacts(b)
+    assert tracked(a) == tracked(b) and held(artifacts(a)) == held(artifacts(b))
+    # each batch released the raw originals of the rows it had just committed
+    assert len(raw_of(artifacts(a))) == 5 and raw_of(artifacts(b)) == {}
     assert [r.rsplit(".", 1)[1] for r in journal_runs(b)] == [
         "reextract-0001", "reextract-0002", "reextract-0003"]
 
@@ -629,9 +646,15 @@ def test_verify_reads_only(tmp_path, monkeypatch, clock, capsys):
     root = tmp_path / "r"
     build_load_repo(root)
     before = tracked(root, journal=True)
+    files = artifacts(root)
     run_load(monkeypatch, root, "--verify")
-    assert "verify: 1 match | 0 sha256 MISMATCH | 1 not downloaded" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    # the held row predates text_sha256; the drifted row holds nothing on this machine
+    assert ("verify: text 0 match | 0 sha256 MISMATCH | 1 held without a recorded hash | "
+            "1 not held (of 2 ok docs in manifest)") in out
+    assert "verify: raw originals still held: 1 match | 0 sha256 MISMATCH" in out
     assert tracked(root, journal=True) == before
+    assert artifacts(root) == files   # read-only: a held raw original is not released either
 
 
 def test_a_failed_checkpoint_leaves_committed_checkpoints_and_the_rerun_completes(

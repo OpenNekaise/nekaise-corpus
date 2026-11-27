@@ -129,6 +129,14 @@ def test_a_fresh_cleaned_backup_does_not_claim_original_byte_durability(tmp_path
     assert "excluded" in check["summary"]
     scope.write_text(json.dumps({"scope": "unrecognized-future-format"}))
     assert ops_health.payload_scope_check(status)["severity"] == "warning"
+    # raw originals are not stored: an archive that holds text/ covers the only local copy
+    scope.write_text(json.dumps({"scope": "text-and-cleaned-views", "text": ["text"],
+                                 "not_included": "raw/"}))
+    check = ops_health.payload_scope_check(status)
+    assert check["severity"] == "ok" and check["facts"]["text_covered"]
+    assert not check["facts"]["originals_verified"]
+    scope.write_text(json.dumps({"scope": "text-and-cleaned-views", "text": []}))
+    assert ops_health.payload_scope_check(status)["severity"] == "warning"   # names no text
     scope.write_text("[]")
     assert ops_health.payload_scope_check(status)["severity"] == "critical"
 

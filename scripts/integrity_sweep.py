@@ -13,7 +13,8 @@ pinned, so the pass never holds the fold back — with pinned generations every 
 would stay an overlay, and reads slow down with the number of unfolded generations, see the
 basis benchmark): every registry entry and manifest row (the lint checks, manifest/registry
 agreement, corpus claims outside their use view, every payload claim of a successful row
-resolvable on this machine unless its host is fetch-suspended), every blocklist and ledger row,
+resolvable on this machine unless its host is fetch-suspended — a raw claim may resolve to
+nothing when the row's text is held: raw originals are not stored), every blocklist and ledger row,
 and the derived lookup/order columns of every physical row (the projection tables, and the
 revisions of the promoted runs the current view overlays). A row changed behind the cursor
 after the pass started is checked by the next pass (and was checked by its run's gates). The
@@ -100,9 +101,14 @@ def _manifest_page(view, rows: list[dict], part: dict, policy, restrictions, acc
             _fail(part, f"manifest {sid}: corpus claim {claim!r} is outside its use view")
         if r.get("status") != "ok" or host_policy.suspended(r.get("url"), policy):
             continue
+        text_held = (artifact_store.claim(r, "text") is not None
+                     and access.path(r, "text") is not None)
         for stage in ("raw", "text", "corpus"):
-            if artifact_store.claim(r, stage) is not None and access.path(r, stage) is None:
-                _fail(part, f"manifest {sid}: its {stage} claim resolves to nothing here")
+            if artifact_store.claim(r, stage) is None or access.path(r, stage) is not None:
+                continue
+            if stage == "raw" and text_held:
+                continue   # raw originals are released once their text is held (2026-11-27)
+            _fail(part, f"manifest {sid}: its {stage} claim resolves to nothing here")
 
 
 def _derived_page(view, part: dict, *, page: int) -> bool:

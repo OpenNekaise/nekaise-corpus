@@ -132,8 +132,10 @@ def test_restricted_use_rows_are_downloaded_and_keep_provenance(tmp_path, monkey
     for n, lic in enumerate(RESTRICTED):
         r = rows[f"ost-c-{n}"]
         assert r["status"] == "ok" and r["license"] == lic
-        assert (root / r["raw_path"]).is_file() and (root / r["text_path"]).is_file()
-        assert r["sha256"] and r["text_sha256"]
+        # the extracted text is held; the raw original was released after the commit, and
+        # its provenance (logical name, sha256, size) stays in the row
+        assert (root / r["text_path"]).is_file() and not (root / r["raw_path"]).exists()
+        assert r["sha256"] and r["text_sha256"] and r["bytes"]
     assert rows["ost-c-held"]["status"] == "ok"        # a default-view hold still collects
     assert rows["ost-c-open"]["status"] == "ok"
     assert "ost-c-ptr" not in rows                     # the explicit collection deny holds
@@ -249,7 +251,7 @@ def test_reclassification_moves_the_same_bytes_and_keeps_provenance(tmp_path, mo
     assert moved["corpus_sha256"] == before["ost-k-open"]["corpus_sha256"]
     for key in ("raw_path", "sha256", "text_path", "text_sha256", "status"):
         assert moved[key] == before["ost-k-open"][key]
-    assert (root / moved["raw_path"]).is_file() and (root / moved["text_path"]).is_file()
+    assert (root / moved["text_path"]).is_file()
     assert set(after) == set(before)                         # nothing erased
     check_ok(monkeypatch, capsys)
     # and back: reclassified into the default view with the same bytes again

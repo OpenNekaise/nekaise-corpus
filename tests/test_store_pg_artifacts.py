@@ -300,12 +300,18 @@ def test_a_staged_round_is_byte_identical_to_the_legacy_pipeline(tmp_path, monke
             if "corpus_source_sha256" in mine:          # the one new, versioned-only field
                 assert mine.pop("corpus_source_sha256") == row["text_sha256"]
             assert mine == row, sid
-        # raw and text bytes: the legacy files, resolved from the immutable versions
+        # text bytes: the legacy files, resolved from the immutable versions. Raw bytes: the
+        # legacy loader released each original once its text was committed (operator decision
+        # 2026-11-27), so the staged version is checked against the identity both rows record
         with pg.read() as v:
-            for stage, field in (("raw", "raw_path"), ("text", "text_path")):
-                for sid, ref in v.resolve_artifacts(list(got), stage).items():
-                    data = (staged_root / ref.locator.removeprefix("file:")).read_bytes()
-                    assert data == (legacy / got[sid][field]).read_bytes(), (sid, stage)
+            for sid, ref in v.resolve_artifacts(list(got), "text").items():
+                data = (staged_root / ref.locator.removeprefix("file:")).read_bytes()
+                assert data == (legacy / got[sid]["text_path"]).read_bytes(), sid
+            for sid, ref in v.resolve_artifacts(list(got), "raw").items():
+                data = (staged_root / ref.locator.removeprefix("file:")).read_bytes()
+                assert sha(data) == want[sid]["sha256"], sid
+                if want[sid].get("text_path"):
+                    assert not (legacy / want[sid]["raw_path"]).exists(), sid
         # the cleaned corpus: the legacy cleaner's bytes, file for file (CJK, tables, equations)
         mat = {k: v for k, v in files(staged_root, ("corpus",)).items() if not
                Path(k).name.startswith(".")}
@@ -327,7 +333,10 @@ def test_a_staged_round_is_byte_identical_to_the_legacy_pipeline(tmp_path, monke
             "corpus", sha(HEADER.encode() + b"cleaned under an older ruleset"))
         assert (staged_root / "raw/osti/ost-g-retry.md").read_bytes() == \
             b"a partial leftover of an earlier attempt"
-        assert (legacy / "raw/osti/ost-g-retry.md").read_bytes() == body_for("ost-g-retry")
+        # the file-authoritative loader fetched over that leftover, recorded the new bytes'
+        # identity and released the file once its text was committed
+        assert want["ost-g-retry"]["sha256"] == sha(body_for("ost-g-retry"))
+        assert not (legacy / "raw/osti/ost-g-retry.md").exists()
         # every materialized file is a link to its immutable version
         with pg.read() as v:
             for sid, ref in v.resolve_artifacts([p[7:-3] for p in mat], "corpus").items():
@@ -1401,14 +1410,17 @@ def test_an_interrupted_classified_refresh_is_refused_then_converges(repo, monke
     assert not [p for p in target.iterdir() if p.name.startswith(".mat-")]
 
 
-def test_raw_and_text_class_views_are_links_to_the_canonical_payloads(repo, monkeypatch, clock):
+def test_text_class_views_are_links_to_the_canonical_payloads(repo, monkeypatch, clock):
     root, pg = repo
     full_round(monkeypatch, pg, root, "rawv")
     _reclassify(monkeypatch, pg, root, "rawv-u", "ost-g-have", "unverified")
     with pg.read() as v:
         row = v.get_manifest(["ost-g-have"])["ost-g-have"]
-    for stage_, field, ident in (("raw", "raw_path", "sha256"),
-                                 ("text", "text_path", "text_sha256")):
+    # raw originals are not stored, so there is no raw view to materialize (it could never be
+    # complete); the text view is the class's rebuildable view over the canonical extraction
+    with pytest.raises(materialize.MaterializeError, match="unknown stage 'raw'"):
+        materialize.refresh(pg, root, view="unverified", stage="raw")
+    for stage_, field, ident in (("text", "text_path", "text_sha256"),):
         out = materialize.refresh(pg, root, view="unverified", stage=stage_)
         assert out["installed"] == 1
         linked = root / "collection" / "unverified" / row[field]
@@ -1416,4 +1428,4 @@ def test_raw_and_text_class_views_are_links_to_the_canonical_payloads(repo, monk
         with materialize.acquire_current(pg, root, view="unverified", stage=stage_):
             pass
     with pytest.raises(materialize.MaterializeError, match="use class"):
-        materialize.refresh(pg, root, view="default", stage="raw")
+        materialize.refresh(pg, root, view="default", stage="text")

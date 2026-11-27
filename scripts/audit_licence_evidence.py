@@ -1103,7 +1103,7 @@ def run_apply(root: Path, out_dir: Path, *, apply: bool, operator_decision: str 
         view = session.view
         restrictions, _ = store.pinned_policy(view)
         stats = corpus_stats.compute(view, restrictions)
-        held_before = corpus_stats.compute_collection(view, restrictions).total_held
+        held_before = corpus_stats.compute_collection(view, restrictions).total_acquired
         rows = view.get_manifest(results)
         entries = view.get_entries(results)
         changes = load_changes(view)
@@ -1142,7 +1142,7 @@ def run_apply(root: Path, out_dir: Path, *, apply: bool, operator_decision: str 
         log(f"plan: {dict(plan)}")
         log(f"class transitions: {dict(transitions.most_common())}")
         log(f"collection delta: 0 (reclassification never removes collected bytes); "
-            f"{held_before:,} held originals")
+            f"{held_before:,} acquired originals")
         log(f"default view: -{out_docs:,} docs / -{out_tokens:,} tokens, +{in_docs:,} docs; "
             f"cumulative since the {baseline['at']} baseline: {frac_docs:.3%} of "
             f"{baseline['documents']:,} docs, {frac_tokens:.3%} of {baseline['tokens']:,} "
@@ -1224,7 +1224,7 @@ def run_apply(root: Path, out_dir: Path, *, apply: bool, operator_decision: str 
         if not versioned:
             marker.unlink(missing_ok=True)
     with st.read() as view:
-        held_after = corpus_stats.compute_collection(view).total_held
+        held_after = corpus_stats.compute_collection(view).total_acquired
     if held_after != held_before:
         log(f"ERROR: collection delta {held_after - held_before} (expected 0)")
         return 1

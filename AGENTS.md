@@ -52,8 +52,8 @@ not require a code change at every maintenance wake.
 | `scripts/` | The **machinery** — loader, discovery backends, quality gate, cron/marathon runners. All run from the repo root: `python scripts/<x>.py`. |
 | `.claude/skills/` | The **skills** — step-by-step playbooks for each loop (`go` · `load-corpus` · `find-sources` · `crawl-docs` · `clean-corpus` · `dig`). Claude Code picks them up natively; Codex: read the `SKILL.md` files directly. |
 | `workspace/` | **Your scratch space** (git-ignored). One-off helper scripts, notes, dumps go here — never the repo root. Promote durable tools into `scripts/`. |
-| `raw/` · `text/` · `corpus/` | Your local copy, in three stages: original bytes → verbatim extraction → **cleaned, training-ready text** (the default `open` view). **All git-ignored. Never committed.** See *The three stages* below. |
-| `collection/<class>/` | **Classified views** of restricted-use classes: `corpus/` holds their cleaned text; `raw/`, `text/` are rebuildable views over the canonical originals. Git-ignored, never committed, never read by a default training run. |
+| `raw/` · `text/` · `corpus/` | Your local copy: a download spool → verbatim extraction → **cleaned, training-ready text** (the default `open` view). **All git-ignored. Never committed.** Raw originals are not kept. See *The stages* below. |
+| `collection/<class>/` | **Classified views** of restricted-use classes: `corpus/` holds their cleaned text; `text/` is a rebuildable view over the canonical extraction. Git-ignored, never committed, never read by a default training run. |
 | `scripts/v1_rules.py` | The **next cleaning ruleset** (operator directive 2026-10-01): structural, fail-closed rules (Google Patents template parser, page furniture only at real page breaks, equations joined, re-flow). It is being folded into the cleaning stage of `corpus/`; until then nothing runs it. The model-repair layer (Sonnet) and the separate `corpus_v1/` view were dropped. |
 | `logs/` | Headless dig/marathon run logs (git-ignored). |
 
@@ -72,22 +72,27 @@ over registry + manifest + blocklist. It is never authoritative and can always b
 **Keep the root clean.** The root holds docs + the registry + the manifest, nothing else. New
 durable code goes in `scripts/`; experiments go in `workspace/`.
 
-## The three stages
+## The stages
 
-Your local copy is a pipeline, not one directory. Each stage is derived from the one before it and
-all three are git-ignored:
+Your local copy is a pipeline, not one directory. Everything in it is git-ignored:
 
 | Stage | Written by | What it holds | Why it exists |
 |---|---|---|---|
-| `raw/<source>/<id>.<ext>` | `build_corpus.py` | Original downloaded bytes, unmodified | The **reproducibility anchor** — the manifest's `sha256` is over these bytes, so a later re-fetch is provably `reproduced` / `DRIFTED` / `new`. Also the dedup key. |
-| `text/<id>.md` | `build_corpus.py` | **Verbatim** extraction + provenance header | The re-clean substrate. Never edited in place. |
+| `raw/<source>/<id>.<ext>` | `build_corpus.py` | A **download spool**: original bytes, only until their text is committed | Extraction input. The manifest keeps `sha256` · `bytes` · `raw_path` as the record of what was fetched (a re-fetch is provably `reproduced` / `DRIFTED` / `new`); they never say the bytes are held. |
+| `text/<id>.md` | `build_corpus.py` | **Verbatim** extraction + provenance header | The re-clean substrate and the only local copy of a document. Never edited in place. |
 | `corpus/<id>.md` | `clean_corpus.py` | **Cleaned, training-ready** text | What a training run reads. |
+
+**Raw originals are not stored (operator decision 2026-11-27).** The loader deletes a raw file
+only after its text verifies (`text_sha256`), is fsynced and its manifest row is committed
+(`build_corpus.release_raw`). A document with no extracted text keeps its raw file (its only
+payload). A machine holding the text never re-fetches; a fresh clone does. `scripts/purge_raw.py`
+applies the rule to files already on disk (dry run by default, per-file ledger, `--backup DIR`
+proves each text is archived first). A better **extractor** needs a re-fetch
+(`build_corpus.py --force --fresh-extract`); a better **cleaner** does not.
 
 **Why `text/` and `corpus/` are separate rather than one cleaned directory:** a cleaning ruleset is
 never right the first time. Re-running an improved cleaner over `corpus/` reads `text/` and takes
-minutes; folding cleaning into extraction would mean re-parsing hundreds of thousands of PDFs
-(CPU-hours) for every rule tweak and would make `raw/` permanently undeletable. The additional local
-storage buys cheap iteration.
+minutes. `text/` is in the daily SSD archive (`backup_corpus.py`, scope `text-and-cleaned-views`).
 
 Under the PostgreSQL-staged path (ADR 0001 stage 4, not yet in production) no step writes these
 directories: changed bytes become immutable versions in the git-ignored `artifacts/<stage>/…`
@@ -110,13 +115,14 @@ extractor are unchanged and its artifacts verify.
 `corpus/` is built **from eligible manifest rows**, never from a directory listing, so it can only
 contain docs that have a provenance row and pass `registry/eligibility.json` — a training run over
 `corpus/*` cannot pick up unprovenanced or policy-restricted text, and ids whose `text_path` drifted
-from their id get canonical `corpus/<id>.md` names automatically. Existing restricted `raw/` and
-`text/` remain as provenance; their derived corpus copies move to a git-ignored workspace quarantine.
+from their id get canonical `corpus/<id>.md` names automatically. Existing restricted `text/`
+remains as provenance; its derived corpus copies move to a git-ignored workspace quarantine.
 
 ## The machinery
 
 `scripts/build_corpus.py` is the **loader**: reads the eligible registry → downloads into `raw/<source>/` →
-extracts plain text into `text/<id>.md` → records sha256 + metadata in the manifest. Idempotent;
+extracts plain text into `text/<id>.md` → records sha256 + metadata in the manifest → deletes the
+raw file. Idempotent;
 dedups by sha256; fairly interleaves hosts (`--workers`, conservative host-specific caps) and runs
 extraction in a separate process pool (`--extract-workers`), so parsing never holds a network slot.
 PDF downloads are magic-byte checked, and a bounded curl transport fallback handles HTTP/TLS compatibility failures
@@ -328,7 +334,9 @@ for the stage-4 rollback.
 - **Never commit `raw/`, `text/`, `corpus/` or `collection/`** — copyrighted content under mixed licenses. Only the
   registry, manifest, code, and docs are tracked.
 - **`text/` is verbatim — never clean it in place.** Cleaning writes `corpus/`. Editing `text/` throws
-  away the ability to re-clean, and `raw/` is the only way back.
+  away the ability to re-clean, and with no raw originals held the only way back is a re-fetch.
+- **Do not store raw originals (operator decision 2026-11-27).** Never keep, copy or back up
+  `raw/`. Delete a raw file only through `release_raw` or `scripts/purge_raw.py`, never by hand.
 - **Collect regardless of licence; classify before use (operator directive 2026-09-25).** "Ignore
   the use of training, just get the raw data down": NC/ND, arXiv non-exclusive, publisher
   free-to-read, unverified and proprietary-with-public-bytes content is downloaded, extracted,
@@ -337,8 +345,8 @@ for the stage-4 rollback.
   `arxiv-nonexclusive` · `publisher-oa` · `unverified` · `proprietary` · `policy-held`) and so the
   materialized view: the default `corpus/` holds the `open` class only (`public-domain` ·
   `cc-by` · `cc-by-sa` · `cc0` · `open`, the project's existing use policy, unchanged), every
-  other class is cleaned into `collection/<class>/corpus/` (raw/text views under
-  `collection/<class>/{raw,text}/` are rebuildable links, never moved originals). Record the
+  other class is cleaned into `collection/<class>/corpus/` (a text view under
+  `collection/<class>/text/` is rebuildable links, never moved files). Record the
   exact licence tag plus `license_url` / `license_evidence` / `rights_verified_at`; unknown or
   conflicting rights are `unverified`, never a generic `open`. `open` stays a project use label,
   not a legal conclusion. Never reinstate a licence download filter in a finder.

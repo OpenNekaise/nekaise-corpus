@@ -284,17 +284,25 @@ def _regular(path: Path) -> bool:
 
 def verify_payloads(st, root: Path, generation: int | None = None, *, log=print) -> dict:
     """Check, without changing anything, that generation G's payloads are exactly available for a
-    FileStore rollback: every raw/text claim of G is either a held immutable version whose bytes
-    hash to the claim's identity (and, for raw, have the row's size) or a readable regular file
-    at the claimed legacy path with those bytes; corpus/ is a complete materialization of G (its
-    stamp) AND every member is a regular file at corpus/<id>.md whose bytes hash to the row's
-    corpus_sha256, with no other document file in corpus/. Streams G's manifest a page at a
-    time. Returns {"ok": bool, "failures": [...], counts}."""
+    FileStore rollback: every text claim of G is either a held immutable version whose bytes
+    hash to the claim's identity or a readable regular file at the claimed legacy path with
+    those bytes; corpus/ is a complete materialization of G (its stamp) AND every member is a
+    regular file at corpus/<id>.md whose bytes hash to the row's corpus_sha256, with no other
+    document file in corpus/.
+
+    Raw originals are not stored once their text is held (operator decision 2026-11-27). So a
+    raw claim is checked like a text claim (identity and the row's size) wherever a version or a
+    file is PRESENT — a damaged or non-regular one is a failure — and a raw payload that is held
+    nowhere is accepted only when that row's text claim verified (`raw_released`). A row with no
+    verified text still needs its raw payload: it is that document's only one.
+
+    Streams G's manifest a page at a time. Returns {"ok": bool, "failures": [...], counts}."""
     import artifact_store
     import materialize
     root = Path(root)
     local = artifact_store.LocalArtifacts(root)
-    out = {"held": 0, "legacy": 0, "corpus_members": 0, "failures": [], "failure_count": 0}
+    out = {"held": 0, "legacy": 0, "raw_released": 0, "corpus_members": 0, "failures": [],
+           "failure_count": 0}
 
     def fail(text):
         out["failure_count"] += 1
@@ -321,7 +329,8 @@ def verify_payloads(st, root: Path, generation: int | None = None, *, log=print)
             views[v] = (vdir, materialize._Refresh(root, vdir, view, restrictions, target=v), [0])
         for row in _scan(view, Table.MANIFEST):
             sid = row["id"]
-            for stage in ("raw", "text"):
+            text_verified = False
+            for stage in ("text", "raw"):   # text first: it decides whether raw may be absent
                 c = artifact_store.claim(row, stage)
                 if c is None:
                     continue
@@ -339,10 +348,14 @@ def verify_payloads(st, root: Path, generation: int | None = None, *, log=print)
                 if local.has(stage, sha):
                     if local.verify(stage, sha, size):
                         out["held"] += 1
+                        text_verified = text_verified or stage == "text"
                     else:
                         fail(f"{sid}: its {stage} version {sha[:12]} is damaged")
                     continue
                 target = root / path
+                if stage == "raw" and text_verified and not os.path.lexists(target):
+                    out["raw_released"] += 1   # released: the verified text is what is held
+                    continue
                 if not _regular(target):
                     fail(f"{sid}: its {stage} payload is held nowhere (no version, and "
                          f"{path} is not a readable regular file)")
@@ -352,6 +365,7 @@ def verify_payloads(st, root: Path, generation: int | None = None, *, log=print)
                     fail(f"{sid}: {path} does not hold its {stage} claim ({sha[:12]})")
                     continue
                 out["legacy"] += 1
+                text_verified = text_verified or stage == "text"
             for v, (vdir, members, count) in views.items():
                 c = members.wanted(row)
                 if c is None:
@@ -372,6 +386,7 @@ def verify_payloads(st, root: Path, generation: int | None = None, *, log=print)
     out["ok"] = not out["failure_count"]
     log(f"payloads of generation {g}: {'verified' if out['ok'] else 'NOT verified'} "
         f"({out['held']} held versions, {out['legacy']} legacy files, "
+        f"{out['raw_released']} raw originals released, "
         f"{out['corpus_members']} corpus members, {out['failure_count']} failure(s))")
     return out
 
@@ -382,10 +397,13 @@ def link_payloads(st, root: Path, generation: int | None = None, *, dry_run: boo
     claimed path, but a staged run wrote its payloads only as immutable versions under
     artifacts/. FIRST verify_payloads (every claim verified by hash and size, corpus/ verified
     file by file against G): any failure raises ExportError before anything is changed — the
-    caller switches authority only after this returns. Then every raw/text claim whose verified
+    caller switches authority only after this returns. Then every text claim whose verified
     version is held becomes a hard link at its legacy path (a different file already there is
     first preserved as a version, then replaced by an atomic rename), one syncfs makes the new
-    names durable, and corpus/.ruleset is set to G's ruleset (the policy that produced corpus/)."""
+    names durable, and corpus/.ruleset is set to G's ruleset (the policy that produced corpus/).
+    A raw version is linked only for a row with NO text claim (its only payload): the legacy
+    loader does not store a raw original whose text is held, and a rollback must not put one
+    back (`raw_skipped`)."""
     import artifact_store
     root = Path(root)
     checked = verify_payloads(st, root, generation, log=log)
@@ -395,12 +413,15 @@ def link_payloads(st, root: Path, generation: int | None = None, *, dry_run: boo
                           "nothing was changed; do not switch authority")
     local = artifact_store.LocalArtifacts(root)
     out = {"linked": 0, "already": 0, "legacy": checked["legacy"], "preserved": 0,
-           "dry_run": dry_run, "generation": checked["generation"]}
+           "raw_skipped": 0, "dry_run": dry_run, "generation": checked["generation"]}
     with open_generation(st, checked["generation"]) as view:
         for row in _scan(view, Table.MANIFEST):
             for stage in ("raw", "text"):
                 c = artifact_store.claim(row, stage)
                 if c is None or not local.has(stage, c[1]):
+                    continue
+                if stage == "raw" and artifact_store.claim(row, "text") is not None:
+                    out["raw_skipped"] += 1   # released originals are not recreated
                     continue
                 path, sha = c
                 target, version = root / path, local.path(stage, sha)

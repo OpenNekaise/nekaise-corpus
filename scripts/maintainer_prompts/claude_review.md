@@ -10,8 +10,9 @@ mutations and recovery require fresh state under the canonical lock. Publication
 the entire outgoing range at that time, including commits produced since triage.
 
 Invariants: only built-environment/AEC content in any language; preserve engineering tables,
-equations and non-Latin prose. raw/ stays original, text/ stays verbatim, corpus/ is derived from
-eligible manifest rows. Data bytes never enter Git. Licenses and registry/eligibility.json govern
+equations and non-Latin prose. raw/ is a download spool (raw originals are not stored: operator
+decision 2026-11-27; a missing raw file is never a defect when the row's text is held), text/
+stays verbatim, corpus/ is derived from eligible manifest rows. Data bytes never enter Git. Licenses and registry/eligibility.json govern
 inclusion. Manufacturer literature follows the explicit local operator policy; no login, paywall or
 WAF/JS challenge bypass. Routine rounds preserve the selected cleaning ruleset. Large restrictions
 or removals (>1% of eligible documents or tokens, including related changes combined) are written

@@ -25,6 +25,13 @@ for targeted diagnosis; hold the canonical round lock across any manual mutation
    and writes the sharded manifest (`manifest/*.jsonl`). Idempotent — re-running only fetches what
    is missing. `--force` re-fetches everything; `--only <topic>` limits scope.
 
+   **Raw originals are not stored** (operator decision 2026-11-27). `raw/` is a download spool:
+   the loader deletes each raw file once its text is verified and its manifest row is committed.
+   A document is "held" when its `text/<id>.md` is there; only a document with no extracted text
+   keeps its raw file. Do not copy or keep `raw/`. To re-extract with a better extractor, re-fetch:
+   `--force --fresh-extract`. Leftover raw files (an old machine, an interrupted run):
+   `python scripts/purge_raw.py` (dry run first).
+
    `text/` is the **verbatim** extraction and must stay that way — never clean or edit it in place.
    The cleaned copy is a separate stage ([`clean-corpus`](../clean-corpus/SKILL.md), step 3 below).
 
@@ -34,15 +41,16 @@ for targeted diagnosis; hold the canonical round lock across any manual mutation
      be the environment (some hosts are blocked in sandboxes). Report failures, do not hide them.
    - Spot-check quality: open a few `text/*.md` and confirm they are real content, not error pages or
      near-empty stubs. Flag thin extractions (a few hundred chars) for a better source or re-extract.
-   - Optionally re-hash a downloaded file and confirm it matches its `sha256` in the manifest
-     (`python scripts/build_corpus.py --verify` re-hashes everything).
+   - Optionally re-hash the held text against the manifest (`python scripts/build_corpus.py
+     --verify` re-hashes every `text/` file against its `text_sha256`, and any raw file still
+     held against its `sha256`; it exits 1 on a mismatch).
 
 3. **Build `corpus/`** — the cleaned, training-ready stage:
    ```
    python scripts/clean_corpus.py && python scripts/clean_corpus.py --check
    ```
    Writes `corpus/<id>.md` from each eligible manifest row's `text/` file and records `corpus_path` /
-   `corpus_chars`. Policy-restricted provenance remains in registry/manifest and raw/text, while its
+   `corpus_chars`. Policy-restricted provenance remains in registry/manifest and text/, while its
    derived corpus copy is kept outside the training directory. Incremental; `--check` must pass.
 
    **Do not change the cleaning ruleset here.** An argument-less refresh reuses the ruleset recorded

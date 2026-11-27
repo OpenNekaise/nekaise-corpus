@@ -84,6 +84,10 @@ Maintainer triage reads a settled generation without holding the lease; action r
 
 ## 5. Payloads and backups: private S3, persistent originals
 
+> **Superseded in part (operator decision 2026-11-27):** raw originals are no longer stored. See
+> "Raw originals are not stored" at the end of this record. "Persistent originals", "keep raw
+> originals long-term" and "reject deleting accepted raw bytes" below are history, not policy.
+
 Keep raw originals long-term for every document ever admitted to a committed corpus. Preserve existing restricted raw/text provenance. Keep verbatim text for inexpensive recleaning; retain cleaned artifacts referenced by retained generations.
 
 Use logical addresses `(stage, SHA-256)` over uncompressed bytes. Physically pack small artifacts into approximately 256 MiB immutable objects with per-artifact offsets, lengths, codecs, and hashes; large artifacts remain standalone. Compress text/corpus with independent Zstandard frames; avoid recompressing PDFs. Hash pack objects too.
@@ -2637,3 +2641,83 @@ regression test.
   `fsync=off`, `wal_level=minimal`, `full_page_writes=off`, so live elapsed time and WAL volume
   will be higher (full-page images on the updated pages), but of the same order: seconds to a
   minute, well under a shadow-sync interval.
+
+## Raw originals are not stored (operator decision 2026-11-27)
+
+The storage operator decided, with the data disk at 17 GB free of 3.6 TB and growth held since
+2026-11-13: "we dont store raw files anymore, so once it is extracted into text or corpus, then
+delete". At that point `raw/` held 1,545.9 GB for 1,784,966 successful rows, every one of which
+also held non-empty extracted text; `text/` was 103 GB. This supersedes section 5's "keep raw
+originals long-term" and "reject deleting accepted raw bytes", and the capacity hold's condition
+of an independent backup of the originals. The design below was decided by Codex (read-only
+review of the proposal, same day) and implemented for the file-authoritative path.
+
+**What a manifest row means now.** `raw_path`, `sha256` and `bytes` stay on every row, unchanged:
+they are the record of what was acquired (logical name, identity, size) and what a re-fetch is
+compared with (`reproduced` / `DRIFTED` / `new`). They no longer assert that the bytes are on
+this machine. No row was rewritten (stripping `raw_path` from 1.78M rows was rejected: a 2.4 GB
+tracked rewrite plus journal and shadow replay, for no gain). `corpus_stats` reports these rows
+as **acquired** (`total_acquired`), not held.
+
+**Loader lifecycle (file authority).** Download into `raw/` (a spool) → extract → write `text/` →
+commit the manifest checkpoint → `release_raw`: read the text back and verify it (regular file,
+provenance header, non-empty body, `text_sha256`), fsync the text file and its directory, then
+unlink the raw file. A crash at any point leaves the raw file or a durable verified text. The
+same step follows `--reextract` and the missing-text repair, which commit outside the
+checkpoints. A document that yielded no text, or whose extraction failed, keeps its raw file.
+A killed release is completed by the next load (`settle_spool`, bounded to 5,000 files so a load
+never performs a mass purge) or by `purge_raw.py`.
+
+- *Held* means: a non-empty regular text file, or failing that the raw file. A row holding
+  neither is fetched (a fresh clone). A row with raw but no text is repaired by local
+  re-extraction before anything is fetched (all rows that claim text, not only programme rows).
+- `--verify` re-hashes held text against `text_sha256` (and any held raw against `sha256`),
+  counts rows without a recorded text hash separately, and exits 1 on a mismatch.
+- `--fresh-extract` disables reuse of a held extraction of identical bytes. `--force` alone
+  re-fetches but can reuse the document's own old text; a better extractor needs both flags.
+- Deletion is at the checkpoint commit, not at round end. A round rollback restores rows, not
+  files, and never makes a raw file needed again: a rolled-back new document is fetched again
+  (its row is gone), and a rolled-back refresh keeps a text file. That a refresh overwrites
+  `text/` in place before the round settles is a limit of the file-authoritative path that
+  predates this decision; the versioned path below is its fix.
+
+**One-time purge (`scripts/purge_raw.py`).** Dry run by default. Under the round lock, with file
+authority and nothing pending (recovery, store transaction, prune quarantine). A raw file goes
+only when: it is a regular file really below `raw/` on its filesystem; its ok row claims text;
+that text verifies as above and its header names the row's url; with `--backup DIR` the verified
+archive (whole stream read, `SHA256SUMS` confirmed) holds the same text hash; every other row
+claiming the same path verifies; and the file is unchanged between judgment and unlink. Files no
+row claims are kept and listed (only `*.incoming` staging debris is deleted). A gzip JSONL
+ledger records every file (ids, paths, sizes, manifest sha256, the text sha256 computed now,
+outcome, reason) and is durable before anything is unlinked; the receipt adds counts and
+measured free space. The computed text hashes are a present-day baseline for the 105,092 rows
+that record no `text_sha256`; backfilling the field is a separate tracked change.
+
+**Backup.** `text/` is now the only local copy of a document and the only re-clean substrate, so
+the SSD archive holds it: scope `text-and-cleaned-views`, format 3 (`SCOPE.json` names
+`"text": ["text"]`), text first, with the manifest beside it as its provenance. Older
+`cleaned-views` archives no longer count as fresh. `ops_health`'s `original_backup` check is `ok`
+only for such an archive. A text backup precedes the purge. New text is unprotected until the
+next daily archive; its registry and manifest rows are not, so it can be fetched again.
+
+**Views and rollback.** `materialize.py` has no raw stage (a raw view could never be complete).
+`rollback_export.verify_payloads` accepts a raw payload that is held nowhere only when the
+row's text claim verified; a present raw version or file must still verify, and a row without
+verified text still needs its raw payload. `link_payloads` links a raw version only for a row
+with no text claim, so a rollback does not recreate released originals. The integrity sweep
+applies the same rule to raw claims.
+
+**Stage-4 cutover blocker.** The versioned PostgreSQL-staged path is unchanged: it still writes
+`artifacts/raw/<sha>` because the v6 claim contract registers and re-hashes them in the run's
+`artifacts` gate, and `artifact_gc.py` only reports. Before cutover: transient-raw retention
+(collectable once the run is promoted and the text version verifies; kept when there is no
+extraction), deletion with locator accounting, and matching gate/sweep/rollback checks.
+
+**Capacity hold.** This decision withdraws the hold's raw-backup condition only. Release stays
+an explicit storage-operator action after: verified text backup and sampled restore; free space
+above `max(40 GB, 4 %)` plus assessed reserves; at least 24 h of accounted stability; one
+bounded supervised canonical round passing every gate with telemetry.
+
+**Not changed.** Domain collections (`workspace/domains/`, `docs/DOMAIN-COLLECTIONS.md`) are a
+separate raw-source dataset with their own pinned originals. A purged original can no longer be
+pinned into a new domain inventory; it must be fetched again.

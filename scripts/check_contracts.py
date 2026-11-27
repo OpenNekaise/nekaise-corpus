@@ -231,9 +231,10 @@ def readme_stats_errors(readme: str, stats, collection=None) -> list[str]:
             "collected and kept)")):
         errors.append(f"README policy-excluded count is stale (want {excluded:,})")
     if collection is not None and "**Collection (all use classes)**" in readme:
-        held = f"**{collection.total_held:,}** held originals"
-        if held not in readme:
-            errors.append(f"README collection count is stale (want {collection.total_held:,})")
+        acquired = f"**{collection.total_acquired:,}** acquired originals"
+        if acquired not in readme:
+            errors.append("README collection count is stale "
+                          f"(want {collection.total_acquired:,})")
     if f"**Topics** | {len(stats.topics)}" not in readme:
         errors.append("README topic count is stale")
     if "**Training tokens**" in readme:  # the headline number: cleaned, training-ready tokens

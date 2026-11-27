@@ -81,18 +81,21 @@ def compute(view, restrictions: dict | None = None) -> CorpusStats:
 
 @dataclass(frozen=True)
 class CollectionStats:
-    held: dict          # {use class: rows holding a verified raw original (sha256 + raw_path)}
+    # {use class: rows that record an acquired original (sha256 + raw_path)}. Acquisition
+    # provenance only: raw originals are not stored (operator decision 2026-11-27), so these
+    # fields never say the bytes are on this machine. What is held is the extracted text.
+    acquired: dict
     extracted: dict     # {use class: successful rows with extracted text}
     held_chars: dict    # {use class: sum of text_chars over the extracted rows}
     cleaned: dict       # {view: rows whose cleaned payload is a member of that view}
 
     @property
-    def total_held(self) -> int:
-        return sum(self.held.values())
+    def total_acquired(self) -> int:
+        return sum(self.acquired.values())
 
     @property
     def extraction_failed(self) -> int:
-        return self.total_held - sum(self.extracted.values())
+        return self.total_acquired - sum(self.extracted.values())
 
 
 def compute_collection(view, restrictions: dict | None = None) -> CollectionStats:
@@ -101,12 +104,12 @@ def compute_collection(view, restrictions: dict | None = None) -> CollectionStat
     the policy-held rows, so it costs a handful of scans on any store."""
     if restrictions is None:
         restrictions, _ = store.pinned_policy(view)
-    held_rule = And(Exists("sha256"), Not(Eq("sha256", None)), Exists("raw_path"))
+    acquired_rule = And(Exists("sha256"), Not(Eq("sha256", None)), Exists("raw_path"))
     extracted_rule = And(Eq("status", "ok"), Exists("text_path"))
     cleaned_rule = And(Eq("status", "ok"), Exists("corpus_path"), Not(Eq("corpus_path", "")),
                        Not(Eq("corpus_path", None)))
     policy_held = store.class_where("policy-held", restrictions)
-    held, extracted, chars, cleaned = Counter(), Counter(), Counter(), Counter()
+    acquired, extracted, chars, cleaned = Counter(), Counter(), Counter(), Counter()
 
     def by_class(where, sums=()):
         out = []
@@ -119,15 +122,15 @@ def compute_collection(view, restrictions: dict | None = None) -> CollectionStat
             out.append(("policy-held", g))
         return out
 
-    for cls, g in by_class(held_rule):
-        held[cls] += g["count"]
+    for cls, g in by_class(acquired_rule):
+        acquired[cls] += g["count"]
     for cls, g in by_class(extracted_rule, ("text_chars",)):
         extracted[cls] += g["count"]
         chars[cls] += int(g["sum_text_chars"])
     for cls, g in by_class(cleaned_rule):
         cleaned[registry.DEFAULT_VIEW if cls == "open" else cls] += g["count"]
     drop = lambda c: {k: v for k, v in sorted(c.items()) if v}  # noqa: E731
-    return CollectionStats(drop(held), drop(extracted), drop(chars), drop(cleaned))
+    return CollectionStats(drop(acquired), drop(extracted), drop(chars), drop(cleaned))
 
 
 def misplaced_view_claims(view, restrictions: dict) -> tuple[int, str | None]:
