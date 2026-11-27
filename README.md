@@ -23,6 +23,18 @@ locally and retain their original licenses.
 _The default training view, auto-generated from the manifest. Another **121,329** rows (collected and kept) stay outside it: policy-held or restricted licences. The bytes are not shipped; run the loader to fetch your own copy._
 <!-- STATS:END -->
 
+### Engine status (2026-11-27)
+
+- **Growth is running.** The continuous dig (cron, one verified round after another) resumed on
+  2026-11-27 after a capacity hold that lasted from 2026-11-02.
+- **Raw originals are not stored.** Each download is deleted once its text is extracted, verified
+  and recorded; the one-time purge freed 1.55 TB. `text/` is the only local copy of a document and
+  is in the daily SSD backup.
+- **Discovery:** 23 backends are active, every source type except patents. The two OSTI query
+  families resumed on 2026-11-27 after an access outage that began on 2026-10-18.
+- **No new patents** (operator decision 2026-09-24, made final 2026-11-27). The patent documents
+  already collected stay; the patent backends are closed.
+
 ## Quick start
 
 ```bash
@@ -96,8 +108,9 @@ and processing results. Local files move through three stages:
 
 All three are git-ignored. Raw originals are not stored (operator decision 2026-11-27): the
 manifest keeps each one's `sha256` and size, and `python scripts/purge_raw.py` (dry run by
-default) removes originals left from an earlier policy or an interrupted run. Cleaning reuses the selected ruleset; a fresh checkout defaults to
-pass-through. Policy-excluded sources stay out of `corpus/`.
+default) removes originals left from an earlier policy or an interrupted run. Cleaning reuses
+the selected ruleset; a fresh checkout defaults to pass-through. Policy-excluded sources stay out
+of `corpus/`.
 
 To discover more sources and run another verified round:
 

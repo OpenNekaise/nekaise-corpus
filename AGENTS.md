@@ -356,7 +356,8 @@ for the stage-4 rollback.
   (`registry/host_policy.json`), explicit ToS prohibitions of systematic/bulk downloading
   (J-STAGE, NRC Canada, ROSA P, DTIC), robots-based exclusions outside the manufacturer
   exception (SciELO Chile/Peru, Buildings & Cities, CISBAT/IOP), crawl delays and host caps.
-  Patents stay paused (operator decision). Paywalled standards without public bytes stay
+  **No new patents** (operator decision 2026-09-24, final 2026-11-27: "no more patent"): never
+  enable a patent backend or add a patent source; the patent rows already held stay. Paywalled standards without public bytes stay
   `proprietary-internal` pointers, held by an explicit collection-deny rule.
 - **Former licence-only NO-GOs are collection GO** (subject to readable, permitted access):
   ODYSSEE-MURE (ARR), ABCB/NCC NC/ND variants, Ladybug/Radiance forum (NC-SA), ComStock/SOEP/
@@ -372,7 +373,7 @@ for the stage-4 rollback.
   collection gate — `gov_uk`: a scoped OGL v3 policy record (checks for contrary notices and
   third-party material, OGL kept as OGL); `worldbank_wds`, `ibpsa`, `ademe`, `openaire`:
   per-document (or demonstrably homogeneous collection) evidence; `gh_*`: per repository +
-  revision + path (nested/third-party licences); `google_patents`: stays paused.
+  revision + path (nested/third-party licences); `google_patents`: closed (no new patents).
 - **Manufacturer product literature (operator decision 2026-08-30, supersedes 08-28):** catalogs,
   data sheets, IOM manuals, engineering/selection guides and specification texts are ingested as
   `license: open` via `scripts/find_vendor.py` + `registry/vendors.json` for local training use — the

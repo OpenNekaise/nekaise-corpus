@@ -100,7 +100,7 @@
       "400"
     ],
     "enabled": false,
-    "reason": "paused 2026-09-24 by operator decision: patents are 74% of corpus text (CN 50.5% as Google machine-translated /en pages, US 23.6%); growth pivots to non-patent source types. Pointer preserved. Do NOT re-enable without explicit operator approval."
+    "reason": "CLOSED by operator decision (paused 2026-09-24; made final 2026-11-27: 'no more patent'; grow every other source type): patents are 74% of corpus text (CN 50.5% as Google machine-translated /en pages, US 23.6%); growth pivots to non-patent source types. Pointer preserved. Do NOT re-enable without explicit operator approval."
   },
   "find_patents_cn": {
     "script": "find_patents.py",
@@ -111,7 +111,7 @@
       "400"
     ],
     "enabled": false,
-    "reason": "paused 2026-09-24 by operator decision: patents are 74% of corpus text (CN 50.5% as Google machine-translated /en pages, US 23.6%); growth pivots to non-patent source types. Pointer preserved. Do NOT re-enable without explicit operator approval."
+    "reason": "CLOSED by operator decision (paused 2026-09-24; made final 2026-11-27: 'no more patent'; grow every other source type): patents are 74% of corpus text (CN 50.5% as Google machine-translated /en pages, US 23.6%); growth pivots to non-patent source types. Pointer preserved. Do NOT re-enable without explicit operator approval."
   },
   "find_purdue": {
     "script": "find_purdue.py",
