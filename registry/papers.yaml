@@ -192611,3 +192611,264 @@ sources:
     rights_verified_at: '2026-11-27T19:46:32Z'
     origin_ids: doi:10.3389/feart.2022.1015378 openalex:W4315477877
     resolution: 'legacy: openalex location'
+  - id: ope-optimal-design-of-low-and-high-rise-building-s
+    title: Optimal design of low- and high-rise building structures by Tribe-Harmony
+      Search algorithm
+    url: https://opus.lib.uts.edu.au/bitstream/10453/171194/2/1-s2.0-S2772662222000248-main.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.dajour.2022.100067
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://opus.lib.uts.edu.au/bitstream/10453/171194/2/1-s2.0-S2772662222000248-main.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.dajour.2022.100067 openalex:W4280611434
+    resolution: 'legacy: openalex location'
+  - id: ope-model-based-multi-material-topology-optimizati
+    title: Model-based, multi-material topology optimization taking into account cost
+      and manufacturability
+    url: https://lirias.kuleuven.be/retrieve/961e4fc7-6fff-43f5-85ae-ec282ac40d0b
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2020-06-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s00158-020-02641-0
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/961e4fc7-6fff-43f5-85ae-ec282ac40d0b;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1007/s00158-020-02641-0 openalex:W3037858521
+    resolution: 'legacy: openalex location'
+  - id: oas-10-5281-zenodo-17214399-46eb497d
+    title: 'AROHI: Advanced Road Optimization & Harvesting Intelligence for Sustainable
+      Smart Infrastructure'
+    url: https://zenodo.org/records/20007242/files/AROHI_V7_SubmissionDraft_TaseenAhnaf.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-09-27'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.17214399
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/20007242/files/AROHI_V7_SubmissionDraft_TaseenAhnaf.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.17214399 openalex:W7083591211
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-2557800-7c71da11
+    title: 'Next Generation of Climate Services to Support Adaptive Planning and Design
+      in Cities: CLARITY modelling methodology and applications'
+    url: https://zenodo.org/record/2557801/files/CLARITY_IPCCCities_Edmonton_Zenodo.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-02-05'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.2557800
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/2557801/files/CLARITY_IPCCCities_Edmonton_Zenodo.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.2557800 openalex:W3208651699
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-3390-en14102833-b05add91
+    title: PEDRERA. Positive Energy District Renovation Model for Large Scale Actions
+    url: https://zenodo.org/record/6418179/files/PEDRERA.%20Positive%20Energy%20District%20Renovation%20Model%20for%20Large%20Scale%20Actions.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-05-14'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en14102833
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/6418179/files/PEDRERA.%20Positive%20Energy%20District%20Renovation%20Model%20for%20Large%20Scale%20Actions.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.3390/en14102833 openalex:W3162323562
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-15055-0002000710-ed9e821a
+    title: '<研究論文>対話する都市空間と「記念亭」 : 天津租界における二つの公園を手がかりに'
+    url: https://nichibun.repo.nii.ac.jp/record/2000710/files/nike_073_073.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2026-09-30'
+    document_type: article
+    persistent_id: https://doi.org/10.15055/0002000710
+    license_evidence: no licence statement for this copy [copy https://nichibun.repo.nii.ac.jp/record/2000710/files/nike_073_073.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.15055/0002000710 openalex:W7221194640
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-movable-curve-classes-and-slope-stability-on-d
+    title: Movable curve classes and slope stability on Deligne-Mumford stacks
+    url: https://arxiv.org/pdf/2605.26101v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-25'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.26101
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.26101 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-foliations-slope-stability-and-positivity-of-l
+    title: Foliations, slope stability, and positivity of log canonical bundles on Deligne-Mumford
+      stacks
+    url: https://arxiv.org/pdf/2605.26443v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-26'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.26443
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.26443 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-look-further-socially-compliant-navigation-sys
+    title: 'Look Further: Socially-Compliant Navigation System in Residential Buildings'
+    url: https://arxiv.org/pdf/2605.26710v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-26'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.26710
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.26710 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.1109/hri61500.2025.10973828
+  - id: arx-lipup-ma-a-residential-experience-centric-mult
+    title: 'LiPUP-MA: A Residential Experience-centric Multi-Agent Framework for Living-in-the-loop
+      Participatory Urban Planning'
+    url: https://arxiv.org/pdf/2412.20505v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024-12-29'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2412.20505
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2412.20505 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-are-large-pre-trained-vision-language-models-e
+    title: Are Large Pre-trained Vision Language Models Effective Construction Safety
+      Inspectors?
+    url: https://arxiv.org/pdf/2508.11011v2
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2025-08-14'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2508.11011
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2508.11011 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.1017/dce.2026.10044
+  - id: arx-the-semilinear-suspension-bridge-model-with-po
+    title: The semilinear suspension bridge model with pointwise dissipation
+    url: https://arxiv.org/pdf/2605.27581v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-05-26'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.27581
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.27581 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: ope-predicting-the-fire-induced-structural-perform
+    title: 'Predicting the fire-induced structural performance of steel tube columns
+      filled with SFRC-enhanced concrete: using artificial neural networks approach'
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2024.1403460/pdf?isPublishedV2=False
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-05-09'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2024.1403460
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2024.1403460/pdf?isPublishedV2=False
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2024.1403460/pdf;
+      payload sha256=39df487035d3f6c95098380b20719075c87b9851b03f81f0efc9dea1420a84f3;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2024.1403460/pdf?isPublishedV2=False;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-11-27",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-11-27T20:42:49Z'
+    origin_ids: doi:10.3389/fbuil.2024.1403460 openalex:W4396778336
+    resolution: 'legacy: openalex location'
+  - id: oas-10-1021-acscentsci-9b00619-c27117a9
+    title: Building a Consistent and Reproducible Database for Adsorption Evaluation
+      in Covalent–Organic Frameworks
+    url: https://infoscience.epfl.ch/bitstreams/d7c361c8-fd0e-40a0-82ce-420827f8b4e7/download
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-09-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1021/acscentsci.9b00619
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/d7c361c8-fd0e-40a0-82ce-420827f8b4e7/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/12/81/42/128142312878107583541563205991561282767?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22Final_Version.pdf%22%3B+filename*%3DUTF-8%27%27Final_Version.pdf&Expires=1795812286&Signature=oJZSLjG3WE1YLnYy6g4FYmQcUgqK~wbN9Nu57CZBUcwLXOo8WqZPoG5Yc4xf708~sJzKqRMJzKJYB4QikySogOD7uBj4mOIgDjaWjDON0bVco6zohOgjgv7-7jr0ufUAAGckH4J6IiE6~2sJ1MhPYMIoRMoympApg~qttbXfNt8btqqSlzwXrvzyAqQz7PQlWTd7-~li849Ymeb~CXw4DIVBwfSVVlA-DEoTS01evc0F9XItdzLQb4KwTZAofu7mEFQox~cd~KJmpzhZRBni1e75eMgiRvg9JNfDNlilylTuOqHO4LwdZM-fo6NUPTu6qkmN-WoYfJx78gsGKw6H0w__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=fd024ef341f867996e45de5fc26bd19470f791fe0433a8e837472d4b4edeb02b;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://infoscience.epfl.ch/bitstreams/d7c361c8-fd0e-40a0-82ce-420827f8b4e7/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-11-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-27T20:42:47Z'
+    origin_ids: doi:10.1021/acscentsci.9b00619 openalex:W2954184206
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
