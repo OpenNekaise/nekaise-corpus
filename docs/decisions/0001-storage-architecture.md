@@ -2668,9 +2668,14 @@ text. The same steps wrap `--reextract` and the missing-text repair, which commi
 checkpoints. A document that yielded no text, or whose extraction failed, keeps its raw file.
 
 A load deletes only the raw files of rows it has just committed. The *release intent*
-(`workspace/raw-release-pending.jsonl`, written and fsynced before the commit) is what lets the
-next load finish a killed release (`settle_spool`): it settles exactly the paths an intent
-names, and only where the committed row is ok and its text verifies. Any other raw file is
+(`workspace/raw-release-pending.jsonl`, written and fsynced before the commit) records the exact
+revision of each such row: id, raw path and sha256, text path and sha256. It is what lets the
+next load finish a killed release (`settle_spool`): an intent is settled only when the manifest
+row of that document IS that revision (proof that its transaction committed) and its text
+verifies. A refresh whose checkpoint failed leaves the previous row, a different revision, so
+its new raw file is not deleted on the strength of the old row. Intents are retired one by one.
+A text that cannot be fsynced is not a verdict: it stops the load or the purge before any
+unlink. Any other raw file is
 never deleted by a load, however few there are — originals of the earlier policy and the rest
 of a partial purge look exactly like interruption debris, and deleting those is `purge_raw.py`'s
 job, with a per-file record. A load reports what stays under `raw/` and removes the directories

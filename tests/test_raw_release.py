@@ -167,9 +167,13 @@ def test_an_interrupted_release_is_completed_by_the_next_load(tmp_path, monkeypa
         m.setattr(build_corpus, "released_after_commit", lambda rows: 0)
         load(m, root)
     assert len(list((root / "raw" / "osti").iterdir())) == 3
-    # its intent was recorded before the commit and survives it: exactly the committed rows
+    # its intent was recorded before the commit and survives it: the exact revision of each
+    # committed row (what it fetched, what it extracted)
     import json
-    assert sorted(json.loads(intents.read_text())) == [f"raw/osti/ost-r-{i}.md" for i in range(3)]
+    recorded = [json.loads(line) for line in intents.read_text().splitlines()]
+    rows = manifest_rows(root)
+    assert sorted(i["raw_path"] for i in recorded) == [f"raw/osti/ost-r-{i}.md" for i in range(3)]
+    assert all(i == {k: rows[i["id"]][k] for k in build_corpus.INTENT_FIELDS} for i in recorded)
     capsys.readouterr()
     assert load(monkeypatch, root, get=no_network) == []
     assert "raw spool: released 3 raw originals an interrupted load left behind" in \
@@ -202,14 +206,69 @@ def test_an_intent_releases_only_committed_rows_whose_text_verifies(tmp_path, mo
     intents = root / "workspace" / "raw-release-pending.jsonl"
     stray = root / "raw" / "osti" / "ost-never-committed.md"
     stray.write_bytes(b"a download whose checkpoint never committed")
-    with intents.open("a") as f:   # an intent whose transaction did not commit, and a torn line
-        f.write('["raw/osti/ost-never-committed.md", "text/ost-r-0.md", "../etc/passwd"]\n')
-        f.write('["raw/osti/ost-r')
+    import json
+    with intents.open("a") as f:   # an intent whose transaction did not commit, junk, a torn line
+        f.write(json.dumps({"id": "ost-never-committed", "sha256": "1" * 64, "text_sha256": "2" * 64,
+                            "raw_path": "raw/osti/ost-never-committed.md",
+                            "text_path": "text/ost-never-committed.md"}) + "\n")
+        f.write('["raw/osti/ost-r-0.md", "../etc/passwd"]\n')
+        f.write('{"id": "ost-r')
     (root / "text" / "ost-r-1.md").write_text("damaged\n")   # this one no longer verifies
     load(monkeypatch, root, "--only", "no-such-topic", get=no_network)
     assert sorted(p.name for p in (root / "raw" / "osti").iterdir()) == [
         "ost-never-committed.md", "ost-r-1.md"]
     assert (root / "text" / "ost-r-0.md").is_file() and not intents.exists()
+
+
+def test_a_refresh_that_never_committed_is_not_released_on_the_strength_of_the_old_row(
+        tmp_path, monkeypatch, capsys):
+    """A refresh writes new raw and text bytes and its intent, then its checkpoint fails. The
+    manifest still holds the PREVIOUS row. That row is ok and — being a legacy row without a
+    text hash — the new text would pass every check against it. The intent names another
+    revision, so the next load must leave the raw file alone."""
+    import store
+    old_text = ("# Doc ost-r-0\n\nsource: " + lentry("ost-r-0")["url"]
+                + "\nlicense: public-domain\ntopic: building_energy\n\n---\n\nAn older body.\n")
+    legacy = {**lentry("ost-r-0"), "status": "ok", "http_status": 200, "sha256": "0" * 64,
+              "bytes": 5, "raw_path": "raw/osti/ost-r-0.md", "text_path": "text/ost-r-0.md",
+              "text_chars": 14, "error": None}                       # no text_sha256
+    root = write_repo(tmp_path / "repo", entries=entries(1, blank=False), manifest=[legacy],
+                      policy={})
+    (root / "text").mkdir()
+    (root / "text" / "ost-r-0.md").write_text(old_text)
+
+    def fails(self, view, digest):
+        raise OSError("disk full")
+    with monkeypatch.context() as m:
+        m.setattr(store.FileStore, "_commit", fails)
+        with pytest.raises(OSError):
+            load(m, root, "--force")
+    raw = root / "raw" / "osti" / "ost-r-0.md"
+    assert raw.read_bytes() == body_for("ost-r-0")             # the new, unrecorded download
+    assert manifest_rows(root)["ost-r-0"] == legacy            # the previous row stands
+    assert (root / "workspace" / "raw-release-pending.jsonl").exists()
+    capsys.readouterr()
+    assert load(monkeypatch, root, get=no_network) == []       # the text is held: no fetch
+    out = capsys.readouterr().out
+    assert "1 release intents name a revision that was never committed" in out
+    assert raw.read_bytes() == body_for("ost-r-0")             # not deleted
+    assert not (root / "workspace" / "raw-release-pending.jsonl").exists()   # retired
+
+
+def test_a_text_that_cannot_be_made_durable_stops_the_release(held, monkeypatch):
+    """A failing fsync is not a verdict about the text: it must stop the caller, not be read as
+    'keep this one and go on'."""
+    root, row = held
+    import errno
+
+    def no_fsync(fd):
+        raise OSError(errno.EIO, "Input/output error")
+    monkeypatch.setattr(build_corpus.os, "fsync", no_fsync)
+    with pytest.raises(OSError):
+        build_corpus.release_raw([row])
+    assert (root / "raw/osti/ost-a.pdf").exists()
+    # without durable=True nothing is synced and the verdict is an ordinary one
+    assert build_corpus.row_text_verdict(root, row) == (row["text_sha256"], None)
 
 
 def test_verify_fails_on_a_text_that_no_longer_matches_its_hash(tmp_path, monkeypatch, capsys):

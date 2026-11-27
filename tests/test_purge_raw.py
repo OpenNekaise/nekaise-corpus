@@ -358,6 +358,22 @@ def test_every_verdict_and_the_text_are_durable_before_the_first_unlink(tmp_path
     assert events[:first].count("fsync") >= 5 and "unlink" not in events[:first]
 
 
+def test_a_text_that_cannot_be_made_durable_stops_the_purge_before_any_unlink(tmp_path,
+                                                                             monkeypatch, capsys):
+    import errno
+    root = build(tmp_path / "repo", [row("ost-a"), row("ost-b"), row("ost-c")])
+    real_fsync = os.fsync
+
+    def fsync(fd):
+        if os.readlink(f"/proc/self/fd/{fd}").endswith("text/ost-b.md"):
+            raise OSError(errno.EIO, "Input/output error")
+        return real_fsync(fd)
+    monkeypatch.setattr(purge_raw.os, "fsync", fsync)
+    code = purge_raw.main(["--root", str(root), "--apply", "--without-backup"])
+    assert code == 1 and "Input/output error" in capsys.readouterr().err
+    assert len(raw_files(root)) == 3        # not one original went, the healthy ones included
+
+
 def test_a_killed_run_leaves_a_journal_that_reads_line_by_line(tmp_path, monkeypatch, capsys):
     root = build(tmp_path / "repo", [row("ost-a"), row("ost-b"), row("ost-c")])
     real_unlink, calls = os.unlink, {"n": 0}

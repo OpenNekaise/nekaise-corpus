@@ -1135,8 +1135,9 @@ def text_verdict(path: Path, expected_sha256: str | None = None, *, source: str 
     that opens with the loader's provenance header, has a non-empty body, names `source` (the
     row's url) on its header's `source:` line when `source` is given, and — when
     `expected_sha256` is given — hashes to it; else (sha256 or None, the reason it fails).
-    `durable`: also fsync the file, so the verdict holds across a power loss. Never follows a
-    symbolic link. Everything is judged from the one opened file. This is the one rule for
+    `durable`: also fsync the file, so the verdict holds across a power loss; a failing fsync
+    is not a verdict, it RAISES OSError (the caller must stop before it deletes anything). Never
+    follows a symbolic link. Everything is judged from the one opened file. This is the one rule for
     "this document's text is held" wherever a raw original is about to be deleted (row_text_verdict:
     release_raw, scripts/purge_raw.py)."""
     try:
@@ -1146,42 +1147,52 @@ def text_verdict(path: Path, expected_sha256: str | None = None, *, source: str 
     except OSError as exc:  # ELOOP: a symbolic link
         return None, f"text unreadable: {exc.strerror or exc}"
     try:
-        info = os.fstat(fd)
-        if not stat.S_ISREG(info.st_mode):
-            return None, "text is not a regular file"
-        if info.st_size <= 0:
-            return None, "text file empty"
-        digest = hashlib.sha256()
-        head, header, body_seen = b"", None, False
-        while chunk := os.read(fd, 1 << 20):
-            digest.update(chunk)
-            if header is None and head is not None:
-                head += chunk
-                cut = head.find(TEXT_HEADER_END)
-                if cut >= 0:
-                    header = head[:cut + 1]
-                    body_seen = bool(head[cut + len(TEXT_HEADER_END):].strip())
-                    head = None
-                elif len(head) >= TEXT_HEADER_PROBE:
-                    head = None  # no header rule within the probe
-            elif header is not None and not body_seen:
-                body_seen = bool(chunk.strip())
-        got = digest.hexdigest()
-        if header is None or not header.startswith(b"# ") or b"\nsource: " not in header:
-            return got, "text has no provenance header"
-        if not body_seen:
-            return got, "text has an empty body"
-        if source is not None and (b"source: " + source.encode()) not in header.split(b"\n"):
-            return got, "text header names another source than the row url"
-        if expected_sha256 and got != expected_sha256:
-            return got, "text does not hash to text_sha256"
-        if durable:
+        try:
+            got, why = _judge_text(fd, expected_sha256, source)
+        except OSError as exc:
+            return None, f"text unreadable: {exc.strerror or exc}"
+        if why is None and durable:
+            # NOT a verdict: a text that cannot be made durable must stop the caller before it
+            # deletes anything, so this OSError propagates (the descriptor is still closed)
             os.fsync(fd)
-        return got, None
-    except OSError as exc:
-        return None, f"text unreadable: {exc.strerror or exc}"
+        return got, why
     finally:
         os.close(fd)
+
+
+def _judge_text(fd: int, expected_sha256: str | None, source: str | None
+                ) -> tuple[str | None, str | None]:
+    """text_verdict's reading half: (sha256, reason or None) of the open file `fd`."""
+    info = os.fstat(fd)
+    if not stat.S_ISREG(info.st_mode):
+        return None, "text is not a regular file"
+    if info.st_size <= 0:
+        return None, "text file empty"
+    digest = hashlib.sha256()
+    head, header, body_seen = b"", None, False
+    while chunk := os.read(fd, 1 << 20):
+        digest.update(chunk)
+        if header is None and head is not None:
+            head += chunk
+            cut = head.find(TEXT_HEADER_END)
+            if cut >= 0:
+                header = head[:cut + 1]
+                body_seen = bool(head[cut + len(TEXT_HEADER_END):].strip())
+                head = None
+            elif len(head) >= TEXT_HEADER_PROBE:
+                head = None  # no header rule within the probe
+        elif header is not None and not body_seen:
+            body_seen = bool(chunk.strip())
+    got = digest.hexdigest()
+    if header is None or not header.startswith(b"# ") or b"\nsource: " not in header:
+        return got, "text has no provenance header"
+    if not body_seen:
+        return got, "text has an empty body"
+    if source is not None and (b"source: " + source.encode()) not in header.split(b"\n"):
+        return got, "text header names another source than the row url"
+    if expected_sha256 and got != expected_sha256:
+        return got, "text does not hash to text_sha256"
+    return got, None
 
 
 def row_text_verdict(root: Path, row: dict, *, durable: bool = False
@@ -1270,46 +1281,87 @@ def release_raw(rows, root: Path | None = None) -> int:
 # the job, but it must never treat "a raw file whose text is held" as its own debris: that also
 # describes every original of a machine that fetched under the old policy, or the rest of a
 # partial purge — and deleting those is scripts/purge_raw.py's job, with a per-file record, never
-# a side effect of a load. So a load records its INTENT durably before the commit (the raw paths
-# of the rows the transaction is about to record), clears it once those files are released, and a
-# later load settles only the paths a surviving intent names.
+# a side effect of a load. So a load records its INTENT durably before the commit — the exact
+# revision of each row the transaction is about to record (id, raw path and sha256, text path
+# and sha256) — retires it once that row's file is released, and a later load settles a
+# surviving intent only when the manifest row of that document IS that revision: proof that the
+# transaction committed. A refresh whose checkpoint failed leaves the previous row, which is a
+# different revision, so its new raw file is never deleted on the strength of the old row.
 
 def release_intents() -> Path:
     return HERE / "workspace" / "raw-release-pending.jsonl"  # == ops.WORKSPACE; tests move HERE
 
 
+INTENT_FIELDS = ("id", "raw_path", "sha256", "text_path", "text_sha256")
+
+
+def _intent_of(row: dict) -> dict | None:
+    """The revision of `row` a release would act on, or None when it is not releasable: an ok
+    row with a path below raw/, a text claim and BOTH identities (what it fetched, what it
+    extracted)."""
+    if row.get("status") != "ok" or not is_spool_path(row.get("raw_path")):
+        return None
+    intent = {k: row.get(k) for k in INTENT_FIELDS}
+    return intent if all(isinstance(v, str) and v for v in intent.values()) else None
+
+
+def _read_intents() -> list[dict]:
+    path = release_intents()
+    if not path.exists():
+        return []
+    out = []
+    for line in path.read_text().splitlines():
+        try:
+            intent = json.loads(line)
+        except ValueError:
+            continue  # a torn last line: the write it belonged to never reached its commit
+        if isinstance(intent, dict) and all(isinstance(intent.get(k), str) and intent.get(k)
+                                            for k in INTENT_FIELDS):
+            out.append({k: intent[k] for k in INTENT_FIELDS})
+    return out
+
+
 def note_release(rows) -> None:
-    """Durably record, BEFORE their manifest transaction commits, the raw paths of `rows` that
-    the commit will make releasable (ok rows claiming text, a path below raw/). Appends one JSON
-    line; file authority only."""
+    """Durably record, BEFORE their manifest transaction commits, the revisions of `rows` whose
+    raw originals the commit will make releasable: one JSON line each (id, raw path and sha256,
+    text path and sha256). File authority only."""
     if ACCESS is not None:
         return
-    paths = [r["raw_path"] for r in rows
-             if r.get("status") == "ok" and r.get("text_path") and is_spool_path(r.get("raw_path"))]
-    if not paths:
+    intents = [i for i in map(_intent_of, rows) if i is not None]
+    if not intents:
         return
     path = release_intents()
     created = not path.exists()
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "a") as f:
-        f.write(json.dumps(paths, ensure_ascii=False) + "\n")
+        f.write("".join(json.dumps(i, ensure_ascii=False, sort_keys=True) + "\n"
+                        for i in intents))
         f.flush()
         os.fsync(f.fileno())
     if created:
         fsync_dir(path.parent)
 
 
-def clear_release_intents() -> None:
-    """Every recorded intent has been acted on (released, or kept with its reason printed)."""
-    if ACCESS is None:
-        release_intents().unlink(missing_ok=True)
+def retire_intents(ids) -> None:
+    """Drop the intents of the documents `ids`: each one has been acted on (released, or kept
+    with its reason). Intents of other documents stay for the load that settles them."""
+    if ACCESS is not None:
+        return
+    path = release_intents()
+    ids = set(ids)
+    keep = [i for i in _read_intents() if i["id"] not in ids]
+    if keep:
+        ops.atomic_write_text(path, "".join(json.dumps(i, ensure_ascii=False, sort_keys=True)
+                                            + "\n" for i in keep))
+    else:
+        path.unlink(missing_ok=True)
 
 
 def released_after_commit(rows) -> int:
-    """Checkpoints.after_commit: release the committed rows' raw originals, then drop the
-    intent that covered them."""
+    """Checkpoints.after_commit: release the committed rows' raw originals, then retire the
+    intents that covered exactly these rows."""
     released = release_raw(rows)
-    clear_release_intents()
+    retire_intents(r["id"] for r in rows)
     return released
 
 
@@ -1318,30 +1370,31 @@ SPOOL_REPORT_MAX = 5000
 
 
 def settle_spool(manifest: dict) -> None:
-    """Complete what an interrupted load could not: release the raw originals named by a
-    surviving release intent (note_release) whose row is ok and whose text verifies. Nothing
-    else under raw/ is ever deleted by a load; what stays is counted and reported (documents
-    without extracted text, leftovers no row claims, originals of an earlier policy). File
-    authority only."""
+    """Complete what an interrupted load could not: release the raw original of every surviving
+    release intent (note_release) whose transaction demonstrably committed — the manifest row of
+    that document IS the intended revision (same raw path and sha256, same text path and
+    sha256) — and whose text verifies. An intent whose row is absent or is another revision (a
+    refresh whose checkpoint failed leaves the PREVIOUS row) releases nothing: its raw file
+    stays and is reported. Every intent read is retired. Nothing else under raw/ is ever
+    deleted by a load; what stays is counted and reported (documents without extracted text,
+    leftovers no row claims, originals of an earlier policy). File authority only."""
     if ACCESS is not None:
         return
-    intents = release_intents()
-    if intents.exists():
+    intents = _read_intents()
+    if intents or release_intents().exists():
         rows = []
-        for line in intents.read_text().splitlines():
-            try:
-                paths = json.loads(line)
-            except ValueError:
-                continue  # a torn last line: the write it belonged to never reached its commit
-            for rel in paths if isinstance(paths, list) else []:
-                row = manifest.get(Path(rel).stem) if is_spool_path(rel) else None
-                if row and row.get("raw_path") == rel:
-                    rows.append(row)
+        for intent in intents:
+            row = manifest.get(intent["id"])
+            if row is not None and _intent_of(row) == intent:
+                rows.append(row)
         released = release_raw(rows, root=RAW.parent)
-        clear_release_intents()
+        release_intents().unlink(missing_ok=True)  # every intent was decided, one by one
         if released:
             print(f"raw spool: released {released} raw originals an interrupted load left "
                   "behind (their rows are committed and their text is held)")
+        if len(intents) > len(rows):
+            print(f"raw spool: {len(intents) - len(rows)} release intents name a revision "
+                  "that was never committed; their raw files stay")
     if not RAW.is_dir():
         return
     count = 0
@@ -2197,6 +2250,7 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     manifest = load_manifest(view)
 
     if args.reextract:
+        settle_spool(manifest)  # earlier intents are decided before this run records its own
         touched: list[dict] = []
         fresh: list[dict] = []
         done, tot = reextract(manifest, restrictions, selection, only, touched, fresh)
