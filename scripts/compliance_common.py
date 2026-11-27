@@ -60,7 +60,7 @@ ESEF_RUN_CAP = 4
 RIGHTS_REVIEW_DAYS = 30  # a source whose access terms were reviewed longer ago is not run
 # Boverket's rättsinformation (rinfo.boverket.se: no robots.txt; statutes under URL 9 §) was
 # reviewed on this date; re-review and bump it to keep find_boverket_bfs running.
-BFS_RIGHTS_REVIEWED_AT = "2026-09-25"
+BFS_RIGHTS_REVIEWED_AT = "2026-11-27"
 
 
 def pace_key(host: str) -> str:

@@ -568,10 +568,18 @@ def test_review_due_sources_are_not_run():
 def test_loader_skips_programme_rows_whose_access_review_is_due():
     d = docs()
     row = {"id": "reg-riksdagen-sfs-x", "url": "https://data.riksdagen.se/a"}
-    assert not compliance_common.review_due_for_row(row, d, date(2026, 10, 1))
-    assert compliance_common.review_due_for_row(row, d, date(2026, 12, 1))
+    # relative to the RECORDED review dates (a renewal moves them): valid through day 30, due
+    # from day 31
+    window = timedelta(days=compliance_common.RIGHTS_REVIEW_DAYS)
+    reviewed = date.fromisoformat(
+        d["regdocs.json"]["sources"]["riksdagen-sfs"]["rights_reviewed_at"])
+    assert not compliance_common.review_due_for_row(row, d, reviewed + window)
+    assert compliance_common.review_due_for_row(row, d, reviewed + window + timedelta(days=1))
     assert compliance_common.review_due_for_row({"id": "reg-unknown-x"}, d, TODAY)
-    assert compliance_common.review_due_for_row({"id": "bov-bfs-x"}, d, date(2027, 1, 1))
+    bfs = date.fromisoformat(compliance_common.BFS_RIGHTS_REVIEWED_AT)
+    assert not compliance_common.review_due_for_row({"id": "bov-bfs-x"}, d, bfs + window)
+    assert compliance_common.review_due_for_row({"id": "bov-bfs-x"}, d,
+                                                bfs + window + timedelta(days=1))
     assert not compliance_common.review_due_for_row({"id": "ost-1"}, d, date(2027, 1, 1))
 
 
