@@ -192942,3 +192942,94 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-27'
+  - id: oas-10-1038-s41598-026-58767-6-63476e2a
+    title: 'Quantifying building-level benefits of Vehicle-to-Home with photovoltaic:
+      a high-resolution parametric study with corrected KPIs'
+    url: https://zenodo.org/records/24199309/files/VZ6_032_022_CVUT_P_0001_v1.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s41598-026-58767-6
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24199309/files/VZ6_032_022_CVUT_P_0001_v1.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1038/s41598-026-58767-6 openalex:W7165772271
+    resolution: 'sim1: openalex location'
+  - id: oas-10-3389-fbuil-2026-1796411-9c5dc69f
+    title: 'Environmental response of load bearing envelope in historical Cairo: Bayt
+      Yakan as a case study'
+    url: https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1796411/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2026.1796411
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1796411/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fbuil.2026.1796411 openalex:W7161029936
+    resolution: 'sim1: openalex location'
+  - id: arx-application-of-algorithms-in-energy-efficient-
+    title: Application of Algorithms in Energy-Efficient Design Platforms for Green
+      Building
+    url: https://arxiv.org/pdf/2606.01229v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-31'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.01229
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.01229 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-quantifying-the-energy-floor-direct-measuremen
+    title: 'Quantifying the Energy Floor: Direct Measurement and Replay Buffer Bias
+      in SAC-Based HVAC Control on sbsim'
+    url: https://arxiv.org/pdf/2606.01665v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-06-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.01665
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.01665 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-trans2occ-voxel-occupancy-estimation-and-grasp
+    title: 'Trans2Occ: Voxel Occupancy Estimation and Grasp for Transparent Objects
+      from Simulation to Reality'
+    url: https://arxiv.org/pdf/2606.01777v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-06-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.01777
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.01777 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
