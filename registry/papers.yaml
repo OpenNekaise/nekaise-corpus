@@ -192253,3 +192253,361 @@ sources:
     rights_verified_at: '2026-11-27T19:02:25Z'
     origin_ids: doi:10.1016/j.egyr.2026.109895 openalex:W7225271678
     resolution: 'sim1: openalex location'
+  - id: ope-an-experimental-study-of-using-artificial-reef
+    title: An experimental study of using artificial reefs as scour protection around
+      an offshore wind monopile
+    url: https://arxiv.org/pdf/2503.13860
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-06-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.oceaneng.2025.121932
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2503.13860;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.oceaneng.2025.121932 openalex:W4411470473
+    resolution: 'legacy: openalex location'
+  - id: ope-a-grid-based-methodology-for-the-assessment-of
+    title: A grid-based methodology for the assessment of time-dependent building damage
+      at large scale
+    url: https://research.chalmers.se/publication/541213/file/541213_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-05-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.tust.2024.105788
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/541213/file/541213_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.tust.2024.105788 openalex:W4396758057
+    resolution: 'legacy: openalex location'
+  - id: ope-reliability-updating-for-lateral-failure-of-hi
+    title: Reliability updating for lateral failure of historic quay walls
+    url: https://repository.tudelft.nl/file/File_57c48296-4b77-4f9d-a325-a395d3cfd567
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-01-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/17499518.2024.2302141
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_57c48296-4b77-4f9d-a325-a395d3cfd567;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/17499518.2024.2302141 openalex:W4390774722
+    resolution: 'legacy: openalex location'
+  - id: ope-investigating-the-thixotropic-behaviour-of-tre
+    title: Investigating the thixotropic behaviour of Tremie Concrete using the Slump-flow
+      test and the Material Point Method
+    url: https://arxiv.org/pdf/2104.11792
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-07-27'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cemconcomp.2023.105222
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2104.11792; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cemconcomp.2023.105222 openalex:W3158979264
+    resolution: 'legacy: openalex location'
+  - id: ope-a-python-script-for-discontinuity-layout-optim
+    title: A Python script for discontinuity layout optimization
+    url: https://eprints.whiterose.ac.uk/200687/1/s00158-023-03583-z.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-06-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s00158-023-03583-z
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.whiterose.ac.uk/200687/1/s00158-023-03583-z.pdf; version
+      submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s00158-023-03583-z openalex:W4381511790
+    resolution: 'legacy: openalex location'
+  - id: ope-long-term-performance-assessment-of-a-geosynth
+    title: Long-Term Performance Assessment of a Geosynthetic-Reinforced Railway Substructure
+    url: https://eprints.whiterose.ac.uk/201801/7/sustainability-15-09364-v2.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-06-09'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su15129364
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.whiterose.ac.uk/201801/7/sustainability-15-09364-v2.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/su15129364 openalex:W4380081231
+    resolution: 'legacy: openalex location'
+  - id: ope-a-simple-gis-based-tool-for-the-detection-of-l
+    title: A Simple GIS-Based Tool for the Detection of Landslide-Prone Zones on a Coastal
+      Slope in Scotland
+    url: https://researchonline.gcu.ac.uk/ws/files/49680486/Ollauri_A._G._Mickovski_S._B._2021_A_simple_GIS_based_tool_for_the_detection_of_landslide_prone_zones_on_a_coastal_slope_in_Scotland.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-06-28'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/land10070685
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://researchonline.gcu.ac.uk/ws/files/49680486/Ollauri_A._G._Mickovski_S._B._2021_A_simple_GIS_based_tool_for_the_detection_of_landslide_prone_zones_on_a_coastal_slope_in_Scotland.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3390/land10070685 openalex:W3177097089
+    resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-segan-2025-101814-80354580
+    title: Modeling and optimal operation of sustainable thermoelectric microgrids with
+      phase-change material thermal system
+    url: https://publikationen.bibliothek.kit.edu/1000184495/165216220
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-07-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.segan.2025.101814
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000184495/165216220; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.segan.2025.101814 openalex:W4412657851
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-autcon-2025-106276-f259fe02
+    title: Data integration for space-aware Digital Twins of hospital operations
+    url: https://api.repository.cam.ac.uk/server/api/core/bitstreams/c6977477-82c8-48aa-b09c-0bbf9585d914/content
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-05-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.autcon.2025.106276
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://api.repository.cam.ac.uk/server/api/core/bitstreams/c6977477-82c8-48aa-b09c-0bbf9585d914/content;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.autcon.2025.106276 openalex:W4410884417
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-dibe-2026-101075-4d6ca3d9
+    title: 'Quantifying non-energy co-benefits of building automation upgrades in offices:
+      a simulation-based IAQ assessment under parametric uncertainty'
+    url: https://zenodo.org/records/24279352/files/1-s2.0-S2666165926002334-main.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.dibe.2026.101075
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24279352/files/1-s2.0-S2666165926002334-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.dibe.2026.101075 openalex:W7221765319
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-energy-2026-142749-4b6a3191
+    title: 'District heating decarbonization pathways for cold-climate urban energy
+      Systems: The case of Helsinki'
+    url: https://vbn.aau.dk/ws/files/866129793/OPen_Access_Article_District_heating_decarbonixation_.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.energy.2026.142749
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://vbn.aau.dk/ws/files/866129793/OPen_Access_Article_District_heating_decarbonixation_.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.energy.2026.142749 openalex:W7221725052
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-non-contact-vibration-based-damage-detection-o
+    title: Non-Contact Vibration-Based Damage Detection of Civil Structures Using a
+      Cost-Effective Autonomous UAV
+    url: https://arxiv.org/pdf/2605.21914v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.21914
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.21914 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-thermal-transmittance-prediction-based-on-the-
+    title: Thermal transmittance prediction based on the application of artificial neural
+      networks on heat flux method results
+    url: https://arxiv.org/pdf/2103.14995v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-03-27'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2103.14995
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2103.14995 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.1088/1742-6596/2069/1/012152
+  - id: arx-hypergraphformer-learning-hypergraphs-from-llm
+    title: 'HypergraphFormer: Learning Hypergraphs from LLMs for Editable Floor Plan
+      Generation'
+    url: https://arxiv.org/pdf/2605.18932v2
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.18932
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.18932 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-causal-evaluation-of-contributing-factors-to-u
+    title: Causal Evaluation of Contributing Factors to Urban Heat Island
+    url: https://arxiv.org/pdf/2605.24459v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-05-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.24459
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.24459 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: oas-10-3389-fbuil-2024-1384235-e778e345
+    title: Conditional adaptive time series compensation and control design for multi-axial
+      real-time hybrid simulation
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2024.1384235/pdf?isPublishedV2=False
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2024-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2024.1384235
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2024.1384235/pdf?isPublishedV2=False
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2024.1384235/pdf;
+      payload sha256=990e9b094888c6ade8e1fc492b3cd5b43f3819ca96fea584fa95f38d1a37e1a8;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2024.1384235/pdf?isPublishedV2=False;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-11-27",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-11-27T19:46:24Z'
+    origin_ids: doi:10.3389/fbuil.2024.1384235 openalex:W4396865528
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-energy-2016-03-081-a507fd76
+    title: Intra-day electro-thermal model predictive control for polygeneration systems
+      in microgrids
+    url: https://infoscience.epfl.ch/bitstreams/22e31451-d191-4139-851b-a2eac6754481/download
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2016-04-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.energy.2016.03.081
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/22e31451-d191-4139-851b-a2eac6754481/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/53/90/92/53909286095130530827251821635912914669?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22Intra-day+Electro-Thermal+Model+Predictive+Control+for+Polygeneration+Systems+in+Microgrids+Postprint.PDF%22%3B+filename*%3DUTF-8%27%27Intra-day%2520Electro-Thermal%2520Model%2520Predictive%2520Control%2520for%2520Polygeneration%2520Systems%2520in%2520Microgrids%2520Postprint.PDF&Expires=1795808903&Signature=KI8D6qO0ZCDnmrbNb3TZTRUvNUx243eyGoeNWN79QSGUr5vb14JTu8NbN3pB7zouE-8qaZb~hdzbDCknfn8-MqgBn7eaGg7ocU3WrXguk~IHBlnASJKGOHPZd-WrxjSanKDGwrRXr7cXgoqk6GmLgYFMqCuIN8GT7P20LdLWnGC7D635vAiHzGVswEmlUxAGFD80PG~6d2wbpHkmBlSibSJV1uOr~aHukT-WcUFTKeqkkt~J59XNjUfZLTul8iMGb0slQfrOiiQbyHY2yDUvhNlZpixb6EdzGt3lrxTv~7JkDKT7Y4VtePcUwn2AJwPb11DIlRiEBU0Oa0rLRbwrmA__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=c51a60e6cf8973cc758decb42bb16272c17402be49ec9c4f27cf8ce1be23f4a0;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://infoscience.epfl.ch/bitstreams/22e31451-d191-4139-851b-a2eac6754481/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-11-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-27T19:46:24Z'
+    origin_ids: doi:10.1016/j.energy.2016.03.081 openalex:W2343725577
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: ope-disturbance-and-control-of-national-strategic-
+    title: Disturbance and Control of National Strategic Gas Storage Induced by Adjacent
+      Tunnel Blasting
+    url: https://www.frontiersin.org/articles/10.3389/feart.2021.807073/pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-01-26'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/feart.2021.807073
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/feart.2021.807073/pdf
+      do not transfer to https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.807073/pdf;
+      payload sha256=b0336715128230f78215d2c74b1581c779ccab8a935b2975eaf9364002e12555;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/feart.2021.807073/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-11-27",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-11-27T19:46:28Z'
+    origin_ids: doi:10.3389/feart.2021.807073 openalex:W4210517848
+    resolution: 'legacy: openalex location'
+  - id: ope-law-of-strata-pressure-behavior-of-surrounding
+    title: Law of strata pressure behavior of surrounding rock in nearby goaf roadway
+      for extra-thick coal seams of Datong mine area
+    url: https://www.frontiersin.org/articles/10.3389/feart.2022.1015378/pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-01-10'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/feart.2022.1015378
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/feart.2022.1015378/pdf
+      do not transfer to https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.1015378/pdf;
+      payload sha256=4b01c1c52f770379c8cd3373a256273a49007e4db207749fa90c2410780dd636;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/feart.2022.1015378/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-11-27",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-11-27T19:46:32Z'
+    origin_ids: doi:10.3389/feart.2022.1015378 openalex:W4315477877
+    resolution: 'legacy: openalex location'
