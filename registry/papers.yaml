@@ -191175,3 +191175,145 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-27'
+  - id: oas-10-1016-j-scs-2026-107977-756ef929
+    title: 'From energy efficiency to thermal resilience and passive survivability during
+      summer power outages: AI-supported prediction and physics-based genetic '
+    url: https://cronfa.swan.ac.uk/Record/cronfa73058/Download/73058__37922__50d0e6bcae2347e791f47c2411c8ca14.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2026.107977
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://cronfa.swan.ac.uk/Record/cronfa73058/Download/73058__37922__50d0e6bcae2347e791f47c2411c8ca14.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2026.107977 openalex:W7218813047
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5194-acp-25-8743-2025-f6609c26
+    title: Building a comprehensive library of observed Lagrangian trajectories for
+      testing modeled cloud evolution, aerosol–cloud interactions, and marine cloud
+    url: https://egusphere.copernicus.org/preprints/2024/egusphere-2024-3232/egusphere-2024-3232.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-08-12'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/acp-25-8743-2025
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://egusphere.copernicus.org/preprints/2024/egusphere-2024-3232/egusphere-2024-3232.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/acp-25-8743-2025 openalex:W4413206639
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-aei-2018-01-003-df4050a5
+    title: Toolbox for super-structured and super-structure free multi-disciplinary
+      building spatial design optimisation
+    url: https://pure.tue.nl/ws/files/93319703/paper.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-03-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.aei.2018.01.003
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://pure.tue.nl/ws/files/93319703/paper.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.aei.2018.01.003 openalex:W2786237248
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-1080-14733315-2011-11683954-da689e67
+    title: Natural Personalised Ventilation - A Novel Approach
+    url: https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2011-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14733315.2011.11683954
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: arx-cooperative-informative-sensing-for-monitoring
+    title: Cooperative Informative Sensing for Monitoring Dynamic Indoor Environments
+      via Multi-Agent Reinforcement Learning
+    url: https://arxiv.org/pdf/2604.23179v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-25'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.23179
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.23179 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-pushing-radar-odometry-beyond-the-pavement-cur
+    title: 'Pushing Radar Odometry Beyond the Pavement: Current Capabilities and Challenges'
+    url: https://arxiv.org/pdf/2604.24674v1
+    source: arxiv
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-04-27'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.24674
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.24674 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-human-augmented-reality-interaction-in-rebar-i
+    title: Human-Augmented Reality Interaction in Rebar Inspection
+    url: https://arxiv.org/pdf/2604.26112v1
+    source: arxiv
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-04-28'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.26112
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.26112 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-privacy-preserving-clothing-classification-usi
+    title: Privacy-Preserving Clothing Classification using Vision Transformer for Thermal
+      Comfort Estimation
+    url: https://arxiv.org/pdf/2604.26184v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-29'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.26184
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.26184 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
