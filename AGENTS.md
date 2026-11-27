@@ -85,9 +85,10 @@ Your local copy is a pipeline, not one directory. Everything in it is git-ignore
 **Raw originals are not stored (operator decision 2026-11-27).** The loader deletes a raw file
 only after its text verifies (`text_sha256`), is fsynced and its manifest row is committed
 (`build_corpus.release_raw`). A document with no extracted text keeps its raw file (its only
-payload). A machine holding the text never re-fetches; a fresh clone does. `scripts/purge_raw.py`
-applies the rule to files already on disk (dry run by default, per-file ledger, `--backup DIR`
-proves each text is archived first). A better **extractor** needs a re-fetch
+payload). A machine holding the text never re-fetches; a fresh clone does. A load deletes only
+the raw files of rows it has just committed (a killed one is finished from its release intent).
+`scripts/purge_raw.py` handles every other file on disk (dry run by default, per-file journal,
+`--backup DIR` proves each text is archived first). A better **extractor** needs a re-fetch
 (`build_corpus.py --force --fresh-extract`); a better **cleaner** does not.
 
 **Why `text/` and `corpus/` are separate rather than one cleaned directory:** a cleaning ruleset is

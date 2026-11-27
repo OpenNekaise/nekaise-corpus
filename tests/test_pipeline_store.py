@@ -602,9 +602,11 @@ def test_load_matches_the_legacy_loader(tmp_path, monkeypatch, clock, capsys):
 
     assert tracked(a) == tracked(b)   # the rows are the legacy rows: raw_path, sha256, bytes stay
     assert held(artifacts(a)) == held(artifacts(b))   # the same text, byte for byte
-    # every document produced text, so the store loader released every raw original (the one
-    # held from before too, by its start-of-run sweep) where the legacy loader kept them all
-    assert len(raw_of(artifacts(a))) == 36 and raw_of(artifacts(b)) == {}
+    # every document produced text, so the store loader released the raw original of each one it
+    # committed, where the legacy loader kept them all. The original held from before the run is
+    # not this load's to delete (no release intent names it): that is purge_raw.py's job
+    assert len(raw_of(artifacts(a))) == 36
+    assert raw_of(artifacts(b)) == {"raw/osti/ost-l-have.md": body_for("ost-l-reuse")}
     assert (a / "workspace" / "fetch-deferred.json").read_bytes() == \
         (b / "workspace" / "fetch-deferred.json").read_bytes()
     rows = manifest_rows(b)

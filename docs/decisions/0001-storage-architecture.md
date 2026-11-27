@@ -2660,13 +2660,21 @@ tracked rewrite plus journal and shadow replay, for no gain). `corpus_stats` rep
 as **acquired** (`total_acquired`), not held.
 
 **Loader lifecycle (file authority).** Download into `raw/` (a spool) → extract → write `text/` →
-commit the manifest checkpoint → `release_raw`: read the text back and verify it (regular file,
-provenance header, non-empty body, `text_sha256`), fsync the text file and its directory, then
-unlink the raw file. A crash at any point leaves the raw file or a durable verified text. The
-same step follows `--reextract` and the missing-text repair, which commit outside the
+record a release intent → commit the manifest checkpoint → `release_raw`: read the text back
+and verify it against its row (`row_text_verdict`: regular file, provenance header naming the
+row's url, non-empty body, `text_sha256`), fsync the text file and its directory, then unlink
+the raw file → clear the intent. A crash at any point leaves the raw file or a durable verified
+text. The same steps wrap `--reextract` and the missing-text repair, which commit outside the
 checkpoints. A document that yielded no text, or whose extraction failed, keeps its raw file.
-A killed release is completed by the next load (`settle_spool`, bounded to 5,000 files so a load
-never performs a mass purge) or by `purge_raw.py`.
+
+A load deletes only the raw files of rows it has just committed. The *release intent*
+(`workspace/raw-release-pending.jsonl`, written and fsynced before the commit) is what lets the
+next load finish a killed release (`settle_spool`): it settles exactly the paths an intent
+names, and only where the committed row is ok and its text verifies. Any other raw file is
+never deleted by a load, however few there are — originals of the earlier policy and the rest
+of a partial purge look exactly like interruption debris, and deleting those is `purge_raw.py`'s
+job, with a per-file record. A load reports what stays under `raw/` and removes the directories
+(and `raw/` itself) that are empty when it ends.
 
 - *Held* means: a non-empty regular text file, or failing that the raw file. A row holding
   neither is fetched (a fresh clone). A row with raw but no text is repaired by local
@@ -2676,28 +2684,34 @@ never performs a mass purge) or by `purge_raw.py`.
 - `--fresh-extract` disables reuse of a held extraction of identical bytes. `--force` alone
   re-fetches but can reuse the document's own old text; a better extractor needs both flags.
 - Deletion is at the checkpoint commit, not at round end. A round rollback restores rows, not
-  files, and never makes a raw file needed again: a rolled-back new document is fetched again
-  (its row is gone), and a rolled-back refresh keeps a text file. That a refresh overwrites
-  `text/` in place before the round settles is a limit of the file-authoritative path that
-  predates this decision; the versioned path below is its fix.
+  files, and never makes a raw file useful again: a rolled-back new document is fetched again
+  (its row is gone). **Known limit, not fixed here:** a refresh overwrites `text/<id>.md` in
+  place before the round settles, so after a rollback the restored row can name a `text_sha256`
+  the file no longer has (`--verify` reports it). Keeping the raw file to round end would not
+  restore the overwritten text. This predates the decision; the versioned path is its fix.
 
 **One-time purge (`scripts/purge_raw.py`).** Dry run by default. Under the round lock, with file
 authority and nothing pending (recovery, store transaction, prune quarantine). A raw file goes
 only when: it is a regular file really below `raw/` on its filesystem; its ok row claims text;
 that text verifies as above and its header names the row's url; with `--backup DIR` the verified
 archive (whole stream read, `SHA256SUMS` confirmed) holds the same text hash; every other row
-claiming the same path verifies; and the file is unchanged between judgment and unlink. Files no
-row claims are kept and listed (only `*.incoming` staging debris is deleted). A gzip JSONL
-ledger records every file (ids, paths, sizes, manifest sha256, the text sha256 computed now,
-outcome, reason) and is durable before anything is unlinked; the receipt adds counts and
-measured free space. The computed text hashes are a present-day baseline for the 105,092 rows
-that record no `text_sha256`; backfilling the field is a separate tracked change.
+claiming the same path verifies; and the file is unchanged between judgment and unlink. Each
+verified text file is fsynced by its judgment and the text directory before the first unlink,
+so the tool is safe without a backup too. Files no row claims are kept and listed (only
+`*.incoming` staging debris is deleted) unless the operator passes `--delete-unclaimed`, which
+records each one's sha256 first. An append-only JSON-lines journal records every file (ids,
+paths, sizes, manifest sha256, the text sha256 computed now, outcome, reason); it and its
+directory entry are fsynced before anything is unlinked, a killed run leaves it readable line by
+line, and it is compressed only when the run completes. The receipt adds counts and measured
+free space. The computed text hashes are a present-day baseline for the 105,092 rows that record
+no `text_sha256`; backfilling the field is a separate tracked change. When nothing is left the
+tool removes `raw/` itself.
 
 **Backup.** `text/` is now the only local copy of a document and the only re-clean substrate, so
 the SSD archive holds it: scope `text-and-cleaned-views`, format 3 (`SCOPE.json` names
 `"text": ["text"]`), text first, with the manifest beside it as its provenance. Older
 `cleaned-views` archives no longer count as fresh. `ops_health`'s `original_backup` check is `ok`
-only for such an archive. A text backup precedes the purge. New text is unprotected until the
+only for an archive of exactly this scope and format that names `text`. A text backup precedes the purge. New text is unprotected until the
 next daily archive; its registry and manifest rows are not, so it can be fetched again.
 
 **Views and rollback.** `materialize.py` has no raw stage (a raw view could never be complete).
@@ -2713,10 +2727,13 @@ applies the same rule to raw claims.
 (collectable once the run is promoted and the text version verifies; kept when there is no
 extraction), deletion with locator accounting, and matching gate/sweep/rollback checks.
 
-**Capacity hold.** This decision withdraws the hold's raw-backup condition only. Release stays
-an explicit storage-operator action after: verified text backup and sampled restore; free space
-above `max(40 GB, 4 %)` plus assessed reserves; at least 24 h of accounted stability; one
-bounded supervised canonical round passing every gate with telemetry.
+**Capacity hold.** The decision withdraws the hold's raw-backup condition. The same day the
+owner of the hold added: "free some space asap for now" and "i want raw folder gone safely and
+our data engine work normally". Codex confirmed that as his revised release instruction: the
+hold is archived with an addendum and removed after the review fixes, the verified text backup
+and sampled restore, measured free space above `max(40 GB, 4 %)`, every gate passing, and one
+supervised canonical round. The 24 h observation is waived by the owner: it guarded an
+unexplained loss of 1-5 GB/day against 17 GB free, and the start floor still guards each round.
 
 **Not changed.** Domain collections (`workspace/domains/`, `docs/DOMAIN-COLLECTIONS.md`) are a
 separate raw-source dataset with their own pinned originals. A purged original can no longer be

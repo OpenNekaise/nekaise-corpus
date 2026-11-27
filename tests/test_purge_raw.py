@@ -118,8 +118,9 @@ def test_apply_deletes_verified_originals_and_keeps_the_rows_unchanged(tmp_path)
     before = tracked(root, journal=True)
     code, receipt, lines = run(root, "--apply", "--without-backup")
     assert code == 0 and raw_files(root) == []
-    assert not (root / "raw" / "osti").exists() and (root / "raw").is_dir()   # empty dirs go
+    assert not (root / "raw").exists()                 # nothing is held there: the folder is gone
     assert receipt["released"] == 2 and receipt["directories_removed"] == 1
+    assert receipt["raw_directory_removed"] is True
     assert receipt["text_hash_verified"] == 2 and receipt["text_hash_baseline_only"] == 0
     assert tracked(root, journal=True) == before         # no tracked state is written
     assert (root / "text" / "ost-a.md").is_file()
@@ -332,9 +333,65 @@ def test_a_damaged_or_wrong_scope_archive_stops_the_purge_before_anything_is_del
     assert "does not hold text/" in err and len(raw_files(root)) == 3
 
 
-def test_header_source_reads_the_source_line_only_from_the_header(tmp_path):
-    path = tmp_path / "t.md"
-    path.write_bytes(text_of("ost-a", body="source: https://elsewhere.example/x\n"))
-    assert purge_raw.header_source(path) == URL.format("ost-a").encode()
-    path.write_text("no header\nsource: nowhere\n")
-    assert purge_raw.header_source(path) is None
+# --- durability and the journal -------------------------------------------------------------------
+
+def test_every_verdict_and_the_text_are_durable_before_the_first_unlink(tmp_path, monkeypatch):
+    root = build(tmp_path / "repo", [row("ost-a"), row("ost-b")])
+    events = []
+    real_fsync, real_unlink = os.fsync, os.unlink
+    monkeypatch.setattr(purge_raw.os, "fsync", lambda fd: events.append("fsync") or real_fsync(fd))
+
+    def unlink(path, *a, **kw):
+        if str(path).startswith(str(root / "raw")):
+            [journal] = (root / "workspace").glob("raw-purge-*.ledger.jsonl")
+            lines = [json.loads(line) for line in journal.read_text().splitlines()]
+            # at the first unlink the journal already holds, on disk, a release verdict for it
+            assert {"ost-a", "ost-b"} <= {line.get("id") for line in lines
+                                         if line.get("outcome") == "release"}
+            events.append("unlink")
+        return real_unlink(path, *a, **kw)
+    monkeypatch.setattr(purge_raw.os, "unlink", unlink)
+    code, receipt, _ = run(root, "--apply", "--without-backup")
+    assert code == 0 and receipt["released"] == 2
+    first = events.index("unlink")
+    # before it: each text file (2), the journal, its directory, and the text directory
+    assert events[:first].count("fsync") >= 5 and "unlink" not in events[:first]
+
+
+def test_a_killed_run_leaves_a_journal_that_reads_line_by_line(tmp_path, monkeypatch, capsys):
+    root = build(tmp_path / "repo", [row("ost-a"), row("ost-b"), row("ost-c")])
+    real_unlink, calls = os.unlink, {"n": 0}
+
+    def dies_on_the_second(path, *a, **kw):
+        if str(path).startswith(str(root / "raw")):
+            calls["n"] += 1
+            if calls["n"] == 2:
+                raise OSError("the machine stopped here")
+        return real_unlink(path, *a, **kw)
+    monkeypatch.setattr(purge_raw.os, "unlink", dies_on_the_second)
+    code = purge_raw.main(["--root", str(root), "--apply", "--without-backup"])
+    assert code == 1 and len(raw_files(root)) == 2             # one went, two are still there
+    [journal] = (root / "workspace").glob("raw-purge-*.ledger.jsonl")   # plain, not compressed
+    lines = [json.loads(line) for line in journal.read_text().splitlines()]
+    assert sorted(line["id"] for line in lines if line.get("outcome") == "release") == [
+        "ost-a", "ost-b", "ost-c"]
+    monkeypatch.setattr(purge_raw.os, "unlink", real_unlink)
+    code, receipt, _ = run(root, "--apply", "--without-backup")   # the rerun completes it
+    assert code == 0 and raw_files(root) == []
+    assert receipt["released"] == 2 and receipt["already_released"] == 1
+
+
+def test_the_operator_can_dispose_of_unclaimed_leftovers_with_their_identity_recorded(tmp_path):
+    root = build(tmp_path / "repo", [row("ost-a")])
+    put(root, "raw/osti/ost-pruned.pdf", b"%PDF of a pruned document")
+    outside = tmp_path / "outside.pdf"
+    outside.write_bytes(b"not ours")
+    (root / "raw" / "osti" / "ost-link.pdf").symlink_to(outside)   # never deleted, never followed
+    code, receipt, lines = run(root, "--apply", "--without-backup", "--delete-unclaimed")
+    assert code == 0 and raw_files(root) == ["raw/osti/ost-link.pdf"]
+    assert receipt["unclaimed"] == 2 and receipt["unclaimed_deleted"] == 1
+    assert receipt["unclaimed_kept"] == 1 and outside.read_bytes() == b"not ours"
+    by_path = {line["raw_path"]: line for line in lines if "raw_path" in line}
+    gone = by_path["raw/osti/ost-pruned.pdf"]
+    assert gone["outcome"] == "release" and gone["sha256"] == sha(b"%PDF of a pruned document")
+    assert by_path["raw/osti/ost-link.pdf"]["outcome"] == "keep"

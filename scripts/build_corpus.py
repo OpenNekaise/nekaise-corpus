@@ -1075,14 +1075,15 @@ class Checkpoints:
     broker — so an interrupted run loses fewer than CHECKPOINT_EVERY results and a lost reply
     can be retried exactly. Nothing is written when nothing was recorded.
 
-    `after_commit(rows)` runs once the transaction holding `rows` has committed (the loader
-    releases their raw originals there, never before their rows are durable)."""
+    `before_commit(rows)` runs just before the transaction that records `rows`, and
+    `after_commit(rows)` once it has committed: the loader records its release intent in the
+    first and releases the rows' raw originals in the second, never before they are durable."""
 
-    def __init__(self, session, prefix: str = "ckpt", after_commit=None):
+    def __init__(self, session, prefix: str = "ckpt", after_commit=None, before_commit=None):
         self.session, self.prefix = session, prefix
         self.pending: dict[str, dict] = {}
         self.count = 0
-        self.after_commit = after_commit
+        self.after_commit, self.before_commit = after_commit, before_commit
 
     def record(self, rec: dict) -> None:
         self.pending[rec["id"]] = rec
@@ -1096,6 +1097,8 @@ class Checkpoints:
         # such row failed the checkpoint and rolled the whole round back, every round).
         rows = [registry.single_line(json.loads(json.dumps(r))) for r in self.pending.values()]
         self.count += 1
+        if self.before_commit is not None:
+            self.before_commit(rows)
         with self.session.batch(f"{self.prefix}-{self.count:04d}") as b:
             # Rights changed at fetch time. Keep the recipe and payload classification in the
             # SAME checkpoint so lint and future restores cannot inherit the old copy's grant.
@@ -1126,14 +1129,16 @@ def is_spool_path(rel) -> bool:
     return len(parts) >= 2 and parts[0] == RAW.name and ".." not in parts
 
 
-def text_verdict(path: Path, expected_sha256: str | None = None, *,
+def text_verdict(path: Path, expected_sha256: str | None = None, *, source: str | None = None,
                  durable: bool = False) -> tuple[str | None, str | None]:
     """Judge the extracted text at `path`: (sha256 of its bytes, None) when it is a regular file
-    that opens with the loader's provenance header, has a non-empty body and — when
+    that opens with the loader's provenance header, has a non-empty body, names `source` (the
+    row's url) on its header's `source:` line when `source` is given, and — when
     `expected_sha256` is given — hashes to it; else (sha256 or None, the reason it fails).
     `durable`: also fsync the file, so the verdict holds across a power loss. Never follows a
-    symbolic link. This is the one rule for "this document's text is held" wherever a raw
-    original is about to be deleted (release_raw, scripts/purge_raw.py)."""
+    symbolic link. Everything is judged from the one opened file. This is the one rule for
+    "this document's text is held" wherever a raw original is about to be deleted (row_text_verdict:
+    release_raw, scripts/purge_raw.py)."""
     try:
         fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW)
     except FileNotFoundError:
@@ -1166,6 +1171,8 @@ def text_verdict(path: Path, expected_sha256: str | None = None, *,
             return got, "text has no provenance header"
         if not body_seen:
             return got, "text has an empty body"
+        if source is not None and (b"source: " + source.encode()) not in header.split(b"\n"):
+            return got, "text header names another source than the row url"
         if expected_sha256 and got != expected_sha256:
             return got, "text does not hash to text_sha256"
         if durable:
@@ -1177,7 +1184,23 @@ def text_verdict(path: Path, expected_sha256: str | None = None, *,
         os.close(fd)
 
 
-def _fsync_dir(path: Path) -> None:
+def row_text_verdict(root: Path, row: dict, *, durable: bool = False
+                     ) -> tuple[str | None, str | None]:
+    """text_verdict of the text payload a manifest row claims, checked against that row: its
+    url on the header's source line and its text_sha256 when it records one. The verifier the
+    loader and scripts/purge_raw.py share: a text file of another document never passes, also
+    for a legacy row without a recorded hash."""
+    text_rel, url, sha = row.get("text_path"), row.get("url"), row.get("text_sha256")
+    if not isinstance(text_rel, str) or not text_rel or os.path.isabs(text_rel) \
+            or ".." in Path(text_rel).parts:
+        return None, "text path is not a safe relative path"
+    if not isinstance(url, str) or not url:
+        return None, "row has no url to check the text header against"
+    return text_verdict(Path(root) / text_rel, sha if isinstance(sha, str) and sha else None,
+                        source=url, durable=durable)
+
+
+def fsync_dir(path: Path) -> None:
     fd = os.open(path, os.O_RDONLY | os.O_DIRECTORY)
     try:
         os.fsync(fd)
@@ -1190,12 +1213,13 @@ def release_raw(rows, root: Path | None = None) -> int:
     decision 2026-11-27: raw originals are not stored). Call it only AFTER the manifest
     transaction that records these rows has committed. Returns the number of files deleted.
 
-    Order, per row: the text is read back and must verify (text_verdict: a regular file, the
-    provenance header, a non-empty body, and the row's text_sha256 when it records one); the text
-    file and then its directory are fsynced; only then is the raw file unlinked. So a crash at
-    any point leaves the raw file or a durable, verified text, never neither. Idempotent: a raw
-    file that is already gone is skipped, and a run killed before the unlink is completed by the
-    next run (settle_spool) or by scripts/purge_raw.py.
+    Order, per row: the text is read back and must verify (row_text_verdict: a regular file, the
+    provenance header naming the row's url, a non-empty body, and the row's text_sha256 when it
+    records one); the text file and then its directory are fsynced; only then is the raw file
+    unlinked. So a crash at any point leaves the raw file or a durable, verified text, never
+    neither. Idempotent: a raw file that is already gone is skipped. A run killed before the
+    unlink is completed by the next load from the release intent its checkpoint recorded
+    (note_release, settle_spool), or by scripts/purge_raw.py.
 
     A document that yielded no text keeps its raw file (its only payload; --reextract can still
     read it, and the pruner removes it with the row). A raw path that is not a regular file below
@@ -1220,8 +1244,7 @@ def release_raw(rows, root: Path | None = None) -> int:
         except OSError:
             continue  # already released
         text = root / text_rel
-        sha = row.get("text_sha256")
-        _, why = text_verdict(text, sha if isinstance(sha, str) and sha else None, durable=True)
+        _, why = row_text_verdict(root, row, durable=True)
         if why is not None:
             if why != "text file missing":
                 print(f"  raw original kept: {row.get('id')}: {why}", flush=True)
@@ -1229,7 +1252,7 @@ def release_raw(rows, root: Path | None = None) -> int:
         verified.append(raw)
         text_dirs.add(text.parent)
     for directory in text_dirs:
-        _fsync_dir(directory)  # the text files' names are durable before any raw file goes
+        fsync_dir(directory)  # the text files' names are durable before any raw file goes
     released = 0
     for raw in verified:
         try:
@@ -1240,40 +1263,110 @@ def release_raw(rows, root: Path | None = None) -> int:
     return released
 
 
-# Raw files a start-of-run sweep will settle. More than this is not the debris of an interrupted
-# run but a machine that fetched under the old policy: that is scripts/purge_raw.py's job (it
-# writes a per-file record), never a side effect of a load.
-SPOOL_SWEEP_MAX = 5000
+# --- release intents: what a load may complete for an interrupted one ------------------------------
+#
+# A load deletes raw files in exactly one situation: the rows it has just committed. If it is
+# killed between that commit and the unlink, the files stay. The NEXT load must be able to finish
+# the job, but it must never treat "a raw file whose text is held" as its own debris: that also
+# describes every original of a machine that fetched under the old policy, or the rest of a
+# partial purge — and deleting those is scripts/purge_raw.py's job, with a per-file record, never
+# a side effect of a load. So a load records its INTENT durably before the commit (the raw paths
+# of the rows the transaction is about to record), clears it once those files are released, and a
+# later load settles only the paths a surviving intent names.
+
+def release_intents() -> Path:
+    return HERE / "workspace" / "raw-release-pending.jsonl"  # == ops.WORKSPACE; tests move HERE
+
+
+def note_release(rows) -> None:
+    """Durably record, BEFORE their manifest transaction commits, the raw paths of `rows` that
+    the commit will make releasable (ok rows claiming text, a path below raw/). Appends one JSON
+    line; file authority only."""
+    if ACCESS is not None:
+        return
+    paths = [r["raw_path"] for r in rows
+             if r.get("status") == "ok" and r.get("text_path") and is_spool_path(r.get("raw_path"))]
+    if not paths:
+        return
+    path = release_intents()
+    created = not path.exists()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a") as f:
+        f.write(json.dumps(paths, ensure_ascii=False) + "\n")
+        f.flush()
+        os.fsync(f.fileno())
+    if created:
+        fsync_dir(path.parent)
+
+
+def clear_release_intents() -> None:
+    """Every recorded intent has been acted on (released, or kept with its reason printed)."""
+    if ACCESS is None:
+        release_intents().unlink(missing_ok=True)
+
+
+def released_after_commit(rows) -> int:
+    """Checkpoints.after_commit: release the committed rows' raw originals, then drop the
+    intent that covered them."""
+    released = release_raw(rows)
+    clear_release_intents()
+    return released
+
+
+# How many files a load counts under raw/ to report what stays there (a report, never a deletion).
+SPOOL_REPORT_MAX = 5000
 
 
 def settle_spool(manifest: dict) -> None:
-    """Complete what an earlier run could not: release the raw originals still under raw/ whose
-    row is ok and whose text verifies (a run killed between its checkpoint and the unlink).
-    Files no row claims, and documents without extracted text, stay; they are reported. Bounded
-    (SPOOL_SWEEP_MAX), file authority only."""
+    """Complete what an interrupted load could not: release the raw originals named by a
+    surviving release intent (note_release) whose row is ok and whose text verifies. Nothing
+    else under raw/ is ever deleted by a load; what stays is counted and reported (documents
+    without extracted text, leftovers no row claims, originals of an earlier policy). File
+    authority only."""
+    if ACCESS is not None:
+        return
+    intents = release_intents()
+    if intents.exists():
+        rows = []
+        for line in intents.read_text().splitlines():
+            try:
+                paths = json.loads(line)
+            except ValueError:
+                continue  # a torn last line: the write it belonged to never reached its commit
+            for rel in paths if isinstance(paths, list) else []:
+                row = manifest.get(Path(rel).stem) if is_spool_path(rel) else None
+                if row and row.get("raw_path") == rel:
+                    rows.append(row)
+        released = release_raw(rows, root=RAW.parent)
+        clear_release_intents()
+        if released:
+            print(f"raw spool: released {released} raw originals an interrupted load left "
+                  "behind (their rows are committed and their text is held)")
+    if not RAW.is_dir():
+        return
+    count = 0
+    for _dirpath, _dirs, files in os.walk(RAW):
+        count += len(files)
+        if count > SPOOL_REPORT_MAX:
+            break
+    if count:
+        more = "more than " if count > SPOOL_REPORT_MAX else ""
+        print(f"raw spool: {more}{min(count, SPOOL_REPORT_MAX):,} files stay under {RAW.name}/ "
+              "(documents without extracted text, leftovers no row claims, or originals of an "
+              "earlier policy); a load never deletes them — scripts/purge_raw.py lists and "
+              "settles them")
+
+
+def drop_empty_spool() -> None:
+    """Remove the directories a load left empty under raw/, and raw/ itself when nothing is
+    held there (it is recreated on the next download). Called when no download is in flight."""
     if ACCESS is not None or not RAW.is_dir():
         return
-    found: list[Path] = []
-    for dirpath, _dirs, files in os.walk(RAW):
-        found.extend(Path(dirpath) / name for name in files)
-        if len(found) > SPOOL_SWEEP_MAX:
-            print(f"raw spool: more than {SPOOL_SWEEP_MAX:,} files under {RAW.name}/ — not "
-                  "settled by a load; run scripts/purge_raw.py (dry run first)")
-            return
-    rows = []
-    for path in found:
-        rel = f"{RAW.name}/{path.relative_to(RAW).as_posix()}"
-        row = manifest.get(path.stem)
-        if row and row.get("raw_path") == rel:
-            rows.append(row)
-    released = release_raw(rows, root=RAW.parent)
-    if released:
-        print(f"raw spool: released {released} raw originals an earlier run left behind "
-              "(their text is held)")
-    if len(found) > released:
-        print(f"raw spool: {len(found) - released} files stay under {RAW.name}/ (documents "
-              "without extracted text, or leftovers no row claims; scripts/purge_raw.py lists "
-              "them)")
+    for dirpath, _dirs, _files in os.walk(RAW, topdown=False):
+        try:
+            os.rmdir(dirpath)  # only an empty directory goes
+        except OSError:
+            pass
 
 
 CHECKPOINT_EVERY = 25
@@ -2110,10 +2203,12 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
         by_id = {r["id"]: r for r in touched}
         fresh_ids = {r["id"] for r in fresh}
         for n, chunk in enumerate(store_broker.shard_batches(by_id, REEXTRACT_BATCH_ROWS), 1):
+            extracted_now = [by_id[sid] for sid in chunk if sid in fresh_ids]
+            note_release(extracted_now)
             with session.batch(f"reextract-{n:04d}") as b:
                 b.upsert_manifest([registry.single_line(by_id[sid]) for sid in chunk])
             # committed: the rows this call extracted hold their text now
-            release_raw([by_id[sid] for sid in chunk if sid in fresh_ids])
+            released_after_commit(extracted_now)
         print(f"re-extracted {done} docs | total text {tot / 1e6:.2f} M chars")
         return
 
@@ -2132,7 +2227,7 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
             raise SystemExit(1)  # an integrity failure is never a successful check
         return
 
-    settle_spool(manifest)  # complete an earlier run's interrupted release, before any decision
+    settle_spool(manifest)  # complete an interrupted load's release, before any decision
     # the ok rows whose extracted text this machine holds (one stat per row, reused below)
     held_text = {sid for sid, r in manifest.items()
                  if r.get("status") == "ok" and _have(r, "text")}
@@ -2172,9 +2267,10 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
         done_repair, _ = reextract(manifest, restrictions, {"id": set(repair)}, None, touched,
                                    fresh)
         if touched:
+            note_release(fresh)
             with session.batch("repair-text") as b:
                 b.upsert_manifest([registry.single_line(dict(r)) for r in touched])
-            release_raw(fresh)  # committed: a repaired row holds its text now
+            released_after_commit(fresh)  # committed: a repaired row holds its text now
             held_text.update(r["id"] for r in fresh if _have(r, "text"))
         print(f"repair: re-extracted {done_repair} held documents whose text was missing "
               "locally (from their raw original, no network)")
@@ -2191,7 +2287,8 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     }
     repro = drift = new = done = 0
     # raw originals are released only after the checkpoint holding their rows has committed
-    checkpoints = Checkpoints(session, after_commit=release_raw)
+    checkpoints = Checkpoints(session, before_commit=note_release,
+                              after_commit=released_after_commit)
     print(
         f"sources: {len(srcs)} total, {len(todo)} to fetch "
         f"({'forced' if args.force else 'missing only'}, {args.workers} download workers, "
@@ -2332,6 +2429,7 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
                     for duplicate in waiting_by_sha.pop(digest, []):
                         record_extracted(reuse_extraction(duplicate, extracted))
     checkpoints.flush()
+    drop_empty_spool()  # both pools are done: nothing is being downloaded into raw/ any more
     if budget_deferred:
         write_deferred(sorted(set(deferred_ids) | set(budget_deferred)))
         print(f"deferred by the programme byte/time budget (left in the registry for later "

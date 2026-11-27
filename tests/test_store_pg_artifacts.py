@@ -310,8 +310,10 @@ def test_a_staged_round_is_byte_identical_to_the_legacy_pipeline(tmp_path, monke
             for sid, ref in v.resolve_artifacts(list(got), "raw").items():
                 data = (staged_root / ref.locator.removeprefix("file:")).read_bytes()
                 assert sha(data) == want[sid]["sha256"], sid
+                # released for every document this load fetched; the one held from before
+                # the run is not a load's to delete (that is purge_raw.py's job)
                 if want[sid].get("text_path"):
-                    assert not (legacy / want[sid]["raw_path"]).exists(), sid
+                    assert (legacy / want[sid]["raw_path"]).exists() == (sid == "ost-g-have"), sid
         # the cleaned corpus: the legacy cleaner's bytes, file for file (CJK, tables, equations)
         mat = {k: v for k, v in files(staged_root, ("corpus",)).items() if not
                Path(k).name.startswith(".")}

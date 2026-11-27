@@ -252,9 +252,10 @@ def payload_scope_check(path: Path | None = None) -> dict:
     """Expose coverage of the extracted text separately from a fresh payload backup.
 
     Raw originals are not stored (operator decision 2026-11-27), so text/ is the only substrate
-    the corpus can be re-cleaned from: an archive of scope "text-and-cleaned-views" that names
-    text/ covers it. The older "cleaned-views" scope does not, and unknown or future scopes remain
-    unverified until they have an explicit coverage and restore-verification contract. The
+    the corpus can be re-cleaned from: an archive of the current scope AND format
+    (backup_corpus.SCOPE, SCOPE_FORMAT) that names text/ covers it. The older "cleaned-views"
+    scope does not, and a missing, unknown or future scope or format remains unverified until
+    it has an explicit coverage and restore-verification contract. The
     check keeps its name (`original_backup`) so existing alert history stays comparable.
     """
     path = PAYLOAD_STATUS if path is None else path
@@ -266,8 +267,10 @@ def payload_scope_check(path: Path | None = None) -> dict:
         scope = json.loads((Path(latest) / "SCOPE.json").read_text())
         if not isinstance(scope, dict):
             raise ValueError("backup scope is not an object")
+        import backup_corpus   # the one definition of the current archive scope and format
         name, text = scope.get("scope"), scope.get("text")
-        if name == "text-and-cleaned-views" and isinstance(text, list) and "text" in text:
+        if (name == backup_corpus.SCOPE and scope.get("format") == backup_corpus.SCOPE_FORMAT
+                and isinstance(text, list) and backup_corpus.TEXT_DIR in text):
             return _check("original_backup", "ok",
                           "backup covers the extracted text and the cleaned views; raw "
                           "originals are not stored",

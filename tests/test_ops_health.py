@@ -130,13 +130,18 @@ def test_a_fresh_cleaned_backup_does_not_claim_original_byte_durability(tmp_path
     scope.write_text(json.dumps({"scope": "unrecognized-future-format"}))
     assert ops_health.payload_scope_check(status)["severity"] == "warning"
     # raw originals are not stored: an archive that holds text/ covers the only local copy
-    scope.write_text(json.dumps({"scope": "text-and-cleaned-views", "text": ["text"],
-                                 "not_included": "raw/"}))
+    current = {"scope": "text-and-cleaned-views", "format": 3, "text": ["text"],
+               "not_included": "raw/"}
+    scope.write_text(json.dumps(current))
     check = ops_health.payload_scope_check(status)
     assert check["severity"] == "ok" and check["facts"]["text_covered"]
     assert not check["facts"]["originals_verified"]
-    scope.write_text(json.dumps({"scope": "text-and-cleaned-views", "text": []}))
-    assert ops_health.payload_scope_check(status)["severity"] == "warning"   # names no text
+    for unsupported in ({**current, "text": []},            # names no text
+                        {**current, "format": 4},           # a future format: no contract yet
+                        {k: v for k, v in current.items() if k != "format"}):   # no format
+        scope.write_text(json.dumps(unsupported))
+        check = ops_health.payload_scope_check(status)
+        assert check["severity"] == "warning" and not check["facts"]["text_covered"]
     scope.write_text("[]")
     assert ops_health.payload_scope_check(status)["severity"] == "critical"
 

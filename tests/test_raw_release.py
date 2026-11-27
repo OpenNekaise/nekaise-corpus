@@ -162,28 +162,54 @@ def test_a_failed_checkpoint_keeps_the_raw_originals_it_could_not_record(tmp_pat
 
 def test_an_interrupted_release_is_completed_by_the_next_load(tmp_path, monkeypatch, capsys):
     root = write_repo(tmp_path / "repo", entries=entries(blank=False), policy={})
-    with monkeypatch.context() as m:   # a run killed between its commit and the unlink
-        m.setattr(build_corpus, "release_raw", lambda rows, root_=None: 0)
+    intents = root / "workspace" / "raw-release-pending.jsonl"
+    with monkeypatch.context() as m:   # a load killed between its commit and the unlink
+        m.setattr(build_corpus, "released_after_commit", lambda rows: 0)
         load(m, root)
     assert len(list((root / "raw" / "osti").iterdir())) == 3
+    # its intent was recorded before the commit and survives it: exactly the committed rows
+    import json
+    assert sorted(json.loads(intents.read_text())) == [f"raw/osti/ost-r-{i}.md" for i in range(3)]
     capsys.readouterr()
     assert load(monkeypatch, root, get=no_network) == []
-    assert "raw spool: released 3 raw originals an earlier run left behind" in \
+    assert "raw spool: released 3 raw originals an interrupted load left behind" in \
         capsys.readouterr().out
-    assert list((root / "raw" / "osti").iterdir()) == []
+    assert not (root / "raw").exists() and not intents.exists()
 
 
-def test_a_load_never_settles_a_machine_that_still_holds_every_original(tmp_path, monkeypatch,
-                                                                        capsys):
+def test_a_load_never_deletes_raw_originals_it_has_no_intent_for(tmp_path, monkeypatch, capsys):
+    """Originals of an earlier policy, or the rest of a partial purge, look exactly like
+    interruption debris (an ok row, its text held). A load must not touch them, however few:
+    deleting them is purge_raw.py's job, with a per-file record."""
     root = write_repo(tmp_path / "repo", entries=entries(blank=False), policy={})
     with monkeypatch.context() as m:
-        m.setattr(build_corpus, "release_raw", lambda rows, root_=None: 0)
+        m.setattr(build_corpus, "released_after_commit", lambda rows: 0)
         load(m, root)
-    monkeypatch.setattr(build_corpus, "SPOOL_SWEEP_MAX", 2)   # 3 files: not interruption debris
+    (root / "workspace" / "raw-release-pending.jsonl").unlink()   # no intent names these files
     capsys.readouterr()
-    load(monkeypatch, root, get=no_network)
-    assert "run scripts/purge_raw.py" in capsys.readouterr().out
-    assert len(list((root / "raw" / "osti").iterdir())) == 3   # purge_raw.py decides, with a record
+    assert load(monkeypatch, root, get=no_network) == []
+    out = capsys.readouterr().out
+    assert "raw spool: 3 files stay under raw/" in out and "scripts/purge_raw.py" in out
+    assert "released" not in out
+    assert len(list((root / "raw" / "osti").iterdir())) == 3
+
+
+def test_an_intent_releases_only_committed_rows_whose_text_verifies(tmp_path, monkeypatch):
+    root = write_repo(tmp_path / "repo", entries=entries(blank=False), policy={})
+    with monkeypatch.context() as m:
+        m.setattr(build_corpus, "released_after_commit", lambda rows: 0)
+        load(m, root)
+    intents = root / "workspace" / "raw-release-pending.jsonl"
+    stray = root / "raw" / "osti" / "ost-never-committed.md"
+    stray.write_bytes(b"a download whose checkpoint never committed")
+    with intents.open("a") as f:   # an intent whose transaction did not commit, and a torn line
+        f.write('["raw/osti/ost-never-committed.md", "text/ost-r-0.md", "../etc/passwd"]\n')
+        f.write('["raw/osti/ost-r')
+    (root / "text" / "ost-r-1.md").write_text("damaged\n")   # this one no longer verifies
+    load(monkeypatch, root, "--only", "no-such-topic", get=no_network)
+    assert sorted(p.name for p in (root / "raw" / "osti").iterdir()) == [
+        "ost-never-committed.md", "ost-r-1.md"]
+    assert (root / "text" / "ost-r-0.md").is_file() and not intents.exists()
 
 
 def test_verify_fails_on_a_text_that_no_longer_matches_its_hash(tmp_path, monkeypatch, capsys):
@@ -231,9 +257,9 @@ def held(tmp_path, monkeypatch):
     text = (HEADER + "Insulation and ventilation of timber buildings.\n").encode()
     (root / "raw" / "osti" / "ost-a.pdf").write_bytes(b"%PDF original")
     (root / "text" / "ost-a.md").write_bytes(text)
-    row = {"id": "ost-a", "status": "ok", "raw_path": "raw/osti/ost-a.pdf",
+    row = {"id": "ost-a", "status": "ok", "url": "x", "raw_path": "raw/osti/ost-a.pdf",
            "text_path": "text/ost-a.md", "sha256": sha(b"%PDF original"), "bytes": 13,
-           "text_sha256": sha(text)}
+           "text_sha256": sha(text)}   # HEADER's source line names the url "x"
     return root, row
 
 
@@ -263,6 +289,23 @@ def test_release_keeps_the_raw_file_unless_the_text_verifies(held, capsys, damag
     assert (root / "raw/osti/ost-a.pdf").read_bytes() == b"%PDF original"
     out = capsys.readouterr().out
     assert (f"raw original kept: ost-a: {why}" in out) if why else out == ""
+
+
+@pytest.mark.parametrize("recorded_hash", [True, False])
+def test_release_never_accepts_another_documents_text(held, capsys, recorded_hash):
+    """A text file that belongs to another document must not release this one's raw original —
+    also for a legacy row that records no text hash, where nothing else would catch it."""
+    root, row = held
+    other = (HEADER.replace("source: x", "source: https://elsewhere.example/y")
+             + "A different document entirely.\n").encode()
+    (root / "text/ost-a.md").write_bytes(other)
+    row = {**row, "text_sha256": sha(other)}
+    if not recorded_hash:
+        del row["text_sha256"]
+    assert build_corpus.release_raw([row]) == 0
+    assert (root / "raw/osti/ost-a.pdf").exists()
+    assert "text header names another source than the row url" in capsys.readouterr().out
+    assert build_corpus.release_raw([{**row, "url": None}]) == 0   # nothing to check against
 
 
 def test_release_never_follows_a_link_in_place_of_the_text(held, tmp_path):
@@ -329,6 +372,22 @@ def test_text_verdict_reports_the_hash_and_accepts_a_legacy_row_without_one(held
     assert build_corpus.text_verdict(root / "text/ost-a.md", "0" * 64) == \
         (row["text_sha256"], "text does not hash to text_sha256")
     assert build_corpus.text_verdict(root / "text/missing.md") == (None, "text file missing")
+    # the source line is read from the header only, never from the body
+    body = (HEADER + "source: https://elsewhere.example/y\n").encode()
+    (root / "text/ost-a.md").write_bytes(body)
+    assert build_corpus.text_verdict(root / "text/ost-a.md", source="x") == (sha(body), None)
+    assert build_corpus.text_verdict(
+        root / "text/ost-a.md", source="https://elsewhere.example/y")[1] == \
+        "text header names another source than the row url"
+
+
+def test_an_empty_spool_is_removed_after_a_load_and_recreated_by_the_next(tmp_path, monkeypatch):
+    root = write_repo(tmp_path / "repo", entries=entries(1, blank=False), policy={})
+    load(monkeypatch, root)
+    assert not (root / "raw").exists()        # nothing is held there: the folder is gone
+    (root / "text" / "ost-r-0.md").unlink()
+    load(monkeypatch, root)                   # a fetch needs the spool again, then drops it
+    assert (root / "text" / "ost-r-0.md").is_file() and not (root / "raw").exists()
 
 
 def test_a_response_is_never_trusted_as_a_document_twice(tmp_path, monkeypatch):
