@@ -126125,23 +126125,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7146693314
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7164114968
-    title: 特集２・江戸東京たてもの園セミナー「建築家デ・ラランデと日独建築交流」
-    url: https://edo-tokyo-museum.repo.nii.ac.jp/record/2000124/files/kenkyu13_59.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-03-31'
-    document_type: article
-    persistent_id: https://openalex.org/W7164114968
-    license_evidence: no licence statement for this copy [copy https://edo-tokyo-museum.repo.nii.ac.jp/record/2000124/files/kenkyu13_59.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7164114968
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7208490316
     title: 日本に影響を与えたドイツ人建築家たち
     url: https://edo-tokyo-museum.repo.nii.ac.jp/record/2000126/files/kenkyu13_81-119_2.pdf
@@ -126284,23 +126267,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7146397952
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7208199234
-    title: 建築基準関係法令と改正行政事件訴訟法での管理組合の原告適格
-    url: https://meigaku.repo.nii.ac.jp/record/1797/files/lawreview6_25-37.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208199234
-    license_evidence: no licence statement for this copy [copy https://meigaku.repo.nii.ac.jp/record/1797/files/lawreview6_25-37.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208199234
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-10-18910-53100-fc07a8b6
     title: 言説に見るミース・ファン・デル・ローエの建築理念に関する研究
     url: https://ir.library.osaka-u.ac.jp/repo/ouka/all/53100/jjsd48_017.pdf
@@ -126317,23 +126283,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: doi:10.18910/53100 openalex:W1929638942
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w2172855684
-    title: 5061 児童養護施設における調理の場でのかかわりに関する事例的研究(児童館・自立支援施設, 建築計画I)
-    url: https://hiroshima.repo.nii.ac.jp/record/2009221/files/110006328016.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2006-07-31'
-    document_type: article
-    persistent_id: https://openalex.org/W2172855684
-    license_evidence: no licence statement for this copy [copy https://hiroshima.repo.nii.ac.jp/record/2009221/files/110006328016.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2172855684
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w377167575
     title: 都市建築ストック再生における環境共生技術の検証(その2)環境共生技術フロンティアセンターの環境・設備計画と研究結果
@@ -126654,24 +126603,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208479833
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w419517260
-    title: 今日のロンドン建築について(その2)ロンドンの中心部周辺
-    url: https://kokushikan.repo.nii.ac.jp/record/5516/files/0368_508X_038_16.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W419517260
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kokushikan.repo.nii.ac.jp/record/5516/files/0368_508X_038_16.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W419517260
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7144609946
     title: 665 外出の視点から見た身体障害者の生活展開に関する調査研究(建築計画)
     url: https://ir.kagoshima-u.ac.jp/record/1001/files/110006974710.pdf
@@ -126796,23 +126727,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208500917
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-15099-00007456-db7dc23a
-    title: 建築物の用途変更に伴う諸問題についての考察 小学校から保育園への用途変更事例
-    url: https://toyama.repo.nii.ac.jp/record/7462/files/tncbullv20-14.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.15099/00007456
-    license_evidence: no licence statement for this copy [copy https://toyama.repo.nii.ac.jp/record/7462/files/tncbullv20-14.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15099/00007456 openalex:W7143737497
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7146212232
     title: 古代エジプト・日乾煉瓦造建築の屋根構法
     url: https://kokushikan.repo.nii.ac.jp/?action=repository_action_common_download&item_id=7342&item_no=1&attribute_id=189&file_no=1
@@ -126829,23 +126743,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: openalex:W7146212232
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7208048526
-    title: '生涯学習社会における学校の役割と学校建築の持続的再生に関する国際比較研究I : オーストラリアNSW州の小学校建築について'
-    url: https://lib.sugiyama-u.repo.nii.ac.jp/record/1317/files/%E8%87%AA07%E6%9D%91%E4%B8%8A%E4%BB%96.PDF
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208048526
-    license_evidence: no licence statement for this copy [copy https://lib.sugiyama-u.repo.nii.ac.jp/record/1317/files/%E8%87%AA07%E6%9D%91%E4%B8%8A%E4%BB%96.PDF;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208048526
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7146334824
     title: '災害弱者のための北後志広域避難センターデザインプロジェクト : 北後志広域防災連携プロジェクトより'
@@ -126954,23 +126851,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W327156914
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7164250085
-    title: 行田市荒木における高齢者福祉施設の設計について ―調査・基本計画及び基本設計―
-    url: https://iot.repo.nii.ac.jp/record/264/files/bulletin_176.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2021-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7164250085
-    license_evidence: no licence statement for this copy [copy https://iot.repo.nii.ac.jp/record/264/files/bulletin_176.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7164250085
-    resolution: 'sim1: openalex location'
   - id: oas-10-14991-003-00030001-0010-66848f1f
     title: '近・現代数寄屋建築に関する考察 : 「数寄屋建築家」中村外二の作品分析を通して'
     url: https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/0402-0301-0100.pdf?file_id=14163
@@ -127004,24 +126884,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: openalex:W1539377918
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w385649389
-    title: '残廃材を原料とした建築用バインダレス小片断熱パネル(第3報) : 熱伝導率と耐落下衝撃性に及ぼす原料密度の影響'
-    url: https://iwate-u.repo.nii.ac.jp/?action=repository_uri&item_id=9131
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-11-25'
-    document_type: article
-    persistent_id: https://openalex.org/W385649389
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://iwate-u.repo.nii.ac.jp/?action=repository_uri&item_id=9131; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W385649389
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w45536035
     title: '日本におけるタウトの建築作品について : タウトの桂離宮評論構想過程に関する研究 その4'
@@ -127493,24 +127355,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: openalex:W565014341
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7137718915
-    title: 大空間建築物の空調熱負荷予測に関する研究
-    url: https://waseda.repo.nii.ac.jp/?action=repository_uri&item_id=20540
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2003-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7137718915
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://waseda.repo.nii.ac.jp/?action=repository_uri&item_id=20540; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7137718915
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7144543060
     title: '5104 ハンセン病療養施設の歴史的変遷に関する研究 その2 : 国立療養所沖縄愛楽園の事例(障害者施設,建築計画I)'
@@ -128075,23 +127919,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: doi:10.15017/2237 openalex:W1606247354
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w1583776167
-    title: '5203 ミュージアム活動の視点から見た市民活動展開の条件 : 地域のエコミュージアム化に関する研究 その6(美術館・博物館・水族館,建築計画I)'
-    url: https://shizuoka.repo.nii.ac.jp/?action=repository_action_common_download&item_id=7928&item_no=1&attribute_id=31&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2001-07-31'
-    document_type: article
-    persistent_id: https://openalex.org/W1583776167
-    license_evidence: no licence statement for this copy [copy https://shizuoka.repo.nii.ac.jp/?action=repository_action_common_download&item_id=7928&item_no=1&attribute_id=31&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1583776167
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w2570870159
     title: アメリカ建築家協会・地域/都市デザイン支援チーム(R/UDAT)の活動実績と役割
@@ -128712,23 +128539,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1108/ijbpa-02-2019-0016 openalex:W2954615068
     resolution: 'legacy: openalex location'
-  - id: oas-10-14993-0002000441-6178ca1f
-    title: ゆらぐ住まいの原型―生（き）の環境・建築
-    url: https://mukogawa.repo.nii.ac.jp/record/2000441/files/P33-45.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1998-10-30'
-    document_type: article
-    persistent_id: https://doi.org/10.14993/0002000441
-    license_evidence: no licence statement for this copy [copy https://mukogawa.repo.nii.ac.jp/record/2000441/files/P33-45.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: doi:10.14993/0002000441 openalex:W7143818227
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w128264997
     title: 建築設備機器（要素）の寿命推定-間欠運転ファンのVベルト-
     url: https://eprints.lib.hokudai.ac.jp/repo/huscap/all/7277/7-4-4_p124-127.pdf
@@ -128816,24 +128626,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: openalex:W571994728
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w58627999
-    title: '40421 ヒューマンライフサイクルエネルギー評価に関する研究 : その5 都心居住と郊外居住における流通HLCE・エネルギー供給インフラHLCEの比較(HLCE)'
-    url: https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12473&item_no=1&attribute_id=24&file_no=1
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1998-07-30'
-    document_type: article
-    persistent_id: https://openalex.org/W58627999
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12473&item_no=1&attribute_id=24&file_no=1;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W58627999
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w596231975
     title: 英国ビッグ・バンまでの組合金融--建築組合の200年
@@ -129168,24 +128960,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: openalex:W802122227
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w179642933
-    title: '5409 視深度による建築平面記述・評価の研究 : 茶室の平面記述'
-    url: https://nitech.repo.nii.ac.jp/record/4423/files/STPAM_1997_815.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1997-07-30'
-    document_type: article
-    persistent_id: https://openalex.org/W179642933
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://nitech.repo.nii.ac.jp/record/4423/files/STPAM_1997_815.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W179642933
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w185858167
     title: '9130 戦前から戦後の建築雑誌に現れた建築思潮 その1 : カテゴリー分類による時代的変遷'
@@ -129733,23 +129507,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7144977164
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145002701
-    title: 白鳥大橋主塔基礎掘削施工時の地中連続壁構造の挙動解析
-    url: https://muroran-it.repo.nii.ac.jp/record/5634/files/PJSCE537_291_1996.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1996-04-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145002701
-    license_evidence: no licence statement for this copy [copy https://muroran-it.repo.nii.ac.jp/record/5634/files/PJSCE537_291_1996.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145002701
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145124364
     title: 『古今和歌集』『新古今和歌集』に現れる建築と環境の関係に関する研究
     url: https://nitech.repo.nii.ac.jp/record/4457/files/JAPEE_490_127.pdf
@@ -129766,23 +129523,6 @@ sources:
     rights_verified_at: '2026-10-09'
     selected_version: submittedVersion
     origin_ids: openalex:W7145124364
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145188155
-    title: '建築請負人の債権担保に関する考察 : スイス法・ドイツ法を手掛かりに,転用物(verso in rem)の視角から(二)'
-    url: https://barrel.repo.nii.ac.jp/record/1404/files/ER_46(4)_19-45.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1996-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145188155
-    license_evidence: no licence statement for this copy [copy https://barrel.repo.nii.ac.jp/record/1404/files/ER_46(4)_19-45.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-09'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145188155
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145421310
     title: '613 遺伝的アルゴリズムを活用した高齢者福祉サービス供給量の最適化手法に関する研究 : その1(建築計画)'
@@ -130353,23 +130093,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145218976
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145624683
-    title: '居心地よく 心豊かにする空間の学校をめざして : 学校建築計画と学校経営の連携のあり方(<特集>隣接学問分野からみた学校経営研究の課題)'
-    url: https://tsukuba.repo.nii.ac.jp/record/33916/files/GKKE%2019_36.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1994-04-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145624683
-    license_evidence: no licence statement for this copy [copy https://tsukuba.repo.nii.ac.jp/record/33916/files/GKKE%2019_36.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145624683
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145738744
     title: '417 施設・サービス圏域に影響を及ぼす行政区域の歴史的経緯に関する研究(鹿児島県/宮崎県/大分県の事例) : 地域施設計画における圏域設定手法に関する研究
       その4(建築計画)'
@@ -130407,24 +130130,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145787508
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145823971
-    title: '特集6 : 東京首都圏のエコシティ化シミュレーションに関する研究'
-    url: https://repository.dl.itc.u-tokyo.ac.jp/record/18536/files/sk047006007.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1995-06-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145823971
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://repository.dl.itc.u-tokyo.ac.jp/record/18536/files/sk047006007.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145823971
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7146040406
     title: '416 施設・サービス圏域と行政区域の整合性に関する研究(鹿児島県/宮崎県/大分県の事例) : 地域施設計画における圏域設定手法に関する研究 その4(建築計画)'
     url: https://ir.kagoshima-u.ac.jp/record/5535/files/110007024490.pdf
@@ -130461,23 +130166,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7146239890
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7146386827
-    title: 一面剪断試験によるセメント系建築材料の押出成形性の評価方法
-    url: https://nitech.repo.nii.ac.jp/record/4303/files/JSCE_461_1.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1994-07-30'
-    document_type: article
-    persistent_id: https://openalex.org/W7146386827
-    license_evidence: no licence statement for this copy [copy https://nitech.repo.nii.ac.jp/record/4303/files/JSCE_461_1.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146386827
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7208250867
     title: '452 独居高齢者と地域社会との関連性に関する研究 : 高齢者が自立できる社会形成に関する研究 その4(建築計画)'
     url: https://ir.kagoshima-u.ac.jp/record/2746/files/110007024526.pdf
@@ -130495,23 +130183,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W7208250867
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7208256137
-    title: 『万葉集』に現れる建築と環境の関係に関する研究
-    url: https://nitech.repo.nii.ac.jp/record/4349/files/JAPEE_471_93.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1995-05-30'
-    document_type: article
-    persistent_id: https://openalex.org/W7208256137
-    license_evidence: no licence statement for this copy [copy https://nitech.repo.nii.ac.jp/record/4349/files/JAPEE_471_93.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208256137
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7208564509
     title: '設計ミスを看過した建築家の監理責任 : バンベルク上級地方裁判所一九九一年七月八日判決を契機として'
@@ -131004,24 +130675,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208690440
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-15083-00017609-ec28e7dd
-    title: '18世紀フランスの美学思想における性格(caractère)概念の役割 : 音楽論と建築論との比較を手がかりとして'
-    url: https://repository.dl.itc.u-tokyo.ac.jp/record/17618/files/bg009003.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1991-03-25'
-    document_type: article
-    persistent_id: https://doi.org/10.15083/00017609
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://repository.dl.itc.u-tokyo.ac.jp/record/17618/files/bg009003.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15083/00017609 openalex:W23385670
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w26627508
     title: '国産材需要拡大のために : 特集「住宅建築と国産材」のまとめ'
     url: https://repository.dl.itc.u-tokyo.ac.jp/record/623/files/Fukushima_199012.pdf
@@ -131127,24 +130780,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145092728
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145191050
-    title: '聾学校の学部別教室ゾーン構成の現状 : 聾学校の建築計画に関する基礎的研究１'
-    url: https://tsukuba-tech.repo.nii.ac.jp/record/1293/files/gakuju91_hirane_001.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1991-08-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145191050
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://tsukuba-tech.repo.nii.ac.jp/record/1293/files/gakuju91_hirane_001.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145191050
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145598395
     title: '5253 病院における患者サービス部門の建築計画に関する研究 : 患者食堂の使われ方について'
     url: https://ir.kagoshima-u.ac.jp/record/5526/files/110004189268.pdf
@@ -131214,24 +130849,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W7145968928
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7146028333
-    title: '建築生産システムに関する日中比較研究(その2) : 中国建設業の改革とその問題点'
-    url: https://ocu-omu.repo.nii.ac.jp/record/2015176/files/111H0000001-38-13.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1991-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146028333
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ocu-omu.repo.nii.ac.jp/record/2015176/files/111H0000001-38-13.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146028333
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7146258076
     title: '410 病院における患者サービス部門の建築計画に関する研究 : 患者食堂の使われ方について(建築計画)'
@@ -131357,41 +130974,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208673403
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145606694
-    title: 構造デザインを学ぶ学生に対して普遍的な工学原理を教える方法に関する考察
-    url: https://suac.repo.nii.ac.jp/record/1378/files/13%E3%80%90%E5%8E%9F%E8%91%97%E8%AB%96%E6%96%87%E3%80%91%E5%B2%A9%E5%B4%8E%E6%95%8F%E4%B9%8B%E5%85%88%E7%94%9F_p123-132.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-03-31'
-    document_type: article
-    persistent_id: https://openalex.org/W7145606694
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://suac.repo.nii.ac.jp/record/1378/files/13%E3%80%90%E5%8E%9F%E8%91%97%E8%AB%96%E6%96%87%E3%80%91%E5%B2%A9%E5%B4%8E%E6%95%8F%E4%B9%8B%E5%85%88%E7%94%9F_p123-132.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145606694
-    resolution: 'sim1: openalex location'
-  - id: oas-w2742016958
-    title: 'モダンデザインの背景を探る : 1900 年代諸事情その10 旧社会体制に埋もれた中欧モダン住宅'
-    url: https://osaka-shoin.repo.nii.ac.jp/record/4103/files/%E5%A1%9A%E5%8F%A3%E5%85%88%E7%94%9F.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2742016958
-    license_evidence: no licence statement for this copy [copy https://osaka-shoin.repo.nii.ac.jp/record/4103/files/%E5%A1%9A%E5%8F%A3%E5%85%88%E7%94%9F.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2742016958
-    resolution: 'sim1: openalex location'
   - id: oas-10-15017-17735-eb1b5160
     title: '建築外表面からの水分蒸発を考慮した期間熱負荷簡易計算法 : 第１報 蒸発を考慮した拡張デグリーデー法の導出について'
     url: https://catalog.lib.kyushu-u.ac.jp/opac_download_md/17735/p315.pdf
@@ -131461,24 +131043,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W426824222
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7144394432
-    title: '408 中国における都市住宅の平面構成に関する研究 : その2 臥室の推移と庁の位置づけ(建築計画)'
-    url: https://ir.kagoshima-u.ac.jp/record/11487/files/110007024034.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1989-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144394432
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ir.kagoshima-u.ac.jp/record/11487/files/110007024034.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144394432
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7144882620
     title: '416 農地信託制度を活用した高齢化農村の医療・福祉サービス体系整備に関する研究 : その2 現地調査の結果〜営農及び農地流動化の現状と住まい方の要望について〜(建築計画)'
     url: https://ir.kagoshima-u.ac.jp/record/2738/files/110007024042.pdf
@@ -131496,24 +131060,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W7144882620
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145003387
-    title: '西ドイツ建築法における「隣人利益の配慮原則」（二） : 二重効果的行政行為の取消理由に関連して'
-    url: https://niigata-u.repo.nii.ac.jp/record/30093/files/20(2)_122-149.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1987-11-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145003387
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://niigata-u.repo.nii.ac.jp/record/30093/files/20(2)_122-149.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145003387
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145273445
     title: '410 熊本県における高次救急医療施設の利用実態に関する調査研究 : その6 救急患者のスクリーニングシステムについて(建築計画)'
@@ -131821,23 +131367,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208257192
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7208267438
-    title: 藤井厚二の体感温度を考慮した建築気候設計の理論と住宅デザイン
-    url: https://nitech.repo.nii.ac.jp/record/3942/files/JAPEE_386_38.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1988-04-30'
-    document_type: article
-    persistent_id: https://openalex.org/W7208267438
-    license_evidence: no licence statement for this copy [copy https://nitech.repo.nii.ac.jp/record/3942/files/JAPEE_386_38.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208267438
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7208518326
     title: 柱―梁偏心接合部を有する軽量鉄骨造住宅建築の鉛直荷重に対する変形性状に関する実地調査
     url: https://ir.kagoshima-u.ac.jp/record/4591/files/AN00040363_v30_p95-102.pdf
@@ -132083,24 +131612,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145341425
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145368180
-    title: '528 地域施設の計画圏域設定手法に関する研究 : 医療圈設定のケーススタディ(建築計画)'
-    url: https://ir.kagoshima-u.ac.jp/record/985/files/110007672902.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1985-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145368180
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ir.kagoshima-u.ac.jp/record/985/files/110007672902.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145368180
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145494657
     title: '416 熊本県における高次救急医療施設の利用実態に関する調査研究 : その1 熊本赤十字病院救命救急センターにおける調査の概要と基本集計結果(建築計画)'
     url: https://ir.kagoshima-u.ac.jp/record/5519/files/110007672976.pdf
@@ -132331,24 +131842,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208431465
     resolution: 'sim1: openalex location'
-  - id: oas-w2272078148
-    title: オーストラリア・クィーンズランド州の住宅建築基準法（主として衛生及び快適性に関する規定について）
-    url: https://u-ryukyu.repo.nii.ac.jp/record/2001556/files/No26p67.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1983-09-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2272078148
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://u-ryukyu.repo.nii.ac.jp/record/2001556/files/No26p67.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2272078148
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w255681821
     title: '町並み秩序の変容と問題点(町並み・住環境の都市計画 : 金沢の歴史的文脈から,昭和58年度日本建築学会大会(北陸))'
     url: https://kanazawa-u.repo.nii.ac.jp/?action=repository_uri&item_id=9815
@@ -132508,24 +132001,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W7144675374
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7144680966
-    title: '共同利用型病院計画のための基礎的研究 : その1 地域の医療需要予測 : 建築計画'
-    url: https://ir.kagoshima-u.ac.jp/record/2733/files/110004154797.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1982-08-20'
-    document_type: article
-    persistent_id: https://openalex.org/W7144680966
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ir.kagoshima-u.ac.jp/record/2733/files/110004154797.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144680966
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7144931933
     title: '中流住宅の平面構成に関する研究 : 第1報 序文.接客空間要求と近代住宅理論 : 建築計画'
@@ -132887,41 +132362,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7146302247
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7146492072
-    title: 建築物の寿命と都市(近況・随筆)
-    url: https://teapot.lib.ocha.ac.jp/record/36614/files/002538.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1984-05-15'
-    document_type: article
-    persistent_id: https://openalex.org/W7146492072
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://teapot.lib.ocha.ac.jp/record/36614/files/002538.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146492072
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7164775437
-    title: '群馬県近世社寺造営に関与した彫物師 : 建築歴史・建築意匠'
-    url: https://kumadai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=23321&item_no=1&attribute_id=21&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1982-08-20'
-    document_type: article
-    persistent_id: https://openalex.org/W7164775437
-    license_evidence: no licence statement for this copy [copy https://kumadai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=23321&item_no=1&attribute_id=21&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7164775437
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7208046455
     title: '533 中流住宅の平面構成に関する研究 : 第6報 近代俸給生活者家族の接客(建築計画)'
     url: https://ir.kagoshima-u.ac.jp/record/981/files/110007535389.pdf
@@ -133221,23 +132661,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208583078
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-34405-00015766-b924de5f
-    title: 鹿島臨海工業地帯造成に伴なう地域変貌の地理学的研究-5-建築動態
-    url: https://rose-ibadai.repo.nii.ac.jp/record/15772/files/CSI2010_2618.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1975-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.34405/00015766
-    license_evidence: no licence statement for this copy [copy https://rose-ibadai.repo.nii.ac.jp/record/15772/files/CSI2010_2618.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: doi:10.34405/00015766 openalex:W1603870043
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w4110351
     title: 建築家マックス・ヒンデルMAX HINDERの経歴について
     url: https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/41397/1/83_15-24.pdf
@@ -133503,24 +132926,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7207993268
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7208389640
-    title: 筑豊地域における建築業就業者の実態(炭鉱離職者の推移)
-    url: https://kindai.repo.nii.ac.jp/record/2004756/files/AN00063653-19761201-0063.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1976-12-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208389640
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kindai.repo.nii.ac.jp/record/2004756/files/AN00063653-19761201-0063.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208389640
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7208389931
     title: '都市の概念 : その総合的検討のために : 各論3(建築学)'
     url: https://tokyo-metro-u.repo.nii.ac.jp/record/7992/files/20033-035-001.pdf
@@ -133645,24 +133050,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W7144649604
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145041797
-    title: '日本建築の西欧化と近代化 : 文明の価値と様式との関連において'
-    url: https://repository.dl.itc.u-tokyo.ac.jp/record/22667/files/sk017002001.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1965-02-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145041797
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://repository.dl.itc.u-tokyo.ac.jp/record/22667/files/sk017002001.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145041797
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145533673
     title: '十勝沖地震における建築物の被害 : 主として八戸市の鉄筋コンクリート造建物について'
@@ -133945,23 +133332,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W7145313372
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7145315891
-    title: 鉄筋コンクリート格子梁の塑性的性状について
-    url: https://meiji.repo.nii.ac.jp/record/5604/files/kougakubuhokoku_14_183.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1960-10-25'
-    document_type: article
-    persistent_id: https://openalex.org/W7145315891
-    license_evidence: no licence statement for this copy [copy https://meiji.repo.nii.ac.jp/record/5604/files/kougakubuhokoku_14_183.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145315891
     resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7145449557
     title: 第2室戸台風による奄美群島の建築物被害について
@@ -134846,59 +134216,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145519508
     resolution: 'sim1: openalex location'
-  - id: oas-w7146279754
-    title: 業績目録(吉野博)
-    url: https://tohoku.repo.nii.ac.jp/record/99002/files/gyoseki-2011-1182-yoshino.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2012-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146279754
-    license_evidence: no licence statement for this copy [copy https://tohoku.repo.nii.ac.jp/record/99002/files/gyoseki-2011-1182-yoshino.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146279754
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208471398
-    title: 環境デザイン教育に関する国際教育プログラムの構築と実施方法に関する研究
-    url: https://kobe-du.repo.nii.ac.jp/?action=repository_action_common_download&item_id=69&item_no=1&attribute_id=48&file_no=1
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2011-11-30'
-    document_type: article
-    persistent_id: https://openalex.org/W7208471398
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kobe-du.repo.nii.ac.jp/?action=repository_action_common_download&item_id=69&item_no=1&attribute_id=48&file_no=1;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208471398
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208241706
-    title: 各都道府県の人口増減がコンクリート需要に及ぼす影響
-    url: https://kutarr.kochi-tech.ac.jp/record/202/files/JSCEF4_67_4_I-339.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2011-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208241706
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kutarr.kochi-tech.ac.jp/record/202/files/JSCEF4_67_4_I-339.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208241706
-    resolution: 'sim1: openalex location'
   - id: oas-10-15083-00037500-09205356
     title: 'The City of the American Dream : A Bret Easton Ellis / Steven Millhauser
       Remix'
@@ -134917,24 +134234,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: doi:10.15083/00037500 openalex:W34497422
-    resolution: 'sim1: openalex location'
-  - id: oas-10-24517-00053704-0a4b7c9c
-    title: '都市計画道路の見直しにおける広域調整及び見直し後の対応に関する実態と課題 : 道府県・政令市の見直し実態及び先進自治体の取り組み状況'
-    url: https://kanazawa-u.repo.nii.ac.jp/record/47377/files/TE-PR-KAWAKAMI-M-733.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2010-10-25'
-    document_type: article
-    persistent_id: https://doi.org/10.24517/00053704
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kanazawa-u.repo.nii.ac.jp/record/47377/files/TE-PR-KAWAKAMI-M-733.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: doi:10.24517/00053704 openalex:W409210803
     resolution: 'sim1: openalex location'
   - id: oas-w7145769540
     title: 戸建て住宅地における住宅配置と庭の変容過程--西宮市上甲東園の計画的住宅地を対象に
@@ -135364,23 +134663,6 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.1016/j.cscm.2014.01.001 openalex:W2047155627
     resolution: 'legacy: openalex location'
-  - id: oas-w621637342
-    title: '都市法制の環境法制への応接に関する一断面 : ドイツ建設法典と侵害規則(Eingriffsregelung)'
-    url: https://ynu.repo.nii.ac.jp/?action=repository_uri&item_id=3279
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2008-02-20'
-    document_type: article
-    persistent_id: https://openalex.org/W621637342
-    license_evidence: no licence statement for this copy [copy https://ynu.repo.nii.ac.jp/?action=repository_uri&item_id=3279;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W621637342
-    resolution: 'sim1: openalex location'
   - id: oas-w7145637136
     title: 景観を教材とした美術教育の一例
     url: https://petit.lib.yamaguchi-u.ac.jp/5741/files/162863
@@ -135474,23 +134756,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W316096069
-    resolution: 'sim1: openalex location'
-  - id: oas-10-20645-00000375-237bd82b
-    title: 地域に根ざした芸術家のアトリエ計画 福島県福島市・美術研究所デルタの計画・設計を通して
-    url: https://jc.u-aizu.repo.nii.ac.jp/record/382/files/r_04.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-03-25'
-    document_type: article
-    persistent_id: https://doi.org/10.20645/00000375
-    license_evidence: no licence statement for this copy [copy https://jc.u-aizu.repo.nii.ac.jp/record/382/files/r_04.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: doi:10.20645/00000375 openalex:W80551959
     resolution: 'sim1: openalex location'
   - id: oas-10-1016-j-aei-2025-104225-1f15b8f2
     title: Artificial Intelligence for the Built World
@@ -135733,24 +134998,6 @@ sources:
     rights_verified_at: '2026-10-10'
     selected_version: submittedVersion
     origin_ids: openalex:W647762735
-    resolution: 'sim1: openalex location'
-  - id: oas-w153457171
-    title: '41323 建築物を利用した風力発電技術に関する研究(その10) : 108台のマイクロ風車と太陽電池を用いた制風システム(光・風・生ごみ発電,環境工学II)'
-    url: https://sucra.repo.nii.ac.jp/record/13596/files/A1004189.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-07-31'
-    document_type: article
-    persistent_id: https://openalex.org/W153457171
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://sucra.repo.nii.ac.jp/record/13596/files/A1004189.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W153457171
     resolution: 'sim1: openalex location'
   - id: oas-w7144400020
     title: '5317 大学キャンパスマネジメントにおける室の有効利用に関する研究 : 鹿児島大学郡元キャンパスの講義・実験・演習室の事例(キャンパスFM1,建築計画I)'
@@ -136354,24 +135601,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.autcon.2020.103148 openalex:W3012030602
     resolution: 'legacy: openalex location'
-  - id: oas-w7146632942
-    title: The 921 Chi-chi Earthquake and Puli City, Taiwan
-    url: https://rissho.repo.nii.ac.jp/record/9917/files/RS045-1.01-13.lee%20et.al.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-09-30'
-    document_type: article
-    persistent_id: https://openalex.org/W7146632942
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://rissho.repo.nii.ac.jp/record/9917/files/RS045-1.01-13.lee%20et.al.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-11'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146632942
-    resolution: 'sim1: openalex location'
   - id: oas-w597116083
     title: '41187 住宅内のエネルギー消費量の都道府県別将来推計に関する研究(その4) : 都道府県別住宅断熱水準(住宅エネルギー推定,環境工学II)'
     url: https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12442&item_no=1&attribute_id=24&file_no=1
@@ -136766,24 +135995,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W92022318
     resolution: 'sim1: openalex location'
-  - id: oas-w7144855717
-    title: 東京都における1994年用途地域制改定の実態と課題
-    url: https://tokyo-metro-u.repo.nii.ac.jp/record/5563/files/20024-059-006.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1996-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144855717
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://tokyo-metro-u.repo.nii.ac.jp/record/5563/files/20024-059-006.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-11'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144855717
-    resolution: 'sim1: openalex location'
   - id: oas-w7146775194
     title: 1995年阪神・淡路大震災における放射性同位元素使用施設の被害と対応
     url: https://tokyo-metro-u.repo.nii.ac.jp/record/5578/files/20024-061-004.pdf
@@ -136836,23 +136047,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W402056877
     resolution: 'sim1: openalex location'
-  - id: oas-w92901968
-    title: '2959 在来鉄筋継手を全数継手で用いる場合の継手性能評価に関する研究 : その18 ガス圧接継手を持つはりの曲げひびわれ性状'
-    url: https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12085&item_no=1&attribute_id=24&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1993-07-25'
-    document_type: article
-    persistent_id: https://openalex.org/W92901968
-    license_evidence: no licence statement for this copy [copy https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12085&item_no=1&attribute_id=24&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-11'
-    selected_version: submittedVersion
-    origin_ids: openalex:W92901968
-    resolution: 'sim1: openalex location'
   - id: oas-10-24568-2145-1732c25a
     title: 産業廃棄物処理と地域環境問題
     url: https://ir.lib.shimane-u.ac.jp/2145/files/1906
@@ -136887,23 +136081,6 @@ sources:
     rights_verified_at: '2026-10-11'
     selected_version: submittedVersion
     origin_ids: openalex:W7145740247
-    resolution: 'sim1: openalex location'
-  - id: oas-w636360063
-    title: '5039 作文調査に見る児童の住居認識 : 住生活の主体的形成に関する考察(2)'
-    url: https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12220&item_no=1&attribute_id=24&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1991-08-01'
-    document_type: article
-    persistent_id: https://openalex.org/W636360063
-    license_evidence: no licence statement for this copy [copy https://sucra.repo.nii.ac.jp/?action=repository_action_common_download&item_id=12220&item_no=1&attribute_id=24&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-11'
-    selected_version: submittedVersion
-    origin_ids: openalex:W636360063
     resolution: 'sim1: openalex location'
   - id: oas-w7219186911
     title: 鉄川与助の前期の教会堂建築について 棟梁建築家鉄川与助(その2)
@@ -137572,24 +136749,6 @@ sources:
     rights_verified_at: '2026-10-11'
     selected_version: submittedVersion
     origin_ids: openalex:W7146135747
-    resolution: 'sim1: openalex location'
-  - id: oas-w5181335
-    title: 'アスファルトエマルジョンの研究 : 第1報 研究概要とレッテル氏論説の紹介'
-    url: https://repository.dl.itc.u-tokyo.ac.jp/record/22976/files/sk014011001.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1962-11-01'
-    document_type: article
-    persistent_id: https://openalex.org/W5181335
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://repository.dl.itc.u-tokyo.ac.jp/record/22976/files/sk014011001.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-11'
-    selected_version: submittedVersion
-    origin_ids: openalex:W5181335
     resolution: 'sim1: openalex location'
   - id: oas-w7146041122
     title: '建物内の空気条件に関する硏究 : 地下事務室の夏季の換気と汚染度'
@@ -155202,25 +154361,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.cemconcomp.2023.105178 openalex:W4380235101
     resolution: 'legacy: openalex location'
-  - id: ope-quantifying-the-carbon-footprint-reduction-pot
-    title: Quantifying the carbon footprint reduction potential of lifestyle choices
-      in Japan
-    url: https://nagasaki-u.repo.nii.ac.jp/record/2000395/files/ERL16_064022.pdf
-    source: openalex
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2021-04-27'
-    document_type: article
-    persistent_id: https://doi.org/10.1088/1748-9326/abfc07
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://nagasaki-u.repo.nii.ac.jp/record/2000395/files/ERL16_064022.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-18'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1088/1748-9326/abfc07 openalex:W3157766324
-    resolution: 'legacy: openalex location'
   - id: ope-maximising-the-circular-economy-and-sustainabi
     title: 'Maximising the circular economy and sustainability outcomes: An end-of-life
       tyre recycling outlets selection model'
@@ -155991,23 +155131,6 @@ sources:
     rights_verified_at: '2026-10-18'
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.1210.7034 openalex:W1943520194
-    resolution: 'sim1: openalex location'
-  - id: oas-w7146783334
-    title: 区画火災の避難行動に及ぼすスプリンクラーの影響
-    url: https://nagoya.repo.nii.ac.jp/record/22148/files/125_2.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2014-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146783334
-    license_evidence: no licence statement for this copy [copy https://nagoya.repo.nii.ac.jp/record/22148/files/125_2.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-18'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146783334
     resolution: 'sim1: openalex location'
   - id: arx-the-analysis-of-long-term-frequency-and-dampin
     title: The Analysis of Long-Term Frequency and Damping Wandering in Buildings Using
@@ -157122,23 +156245,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-19'
-  - id: oas-10-32286-0002004710-4dbfa75b
-    title: 荒川＋ギンズにおける手続き型建築について
-    url: https://kansai-u.repo.nii.ac.jp/record/2004710/files/KU-1100-20260918-04.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2026-09-18'
-    document_type: article
-    persistent_id: https://doi.org/10.32286/0002004710
-    license_evidence: no licence statement for this copy [copy https://kansai-u.repo.nii.ac.jp/record/2004710/files/KU-1100-20260918-04.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-19'
-    selected_version: submittedVersion
-    origin_ids: doi:10.32286/0002004710 openalex:W7222849599
-    resolution: 'sim1: openalex location'
   - id: arx-structural-instability-of-nonlinear-plates-mod
     title: 'Structural instability of nonlinear plates modelling suspension bridges:
       mathematical answers to some long-standing questions'
@@ -159127,24 +158233,6 @@ sources:
       to arXiv only))'
     rights_verified_at: '2026-10-21'
     origin_ids: doi:10.1063/1.4967920
-  - id: oas-10-69393-0002000579-d71f0ef9
-    title: 飛鳥寺の舎利容器とその復元
-    url: https://kpu.repo.nii.ac.jp/record/2000579/files/b_38_022.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2026-03-30'
-    document_type: article
-    persistent_id: https://doi.org/10.69393/0002000579
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kpu.repo.nii.ac.jp/record/2000579/files/b_38_022.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-21'
-    selected_version: submittedVersion
-    origin_ids: doi:10.69393/0002000579 openalex:W7166511484
-    resolution: 'sim1: openalex location; resolution retry'
   - id: arx-iofclime-the-fuzzy-logic-and-the-internet-of-t
     title: 'IoFClime: The fuzzy logic and the Internet of Things to control indoor temperature
       regarding the outdoor ambient conditions'
@@ -159182,24 +158270,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-21'
-  - id: oas-10-57349-0002000560-9aac06fa
-    title: 視覚を利用した建築構造教育について―弾塑性力学モデルを用いた木造軸組構造の耐震強度―
-    url: https://kasei-gakuin.repo.nii.ac.jp/record/2000560/files/13441892_49N_61-64.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2009-08-31'
-    document_type: article
-    persistent_id: https://doi.org/10.57349/0002000560
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kasei-gakuin.repo.nii.ac.jp/record/2000560/files/13441892_49N_61-64.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-21'
-    selected_version: submittedVersion
-    origin_ids: doi:10.57349/0002000560 openalex:W7221718549
-    resolution: 'sim1: openalex location'
   - id: arx-optimization-based-residential-load-scheduling
     title: Optimization-based Residential Load Scheduling to Improve Reliability in
       the Distribution Grid
@@ -159311,24 +158381,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1002/eqe.4088 openalex:W4391360159
     resolution: 'legacy: openalex location'
-  - id: oas-10-34428-0002002285-3a94f64b
-    title: Report of the Symposium on Ancient Buildings in Tetsugakudo Park
-    url: https://toyo.repo.nii.ac.jp/record/2002285/files/kogyogijutsu47_005-007.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2025-03-01'
-    document_type: article
-    persistent_id: https://doi.org/10.34428/0002002285
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://toyo.repo.nii.ac.jp/record/2002285/files/kogyogijutsu47_005-007.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-21'
-    selected_version: submittedVersion
-    origin_ids: doi:10.34428/0002002285 openalex:W7163514451
-    resolution: 'sim1: openalex location; resolution retry'
   - id: arx-occupancy-counting-with-burst-and-intermittent
     title: Occupancy Counting with Burst and Intermittent Signals in Smart Buildings
     url: https://arxiv.org/pdf/1702.06423v1
@@ -159751,23 +158803,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-22'
-  - id: oas-w1946152366
-    title: '5216 保育者の保育展開にみる環境構成要素の活用に関する事例的研究 : アメリカにおいて(幼稚園・保育所,建築計画I)'
-    url: http://ir.lib.hiroshima-u.ac.jp/00031980
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-07-31'
-    document_type: article
-    persistent_id: https://openalex.org/W1946152366
-    license_evidence: no licence statement for this copy [copy http://ir.lib.hiroshima-u.ac.jp/00031980;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-22'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1946152366
-    resolution: 'sim1: openalex location'
   - id: ope-developing-the-mental-effort-and-load-translin
     title: Developing the Mental Effort and Load–Translingual Scale (MEL-TS) as a Foundation
       for Translingual Research in Self-Regulated Learning
@@ -179765,42 +178800,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-29'
-  - id: oas-w7213567676
-    title: 鉄道システムに関するRAMS 性能評価法の設計と検証
-    url: https://tku.repo.nii.ac.jp/record/2003145/files/keiei324-13.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2024-12-11'
-    document_type: article
-    persistent_id: https://openalex.org/W7213567676
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://tku.repo.nii.ac.jp/record/2003145/files/keiei324-13.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7213567676
-    resolution: 'sim1: openalex location'
-  - id: oas-10-32149-0002000166-7083877a
-    title: 持続社会建設材料研究室 －二酸化炭素をコンクリート材料の高機能化と物質循環サイクル構築に活かす－
-    url: https://kutarr.kochi-tech.ac.jp/record/2000166/files/05_71-82ouchi.masahiro.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2024-09-12'
-    document_type: article
-    persistent_id: https://doi.org/10.32149/0002000166
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kutarr.kochi-tech.ac.jp/record/2000166/files/05_71-82ouchi.masahiro.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: doi:10.32149/0002000166 openalex:W7143953177
-    resolution: 'sim1: openalex location'
   - id: oas-10-17983-304055-bd10ea2b
     title: '[特集「増田友也」] アーカイブズ整理の原則がみせる「増田友也の建築世界」'
     url: https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/fa57cb54-7d5b-4166-87ad-417f244c8043/content
@@ -180369,23 +179368,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-29'
-  - id: oas-w7146053466
-    title: スケール感覚を養うプロジェクションマッピングプロジェクト（第2報） ―1/5投影装置と1/1投影装置の制作―
-    url: https://iot.repo.nii.ac.jp/record/280/files/bulletin_192.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2023-03-08'
-    document_type: article
-    persistent_id: https://openalex.org/W7146053466
-    license_evidence: no licence statement for this copy [copy https://iot.repo.nii.ac.jp/record/280/files/bulletin_192.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146053466
-    resolution: 'sim1: openalex location'
   - id: arx-classification-of-building-information-model-b
     title: Classification of Building Information Model (BIM) Structures with Deep Learning
     url: https://arxiv.org/pdf/1808.00601v1
@@ -180455,24 +179437,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
       -> cc-by-nc-sa (NC/ND Creative Commons licence)'
     rights_verified_at: '2026-10-29'
-  - id: oas-w7145237128
-    title: 女子中高生のためのイノベーション入門Vol.1
-    url: https://teapot.lib.ocha.ac.jp/record/2005833/files/%E5%A5%B3%E5%AD%90%E4%B8%AD%E9%AB%98%E7%94%9F%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A5%E9%96%80Vol.1.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2022-10-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145237128
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://teapot.lib.ocha.ac.jp/record/2005833/files/%E5%A5%B3%E5%AD%90%E4%B8%AD%E9%AB%98%E7%94%9F%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%85%A5%E9%96%80Vol.1.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145237128
-    resolution: 'sim1: openalex location'
   - id: arx-characterizing-rotational-ground-motions-impli
     title: 'Characterizing Rotational Ground Motions: Implications for Earthquake-Resistant
       Design of Bridge Structures'
@@ -180559,23 +179523,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-29'
-  - id: oas-w7208211476
-    title: '[作品]かけがわ茶エンナーレ2020+1 出展作品 「222 生命の星座 ―ため池のイマージュ」'
-    url: https://tokoha-u.repo.nii.ac.jp/record/2356/files/20-11%EF%BC%9A%E4%BC%8A%E9%81%94%E5%89%9B%E5%85%88%E7%94%9F%E3%83%BB%E4%BD%9C%E5%93%81.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2022-03-07'
-    document_type: article
-    persistent_id: https://openalex.org/W7208211476
-    license_evidence: no licence statement for this copy [copy https://tokoha-u.repo.nii.ac.jp/record/2356/files/20-11%EF%BC%9A%E4%BC%8A%E9%81%94%E5%89%9B%E5%85%88%E7%94%9F%E3%83%BB%E4%BD%9C%E5%93%81.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208211476
-    resolution: 'sim1: openalex location'
   - id: arx-classification-of-residential-and-non-resident
     title: Classification of residential and non-residential buildings based on satellite
       data using deep learning
@@ -180910,42 +179857,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-29'
-  - id: oas-w7208658080
-    title: ［研究論文］内井昭蔵の「花ブロック」にみる戦後沖縄と「装飾の復権」―室川市営住宅「M-1～M-6」作品を中心として
-    url: https://tamabi.repo.nii.ac.jp/record/1124/files/35_Isobe.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2021-03-31'
-    document_type: article
-    persistent_id: https://openalex.org/W7208658080
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://tamabi.repo.nii.ac.jp/record/1124/files/35_Isobe.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208658080
-    resolution: 'sim1: openalex location'
-  - id: oas-w7145464092
-    title: Institutional reform from Verification of Administrative case litigation
-    url: https://shizusan.repo.nii.ac.jp/record/1802/files/05-%E7%A4%BE%E4%BC%9A_%E3%80%90%E5%B0%8F%E6%B3%89%E3%80%91%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%81No23%E5%8F%B7.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2021-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145464092
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://shizusan.repo.nii.ac.jp/record/1802/files/05-%E7%A4%BE%E4%BC%9A_%E3%80%90%E5%B0%8F%E6%B3%89%E3%80%91%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%81No23%E5%8F%B7.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145464092
-    resolution: 'sim1: openalex location'
   - id: arx-bimcap-bim-based-ai-supported-lidar-camera-pos
     title: 'BIMCaP: BIM-based AI-supported LiDAR-Camera Pose Refinement'
     url: https://arxiv.org/pdf/2412.03434v1
@@ -181258,23 +180169,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.17983/304033 openalex:W7223352025
     resolution: 'sim1: openalex+unpaywall location'
-  - id: oas-10-14993-00001992-a76d9e5f
-    title: 「武庫女ステーションキャンパス」プロジェクト・ノート
-    url: https://mukogawa.repo.nii.ac.jp/record/2031/files/P12-15.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2020-12-01'
-    document_type: article
-    persistent_id: https://doi.org/10.14993/00001992
-    license_evidence: no licence statement for this copy [copy https://mukogawa.repo.nii.ac.jp/record/2031/files/P12-15.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: doi:10.14993/00001992 openalex:W7207546907
-    resolution: 'sim1: openalex location'
   - id: arx-adopting-explainable-ai-to-investigate-the-imp
     title: Adopting Explainable-AI to investigate the impact of urban morphology design
       on energy and environmental performance in dry-arid climates
@@ -181377,24 +180271,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-29'
-  - id: oas-10-18909-00001938-f1527e76
-    title: 1980 年代の日本のサブカルチャーに現れた「廃墟」や「遺棄された場所」のイメージ
-    url: https://wayo.repo.nii.ac.jp/record/1945/files/K202061J035048.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2020-03-31'
-    document_type: article
-    persistent_id: https://doi.org/10.18909/00001938
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://wayo.repo.nii.ac.jp/record/1945/files/K202061J035048.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-29'
-    selected_version: submittedVersion
-    origin_ids: doi:10.18909/00001938 openalex:W3014171651
-    resolution: 'sim1: openalex location'
   - id: arx-dral-deep-reinforcement-adaptive-learning-for-
     title: 'DRAL: Deep Reinforcement Adaptive Learning for Multi-UAVs Navigation in
       Unknown Indoor Environment'
@@ -181892,24 +180768,6 @@ sources:
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-30'
     origin_ids: doi:10.1109/is.2018.8710464
-  - id: oas-w7207901222
-    title: The Artistry of the Former House of Naoya Shiga
-    url: https://naragakuen.repo.nii.ac.jp/record/3246/files/OJHE_0208_01_%E5%A4%A7%E5%8E%9F%E8%8D%98%E5%8F%B8.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2019-09-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7207901222
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://naragakuen.repo.nii.ac.jp/record/3246/files/OJHE_0208_01_%E5%A4%A7%E5%8E%9F%E8%8D%98%E5%8F%B8.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7207901222
-    resolution: 'sim1: openalex location'
   - id: oas-10-17983-304023-1e44bb9a
     title: '[特集「建築論とは何か」] 建築論の理'
     url: https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/b39ad32b-b03e-400e-9818-a7f5b4d7b63b/content
@@ -182012,42 +180870,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.17983/304026 openalex:W7223414602
     resolution: 'sim1: openalex+unpaywall location'
-  - id: oas-10-20604-00002579-0828c8b1
-    title: 版築と鉄骨による合成構造の開発 (特集 自然素材をまとった建物づくり)
-    url: https://tus.repo.nii.ac.jp/record/2654/files/410号_2019年4月_p18-21特集_杉山_今本_清原.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2019-04-01'
-    document_type: article
-    persistent_id: https://doi.org/10.20604/00002579
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://tus.repo.nii.ac.jp/record/2654/files/410号_2019年4月_p18-21特集_杉山_今本_清原.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.20604/00002579 openalex:W7143591095
-    resolution: 'sim1: openalex location'
-  - id: oas-w2968031770
-    title: 'Development of a City and Its Architectural Styles: Riga, Latvia'
-    url: https://suac.repo.nii.ac.jp/record/1542/files/10%E3%80%90%E5%8E%9F%E8%91%97%E8%AB%96%E6%96%87%E3%80%91%E5%A4%A9%E5%86%85%E5%A4%A7%E6%A8%B9%E5%85%88%E7%94%9F_p085.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2019-03-31'
-    document_type: article
-    persistent_id: https://openalex.org/W2968031770
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://suac.repo.nii.ac.jp/record/1542/files/10%E3%80%90%E5%8E%9F%E8%91%97%E8%AB%96%E6%96%87%E3%80%91%E5%A4%A9%E5%86%85%E5%A4%A7%E6%A8%B9%E5%85%88%E7%94%9F_p085.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2968031770
-    resolution: 'sim1: openalex location'
   - id: arx-automated-detection-and-analysis-of-minor-defo
     title: Automated Detection and Analysis of Minor Deformations in Flat Walls Due
       to Railway Vibrations Using LiDAR and Machine Learning
@@ -182084,23 +180906,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-30'
-  - id: oas-10-18880-00013103-913f7a23
-    title: 7056 秋葉原の活気の実態に関する研究 建物用途・規模・築年数に着目して
-    url: https://ynu.repo.nii.ac.jp/?action=repository_uri&item_id=10441
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2019-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.18880/00013103
-    license_evidence: no licence statement for this copy [copy https://ynu.repo.nii.ac.jp/?action=repository_uri&item_id=10441;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.18880/00013103 openalex:W3196071849
-    resolution: 'sim1: openalex location'
   - id: arx-computationally-efficient-and-perceptually-mot
     title: Computationally-efficient and perceptually-motivated rendering of diffuse
       reflections in room acoustics simulation
@@ -182496,24 +181301,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W3182294832
     resolution: 'sim1: openalex location'
-  - id: oas-w7208149654
-    title: 'The viewpoint of the relationship of architecture and garden : The design
-      theory of Katsura-Rikyu of Mori Osamu and Horiguchi Sutemi, Nishizawa Fumita'
-    url: https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-12-20'
-    document_type: article
-    persistent_id: https://openalex.org/W7208149654
-    license_evidence: no licence statement for this copy [copy https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208149654
-    resolution: 'sim1: openalex location'
   - id: arx-sewer-image-super-resolution-with-depth-priors
     title: Sewer Image Super-Resolution with Depth Priors and Its Lightweight Network
     url: https://arxiv.org/pdf/2407.19271v3
@@ -182862,58 +181649,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-30'
-  - id: oas-10-15014-0000000106-a162fd25
-    title: 『状況のアーキテクチャーへ？』京都市立芸術大学美術学部構想設計
-    url: https://kcua.repo.nii.ac.jp/record/106/files/bfoa61b04.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-03-23'
-    document_type: article
-    persistent_id: https://doi.org/10.15014/0000000106
-    license_evidence: no licence statement for this copy [copy https://kcua.repo.nii.ac.jp/record/106/files/bfoa61b04.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15014/0000000106 openalex:W7143897255
-    resolution: 'sim1: openalex location'
-  - id: oas-10-69341-2012981-f244be48
-    title: 〈視察レポート〉アルジューブ博物館を訪問して
-    url: https://sophia.repo.nii.ac.jp/record/2012981/files/200000929954_000009000_181.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-03-03'
-    document_type: article
-    persistent_id: https://doi.org/10.69341/2012981
-    license_evidence: no licence statement for this copy [copy https://sophia.repo.nii.ac.jp/record/2012981/files/200000929954_000009000_181.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.69341/2012981 openalex:W7143764653
-    resolution: 'sim1: openalex location'
-  - id: oas-w2701581813
-    title: '省エネルギー政策に関する一考察 : 特に,その類型と効果'
-    url: https://rissho.repo.nii.ac.jp/record/2830/files/[059-074].pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2701581813
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://rissho.repo.nii.ac.jp/record/2830/files/[059-074].pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2701581813
-    resolution: 'sim1: openalex location'
   - id: arx-occmamba-semantic-occupancy-prediction-with-st
     title: 'OccMamba: Semantic Occupancy Prediction with State Space Models'
     url: https://arxiv.org/pdf/2408.09859v2
@@ -183415,41 +182150,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-10-30'
-  - id: oas-10-18948-shasetaikai-2015-2-0-53-81fb6e03
-    title: 'クール／ヒートチューブの簡便な性能予測と設計手法提案に関する研究 : 熱交換性能パラメータスタディとその指標を用いた設計手法の検討'
-    url: https://ncu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1449&item_no=1&attribute_id=25&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2015-11-21'
-    document_type: article
-    persistent_id: https://doi.org/10.18948/shasetaikai.2015.2.0_53
-    license_evidence: no licence statement for this copy [copy https://ncu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1449&item_no=1&attribute_id=25&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.18948/shasetaikai.2015.2.0_53 openalex:W2587419806
-    resolution: 'sim1: openalex location'
-  - id: oas-10-57349-0002000376-553e9cc8
-    title: 床材メーカーのカタログに記された性能表示について
-    url: https://kasei-gakuin.repo.nii.ac.jp/record/2000376/files/21861951_55_87-91.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2015-08-31'
-    document_type: article
-    persistent_id: https://doi.org/10.57349/0002000376
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kasei-gakuin.repo.nii.ac.jp/record/2000376/files/21861951_55_87-91.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.57349/0002000376 openalex:W7163134551
-    resolution: 'sim1: openalex location'
   - id: arx-minkocc-towards-real-time-label-efficient-sema
     title: 'MinkOcc: Towards real-time label-efficient semantic occupancy prediction'
     url: https://arxiv.org/pdf/2504.02270v1
@@ -184818,41 +183518,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.2610.31553 openalex:W7223339866
     resolution: 'ai1: openalex location'
-  - id: oas-w7146425058
-    title: Empty Housingファンド ： 介護の未来は空き家にかかっている
-    url: https://tku.repo.nii.ac.jp/record/2005913/files/NGG-10.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2014-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146425058
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://tku.repo.nii.ac.jp/record/2005913/files/NGG-10.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146425058
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208325261
-    title: 「方丈の庵」の居住空間のデザインに関する実践的研究
-    url: https://kobe-du.repo.nii.ac.jp/record/124/files/19_kaneko_2013.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2013-11-25'
-    document_type: article
-    persistent_id: https://openalex.org/W7208325261
-    license_evidence: no licence statement for this copy [copy https://kobe-du.repo.nii.ac.jp/record/124/files/19_kaneko_2013.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208325261
-    resolution: 'sim1: openalex location'
   - id: ope-a-comprehensive-review-of-hybrid-powered-drone
     title: A comprehensive review of hybrid-powered drones for long-distance water sampling
       and in-flight physicochemical analysis insights
@@ -184894,42 +183559,6 @@ sources:
     rights_verified_at: '2026-10-31T05:43:47Z'
     origin_ids: doi:10.1016/j.cejgas.2026.100116 openalex:W7202371018
     resolution: 'legacy: openalex location'
-  - id: oas-w7208599095
-    title: '[Special Contribution] For 1300 Years of Time and Space: What Five-storied
-      Pagodas(Goju-no-to) Tell Us'
-    url: https://swu.repo.nii.ac.jp/record/5296/files/KJ00007253243.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2011-07-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208599095
-    license_evidence: no licence statement for this copy [copy https://swu.repo.nii.ac.jp/record/5296/files/KJ00007253243.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208599095
-    resolution: 'sim1: openalex location'
-  - id: oas-10-14946-00001659-d382a6f6
-    title: The Continuing Use of Apartments
-    url: https://shoin.repo.nii.ac.jp/record/1692/files/KJ00006907688.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2011-03-03'
-    document_type: article
-    persistent_id: https://doi.org/10.14946/00001659
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://shoin.repo.nii.ac.jp/record/1692/files/KJ00006907688.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.14946/00001659 openalex:W7207874723
-    resolution: 'sim1: openalex location'
   - id: ope-a-modelling-study-of-segmentation-of-naturally
     title: A Modelling Study of Segmentation of Naturally Ventilated Tall Office Buildings
       in a Hot and Humid Climate
@@ -185140,24 +183769,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7146076167
     resolution: 'sim1: openalex location'
-  - id: oas-w1566672019
-    title: 'モダンデザインの背景を探る : 1920年代アバンギャルド住宅誕生におけるクライアント像 その1'
-    url: https://osaka-shoin.repo.nii.ac.jp/record/2236/files/KJ00005117660.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2008-01-31'
-    document_type: article
-    persistent_id: https://openalex.org/W1566672019
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://osaka-shoin.repo.nii.ac.jp/record/2236/files/KJ00005117660.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1566672019
-    resolution: 'sim1: openalex location'
   - id: arx-adaptive-signal-analysis-for-automated-subsurf
     title: Adaptive Signal Analysis for Automated Subsurface Defect Detection Using
       Impact Echo in Concrete Slabs
@@ -185279,23 +183890,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W2917477046
     resolution: 'sim1: openalex location'
-  - id: oas-w7112309221
-    title: ものづくりと実験をとおして理解する建築構造力学
-    url: https://kumadai.repo.nii.ac.jp/record/22813/files/MKA2006_089-091.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-06-12'
-    document_type: article
-    persistent_id: https://openalex.org/W7112309221
-    license_evidence: no licence statement for this copy [copy https://kumadai.repo.nii.ac.jp/record/22813/files/MKA2006_089-091.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7112309221
-    resolution: 'sim1: openalex location'
   - id: oas-w306272397
     title: 120 マルチエージェントシミュレーションによるJCO臨界事故の解析(機器・要素の信頼性とヒューマンエラー,オーガナイズドセッション7.材料・機械・土木・建築分野での安全性と信頼性)
     url: https://sucra.repo.nii.ac.jp/record/13766/files/A1003351.pdf
@@ -185312,24 +183906,6 @@ sources:
     rights_verified_at: '2026-10-31'
     selected_version: submittedVersion
     origin_ids: openalex:W306272397
-    resolution: 'sim1: openalex location'
-  - id: oas-w7164113928
-    title: ドイツから影響を受けた日本人建築家たち
-    url: https://edo-tokyo-museum.repo.nii.ac.jp/record/2000127/files/kenkyu13_121-145_.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-03-31'
-    document_type: article
-    persistent_id: https://openalex.org/W7164113928
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://edo-tokyo-museum.repo.nii.ac.jp/record/2000127/files/kenkyu13_121-145_.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7164113928
     resolution: 'sim1: openalex location'
   - id: arx-gaussianocc-fully-self-supervised-and-efficien
     title: 'GaussianOcc: Fully Self-supervised and Efficient 3D Occupancy Estimation
@@ -185807,41 +184383,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-31'
-  - id: oas-10-15024-00001465-fa69b0fa
-    title: 桓武朝における楼閣附設建築（第Ⅱ部 都城論）
-    url: https://rekihaku.repo.nii.ac.jp/record/1482/files/kenkyuhokoku_134_09.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-03-30'
-    document_type: article
-    persistent_id: https://doi.org/10.15024/00001465
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://rekihaku.repo.nii.ac.jp/record/1482/files/kenkyuhokoku_134_09.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15024/00001465 openalex:W7143840796
-    resolution: 'sim1: openalex location'
-  - id: oas-10-20645-00000372-cd63dfd8
-    title: '日本近代建築の保存・再活用に関する研究 : 旧報徳銀行水海道支店'
-    url: https://jc.u-aizu.repo.nii.ac.jp/record/379/files/r_01.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-03-25'
-    document_type: article
-    persistent_id: https://doi.org/10.20645/00000372
-    license_evidence: no licence statement for this copy [copy https://jc.u-aizu.repo.nii.ac.jp/record/379/files/r_01.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.20645/00000372 openalex:W7207602925
-    resolution: 'sim1: openalex location'
   - id: oas-w7145023178
     title: '装飾デザインの背景を探る : 英国中流階級に見るヴィクトリアンスタイルとデザイン界の展開'
     url: https://osaka-shoin.repo.nii.ac.jp/record/2062/files/KJ00004571326.pdf
@@ -186053,92 +184594,6 @@ sources:
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-31'
     origin_ids: doi:10.1016/j.ijdrr.2025.105704
-  - id: oas-10-15009-00002043-bf33ddf9
-    title: 社会へのメッセージ性の高い建築デザイン及びプロダクトデザイン開発プロセスの研究--ケーススタディ(2)AXIS第2回「金の卵」学校選抜オールスターデザインショーケース
-    url: https://oka-pu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=2065&item_no=1&attribute_id=22&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.15009/00002043
-    license_evidence: no licence statement for this copy [copy https://oka-pu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=2065&item_no=1&attribute_id=22&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15009/00002043 openalex:W71112117
-    resolution: 'sim1: openalex location'
-  - id: oas-w7146068727
-    title: '生涯学習社会における学校の役割と学校建築の持続的再生に関する研究 VII : オーストラリアNSW州の施設計画が児童の空間評価に与える影響'
-    url: https://lib.sugiyama-u.repo.nii.ac.jp/record/1338/files/%E8%87%AA11%E5%B7%9D%E9%87%8E%E4%BB%96.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146068727
-    license_evidence: no licence statement for this copy [copy https://lib.sugiyama-u.repo.nii.ac.jp/record/1338/files/%E8%87%AA11%E5%B7%9D%E9%87%8E%E4%BB%96.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146068727
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208028075
-    title: 郡是製糸株式会社における社宅街の成立過程と道光館について
-    url: https://kbu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1372&item_no=1&attribute_id=21&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2007-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208028075
-    license_evidence: no licence statement for this copy [copy https://kbu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1372&item_no=1&attribute_id=21&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208028075
-    resolution: 'sim1: openalex location'
-  - id: oas-10-15021-00001564-fa0dc59e
-    title: '建築物・装飾・歴史からみる国境地域の多元的文化 : ―雲南省騰衝県和順郷の事例研究に基づいて'
-    url: https://minpaku.repo.nii.ac.jp/record/1572/files/SER63_011.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2006-12-27'
-    document_type: article
-    persistent_id: https://doi.org/10.15021/00001564
-    license_evidence: no licence statement for this copy [copy https://minpaku.repo.nii.ac.jp/record/1572/files/SER63_011.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15021/00001564 openalex:W7207550794
-    resolution: 'sim1: openalex location'
-  - id: oas-w9862747
-    title: '建築物窓用遮熱フィルムの日射遮蔽効果に関する実験的検討 : アトリウム空間をもつ建物の空調負荷削減および快適性向上に関する研究 第1報'
-    url: https://niit.repo.nii.ac.jp/record/148/files/11_37-42.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2006-12-25'
-    document_type: article
-    persistent_id: https://openalex.org/W9862747
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://niit.repo.nii.ac.jp/record/148/files/11_37-42.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W9862747
-    resolution: 'sim1: openalex location'
   - id: oas-10-15083-00036147-6d22e3c2
     title: '「詩は絵画のように」の消長と諸芸術の交感 : クロード=ニコラ・ルドゥの詩と建築'
     url: https://repository.dl.itc.u-tokyo.ac.jp/record/36156/files/ff033003.pdf
@@ -186312,23 +184767,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7163487370
     resolution: 'sim1: openalex location'
-  - id: oas-w187993825
-    title: へび玉道路に依拠した建築計画に対し建築確認を与えた民間確認検査機関の処分を取り消した例--中野区建築審査会平成17年7月13日裁決(16中建審・請第1号審査請求事件)の紹介
-    url: https://meigaku.repo.nii.ac.jp/record/1779/files/lawreview2-3_91-93.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2006-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W187993825
-    license_evidence: no licence statement for this copy [copy https://meigaku.repo.nii.ac.jp/record/1779/files/lawreview2-3_91-93.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W187993825
-    resolution: 'sim1: openalex location'
   - id: arx-eliminating-rasterization-direct-vector-floor-
     title: 'Eliminating Rasterization: Direct Vector Floor Plan Generation with DiffPlanner'
     url: https://arxiv.org/pdf/2508.13738v1
@@ -186363,41 +184801,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by-sa/4.0/
       -> cc-by-sa (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-31'
-  - id: oas-w143117799
-    title: 10-102 建築設計教育における設計方法の変遷に関する一考察((8)エンジニアリングデザイン(工学設計教育)-I)
-    url: https://niit.repo.nii.ac.jp/record/2000264/files/2005_148.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-09-09'
-    document_type: article
-    persistent_id: https://openalex.org/W143117799
-    license_evidence: no licence statement for this copy [copy https://niit.repo.nii.ac.jp/record/2000264/files/2005_148.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W143117799
-    resolution: 'sim1: openalex location'
-  - id: oas-w398169568
-    title: '今日のロンドン建築について (その1) : ロンドンの北から中心部にかけて'
-    url: https://kokushikan.repo.nii.ac.jp/record/5515/files/0368_508X_038_15.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W398169568
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kokushikan.repo.nii.ac.jp/record/5515/files/0368_508X_038_15.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W398169568
-    resolution: 'sim1: openalex location'
   - id: arx-graph-framework-a-domain-specific-compiler-for
     title: 'graph framework: A Domain Specific Compiler for Building Physics Applications'
     url: https://arxiv.org/pdf/2508.15967v1
@@ -186504,24 +184907,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-10-31'
-  - id: oas-w2288531344
-    title: '建築家・土浦亀城の住宅作品について : その特徴と変遷'
-    url: https://tsukuba.repo.nii.ac.jp/record/14470/files/A3634.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2005-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2288531344
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://tsukuba.repo.nii.ac.jp/record/14470/files/A3634.pdf; version submittedVersion;
-      rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2288531344
-    resolution: 'sim1: openalex location'
   - id: arx-generalizable-ai-model-for-indoor-temperature-
     title: Generalizable AI Model for Indoor Temperature Forecasting Across Sub-Saharan
       Africa
@@ -186934,76 +185319,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.3389/fcomp.2026.1800319 openalex:W7141211125
     resolution: 'ai1: openalex location'
-  - id: oas-w1606764117
-    title: 産業学習「住宅建築」の授業展開 ： 小学校における都市型社会科カリキュラム開発
-    url: https://hyogo-u.repo.nii.ac.jp/record/634/files/AN104043200160006.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-10-01'
-    document_type: article
-    persistent_id: https://openalex.org/W1606764117
-    license_evidence: no licence statement for this copy [copy https://hyogo-u.repo.nii.ac.jp/record/634/files/AN104043200160006.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1606764117
-    resolution: 'sim1: openalex location'
-  - id: oas-10-24564-0002005367-73885006
-    title: 現代の建築、都市計画、および「まちづくり」の思想と現代社会の理念--コルビュジェ、ミース、ガウディの対照的検討を基に
-    url: https://u-ryukyu.repo.nii.ac.jp/record/2005367/files/No68p179.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-09-01'
-    document_type: article
-    persistent_id: https://doi.org/10.24564/0002005367
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://u-ryukyu.repo.nii.ac.jp/record/2005367/files/No68p179.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.24564/0002005367 openalex:W308230432
-    resolution: 'sim1: openalex location'
-  - id: oas-w7144680076
-    title: 建築の著作物と同一性保持権
-    url: https://barrel.repo.nii.ac.jp/record/114/files/%E7%9F%A5%E7%9A%84%E6%94%BF%E7%AD%96%E5%AD%A6%E7%A0%943_217-228.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-08-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144680076
-    license_evidence: no licence statement for this copy [copy https://barrel.repo.nii.ac.jp/record/114/files/%E7%9F%A5%E7%9A%84%E6%94%BF%E7%AD%96%E5%AD%A6%E7%A0%943_217-228.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144680076
-    resolution: 'sim1: openalex location'
-  - id: oas-w289979707
-    title: '残廃材を原料とした建築用バインダレス小片断熱パネル(第2報) : 熱伝導率と耐落下衝撃性に及ぼす小片厚さとパネル密度の影響'
-    url: https://iwate-u.repo.nii.ac.jp/?action=repository_uri&item_id=9130
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-07-25'
-    document_type: article
-    persistent_id: https://openalex.org/W289979707
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://iwate-u.repo.nii.ac.jp/?action=repository_uri&item_id=9130; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W289979707
-    resolution: 'sim1: openalex location'
   - id: oas-w7146722335
     title: 歴史的煉瓦造建築物の煉瓦モデュールの調査・分析手法の提案
     url: https://nitech.repo.nii.ac.jp/record/5199/files/JTD_19_11.pdf
@@ -187021,150 +185336,6 @@ sources:
     rights_verified_at: '2026-10-31'
     selected_version: submittedVersion
     origin_ids: openalex:W7146722335
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208307051
-    title: 多変量極値分布を用いた多地点強風および地震危険度解析
-    url: https://ismrepo.ism.ac.jp/?action=repository_action_common_download&item_id=30595&item_no=1&attribute_id=17&file_no=1
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-06-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208307051
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ismrepo.ism.ac.jp/?action=repository_action_common_download&item_id=30595&item_no=1&attribute_id=17&file_no=1;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208307051
-    resolution: 'sim1: openalex location'
-  - id: oas-10-18999-lancrs-3-65-4c622c69
-    title: '造物主願望と不可視の導線 : フィレンツェ人老コジモの建築・写本・政治熱 (都市と文化)'
-    url: https://nagoya.repo.nii.ac.jp/record/6456/files/suzuki.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-03-31'
-    document_type: article
-    persistent_id: https://doi.org/10.18999/lancrs.3.65
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://nagoya.repo.nii.ac.jp/record/6456/files/suzuki.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.18999/lancrs.3.65 openalex:W2198449317
-    resolution: 'sim1: openalex location'
-  - id: oas-w572018671
-    title: 地方戸建住宅居住者の住宅選択行動に関する研究(第2報)新築戸建住宅取得者による住宅と施工業者に対する評価
-    url: https://shotoku.repo.nii.ac.jp/?action=repository_action_common_download&item_id=319&item_no=1&attribute_id=21&file_no=1
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-03-31'
-    document_type: article
-    persistent_id: https://openalex.org/W572018671
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://shotoku.repo.nii.ac.jp/?action=repository_action_common_download&item_id=319&item_no=1&attribute_id=21&file_no=1;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W572018671
-    resolution: 'sim1: openalex location'
-  - id: oas-w1602841214
-    title: アクロティリ遺跡切石建築3号壁画にみる世界観 (特集 神話的言説の図像表現と解釈)
-    url: https://wako.repo.nii.ac.jp/record/2988/files/tz0413.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-03-20'
-    document_type: article
-    persistent_id: https://openalex.org/W1602841214
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://wako.repo.nii.ac.jp/record/2988/files/tz0413.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1602841214
-    resolution: 'sim1: openalex location'
-  - id: oas-w379283349
-    title: 地方戸建住宅居住者の住宅選択行動に関する研究(第1報)新築戸建住宅取得者の施工業者選択
-    url: https://aska-r.repo.nii.ac.jp/record/6850/files/0016009200403059076.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-03-03'
-    document_type: article
-    persistent_id: https://openalex.org/W379283349
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://aska-r.repo.nii.ac.jp/record/6850/files/0016009200403059076.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W379283349
-    resolution: 'sim1: openalex location'
-  - id: oas-w7137643213
-    title: 伊東忠太の建築理念と設計活動に関する研究
-    url: https://waseda.repo.nii.ac.jp/?action=repository_uri&item_id=20565
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7137643213
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://waseda.repo.nii.ac.jp/?action=repository_uri&item_id=20565; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7137643213
-    resolution: 'sim1: openalex location'
-  - id: oas-w2259754659
-    title: 板倉(木造倉庫建築)の構法類型と地域特性
-    url: https://tsukuba.repo.nii.ac.jp/record/14478/files/A3494.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2259754659
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://tsukuba.repo.nii.ac.jp/record/14478/files/A3494.pdf; version submittedVersion;
-      rights unknown]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2259754659
-    resolution: 'sim1: openalex location'
-  - id: oas-10-24516-00000373-81f0fc6d
-    title: '尼崎市立図書館設計計画と新日本建築家集団大阪支部 : -新日本建築家集団(NAU)の活動について-'
-    url: https://gifu-cwc.repo.nii.ac.jp/record/393/files/ama_funabiki.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2004-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.24516/00000373
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://gifu-cwc.repo.nii.ac.jp/record/393/files/ama_funabiki.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: doi:10.24516/00000373 openalex:W353609914
     resolution: 'sim1: openalex location'
   - id: oas-w7208160657
     title: 地盤増幅を考慮した一様ハザードスペクトルに基づく建築構造物の地震リスク評価手法
@@ -187219,24 +185390,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W643527985
     resolution: 'sim1: openalex location'
-  - id: oas-w7144721579
-    title: RC建築物の凍害に対する簡易な耐久設計法の提案
-    url: https://muroran-it.repo.nii.ac.jp/record/6154/files/jtd17_55_2003.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2003-06-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144721579
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://muroran-it.repo.nii.ac.jp/record/6154/files/jtd17_55_2003.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144721579
-    resolution: 'sim1: openalex location'
   - id: ope-photovoltaic-degradation-rates-an-analytical-r
     title: Photovoltaic Degradation Rates -- An Analytical Review
     url: https://digital.library.unt.edu/ark:/67531/metadc829954/m2/1/high_res_d/1045052.pdf
@@ -187254,41 +185407,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W2750422731
     resolution: 'legacy: openalex location'
-  - id: oas-w7162969732
-    title: Estimation of Sedimentary Structure in Fukui Plain Based on Microtremor Observation
-    url: https://u-fukui.repo.nii.ac.jp/record/24655/files/KK_009_2002_014_019.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2002-11-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7162969732
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://u-fukui.repo.nii.ac.jp/record/24655/files/KK_009_2002_014_019.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7162969732
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208009591
-    title: '常時微動から推定される伝統的木造建築物の振動特性 : 真楽寺三重塔修理前後の特性比較'
-    url: https://nagano-nct.repo.nii.ac.jp/record/221/files/nagano_nct-36-21.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2002-06-28'
-    document_type: article
-    persistent_id: https://openalex.org/W7208009591
-    license_evidence: no licence statement for this copy [copy https://nagano-nct.repo.nii.ac.jp/record/221/files/nagano_nct-36-21.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208009591
-    resolution: 'sim1: openalex location'
   - id: oas-w640974175
     title: 平成十三（二〇〇一）年度妙心寺養源院の建築及び障壁画の調査研究報告
     url: https://kansai-u.repo.nii.ac.jp/record/1003/files/KU-0200HK-20020331-04s.pdf
@@ -187324,23 +185442,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7208148057
     resolution: 'sim1: openalex location'
-  - id: oas-w7144984219
-    title: 鳥居徳敏著 『ガウディの建築ルーツ』
-    url: https://kanagawa-u.repo.nii.ac.jp/record/1724/files/23-22.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2002-03-23'
-    document_type: article
-    persistent_id: https://openalex.org/W7144984219
-    license_evidence: no licence statement for this copy [copy https://kanagawa-u.repo.nii.ac.jp/record/1724/files/23-22.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144984219
-    resolution: 'sim1: openalex location'
   - id: oas-w7145915815
     title: '単位制高等学校の建築計画に関する研究 : 居場所の特性と情報伝達の仕組み(その1)'
     url: https://niigata-u.repo.nii.ac.jp/record/4001/files/110004660466.pdf
@@ -187359,24 +185460,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145915815
     resolution: 'sim1: openalex location'
-  - id: oas-10-11188-seisankenkyu-54-376-f54805fb
-    title: '研究速報 : ピエゾアクチュエータを用いた可変摩擦ダンパによる建築構造物のセミアクティブ免震ー第1報,可変摩擦ダンパの特性実験ー'
-    url: https://repository.dl.itc.u-tokyo.ac.jp/record/49755/files/sk054006005.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2002-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.11188/seisankenkyu.54.376
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://repository.dl.itc.u-tokyo.ac.jp/record/49755/files/sk054006005.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.11188/seisankenkyu.54.376 openalex:W3190434564
-    resolution: 'sim1: openalex location'
   - id: oas-w7115384752
     title: 現代の和釘の機械的性質とはいかなるものか
     url: https://ynu.repo.nii.ac.jp/?action=repository_uri&item_id=10371
@@ -187394,24 +185477,6 @@ sources:
     rights_verified_at: '2026-11-01'
     selected_version: submittedVersion
     origin_ids: openalex:W7115384752
-    resolution: 'sim1: openalex location'
-  - id: oas-w1947909569
-    title: 5288 建築ワークショップの活用に関する事例的研究(コラボレーション・参加,建築計画I)
-    url: https://hiroshima.repo.nii.ac.jp/record/2009219/files/110006600009.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2001-07-31'
-    document_type: article
-    persistent_id: https://openalex.org/W1947909569
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://hiroshima.repo.nii.ac.jp/record/2009219/files/110006600009.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1947909569
     resolution: 'sim1: openalex location'
   - id: oas-w115037906
     title: '9304 大正から昭和にかけての建築家の言説 その5 : 『建築世界』に見る「建築」という概念をめぐる言説の変遷'
@@ -187448,24 +185513,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W191824400
     resolution: 'sim1: openalex location'
-  - id: oas-10-15085-00000396-48531d49
-    title: 'インテリアデザイン試論 : ホスピタリティから見たインテリアデザイン'
-    url: https://myu.repo.nii.ac.jp/record/407/files/jigyou_02_12.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2000-03-25'
-    document_type: article
-    persistent_id: https://doi.org/10.15085/00000396
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://myu.repo.nii.ac.jp/record/407/files/jigyou_02_12.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15085/00000396 openalex:W7143734426
-    resolution: 'sim1: openalex location'
   - id: oas-w7146407510
     title: 都市ヒートアイランド現象のシミュレーションモデルと循環型社会に関する若干の考察
     url: https://tokyo-metro-u.repo.nii.ac.jp/record/5751/files/20024-071-007.pdf
@@ -187482,23 +185529,6 @@ sources:
     rights_verified_at: '2026-11-01'
     selected_version: submittedVersion
     origin_ids: openalex:W7146407510
-    resolution: 'sim1: openalex location'
-  - id: oas-w7144919387
-    title: ウィリアム・モリスと古建築保護協会
-    url: https://hannan-u.repo.nii.ac.jp/record/1136/files/34-4-18.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1999-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144919387
-    license_evidence: no licence statement for this copy [copy https://hannan-u.repo.nii.ac.jp/record/1136/files/34-4-18.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144919387
     resolution: 'sim1: openalex location'
   - id: oas-w7144953162
     title: '643 出先行政機関におけるサービス圏域の基礎特性(鹿児島県、大分県の事例) : 地域コミュニティ施設の変容と利用運営の広域的再編に関する研究(建築計画)'
@@ -187517,93 +185547,6 @@ sources:
     rights_verified_at: '2026-11-01'
     selected_version: submittedVersion
     origin_ids: openalex:W7144953162
-    resolution: 'sim1: openalex location'
-  - id: oas-w126587328
-    title: '427 デンマークにおける高齢者向け住宅・居住施設の変遷 : コペンハーゲン市の場合(建築計画)'
-    url: https://shizuoka.repo.nii.ac.jp/record/3355/files/090831009.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1999-02-13'
-    document_type: article
-    persistent_id: https://openalex.org/W126587328
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://shizuoka.repo.nii.ac.jp/record/3355/files/090831009.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W126587328
-    resolution: 'sim1: openalex location'
-  - id: oas-w7146636777
-    title: 技術講習会(建築学科)について
-    url: https://mie-u.repo.nii.ac.jp/record/5135/files/AA114274210060012.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1998-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146636777
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://mie-u.repo.nii.ac.jp/record/5135/files/AA114274210060012.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146636777
-    resolution: 'sim1: openalex location'
-  - id: oas-10-34405-00015651-ec54c12a
-    title: <「岡倉天心と五浦」出版記念講演>天心と六角堂:中国建築体験を中心に着想源をさぐる
-    url: https://rose-ibadai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15657&item_no=1&attribute_id=20&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1998-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.34405/00015651
-    license_evidence: no licence statement for this copy [copy https://rose-ibadai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=15657&item_no=1&attribute_id=20&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.34405/00015651 openalex:W7143966702
-    resolution: 'sim1: openalex location'
-  - id: oas-w134112724
-    title: '袋地上の違法建築物と下水排水のための隣地使用権 : 最高裁平成五年九月二四日第二小法廷判決民集四七巻七号五〇三五頁'
-    url: https://soka.repo.nii.ac.jp/record/35911/files/sokahogaku27_1_5.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1997-12-01'
-    document_type: article
-    persistent_id: https://openalex.org/W134112724
-    license_evidence: no licence statement for this copy [copy https://soka.repo.nii.ac.jp/record/35911/files/sokahogaku27_1_5.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W134112724
-    resolution: 'sim1: openalex location'
-  - id: oas-w1505942057
-    title: '建築請負人の債権担保に関する考察 : スイス法・ドイツ法を手掛かりに,転用物(verso in rem)の視角から(三)(完)'
-    url: https://barrel.repo.nii.ac.jp/record/1396/files/ER_47(1)_137-187.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1996-07-31'
-    document_type: article
-    persistent_id: https://openalex.org/W1505942057
-    license_evidence: no licence statement for this copy [copy https://barrel.repo.nii.ac.jp/record/1396/files/ER_47(1)_137-187.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1505942057
     resolution: 'sim1: openalex location'
   - id: oas-w7144454854
     title: '特集9 : 研究速報 : LESのための流入変動風の作成法に関する研究(第1報) : 周波数スペクトルに基づく流入変動風を用いた等方性乱流の解析'
@@ -187641,24 +185584,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7223521301
     resolution: 'sim1: openalex location'
-  - id: oas-w7145810918
-    title: '渡辺銕蔵と公益建築会社 : ケメニーの「成熟化」論に着目して'
-    url: https://ocu-omu.repo.nii.ac.jp/record/2018889/files/DB00000026.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1995-09-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145810918
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ocu-omu.repo.nii.ac.jp/record/2018889/files/DB00000026.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145810918
-    resolution: 'sim1: openalex location'
   - id: oas-w7208583596
     title: '聾学校の学習集団編成について : 聾学校の建築計画に関する基礎的研究4'
     url: https://tsukuba-tech.repo.nii.ac.jp/record/1307/files/gakuju95_hirane_001.pdf
@@ -187693,40 +185618,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7166489985
     resolution: 'sim1: openalex location'
-  - id: oas-10-15113-00013473-e030a06c
-    title: 'スズメPasser montanus saturatus（スズメ目･ハタオリドリ科）および数種の鳥類の現代建築物と構造物利用の習性 : 鳥類の人為環境における棲息II'
-    url: https://iwate-u.repo.nii.ac.jp/record/13479/files/al-no55p235-248.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1994-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.15113/00013473
-    license_evidence: no licence statement for this copy [copy https://iwate-u.repo.nii.ac.jp/record/13479/files/al-no55p235-248.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15113/00013473 openalex:W581946815
-    resolution: 'sim1: openalex location'
-  - id: oas-w7144610773
-    title: '住宅団地の都市気候環境 : 多摩ニュータウン南大沢地区の事例'
-    url: https://tokyo-metro-u.repo.nii.ac.jp/record/5487/files/20024-053-007.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1994-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144610773
-    license_evidence: no licence statement for this copy [copy https://tokyo-metro-u.repo.nii.ac.jp/record/5487/files/20024-053-007.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144610773
-    resolution: 'sim1: openalex location'
   - id: oas-w1607112810
     title: '福岡ドームの設備概要 : 竹中工務店・前田建設工業共同施計・施工-'
     url: https://eprints.lib.hokudai.ac.jp/repo/huscap/all/7471/1-8-3_p303-311.pdf
@@ -187743,74 +185634,6 @@ sources:
     rights_verified_at: '2026-11-01'
     selected_version: submittedVersion
     origin_ids: openalex:W1607112810
-    resolution: 'sim1: openalex location'
-  - id: oas-w7144914871
-    title: '聾学校の児童・生徒数の推移について : 聾学校の建築計画に関する基礎的研究３'
-    url: https://tsukuba-tech.repo.nii.ac.jp/record/1299/files/gakuju93_hirane_001.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1993-07-25'
-    document_type: article
-    persistent_id: https://openalex.org/W7144914871
-    license_evidence: no licence statement for this copy [copy https://tsukuba-tech.repo.nii.ac.jp/record/1299/files/gakuju93_hirane_001.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144914871
-    resolution: 'sim1: openalex location'
-  - id: oas-w390385466
-    title: 地理情報システム(GIS)研究とGIS教育の必要性
-    url: https://nara-u.repo.nii.ac.jp/record/2001519/files/AN00181569-19930300-1012.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1993-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W390385466
-    license_evidence: no licence statement for this copy [copy https://nara-u.repo.nii.ac.jp/record/2001519/files/AN00181569-19930300-1012.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W390385466
-    resolution: 'sim1: openalex location'
-  - id: oas-w57862854
-    title: 'ガウディ : 建築と彫刻の“融合”への挑戦'
-    url: https://atomi.repo.nii.ac.jp/record/1946/files/atomi-bigaku-21-4.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1993-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W57862854
-    license_evidence: no licence statement for this copy [copy https://atomi.repo.nii.ac.jp/record/1946/files/atomi-bigaku-21-4.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W57862854
-    resolution: 'sim1: openalex location'
-  - id: oas-w2915106700
-    title: '建築用陶磁器素地の緻密化過程に関する研究(第3報) : 微量添加剤が素地の緻密化に与える影響'
-    url: https://tohoku.repo.nii.ac.jp/record/42557/files/110002290131.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1992-12-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2915106700
-    license_evidence: no licence statement for this copy [copy https://tohoku.repo.nii.ac.jp/record/42557/files/110002290131.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2915106700
     resolution: 'sim1: openalex location'
   - id: oas-10-15083-00036690-a8f155af
     title: '母胎、頭蓋、宇宙 : ベケット的空間への一視座'
@@ -187829,96 +185652,6 @@ sources:
     rights_verified_at: '2026-11-01'
     selected_version: submittedVersion
     origin_ids: doi:10.15083/00036690 openalex:W177983711
-    resolution: 'sim1: openalex location'
-  - id: oas-10-18999-jouflp-37-53-cea3ee07
-    title: インド密教における建築儀礼－Vajravali-nama-mandalopayika 和訳（1）－
-    url: https://kanazawa-u.repo.nii.ac.jp/record/1081/files/LE-PR-MORI-M-53.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1991-03-01'
-    document_type: article
-    persistent_id: https://doi.org/10.18999/jouflp.37.53
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kanazawa-u.repo.nii.ac.jp/record/1081/files/LE-PR-MORI-M-53.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.18999/jouflp.37.53 openalex:W2136878335
-    resolution: 'sim1: openalex location'
-  - id: oas-10-15099-00007192-8d7a9cb8
-    title: 富山県における運動場設置規準に関する史的考察―学校建築区分「標準化」の時期（明治5～23年）までの小学校屋外運動場について―
-    url: https://toyama.repo.nii.ac.jp/?action=repository_action_common_download&item_id=7198&item_no=1&attribute_id=18&file_no=1
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1989-10-31'
-    document_type: article
-    persistent_id: https://doi.org/10.15099/00007192
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://toyama.repo.nii.ac.jp/?action=repository_action_common_download&item_id=7198&item_no=1&attribute_id=18&file_no=1;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15099/00007192 openalex:W7143990774
-    resolution: 'sim1: openalex location'
-  - id: oas-w9749573
-    title: 建築構造物の応答制御設計法に関する研究 （第1報：制震構造物の振動実験）
-    url: https://nagasaki-u.repo.nii.ac.jp/record/14323/files/kogaku19_33_12.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '1989-08-01'
-    document_type: article
-    persistent_id: https://openalex.org/W9749573
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://nagasaki-u.repo.nii.ac.jp/record/14323/files/kogaku19_33_12.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W9749573
-    resolution: 'sim1: openalex location'
-  - id: oas-10-15094-00008629-554030a7
-    title: 南極大陸氷床上における建築物と風の関係 -斜面下降風が建築物 の外壁熱伝導率と隙間風に及ぼす影響-
-    url: https://nipr.repo.nii.ac.jp/record/8629/files/KJ00000139879.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1989-07-01'
-    document_type: article
-    persistent_id: https://doi.org/10.15094/00008629
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://nipr.repo.nii.ac.jp/record/8629/files/KJ00000139879.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.15094/00008629 openalex:W2110752084
-    resolution: 'sim1: openalex location'
-  - id: oas-w2127410084
-    title: '西ドイツ建築法における「隣人利益の配慮原則」 (一) : 二重効果的行政行為の取消理由に関連して'
-    url: https://niigata-u.repo.nii.ac.jp/record/30108/files/19%281%29_54-94.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1987-11-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2127410084
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://niigata-u.repo.nii.ac.jp/record/30108/files/19%281%29_54-94.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2127410084
     resolution: 'sim1: openalex location'
   - id: oas-w7212417552
     title: 醸造建築の調査研究
@@ -188058,42 +185791,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7144461931
     resolution: 'sim1: openalex location'
-  - id: oas-w7146806243
-    title: '職業選択に及ぼす親の職業的影響 : 小・中学校教師・大学教師・建築設計士について'
-    url: https://our.repo.nii.ac.jp/record/2009120/files/ksk_33_2_171-176.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1985-06-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7146806243
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://our.repo.nii.ac.jp/record/2009120/files/ksk_33_2_171-176.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146806243
-    resolution: 'sim1: openalex location'
-  - id: oas-w7144396991
-    title: 粘性土地盤に載る建築構造物の沈下過程に関する解析的研究
-    url: https://muroran-it.repo.nii.ac.jp/record/8017/files/kiyo34_rikou_pp55-74.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1984-11-30'
-    document_type: article
-    persistent_id: https://openalex.org/W7144396991
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://muroran-it.repo.nii.ac.jp/record/8017/files/kiyo34_rikou_pp55-74.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144396991
-    resolution: 'sim1: openalex location'
   - id: arx-bignet-pretrained-graph-neural-network-for-emb
     title: 'BIGNet: Pretrained Graph Neural Network for Embedding Semantic, Spatial,
       and Topological Data in BIM Models'
@@ -188165,24 +185862,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-01'
-  - id: oas-w1594497819
-    title: '535 中流住宅の平面構成に関する研究 : 第8報 平面構成原理の質的変化(建築計画)'
-    url: https://ir.kagoshima-u.ac.jp/record/5510/files/110007535391.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1984-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W1594497819
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ir.kagoshima-u.ac.jp/record/5510/files/110007535391.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W1594497819
-    resolution: 'sim1: openalex location'
   - id: oas-w7145620296
     title: '519 現代住宅の平面構成に関する研究 : 第1報 平面類型方法の提案(建築計画)'
     url: https://ir.kagoshima-u.ac.jp/record/11482/files/110007535375.pdf
@@ -188200,42 +185879,6 @@ sources:
     rights_verified_at: '2026-11-01'
     selected_version: submittedVersion
     origin_ids: openalex:W7145620296
-    resolution: 'sim1: openalex location'
-  - id: oas-w7145840583
-    title: 建築基準法の日影に関する考察
-    url: https://cur-ren.repo.nii.ac.jp/record/307/files/J14_017_022.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1983-03-20'
-    document_type: article
-    persistent_id: https://openalex.org/W7145840583
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://cur-ren.repo.nii.ac.jp/record/307/files/J14_017_022.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145840583
-    resolution: 'sim1: openalex location'
-  - id: oas-w100194039
-    title: '70歳台健康老人の住み方の特性 : 老齢期の住宅に関する研究(その3) : 建築計画'
-    url: https://sucra.repo.nii.ac.jp/record/12214/files/A1004174.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1982-08-20'
-    document_type: article
-    persistent_id: https://openalex.org/W100194039
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://sucra.repo.nii.ac.jp/record/12214/files/A1004174.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W100194039
     resolution: 'sim1: openalex location'
   - id: arx-solar-pv-installation-potential-assessment-on-
     title: Solar PV Installation Potential Assessment on Building Facades Based on Vision
@@ -188462,41 +186105,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-01'
-  - id: oas-w7208210239
-    title: 鉄筋コンクリート建築物の大変形領域における非対称履歴ループと地震応答性状
-    url: https://kindai.repo.nii.ac.jp/record/2004776/files/AN00063653-19791201-0025.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1979-12-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7208210239
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://kindai.repo.nii.ac.jp/record/2004776/files/AN00063653-19791201-0025.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208210239
-    resolution: 'sim1: openalex location'
-  - id: oas-w7208183068
-    title: オープンシステムの幼稚園について
-    url: https://takamatsu-u.repo.nii.ac.jp/record/5980/files/AN00138796_8_1_8.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1978-03-10'
-    document_type: article
-    persistent_id: https://openalex.org/W7208183068
-    license_evidence: no licence statement for this copy [copy https://takamatsu-u.repo.nii.ac.jp/record/5980/files/AN00138796_8_1_8.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7208183068
-    resolution: 'sim1: openalex location'
   - id: arx-enhancing-the-plasmonic-hotspot-density-via-st
     title: 'Enhancing the Plasmonic Hotspot Density via Structural Engineering of Multi-layered
       MoO3-Ag-Au Systems Under Extreme Electronic Excitation Conditions '
@@ -188514,23 +186122,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-01'
-  - id: oas-w7144399595
-    title: RC学校建築の耐震性判定基準案の適用について
-    url: https://meiji.repo.nii.ac.jp/record/5682/files/kougakubuhokoku_29_207.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1974-12-15'
-    document_type: article
-    persistent_id: https://openalex.org/W7144399595
-    license_evidence: no licence statement for this copy [copy https://meiji.repo.nii.ac.jp/record/5682/files/kougakubuhokoku_29_207.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144399595
-    resolution: 'sim1: openalex location'
   - id: arx-mcop-multi-uav-collaborative-occupancy-predict
     title: 'MCOP: Multi-UAV Collaborative Occupancy Prediction'
     url: https://arxiv.org/pdf/2510.12679v2
@@ -188599,24 +186190,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-01'
-  - id: oas-w7145201152
-    title: '住宅地環境の維持管理について : 建築協定の可能性'
-    url: https://shiga-u.repo.nii.ac.jp/?action=repository_action_common_download&item_id=474&item_no=1&attribute_id=19&file_no=1
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1972-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7145201152
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://shiga-u.repo.nii.ac.jp/?action=repository_action_common_download&item_id=474&item_no=1&attribute_id=19&file_no=1;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7145201152
-    resolution: 'sim1: openalex location'
   - id: oas-w7144796838
     title: ヨーロッパのオルガンと教会建築 (八代斌助先生追悼号)
     url: https://shoin.repo.nii.ac.jp/record/1110/files/ki1971hirashima.pdf
@@ -189243,23 +186816,6 @@ sources:
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-01'
     origin_ids: doi:10.1016/j.cag.2025.104477
-  - id: oas-10-32150-00001152-0388b851
-    title: '小中併置校に関する建築計画的研究(I) : 北海道における小中併置校について I : 学級数、児童生徒数及び管理組織について'
-    url: https://hokkyodai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1158&item_no=1&attribute_id=13&file_no=1
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1965-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.32150/00001152
-    license_evidence: no licence statement for this copy [copy https://hokkyodai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1158&item_no=1&attribute_id=13&file_no=1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.32150/00001152 openalex:W211119901
-    resolution: 'sim1: openalex location'
   - id: oas-w7208375299
     title: ヨーロッパにおける建築生産の工業化
     url: https://repository.dl.itc.u-tokyo.ac.jp/record/22984/files/sk014010003.pdf
@@ -191400,23 +188956,6 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.48550/arxiv.2102.02622 openalex:W3126628409
     resolution: 'legacy: openalex location'
-  - id: oas-10-1184-r1-6715931-54529b53
-    title: Device-Level Data Analytics to Guide Policy
-    url: http://repository.cmu.edu/dissertations/896
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2017-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1184/r1/6715931
-    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/896;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-02'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1184/r1/6715931 openalex:W2615161488
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-10-48550-arxiv-2404-12486-1ec4753b
     title: 'Follow-Me AI: Energy-Efficient User Interaction with Smart Environments'
     url: https://arxiv.org/pdf/2404.12486
@@ -192199,25 +189738,6 @@ sources:
     rights_verified_at: '2026-11-02T13:19:35Z'
     origin_ids: doi:10.3389/fenrg.2023.1225416 openalex:W4387058419
     resolution: 'legacy: openalex location'
-  - id: oas-10-1016-j-energy-2020-119646-8b61cccc
-    title: Comprehensive energy, economic and thermal comfort assessments for the passive
-      energy retrofit of historical buildings - A case study of a late ninete
-    url: https://figshare.com/articles/journal_contribution/Comprehensive_energy_economic_and_thermal_comfort_assessments_for_the_passive_energy_retrofit_of_historical_buildings_-_A_case_study_of_a_late_nineteenth-century_Victorian_house_renovation_in_the_UK/13607732
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2020-12-26'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.energy.2020.119646
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Comprehensive_energy_economic_and_thermal_comfort_assessments_for_the_passive_energy_retrofit_of_historical_buildings_-_A_case_study_of_a_late_nineteenth-century_Victorian_house_renovation_in_the_UK/13607732;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-02'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.energy.2020.119646 openalex:W3116469510
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: arx-stability-and-blow-up-for-a-suspension-bridge-
     title: Stability and blow-up for a suspension bridge plate model with fractional
       damping and memory
@@ -192631,25 +190151,6 @@ sources:
       -> cc-by-nc-nd (NC/ND Creative Commons licence)'
     rights_verified_at: '2026-11-02'
     origin_ids: doi:10.1109/lra.2026.3678110
-  - id: oas-10-1016-j-buildenv-2020-107070-2a3704c3
-    title: Assessing the application and limitations of a standardised overheating risk-assessment
-      methodology in a real-world context
-    url: https://figshare.com/articles/journal_contribution/Assessing_the_application_and_limitations_of_a_standardised_overheating_risk-assessment_methodology_in_a_real-world_context/12968030
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2020-07-11'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.buildenv.2020.107070
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Assessing_the_application_and_limitations_of_a_standardised_overheating_risk-assessment_methodology_in_a_real-world_context/12968030;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-02'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.buildenv.2020.107070 openalex:W3041793104
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: arx-chatgpt-for-automated-grading-of-short-answer-
     title: ChatGPT for automated grading of short answer questions in mechanical ventilation
     url: https://arxiv.org/pdf/2505.04645v1
@@ -192754,24 +190255,6 @@ sources:
       to arXiv only))'
     rights_verified_at: '2026-11-02'
     origin_ids: doi:10.1109/iccd50377.2020.00022
-  - id: oas-10-1109-access-2023-3262934-07d066b6
-    title: Design of an EnergyPlus Model-Based Smart Controller for Maintaining Thermal
-      Comfortable Environment in Non-Domestic Building
-    url: https://e-space.mmu.ac.uk/632483/1/10086530.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2023-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1109/access.2023.3262934
-    license_evidence: no licence statement for this copy [copy https://e-space.mmu.ac.uk/632483/1/10086530.pdf;
-      version acceptedVersion; rights unknown]
-    rights_verified_at: '2026-11-02'
-    selected_version: acceptedVersion
-    origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: arx-bepo-dual-representation-for-3d-occupancy-pred
     title: 'BePo: Dual Representation for 3D Occupancy Prediction'
     url: https://arxiv.org/pdf/2506.07002v2
@@ -192824,25 +190307,6 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-02'
-  - id: oas-10-1016-j-egyr-2020-11-011-7317469d
-    title: Investigations towards lower cooling load in a typical residential building
-      in Kurdistan (Iraq)
-    url: http://researchrepository.napier.ac.uk/Output/2787393
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2020-11-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.egyr.2020.11.011
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy http://researchrepository.napier.ac.uk/Output/2787393;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-02'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.egyr.2020.11.011 openalex:W3109005860
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: arx-multi-agent-home-energy-management-assistant
     title: Multi-Agent Home Energy Management Assistant
     url: https://arxiv.org/pdf/2602.15219v2
@@ -193053,3 +190517,465 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-02'
+  - id: ope-further-development-of-a-multimodal-pushover-a
+    title: Further development of a multimodal pushover analysis procedure for seismic
+      assessment of bridges
+    url: https://openaccess.city.ac.uk/id/eprint/13261/1/EESD_Paraskeva-Kappos%202010.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2009-08-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/eqe.947
+    license_evidence: no licence statement for this copy [copy https://openaccess.city.ac.uk/id/eprint/13261/1/EESD_Paraskeva-Kappos%202010.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1002/eqe.947 openalex:W2142183198
+    resolution: 'legacy: openalex location'
+  - id: ope-a-disaster-damage-based-framework-for-assessin
+    title: A disaster-damage-based framework for assessing urban resilience to intense
+      rainfall-induced flooding
+    url: https://wrap.warwick.ac.uk/173146/1/WRAP-disaster-damage-based-framework-assessing-urban-resilience-intense-rainfall-induced-flooding-Mao-2023.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-01-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.uclim.2022.101402
+    license_evidence: no licence statement for this copy [copy https://wrap.warwick.ac.uk/173146/1/WRAP-disaster-damage-based-framework-assessing-urban-resilience-intense-rainfall-induced-flooding-Mao-2023.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.uclim.2022.101402 openalex:W4316590548
+    resolution: 'legacy: openalex location'
+  - id: ope-crumb-rubber-in-concrete-the-barriers-for-appl
+    title: Crumb Rubber in Concrete—The Barriers for Application in the Construction
+      Industry
+    url: https://lirias.kuleuven.be/retrieve/66c108e6-f427-44ac-9778-3e7518e309be
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-08-20'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/infrastructures6080116
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://lirias.kuleuven.be/retrieve/66c108e6-f427-44ac-9778-3e7518e309be;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3390/infrastructures6080116 openalex:W3193888101
+    resolution: 'legacy: openalex location'
+  - id: ope-model-updating-of-a-masonry-tower-based-on-ope
+    title: 'Model updating of a masonry tower based on operational modal analysis: The
+      role of soil-structure interaction'
+    url: https://zenodo.org/records/7061759/files/1-s2.0-S2214509522000894-main.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-02-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cscm.2022.e00957
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/7061759/files/1-s2.0-S2214509522000894-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cscm.2022.e00957 openalex:W4212809505
+    resolution: 'legacy: openalex location'
+  - id: ope-compressive-strength-of-sandy-soils-stabilized
+    title: Compressive Strength of Sandy Soils Stabilized with Alkali-Activated Volcanic
+      Ash and Slag
+    url: https://strathprints.strath.ac.uk/86573/1/Shariatmadari_etal_JMCE_2021_Compressive_strength_of_sandy_soils_stabilized_with_alkali_activated.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-08-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1061/(asce)mt.1943-5533.0003845
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/86573/1/Shariatmadari_etal_JMCE_2021_Compressive_strength_of_sandy_soils_stabilized_with_alkali_activated.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1061/(asce)mt.1943-5533.0003845 openalex:W3193706690
+    resolution: 'legacy: openalex location'
+  - id: ope-mitigation-of-seismic-waves-metabarriers-and-m
+    title: 'Mitigation of seismic waves: Metabarriers and metafoundations bench tested'
+    url: https://arxiv.org/pdf/1908.02056
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2020-07-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jsv.2020.115537
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/1908.02056;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jsv.2020.115537 openalex:W2964784950
+    resolution: 'legacy: openalex location'
+  - id: oas-10-1109-icra57385-2026-11697530-33fcf0c3
+    title: 'Autonomous Block Assembly for Boom Cranes with Passive Joint Dynamics: Integrated
+      Vision MPC Control'
+    url: https://arxiv.org/pdf/2603.00103
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-06-01'
+    document_type: conference-paper
+    persistent_id: https://doi.org/10.1109/icra57385.2026.11697530
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2603.00103;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/icra57385.2026.11697530 openalex:W7133352108
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-48550-arxiv-2506-00502-13d4d25a
+    title: Modeling and Optimal Control of Thermal Environment in Pig Houses
+    url: https://arxiv.org/pdf/2506.00502v2
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-05-31'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2506.00502
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://arxiv.org/pdf/2506.00502v2; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2506.00502 openalex:W4415110252
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-1487624-f702caf2
+    title: Impact of thermal-electric networks on the usability of EVs based on a study
+      with a C-segment car
+    url: https://zenodo.org/record/1487625/files/Contribution_11193_fullpaper.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2018-04-16'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.1487624
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://zenodo.org/record/1487625/files/Contribution_11193_fullpaper.pdf;
+      version unstated; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.1487624 openalex:W6893128661
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1184-r1-6720239-6265dbb8
+    title: Integrated Building Heating, Cooling and Ventilation Control
+    url: http://repository.cmu.edu/dissertations/4
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: dissertation
+    persistent_id: https://doi.org/10.1184/r1/6720239
+    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1007-s12273-017-0347-2-895a5ab9
+    title: Simulation-based analysis of the use of PCM-wallboards to reduce cooling
+      energy demand and peak-loads in low-rise residential heavyweight buildings in
+    url: https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download
+    source: openalex_sim
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-01-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12273-017-0347-2
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
+      unpaywall.license=cc-by-nc-sa [copy https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-1177-14614448251338282-7057a97b
+    title: 'The digital twinning of Tuvalu: Deep ecology in the age of virtual reproduction'
+    url: https://cronfa.swan.ac.uk/Record/cronfa69409/Download/69409__35086__3947670f53bf47eeb6b18042be589444.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-08-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/14614448251338282
+    license_evidence: no licence statement for this copy [copy https://cronfa.swan.ac.uk/Record/cronfa69409/Download/69409__35086__3947670f53bf47eeb6b18042be589444.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/14614448251338282 openalex:W4412850293
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-3389-frsen-2025-1520963-b380278b
+    title: Advancing river flow monitoring with small uncrewed aircraft and simulation-driven
+      development
+    url: https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2025.1520963/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-03-18'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/frsen.2025.1520963
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2025.1520963/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/frsen.2025.1520963 openalex:W4408581267
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1177-21695172261426875-42268a2a
+    title: 'MAT-DiSMech: A Discrete Differential Geometry-Based Computational Tool for
+      Simulation of Rods, Shells, and Soft Robots'
+    url: https://arxiv.org/pdf/2504.17186
+    source: openalex_sim
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/21695172261426875
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
+      unpaywall.license=cc-by-nc-sa [copy https://arxiv.org/pdf/2504.17186; version
+      submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/21695172261426875 openalex:W4415306915
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-35940-ijitee-l1310-15121126-c48939d2
+    title: AI-Enabled Intelligent Energy Optimisation for Smart Commercial Infrastructure
+      Using IoT and Digital Twin Technologies
+    url: https://zenodo.org/records/23728705/files/L131015121126.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-30'
+    document_type: article
+    persistent_id: https://doi.org/10.35940/ijitee.l1310.15121126
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23728705/files/L131015121126.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.35940/ijitee.l1310.15121126 openalex:W7223783659
+    resolution: 'ai1: openalex location; resolution retry'
+  - id: oas-10-1109-tcst-2014-2363629-88ef1860
+    title: A Distributed Architecture for HVAC Sensor Fault Detection and Isolation
+    url: https://zenodo.org/records/1252778/files/RPPP_TCST_r14_2col.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2014-11-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/tcst.2014.2363629
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/1252778/files/RPPP_TCST_r14_2col.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.1109/tcst.2014.2363629 openalex:W2091735922
+    resolution: 'ai1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-17290414-8ff5f602
+    title: Rapport Multidisciplinaire sur le Revenu Universel
+    url: https://zenodo.org/records/23018997/files/Revenu_universel_disclaimer.pdf
+    source: openalex_ai
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-10-07'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.17290414
+    license_evidence: no licence statement for this copy [copy https://zenodo.org/records/23018997/files/Revenu_universel_disclaimer.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.17290414 openalex:W7085111225
+    resolution: 'ai1: openalex location; resolution retry'
+  - id: arx-architectural-design-decisions-in-ai-agent-har
+    title: Architectural Design Decisions in AI Agent Harnesses
+    url: https://arxiv.org/pdf/2604.18071v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-04-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.18071
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.18071 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-bridge-centered-metapath-classification-using-
+    title: Bridge-Centered Metapath Classification Using R-GCN-VGAE for Disaster-Resilient
+      Maintenance Decisions
+    url: https://arxiv.org/pdf/2604.18399v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-04-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.18399
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.18399 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-automated-energy-aware-time-series-model-deplo
+    title: Automated Energy-Aware Time-Series Model Deployment on Embedded FPGAs for
+      Resilient Combined Sewer Overflow Management
+    url: https://arxiv.org/pdf/2508.13905v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2025-08-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2508.13905
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2508.13905 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.1109/isc266238.2025.11293267
+  - id: arx-enhancing-construction-worker-safety-in-extrem
+    title: 'Enhancing Construction Worker Safety in Extreme Heat: A Machine Learning
+      Approach Utilizing Wearable Technology for Predictive Health Analytics'
+    url: https://arxiv.org/pdf/2604.19559v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-04-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.19559
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.19559 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-disentangling-damage-from-operational-variabil
+    title: 'Disentangling Damage from Operational Variability: A Label-Free Self-Supervised
+      Representation Learning Framework for Output-Only Structural Damage Id'
+    url: https://arxiv.org/pdf/2604.19658v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-04-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.19658
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.19658 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: ope-effect-of-modeling-assumptions-on-the-earthqua
+    title: Effect of Modeling Assumptions on the Earthquake-Induced Losses and Collapse
+      Risk of Steel-Frame Buildings with Special Concentrically Braced Frames
+    url: https://infoscience.epfl.ch/bitstreams/14580860-8a88-4a69-8cab-1889d9ad86e3/download
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2017-06-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1061/(asce)st.1943-541x.0001851
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/14580860-8a88-4a69-8cab-1889d9ad86e3/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/58/48/26/58482661168935867429733171188910796327?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22Hwang_Lignos-SteelSCBFsEconomicLossesCollapseCapacity_JSE_2017.pdf%22%3B+filename*%3DUTF-8%27%27Hwang_Lignos-SteelSCBFsEconomicLossesCollapseCapacity_JSE_2017.pdf&Expires=1795780398&Signature=gFSyhv-a1WZ8HjdEBoiFZvZ23SpsRWLCYzGjriUqpK3VB9pyZ3T-6cGnl6ww1VvcO6IBUGRECyuvdh31cZIgixuNeL2~KWJgzdxPe9trAwKz4uLMg0bOVPVkOEaoGi-opIr~JaNu5he1KrDhFsyV04HqGTuKS47wYcxkDsoiIgP7CjqI70je1qB4gzzD7jMaIORd9rsocDcMEnGljOJZS5bJA9on~PmSIPBBho~~Xi41ggi5F8cuH6ec-sNGe5JJqB3gWcavVLboQeQ3VozlXF-1qXajZzQWdj1l1ZEOogNFoFmVo2MU5X8tzMcz8YSr3yT~kiqJqZD8gJ1go7GjUw__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=05999591029d4e25875ad8ecf57a8c528807f03dd0b920d1fbd44581fb31109e;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://infoscience.epfl.ch/bitstreams/14580860-8a88-4a69-8cab-1889d9ad86e3/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-11-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-27T11:51:19Z'
+    origin_ids: doi:10.1061/(asce)st.1943-541x.0001851 openalex:W2688350920
+    resolution: 'legacy: openalex location'
+  - id: ope-simplified-estimation-of-economic-seismic-risk
+    title: Simplified Estimation of Economic Seismic Risk for Buildings
+    url: https://authors.library.caltech.edu/33090/1/simplified_estimation_of_economic.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2004-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1193/1.1809129
+    license_evidence: 'redirect: rights of requested copy https://authors.library.caltech.edu/33090/1/simplified_estimation_of_economic.pdf
+      do not transfer to https://s3.us-west-2.amazonaws.com/caltechauthors/c2/94/73b5-38c0-4bc7-89bf-d74cf73f1c43/data?response-content-type=application%2Foctet-stream&response-content-disposition=attachment%3B%20filename%3Dsimplified_estimation_of_economic.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARCVIVNNAKP37N3MU%2F20261127%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261127T115121Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=cfb4706d79778e1dfd45eb2a61eb68206d34c0b755500fe99a7f3142f011ceb4;
+      payload sha256=2fa98bde5fb4567deecf3292501878aee9c79ff8563338379587c108c7dd9f6a;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://authors.library.caltech.edu/33090/1/simplified_estimation_of_economic.pdf;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-11-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-27T11:51:23Z'
+    origin_ids: doi:10.1193/1.1809129 openalex:W2153286499
+    resolution: 'legacy: openalex location'
+  - id: ope-stress-rigidity-and-sediment-strength-control-
+    title: Stress, rigidity and sediment strength control megathrust earthquake and
+      tsunami dynamics
+    url: https://osf.io/9kdhb/download
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s41561-021-00863-5
+    license_evidence: 'redirect: rights of requested copy https://osf.io/9kdhb/download
+      do not transfer to https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/de66bb704a3c58cdd84c864285daa9a8eb5df578b7f4f6c451ce265dcd847ad4?response-content-disposition=attachment%3B+filename%3D%22Sumatra_Ulrich.pdf%22%3B+filename%2A%3DUTF-8%27%27Sumatra_Ulrich.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261127%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261127T115124Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=28d8777ea8981e374c6c435ed25700a07b5f7134c322f1efa383694c03280f2e;
+      payload sha256=de66bb704a3c58cdd84c864285daa9a8eb5df578b7f4f6c451ce265dcd847ad4;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://osf.io/9kdhb/download;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-11-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-27T11:51:26Z'
+    origin_ids: doi:10.1038/s41561-021-00863-5 openalex:W4225725491
+    resolution: 'legacy: openalex location'
