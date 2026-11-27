@@ -190979,3 +190979,199 @@ sources:
     rights_verified_at: '2026-11-27T11:51:26Z'
     origin_ids: doi:10.1038/s41561-021-00863-5 openalex:W4225725491
     resolution: 'legacy: openalex location'
+  - id: oas-10-1109-ccnc65079-2026-11366496-e868805c
+    title: RI-PIENO – Revised and Improved Petrol-filling Itinerary Estimation aNd Optimization
+    url: https://arxiv.org/pdf/2511.17517
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-09'
+    document_type: conference-paper
+    persistent_id: https://doi.org/10.1109/ccnc65079.2026.11366496
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2511.17517; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/ccnc65079.2026.11366496 openalex:W7127628800
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-procir-2023-06-016-d8f8e233
+    title: Design of a Multi-Fidelity Methodology for logistics process planning and
+      Digital Twin integration in the early phases of product development
+    url: https://repositum.tuwien.at/bitstream/20.500.12708/192572/2/Poechgraber%20Gernot%20-%202023%20-%20Design%20of%20a%20Multi-Fidelity%20Methodology%20for%20logistics...pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.procir.2023.06.016
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repositum.tuwien.at/bitstream/20.500.12708/192572/2/Poechgraber%20Gernot%20-%202023%20-%20Design%20of%20a%20Multi-Fidelity%20Methodology%20for%20logistics...pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.procir.2023.06.016 openalex:W4384789142
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-1109-cvpr52688-2022-00553-7a46aa93
+    title: 'Ditto: Building Digital Twins of Articulated Objects from Interaction'
+    url: https://arxiv.org/pdf/2202.08227
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-06-01'
+    document_type: conference-paper
+    persistent_id: https://doi.org/10.1109/cvpr52688.2022.00553
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2202.08227;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/cvpr52688.2022.00553 openalex:W4313160783
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-1109-access-2023-3262934-07d066b6
+    title: Design of an EnergyPlus Model-Based Smart Controller for Maintaining Thermal
+      Comfortable Environment in Non-Domestic Building
+    url: https://e-space.mmu.ac.uk/632483/1/10086530.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/access.2023.3262934
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://e-space.mmu.ac.uk/632483/1/10086530.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-5194-gmd-19-6417-2026-232d994e
+    title: A high-resolution urban CO 2 transport model with anthropogenic and biogenic
+      fluxes
+    url: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-970/egusphere-2026-970.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-17'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/gmd-19-6417-2026
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://egusphere.copernicus.org/preprints/2026/egusphere-2026-970/egusphere-2026-970.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/gmd-19-6417-2026 openalex:W7169556348
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-proof-of-concept-of-a-xenon-based-cryogenic-he
+    title: Proof-of-concept of a xenon-based cryogenic heat pump demonstrator for future
+      liquid xenon observatories
+    url: https://arxiv.org/pdf/2511.05172v2
+    source: arxiv
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2025-11-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2511.05172
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2511.05172 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-realistic-virtual-flood-experience-system-usin
+    title: Realistic Virtual Flood Experience System Using 360{\deg} Videos and 3D City
+      Models Constructed from Building Footprints
+    url: https://arxiv.org/pdf/2604.20746v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-04-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.20746
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.20746 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-leveraging-multimodal-llms-for-built-environme
+    title: Leveraging Multimodal LLMs for Built Environment and Housing Attribute Assessment
+      from Street-View Imagery
+    url: https://arxiv.org/pdf/2604.21102v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.21102
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.21102 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-hierarchical-bayesian-model-updating-using-dir
+    title: Hierarchical Bayesian model updating using Dirichlet process mixtures for
+      structural damage localization
+    url: https://arxiv.org/pdf/2508.19753v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-08-27'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2508.19753
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2508.19753 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.1016/j.ymssp.2026.114020
+  - id: arx-finite-element-model-updating-of-building-stru
+    title: 'Finite element model updating of building structures under seismic excitation:
+      A parallelized latent space-based Bayesian framework'
+    url: https://arxiv.org/pdf/2604.22305v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-04-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.22305
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.22305 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-predicting-wind-loads-on-container-ships-in-ha
+    title: Predicting Wind Loads on Container Ships in Harbor Environments through Multi-Fidelity
+      Modeling
+    url: https://arxiv.org/pdf/2604.22882v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-04-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.22882
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.22882 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
