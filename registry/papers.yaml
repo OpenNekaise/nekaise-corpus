@@ -191579,3 +191579,161 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-27'
+  - id: oas-10-2139-ssrn-7674251-784a05fb
+    title: Automated Generation and Multi-Level Validation of District Heating Network
+      Models
+    url: https://publikationen.bibliothek.kit.edu/1000198936/195633926
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-01'
+    document_type: preprint
+    persistent_id: https://doi.org/10.2139/ssrn.7674251
+    license_evidence: no licence statement for this copy [copy https://publikationen.bibliothek.kit.edu/1000198936/195633926;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.2139/ssrn.7674251 openalex:W7223822927
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-1016-j-apenergy-2018-12-065-bca0c602
+    title: A deep learning and gamification approach to improving human-building interaction
+      and energy efficiency in smart infrastructure
+    url: https://arxiv.org/pdf/1809.05142
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2019-01-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2018.12.065
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/1809.05142; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2018.12.065 openalex:W2909474849
+    resolution: 'ai1: openalex location'
+  - id: oas-10-1108-f-01-2016-0001-7ab3a7d5
+    title: Spoken dialogue BIM systems – an application of big data in construction
+    url: https://strathprints.strath.ac.uk/59595/6/Motawa_Facilities2017_Spoken_dialogue_BIM_systems_an_application_of_Big_Data_in_construction.pdf
+    source: openalex_ai
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2017-08-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1108/f-01-2016-0001
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/59595/6/Motawa_Facilities2017_Spoken_dialogue_BIM_systems_an_application_of_Big_Data_in_construction.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1108/f-01-2016-0001 openalex:W2589610886
+    resolution: 'ai1: openalex+unpaywall location'
+  - id: oas-10-1016-j-ifacol-2015-09-681-20d9b528
+    title: Distributed Adaptive Estimation Scheme for Isolation of Sensor Faults in
+      Multi-zone HVAC Systems
+    url: https://zenodo.org/record/1252878/files/Safeprocess15_PRPP_Final.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2015-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ifacol.2015.09.681
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/1252878/files/Safeprocess15_PRPP_Final.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: unstated
+    origin_ids: doi:10.1016/j.ifacol.2015.09.681 openalex:W2274741456
+    resolution: 'ai1: openalex location'
+  - id: oas-w2943296253
+    title: On the Uptake of Energy Efficiency Technologies in European Residential Buildings
+    url: https://research.chalmers.se/publication/509852/file/509852_Fulltext.pdf
+    source: openalex_ai
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2019-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2943296253
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/509852/file/509852_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2943296253
+    resolution: 'ai1: openalex location'
+  - id: arx-robust-building-damage-detection-in-cross-disa
+    title: Robust Building Damage Detection in Cross-Disaster Settings Using Domain
+      Adaptation
+    url: https://arxiv.org/pdf/2603.14694v2
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-03-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2603.14694
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2603.14694 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-code-mixologist-a-practitioner-s-guide-to-buil
+    title: 'Code Mixologist : A Practitioner''s Guide to Building Code-Mixed LLMs'
+    url: https://arxiv.org/pdf/2602.11181v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2026-01-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2602.11181
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2602.11181 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-benchmarking-transformer-and-xlstm-for-time-se
+    title: Benchmarking Transformer and xLSTM for Time-Series Forecasting of Heat Consumption
+    url: https://arxiv.org/pdf/2605.09722v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-10'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.09722
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.09722 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-data-driven-moving-window-bayesian-inference-f
+    title: Data-driven moving-window Bayesian inference for transient CO2-temperature
+      network models of buildings
+    url: https://arxiv.org/pdf/2605.10562v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.10562
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.10562 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
