@@ -191899,3 +191899,232 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-27'
+  - id: oas-10-3390-buildings15132190-4310e9e7
+    title: Outdoor Environment Design Optimization of an Office Building Based on Indoor
+      Thermal Conditions and Building Energy Performance
+    url: https://vuir.vu.edu.au/50385/1/buildings-15-02190.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-06-23'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings15132190
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://vuir.vu.edu.au/50385/1/buildings-15-02190.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings15132190 openalex:W4411565909
+    resolution: 'sim1: openalex location'
+  - id: oas-10-48550-arxiv-2611-20889-d6bc577c
+    title: Comfort as a Constraint or as a Cost in Reinforcement Learning and Model
+      Predictive Building Control
+    url: https://arxiv.org/pdf/2611.20889
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-16'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2611.20889
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2611.20889;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2611.20889 openalex:W7235794571
+    resolution: 'sim1: openalex location'
+  - id: oas-10-48550-arxiv-2611-21880-a6551486
+    title: Cancellation-Free Constrained SquareCB for Safe Controller Selection
+    url: https://arxiv.org/pdf/2611.21880
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-16'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2611.21880
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2611.21880; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2611.21880 openalex:W7235885854
+    resolution: 'sim1: openalex location'
+  - id: oas-10-48550-arxiv-2611-10886-f66230c1
+    title: 'The one-step surface-air lag in the EnergyPlus zone heat balance: order
+      of accuracy, correction and consequences'
+    url: https://arxiv.org/pdf/2611.10886
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-07'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2611.10886
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://arxiv.org/pdf/2611.10886; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2611.10886 openalex:W7225751333
+    resolution: 'sim1: openalex location'
+  - id: oas-10-57483-0002000704-9dcb142f
+    title: 地震災害後の住宅再建過程における相談支援の構築状況とその特徴 －令和6年能登半島地震に対応した5組織を対象として－
+    url: https://jwu.repo.nii.ac.jp/record/2000704/files/06%E7%B4%80%E8%A6%8132%E5%8F%B7%20%E9%98%BF%E9%83%A8%E4%B8%80%E5%92%B2%E5%AD%90.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2026-03-20'
+    document_type: article
+    persistent_id: https://doi.org/10.57483/0002000704
+    license_evidence: no licence statement for this copy [copy https://jwu.repo.nii.ac.jp/record/2000704/files/06%E7%B4%80%E8%A6%8132%E5%8F%B7%20%E9%98%BF%E9%83%A8%E4%B8%80%E5%92%B2%E5%AD%90.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-11-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.57483/0002000704 openalex:W7207552125
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-15099-00004891-ec711b2e
+    title: 指物のせい‐日本の民家における一般的傾向と時代的変遷
+    url: https://toyama.repo.nii.ac.jp/?action=repository_action_common_download&item_id=4897&item_no=1&attribute_id=18&file_no=1
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2015-02-27'
+    document_type: article
+    persistent_id: https://doi.org/10.15099/00004891
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://toyama.repo.nii.ac.jp/?action=repository_action_common_download&item_id=4897&item_no=1&attribute_id=18&file_no=1;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.15099/00004891 openalex:W7163988721
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-existence-proofs-of-traveling-wave-solutions-o
+    title: Existence proofs of traveling wave solutions on an infinite strip for the
+      suspension bridge equation and proof of orbital stability
+    url: https://arxiv.org/pdf/2509.16693v5
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-09-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2509.16693
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2509.16693 (v5, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-dynamic-and-open-set-rf-fingerprinting-and-loc
+    title: Dynamic and Open-Set RF Fingerprinting and Localization in Crowded Indoor
+      Environments through Contrastive Channel State Information Learning
+    url: https://arxiv.org/pdf/2605.15593v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.15593
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.15593 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+  - id: arx-weatherocc3d-vlm-assisted-adverse-weather-awar
+    title: 'WeatherOcc3D: VLM-Assisted Adverse Weather Aware 3D Semantic Occupancy Prediction'
+    url: https://arxiv.org/pdf/2605.16127v1
+    source: arxiv
+    license: cc0
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-05-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.16127
+    license_url: http://creativecommons.org/publicdomain/zero/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.16127 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/publicdomain/zero/1.0/
+      -> cc0 (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-vggt-occ-geometry-grounded-and-density-aware-g
+    title: 'VGGT-Occ: Geometry-Grounded and Density-Aware Gated Fusion for 3D Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2605.16911v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-05-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.16911
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.16911 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-27'
+  - id: arx-rebar-reference-based-reasoning-for-robust-pos
+    title: 'ReBaR: Reference-Based Reasoning for Robust Pose Estimation from Monocular
+      Images'
+    url: https://arxiv.org/pdf/2303.11675v3
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-03-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2303.11675
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2303.11675 (v3, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.1016/j.patcog.2025.112096
+  - id: arx-towards-ubiquitous-mapping-and-localization-fo
+    title: Towards Ubiquitous Mapping and Localization for Dynamic Indoor Environments
+    url: https://arxiv.org/pdf/2605.18385v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.18385
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.18385 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-27'
+    origin_ids: doi:10.5220/0013245400003890
+  - id: arx-rebar-reference-ethical-benchmark-for-autonomy
+    title: 'REBAR: Reference Ethical Benchmark for Autonomy Readiness'
+    url: https://arxiv.org/pdf/2605.18423v1
+    source: arxiv
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-05-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.18423
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.18423 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-27'
