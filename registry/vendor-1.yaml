@@ -22240,3 +22240,18 @@ sources:
       notice appears in all copies, use is informational and non-commercial, no modifications;
       no scraping clause
     rights_verified_at: '2026-08-28'
+  - id: vnd-jci-bas-content-3482
+    title: 'Johnson Controls Metasys/BAS docs: Flash Sheet: PHP vulnerability identified
+      in EasyIO FS/FW controllers and EasyIO Neo Series EC/CW controllers'
+    url: https://docs.johnsoncontrols.com/bas/api/khub/documents/BiHhgrDWESgJ6z3FZxJ9AQ/content
+    source: vendor_jci
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.johnsoncontrols.com/legal/terms-of-use
+    license_evidence: 'website ToS: personal non-commercial use, no robots — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); robots.txt explicitly ALLOWS ClaudeBot/G'
+    rights_verified_at: '2026-08-30'
