@@ -194622,3 +194622,38 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-28'
+  - id: arx-pitman-s-and-l-evy-s-theorems-for-brownian-bri
+    title: Pitman's and L\'evy's theorems for Brownian bridges
+    url: https://arxiv.org/pdf/2509.16928v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-09-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2509.16928
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2509.16928 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1007/s10959-026-01534-0
+  - id: arx-ifcmemorybench-evaluating-long-term-memory-of-
+    title: 'IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Information
+      Retrieval'
+    url: https://arxiv.org/pdf/2607.26072v1
+    source: arxiv
+    license: cc-by-sa
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-07-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.26072
+    license_url: http://creativecommons.org/licenses/by-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.26072 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-sa/4.0/
+      -> cc-by-sa (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
