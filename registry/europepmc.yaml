@@ -341,37 +341,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-28"}'
     rights_verified_at: '2026-11-28T15:21:05Z'
-  - id: epm-pmc8701436-towards-a-generic-residential-building-model
-    title: Towards a Generic Residential Building Model for Heat-Health Warning Systems
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8701436/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: simulation_modeling
-    format: jats
-    language: en
-    published_at: '2021-12-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph182413050
-    license_evidence: 'discovery: Europe PMC search record PMC8701436 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-28'
-  - id: epm-pmc9156508-a-grey-box-modelling-methodology-to-express
-    title: A grey-box modelling methodology to express home heat-energy usage as statistical
-      distributions - case studies in urban Ireland
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9156508/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: simulation_modeling
-    format: jats
-    language: en
-    published_at: '2022-05-31'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s12053-022-10038-9
-    license_evidence: 'discovery: Europe PMC search record PMC9156508 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-28'
   - id: epm-pmc4278446-the-modifying-effect-of-the-building-envelop
     title: The modifying effect of the building envelope on population exposure to PM2.5
       from outdoor sources
@@ -855,69 +824,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-28"}'
     rights_verified_at: '2026-11-28T17:13:29Z'
-  - id: epm-pmc9396555-research-on-energy-saving-factors-adaptabili
-    title: Research on energy-saving factors adaptability of exterior envelopes of university
-      teaching-office buildings under different climates (China) based on
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9396555/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: simulation_modeling
-    format: jats
-    language: en
-    published_at: '2022-08-04'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2022.e10056
-    license_evidence: 'discovery: Europe PMC search record PMC9396555 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-11-28'
-  - id: epm-pmc8648555-a-comprehensive-simulation-based-assessment
-    title: A comprehensive simulation-based assessment of office building performance
-      adaptability to teleworking scenarios in different Canadian climate zones
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8648555/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-12-06'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s12273-021-0864-x
-    license_evidence: 'discovery: Europe PMC search record PMC8648555 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-28'
-  - id: epm-pmc8902066-the-impact-of-sustainable-transformational-l
-    title: 'The Impact of Sustainable Transformational Leadership on Sustainable Innovation
-      Ambidexterity: Empirical Evidence From Green Building Industries of Ch'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8902066/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-02-22'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2022.814690
-    license_evidence: 'discovery: Europe PMC search record PMC8902066 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-28'
-  - id: epm-pmc8906985-deep-learning-neural-network-prediction-syst
-    title: Deep Learning Neural Network Prediction System Enhanced with Best Window
-      Size in Sliding Window Algorithm for Predicting Domestic Power Consumption in
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8906985/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-03-02'
-    document_type: journal-article
-    persistent_id: doi:10.1155/2022/7216959
-    license_evidence: 'discovery: Europe PMC search record PMC8906985 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-28'
   - id: epm-pmc7843397-dataset-of-the-energyplus-model-used-in-the
     title: Dataset of the EnergyPlus model used in the assessment of natural ventilation
       potential through building simulation
@@ -1411,3 +1317,581 @@ sources:
       Europe PMC search record PMC7090850 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-11-28"}'
     rights_verified_at: '2026-11-28T18:05:43Z'
+  - id: epm-pmc9736409-long-term-assessment-of-a-set-of-co2-concent
+    title: Long-Term Assessment of a Set of CO2 Concentration Sensors in an In-Use Office
+      Building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9736409/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-12-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22239403
+    license_evidence: 'discovery: Europe PMC search record PMC9736409 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-28'
+  - id: epm-pmc9734699-occupancy-of-rooms-in-urban-residential-buil
+    title: Occupancy of rooms in urban residential buildings by users in cold areas
+      of China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9734699/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-12-07'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12273-022-0950-8
+    license_evidence: 'discovery: Europe PMC search record PMC9734699 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-11-28'
+  - id: epm-pmc9748431-the-impact-of-csr-on-green-purchase-intentio
+    title: 'The impact of CSR on green purchase intention: Empirical evidence from the
+      green building Industries in Taiwan'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9748431/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-11-30'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2022.1055505
+    license_evidence: 'discovery: Europe PMC search record PMC9748431 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-28'
+  - id: epm-pmc9772800-measurement-data-on-the-window-opening-behav
+    title: Measurement data on the window opening behavior and climate in a strongly
+      daylit office building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9772800/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-11-29'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2022.108794
+    license_evidence: 'discovery: Europe PMC search record PMC9772800 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-28'
+  - id: epm-pmc9763383-datasets-of-a-multizone-office-building-unde
+    title: Datasets of a Multizone Office Building under Different HVAC System Operation
+      Scenarios
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9763383/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-12-19'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41597-022-01858-6
+    license_evidence: 'discovery: Europe PMC search record PMC9763383 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-28'
+  - id: epm-pmc9839397-influence-of-built-environment-on-building-e
+    title: 'Influence of built environment on building energy consumption: a case study
+      in Nanjing, China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9839397/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-01-13'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10668-023-02930-w
+    license_evidence: 'discovery: Europe PMC search record PMC9839397 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-11-28'
+  - id: epm-pmc8701436-towards-a-generic-residential-building-model
+    title: Towards a Generic Residential Building Model for Heat-Health Warning Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8701436/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: simulation_modeling
+    format: jats
+    language: en
+    published_at: '2021-12-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph182413050
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7f2533d480ee669d53ea7d08c7a856b13bb179d4b6359e08b0bdfbea074416d3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8701436 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:58:54Z'
+  - id: epm-pmc9156508-a-grey-box-modelling-methodology-to-express
+    title: A grey-box modelling methodology to express home heat-energy usage as statistical
+      distributions - case studies in urban Ireland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9156508/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: simulation_modeling
+    format: jats
+    language: en
+    published_at: '2022-05-31'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12053-022-10038-9
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=fedc29fb84bb3a7bcd29ab379955eb9661ace36870571ad9b305b91a740d581f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9156508 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:01:22Z'
+  - id: epm-pmc9396555-research-on-energy-saving-factors-adaptabili
+    title: Research on energy-saving factors adaptability of exterior envelopes of university
+      teaching-office buildings under different climates (China) based on
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9396555/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: simulation_modeling
+    format: jats
+    language: en
+    published_at: '2022-08-04'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2022.e10056
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=16372c37670bdf31388de9bf8e1b8fe7f9b02d40a92d899ebece0086f5da8be5;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9396555 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:02:34Z'
+  - id: epm-pmc8648555-a-comprehensive-simulation-based-assessment
+    title: A comprehensive simulation-based assessment of office building performance
+      adaptability to teleworking scenarios in different Canadian climate zones
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8648555/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-12-06'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12273-021-0864-x
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=01698040a7fbc265425922fc0ec04d370da69581cb6f604e4cb1759336bed49b;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8648555 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:58:22Z'
+  - id: epm-pmc8902066-the-impact-of-sustainable-transformational-l
+    title: 'The Impact of Sustainable Transformational Leadership on Sustainable Innovation
+      Ambidexterity: Empirical Evidence From Green Building Industries of Ch'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8902066/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-02-22'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2022.814690
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c6ae147d58dfed2f5cfe4c7085ff8198ba75407b28bb2c2e4d26c644c8206505;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8902066 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:59:21Z'
+  - id: epm-pmc8906985-deep-learning-neural-network-prediction-syst
+    title: Deep Learning Neural Network Prediction System Enhanced with Best Window
+      Size in Sliding Window Algorithm for Predicting Domestic Power Consumption in
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8906985/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-03-02'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2022/7216959
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d8384f4e5cc73a1fa51e47143a3f847b9f5b89bca1ec25b018c93695a701b289;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8906985 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:59:27Z'
+  - id: epm-pmc8913313-cost-optimal-nzeb-reform-strategies-and-the
+    title: 'Cost-optimal nZEB reform strategies and the influence of building orientation
+      for Mediterranean university buildings: case study of the University of '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8913313/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-03-03'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2022.e09020
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c79e2d40ae967b56378a81a3e76ca2e9ea7c42b5ce8f25675e53d2b720abe1f1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8913313 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:59:43Z'
+  - id: epm-pmc8995910-microbiological-contamination-of-indoor-and
+    title: Microbiological contamination of indoor and outdoor environments in a desert
+      climate
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8995910/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-04-11'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10661-022-10032-9
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4dd54445700d8258bdbc7188bcbc8e8bcced2d5fbae9f8ae8ce165750dc7188b;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8995910 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:59:43Z'
+  - id: epm-pmc9096936-thermal-properties-and-reliabilities-of-laur
+    title: Thermal Properties and Reliabilities of Lauric Acid-Based Binary Eutectic
+      Fatty Acid as a Phase Change Material for Building Energy Conservation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9096936/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-04-27'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.2c01420
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2d09a5d88428f3bc01acedb50f3401ba878e5213dd54602c9983a86af81f709d;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9096936 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:00:15Z'
+  - id: epm-pmc9099794-hygrothermal-performance-of-salt-nacl-for-in
+    title: Hygrothermal Performance of Salt (NaCl) for Internal Surface Applications
+      in the Building Envelope
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9099794/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-05-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15093266
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=9f7e6ef4aeb66c912a9e6bb4d78bb6951d3e450e82965b019d9e1009eb56797a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9099794 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:00:28Z'
+  - id: epm-pmc9105731-influence-of-traffic-induced-vibrations-on-h
+    title: Influence of Traffic-Induced Vibrations on Humans and Residential Building-A
+      Case Study
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9105731/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-04-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph19095441
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=9468119f85a9601b85a021e2cfb94e5282f4065e77fdf8e93a2172e29cfaacf0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9105731 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:00:50Z'
+  - id: epm-pmc9142595-energy-and-thermal-modelling-of-an-office-bu
+    title: Energy and thermal modelling of an office building to develop an artificial
+      neural networks model
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9142595/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-05-27'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-022-12924-9
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=88698af013612977df7420427072b16329dc3497d1116915040db46fe4743f41;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9142595 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:01:12Z'
+  - id: epm-pmc9225940-explosive-outbreak-of-sars-cov-2-omicron-var
+    title: Explosive outbreak of SARS-CoV-2 Omicron variant is associated with vertical
+      transmission in high-rise residential buildings in Hong Kong
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9225940/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-06-24'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2022.109323
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=55d67950435fdc8bfaf93c4c57dacd373db8186f45b0bdf46a1b7292d21eeb16;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9225940 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:01:26Z'
+  - id: epm-pmc9340464-impact-of-covid-19-restrictions-on-building
+    title: 'Impact of COVID-19 restrictions on building energy consumption using Phase
+      Change Materials (PCM) and insulation: A case study in six climatic zones o'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9340464/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.est.2022.105374
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=aca328c6023945d88b05a6bd8a332b5c6addda3c3fc35bc43de5d630327675ae;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9340464 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:01:53Z'
+  - id: epm-pmc9357769-explanatory-optimization-of-the-prediction-m
+    title: Explanatory Optimization of the Prediction Model for Building Energy Consumption
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9357769/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-07-31'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2022/9213975
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=ea0f995e7cc7f502fcf2cb5bf055ec515d892279264509f664380f1974339320;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9357769 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:01:54Z'
+  - id: epm-pmc9377846-application-of-deep-learning-model-in-buildi
+    title: Application of Deep Learning Model in Building Energy Consumption Prediction
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9377846/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-08-08'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2022/4835259
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=331353db4550ec30eb2eb2cf52c40eda645839bfe58f02fa376ec2762bf88994;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9377846 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:02:05Z'
+  - id: epm-pmc9399565-impact-of-mechanical-ventilation-control-str
+    title: Impact of mechanical ventilation control strategies based on non-steady-state
+      and steady-state Wells-Riley models on airborne transmission and buildin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9399565/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-08-24'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11771-022-5072-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d279a9976e293200a8b6f310f0134590244a0146e951dab3c096c06bbc9b17ba;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9399565 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:02:55Z'
+  - id: epm-pmc9410959-direct-radiation-model-of-louver-shading-in
+    title: Direct Radiation Model of Louver Shading in Office Building Shade Based on
+      Network Optimization Method
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9410959/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2022/5766448
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a4dbe02898b41a1a1082add51843a85787fa853365155dafa46d657d0465fc59;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9410959 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:03:14Z'
+  - id: epm-pmc9444100-co-creating-cultures-of-sustainability-and-c
+    title: 'Co-creating cultures of sustainability and co-imagining the teaching green
+      building: the use of a participatory Photovoice process in a HPGB context'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9444100/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-09-05'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s42055-022-00047-y
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=38d6d4b293acac975c5a60602f3e705bbd465665b35595d11864ff52d5c2c154;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9444100 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:03:32Z'
+  - id: epm-pmc9612940-analysis-of-covid-19-crisis-related-building
+    title: Analysis of COVID-19 crisis-related building energy retrofit incentives in
+      Italy
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9612940/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-10-27'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7b5edf1625a42a5904eaf4d0fecfc7d990b0f4ca2f9d835f0040b6a558a64e98;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9612940 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:03:34Z'
+  - id: epm-pmc9685047-post-earthquake-damage-classification-and-as
+    title: 'Post-earthquake damage classification and assessment: case study of the
+      residential buildings after the M w = 5 earthquake in Mila city, Northeast Alg'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9685047/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-11-21'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10518-022-01568-9
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=88eb20d02b2416529bc978e174165638f767cd6fda686dda075b4b84e56b1308;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9685047 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T19:04:00Z'
+  - id: epm-pmc10049407-the-outlook-of-green-building-development-in
+    title: The Outlook of Green Building Development in China during the "Fourteenth
+      Five-Year Plan" Period
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10049407/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-03-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph20065122
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c8f81202c503b11ed5c5ecd665f98cc7102aab501b5bd3a17e0246c71539d475;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10049407 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:57:43Z'
+  - id: epm-pmc10058553-identifying-the-most-efficient-natural-fibre
+    title: Identifying the Most Efficient Natural Fibre for Common Commercial Building
+      Insulation Materials with an Integrated PSI, MEREC, LOPCOW and MCRAT Model
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10058553/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15061500
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f1f5d38b949948a848cc04bd4f515218112514bef91120476efa09e682ca6f0b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10058553 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:58:11Z'
+  - id: epm-pmc10171414-normal-background-levels-of-air-and-surface
+    title: 'Normal background levels of air and surface mould reserve in English residential
+      building stock: a preliminary study towards benchmarks based on NAHA '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10171414/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2020-03-06'
+    document_type: journal-article
+    persistent_id: doi:10.14324/111.444/ucloe.000005
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=235dc8cd97235c2b3268bfd0c4c12c55ff8f4025b9d8c3efd46e7b255f8ed10f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10171414 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T18:58:14Z'

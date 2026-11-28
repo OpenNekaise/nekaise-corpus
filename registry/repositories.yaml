@@ -287598,19 +287598,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-28'
-  - id: rep-lund-student-p-v-trum-krav-och-regler
-    title: Våtrum - Krav och regler
-    url: https://lup.lub.lu.se/student-papers/record/1496727/file/8961063.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2009'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-28'
   - id: rep-lund-student-p-betydande-aspekter-f-r-p-verkan-p-parker
     title: BETYDANDE ASPEKTER FÖR PÅVERKAN PÅ PARKERINGSBEHOVET
     url: https://lup.lub.lu.se/student-papers/record/1496730/file/8961064.pdf
@@ -290627,4 +290614,19 @@ sources:
     persistent_id: doi:10.1108/ecam-03-2025-0385
     license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
       rights: Pure file licence key cc_by_nc'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-urban-universal-design-experiments-on-th
+    title: Urban universal design experiments - on the practical application of the
+      design thinking method
+    url: https://vbn.aau.dk/ws/files/828153237/Urban_universal_design_experiments_-_on_the_practical_application_of_the_design_thinking_method.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-03-12'
+    document_type: journal-article
+    persistent_id: doi:10.1080/13574809.2026.2646156
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
     rights_verified_at: '2026-11-28'
