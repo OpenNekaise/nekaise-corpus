@@ -65,15 +65,21 @@ def suspended_unavailable(row: dict, policy: dict[str, dict], root: Path | None 
     it (e.g. on a fresh clone), so it is "locally unavailable, suspended": the cleaner does not
     expect it in corpus/, local-availability reports list it, and it may never claim a title or
     bytes over an available copy.
+
+    The suspended host is the row's own (its url) or the destination its last fetch was refused
+    at: a row whose url is on an allowed host that REDIRECTS to a suspended one carries the
+    loader's `suspended_redirect` hint (build_corpus.keep_ok_provenance), and counts while that
+    suspension stands.
     """
     if row.get("status") != "ok" or not policy:
         return False
     url = row.get("url") or ""
-    if not any(host in url for host in policy):  # cheap pre-filter over 1.6M rows
+    hinted = bool(row.get("suspended_redirect"))  # rare: checked before the url pre-filter
+    if not hinted and not any(host in url for host in policy):  # cheap, over 1.6M rows
         return False
     import host_policy
 
-    if not host_policy.suspended(url, policy):
+    if not host_policy.row_suspended(row, policy):
         return False
     text_path = row.get("text_path")
     return not text_path or not ((root or ROOT) / text_path).exists()

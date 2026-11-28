@@ -75,6 +75,12 @@
       "reason": "access control: login required and robots.txt 'Disallow: /' (verified 2026-09-25); pointer only",
       "decided_at": "2026-09-25",
       "backends": []
+    },
+    "nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com": {
+      "status": "suspended",
+      "reason": "policy: this storage host is the only delivery host of the Whole Building Design Guide document files (every mediaFiles[].fileUrl of the public www.wbdg.org/api/documents/<alias> records, and the HTTP 302 target of every www.wbdg.org/FFC/... file URL) and its robots.txt is 'User-agent: * Disallow: /' (26 bytes, verified 2026-11-28). www.wbdg.org itself allows / and lists 3,812 criteria document pages in its sitemap (UFGS 1,583, ECB 535, UFC 429, ...), but it has no first-party byte route (/api/media/<id>/download answers 404 for document files). Codex decision 2026-11-28 (crawler proposal P5, find_wbdg not built): NO-GO, a first-party redirect and an HTTP 200 do not override the delivery host's exclusion; federal criteria are not manufacturer literature. The 19 hand-curated documents fetched 2026-06/07 through these URLs stay held and are not requested again. Reopen only with the publisher's (NIBS) explicit permission for automated download covering this host, the routes, pacing and caps, or with an independently published official copy on the issuing agency's own host, after checking that host's access policy and every redirect destination (an alias that returns to this bucket does not count)",
+      "decided_at": "2026-11-28",
+      "backends": []
     }
   }
 }

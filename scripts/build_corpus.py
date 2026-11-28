@@ -453,7 +453,9 @@ PROGRAMME = ProgrammeBudget()
 # licence. Each hop applies its host's semaphore, delay, User-Agent and
 # polite-host circuit. The chain is recorded on the row (redirect_chain, final_url). A redirect to
 # a SUSPENDED host is recorded as `suspended_redirect` (never requested, no retry ageing, and the
-# pruner protects the row while the suspension stands).
+# pruner protects the row while the suspension stands). When the row had ALREADY succeeded (the
+# host was suspended after its documents were collected), the successful row is kept and only
+# gains that hint (keep_ok_provenance): a refused restoration never erases provenance.
 HOST_POLICY: dict[str, dict] = {}
 MAX_REDIRECTS = 10
 REDIRECT_STATUSES = frozenset({301, 302, 303, 307, 308})
@@ -1950,6 +1952,28 @@ def note_retry(rec: dict, previous: dict | None) -> None:
                                   or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
 
 
+def keep_ok_provenance(rec: dict, previous: dict | None) -> dict | None:
+    """The row to keep when a restoration or forced refresh of a document that ALREADY succeeded
+    was stopped at a redirect to a fetch-suspended host, else None.
+
+    A host can be suspended after its documents were collected (2026-11-28: the storage host
+    behind www.wbdg.org file URLs). The registry URL is then still on an allowed host, so a
+    machine without the text (a fresh clone) or a --force run requests it, and the redirect is
+    refused before the suspended host is asked. That refusal says nothing about the document
+    held: its successful row — what was fetched and extracted, hashes, paths, licence evidence —
+    stays exactly as it is, and only the refusal hint (`suspended_redirect`) is attached. With
+    the hint the loader does not request the row again while the suspension stands
+    (host_policy.suspended_redirect), the pruner protects it, and a machine without its text
+    reports it as locally unavailable (registry.suspended_unavailable). A row that never
+    succeeded keeps the ordinary transient failure record."""
+    hint = rec.get("suspended_redirect")
+    if not isinstance(hint, dict) or rec.get("raw_path"):
+        return None
+    if not previous or previous.get("status") != "ok":
+        return None
+    return {**previous, "suspended_redirect": dict(hint)}
+
+
 def cap_per_host(srcs: list[dict], manifest: dict | None = None) -> tuple[list[dict], list[str]]:
     """Apply HOST_RUN_CAP to NEW work, in the order of `srcs` (the store's entry order, by id);
     return (kept sources, deferred ids).
@@ -2343,6 +2367,9 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     # raw originals are released only after the checkpoint holding their rows has committed
     checkpoints = Checkpoints(session, before_commit=note_release,
                               after_commit=released_after_commit)
+    # successful rows kept through a refused restoration / refresh (keep_ok_provenance): this
+    # load fetched nothing for them, so their commit carries no release intent and frees no file
+    kept_rows = Checkpoints(session, prefix="kept")
     print(
         f"sources: {len(srcs)} total, {len(todo)} to fetch "
         f"({'forced' if args.force else 'missing only'}, {args.workers} download workers, "
@@ -2398,6 +2425,16 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
             )
         if done % CHECKPOINT_EVERY == 0:
             checkpoints.flush()  # an interrupted run loses <25 extractions
+
+    def record_kept(kept: dict, rec: dict) -> None:
+        """A document that already succeeded and whose restoration / refresh was refused at a
+        suspended redirect: its row stays, with the refusal hint (keep_ok_provenance)."""
+        nonlocal done
+        done += 1
+        manifest[kept["id"]] = kept
+        kept_rows.record(kept)
+        print(f"[{done}/{len(todo)}] {kept['id']}  KEPT  {rec.get('error')} — the successful "
+              "row stays as it is", flush=True)
 
     documents = view.config_get().documents  # the programme configuration pinned with the rows
     # an access-terms review older than RIGHTS_REVIEW_DAYS stops EVERY network request of the
@@ -2472,6 +2509,8 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
                             extract_future = extractors.submit(extract_downloaded, rec)
                             extract_futures.add(extract_future)
                             extract_sha[extract_future] = digest
+                    elif (kept := keep_ok_provenance(rec, manifest.get(rec["id"]))) is not None:
+                        record_kept(kept, rec)
                     else:
                         record_result(rec)
                 else:
@@ -2483,6 +2522,7 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
                     for duplicate in waiting_by_sha.pop(digest, []):
                         record_extracted(reuse_extraction(duplicate, extracted))
     checkpoints.flush()
+    kept_rows.flush()
     drop_empty_spool()  # both pools are done: nothing is being downloaded into raw/ any more
     if budget_deferred:
         write_deferred(sorted(set(deferred_ids) | set(budget_deferred)))

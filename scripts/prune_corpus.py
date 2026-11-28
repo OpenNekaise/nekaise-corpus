@@ -112,7 +112,7 @@ def _suspended_unavailable(row: dict, policy: dict[str, dict]) -> bool:
     if ACCESS is None:
         return registry.suspended_unavailable(row, policy, HERE)
     return (row.get("status") == "ok" and bool(policy)
-            and host_policy.suspended(row.get("url") or "", policy)
+            and bool(host_policy.row_suspended(row, policy))
             and not (row.get("text_path") and ACCESS.exists(row, "text")))
 
 

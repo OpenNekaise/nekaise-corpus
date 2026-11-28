@@ -99,7 +99,7 @@ def _manifest_page(view, rows: list[dict], part: dict, policy, restrictions, acc
         if "corpus_path" in r and not (isinstance(claim, str) and claim.startswith(
                 registry.view_root(registry.view_of(r, restrictions)) + "/")):
             _fail(part, f"manifest {sid}: corpus claim {claim!r} is outside its use view")
-        if r.get("status") != "ok" or host_policy.suspended(r.get("url"), policy):
+        if r.get("status") != "ok" or host_policy.row_suspended(r, policy):
             continue
         text_held = (artifact_store.claim(r, "text") is not None
                      and access.path(r, "text") is not None)

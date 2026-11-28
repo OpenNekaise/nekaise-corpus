@@ -955,7 +955,7 @@ def build_versioned(session, access, args) -> None:
                 # the view its claim names (registry.corpus_path_for)
                 if r.get("status") != "ok" or not r.get("text_path"):
                     continue
-                if policy and host_policy.suspended(r.get("url") or "", policy) \
+                if policy and host_policy.row_suspended(r, policy) \
                         and not access.exists(r, "text"):
                     continue   # locally unavailable, suspended host
                 if registry.programme_unavailable(r, exists=access.exists):
@@ -1019,7 +1019,7 @@ def check_versioned(view, access) -> None:
     for r in corpus_stats.iter_manifest(view):
         if r.get("status") != "ok" or not r.get("text_path"):
             continue
-        if policy and host_policy.suspended(r.get("url") or "", policy) \
+        if policy and host_policy.row_suspended(r, policy) \
                 and not access.exists(r, "text"):
             continue
         if registry.programme_unavailable(r, exists=access.exists):

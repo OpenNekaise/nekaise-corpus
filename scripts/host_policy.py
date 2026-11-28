@@ -79,3 +79,13 @@ def suspended_redirect(row: dict | None, policy: dict[str, dict]) -> dict | None
     value = (row or {}).get("suspended_redirect")
     url = value.get("url") if isinstance(value, dict) else None
     return suspended(url, policy) if isinstance(url, str) and url else None
+
+
+def row_suspended(row: dict | None, policy: dict[str, dict]) -> dict | None:
+    """The suspension rule covering a manifest row: the host of its own url, or the redirect
+    destination its last fetch was refused at. One predicate for every "this row cannot be
+    fetched here" decision, so a document behind an allowed host that redirects to a suspended
+    one is treated like a document on the suspended host itself."""
+    url = (row or {}).get("url")
+    return suspended(url if isinstance(url, str) else None, policy) \
+        or suspended_redirect(row, policy)
