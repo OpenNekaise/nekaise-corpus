@@ -190680,42 +190680,6 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.1487624 openalex:W6893128661
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-1184-r1-6720239-6265dbb8
-    title: Integrated Building Heating, Cooling and Ventilation Control
-    url: http://repository.cmu.edu/dissertations/4
-    source: openalex_sim
-    license: unverified
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2010-01-01'
-    document_type: dissertation
-    persistent_id: https://doi.org/10.1184/r1/6720239
-    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-11-27'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-1007-s12273-017-0347-2-895a5ab9
-    title: Simulation-based analysis of the use of PCM-wallboards to reduce cooling
-      energy demand and peak-loads in low-rise residential heavyweight buildings in
-    url: https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download
-    source: openalex_sim
-    license: cc-by-nc-sa
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2017-01-16'
-    document_type: article
-    persistent_id: https://doi.org/10.1007/s12273-017-0347-2
-    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
-      unpaywall.license=cc-by-nc-sa [copy https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-27'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: oas-10-1177-14614448251338282-7057a97b
     title: 'The digital twinning of Tuvalu: Deep ecology in the age of virtual reproduction'
     url: https://cronfa.swan.ac.uk/Record/cronfa69409/Download/69409__35086__3947670f53bf47eeb6b18042be589444.pdf
