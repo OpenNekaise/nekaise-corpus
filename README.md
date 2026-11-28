@@ -20,7 +20,7 @@ locally and retain their original licenses.
 
 **By topic:** equipment_systems 536,838 · construction 441,459 · building_energy 220,550 · structures_civil 177,260 · materials 116,676 · infrastructure 77,458 · architecture 51,186 · standards_protocols 12,996 · controls_bas 10,677 · urban 10,108 · simulation_modeling 8,468 · commissioning_fdd 420.
 
-_The default training view, auto-generated from the manifest. Another **122,128** rows (collected and kept) stay outside it: policy-held or restricted licences. The bytes are not shipped; run the loader to fetch your own copy._
+_The default training view, auto-generated from the manifest. Another **122,198** rows (collected and kept) stay outside it: policy-held or restricted licences. The bytes are not shipped; run the loader to fetch your own copy._
 <!-- STATS:END -->
 
 ### Engine status (2026-11-27)
