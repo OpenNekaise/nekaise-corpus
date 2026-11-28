@@ -72,11 +72,18 @@ SHARDS = {
                                # (dedup.identity_id: one id per DOI / OpenAlex work)
     "oa-": "papers.yaml",
     "arx-": "papers.yaml",     # find_arxiv (arXiv OAI-PMH; earlier: find_sources arXiv backend)
+    "epm-": "europepmc.yaml",  # find_europepmc (Europe PMC open-access subset, JATS full text)
 }
 DISCOVERED_PREFIXES = tuple(SHARDS)  # the pruner's gate: machine-discovered ids
 # The compliance/ESG programme's id families (scripts/compliance_common.py): robots-checked,
 # budgeted fetches; a held row without local text is locally unavailable, not failed.
 PROGRAMME_PREFIXES = ("bov-bfs-", "reg-", "eur-", "esf-")
+# Id families of a BOUNDED PILOT whose per-run host cap is a traffic promise to the host: it
+# bounds restorations and forced refreshes exactly like new work (build_corpus.cap_per_host).
+# As for the programme, a held row without local text is locally unavailable, not failed, and
+# its restoration resumes in a later round.
+#   epm-: find_europepmc (Europe PMC REST full texts; Codex decision 2026-11-28)
+BUDGETED_PREFIXES = ("epm-",)
 REQUIRED_FIELDS = ("id", "title", "url", "source", "license", "topic", "format")
 # Optional metadata is appended gradually by new/updated finders. Existing 100k+ entries stay valid
 # and are not mass-rewritten merely because the schema learned a new field.

@@ -68,6 +68,8 @@ import requests
 import artifact_store
 import compliance_common
 import host_policy
+import jats_text
+import licenses
 import ojs_sites
 import fetch_backoff
 import ops
@@ -100,6 +102,10 @@ TEXT_FORMATS = {"md", "rst", "txt"}
 # documentation markup converted to readable text by conservative strippers (scripts/markup_text.py):
 # LaTeX manuals (NIST FDS / CFAST) and troff man/ms pages (Radiance). Raw bytes keep the markup.
 MARKUP_FORMATS = {"tex": markup_text.tex_to_text, "troff": markup_text.troff_to_text}
+# structured article XML rendered to text from the BYTES (scripts/jats_text.py: no DTD, no
+# entity resolution, no network): JATS full texts of the Europe PMC open-access subset
+# (find_europepmc). A payload that is not an <article> is a failed download, never an ok row.
+XML_FORMATS = {"jats": jats_text.jats_to_text}
 # Politeness: never more than this many in-flight requests against one host, however many workers.
 # Hosts listed below have handled four concurrent public-document transfers reliably.  Parsing is
 # deliberately outside these limits: a 100MB PDF must not hold a network slot while pypdf works.
@@ -126,6 +132,7 @@ HOST_CONCURRENCY: dict[str, int] = {
     "www.scielo.org.za": 1, "www.scielo.org.co": 1,
     "www.gov.uk": 1,                        # find_govuk HTML publications: serial, paced
     "assets.publishing.service.gov.uk": 1,  # find_govuk PDF attachments: serial, paced
+    "www.ebi.ac.uk": 1,        # find_europepmc full texts: robots Crawl-delay 10 means serial
 }
 # politeness overrides for hosts that need them (currently none). HOST_DELAY: minimum seconds
 # between request STARTS against a host, enforced under its semaphore — for hosts that tarpit at
@@ -174,6 +181,9 @@ HOST_DELAY: dict[str, float] = {
     # GOV.UK (find_govuk): robots.txt has no Crawl-delay; one request start per second per host.
     "www.gov.uk": 1.0,
     "assets.publishing.service.gov.uk": 1.0,
+    # Europe PMC REST full texts (find_europepmc): www.ebi.ac.uk/robots.txt Crawl-delay: 10 for
+    # `*` — respect it. The rows are robots-checked too, so a larger live value raises this.
+    "www.ebi.ac.uk": 10.0,
     # World Bank Documents & Reports (find_worldbank): robots.txt has no Crawl-delay; one
     # request start per second per host. A PDF is 1 request on documents and 2 on documents1.
     "documents.worldbank.org": 1.0,
@@ -228,6 +238,9 @@ HOST_UA: dict[str, str] = {
     # host; documents.worldbank.org redirects to documents1.worldbank.org). POLITE hosts.
     "documents.worldbank.org": HONEST_UA,
     "documents1.worldbank.org": HONEST_UA,
+    # The Europe PMC REST service answers the honest tool UA (search and fullTextXML, verified
+    # 2026-11-28). POLITE host: a refusal or challenge opens the circuit, no other client.
+    "www.ebi.ac.uk": HONEST_UA,
 }
 # POLITE hosts: a refusal or challenge means "stop and come back later", never "try another
 # identity". For these hosts the loader uses only HOST_UA, never the browser UA or the curl
@@ -245,7 +258,8 @@ POLITE_HOSTS = frozenset({"publications.ibpsa.org", "escholarship.org", "unmetho
                           "www.scielo.br", "www.scielo.org.mx", "www.scielo.org.ar", "scielo.pt",
                           "www.scielo.sa.cr", "www.scielo.org.za", "www.scielo.org.co",
                           "www.gov.uk", "assets.publishing.service.gov.uk",
-                          "documents.worldbank.org", "documents1.worldbank.org"})
+                          "documents.worldbank.org", "documents1.worldbank.org",
+                          "www.ebi.ac.uk"})
 CHALLENGE_STATUSES = frozenset({202, 403, 429, 503})
 CHALLENGE_BODY = re.compile(
     rb"sgcaptcha|captcha|challenge-platform|cf-chl|awswaf|request blocked|access denied", re.I
@@ -273,6 +287,10 @@ HOST_RUN_CAP: dict[str, int] = {
     "assets.publishing.service.gov.uk": 240,  # 240 x 1 s = 4 min
     "documents.worldbank.org": 120,   # 120 PDFs x 2 requests on documents1 at 1 s = 4 min
     "documents1.worldbank.org": 120,
+    # Europe PMC bounded pilot (Codex decision 2026-11-28): about five minutes of the host per
+    # round for the whole backend. 24 full texts x 10 s = 4 min here; find_europepmc adds at
+    # most 3 search requests (30 s) and proposes at most 24 articles per round.
+    "www.ebi.ac.uk": 24,
 }
 # Compliance/ESG programme (Codex decision 2026-09-25; ids bov-bfs- / reg- / eur- / esf-, see
 # scripts/compliance_common.py, which owns the reviewed delivery-host table): a programme row's
@@ -328,7 +346,8 @@ POLITE_HOSTS = POLITE_HOSTS | frozenset(ojs_sites.HOSTS)
 # wants its rows robots-checked appends its id prefix here.
 # rep-: find_repo rows (university repositories, registry/repositories.json)
 # crf-: find_crossref rows (open AEC venues listed through Crossref, registry/crossref_venues.json)
-ROBOTS_CHECKED_PREFIXES: tuple[str, ...] = ("ojs-", "rep-", "crf-")
+# epm-: find_europepmc rows (Europe PMC REST full texts on www.ebi.ac.uk)
+ROBOTS_CHECKED_PREFIXES: tuple[str, ...] = ("ojs-", "rep-", "crf-", "epm-")
 ROBOTS_MAX_DELAY = 15.0
 
 
@@ -1004,6 +1023,8 @@ def extract_for(fmt: str, data: bytes) -> str:
         return extract_text_plain(data)
     if fmt in MARKUP_FORMATS:
         return MARKUP_FORMATS[fmt](extract_text_plain(data)).strip()
+    if fmt in XML_FORMATS:
+        return XML_FORMATS[fmt](data).strip()
     return ""
 
 
@@ -1158,7 +1179,7 @@ class Checkpoints:
         with self.session.batch(f"{self.prefix}-{self.count:04d}") as b:
             # Rights changed at fetch time. Keep the recipe and payload classification in the
             # SAME checkpoint so lint and future restores cannot inherit the old copy's grant.
-            changed = [r for r in rows if r.get("redirect_rights")]
+            changed = [r for r in rows if r.get("redirect_rights") or r.get("payload_rights")]
             if changed:
                 entries = self.session.view.get_entries([r["id"] for r in changed])
                 updates = []
@@ -1528,7 +1549,7 @@ def _new_record(src: dict) -> tuple[dict, str]:
     sid = src["id"]
     fmt = src.get("format", "pdf")
     source = src.get("source", "misc")
-    ext = {"pdf": "pdf", "html": "html"}.get(
+    ext = {"pdf": "pdf", "html": "html", "jats": "xml"}.get(
         fmt, fmt if fmt in TEXT_FORMATS or fmt in MARKUP_FORMATS else "bin")
     rec = {
         "id": sid, "title": src.get("title", sid), "url": src["url"],
@@ -1615,6 +1636,112 @@ def classify_redirect(rec: dict, hops: Hops) -> None:
     rec["rights_verified_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 
+# Rights bound to the fetched PAYLOAD (Codex decision 2026-11-28, find_europepmc). A `jats`
+# article states its own licence in <permissions>; the finder's licence is only what a search
+# record said about it. Before a Creative Commons tag is kept, the loader reads the fetched XML
+# (jats_text.rights_statements: every <license> element of the article's own permissions):
+#   * ONLY machine-readable evidence establishes a licence: the elements' xlink:href and
+#     <license_ref> values. ALL of them, across ALL elements, must be canonical Creative Commons
+#     URLs of ONE licence in ONE version (licenses.cc_exact). An article with a licence
+#     paragraph but no machine-readable licence is `unverified`, whatever the paragraph says;
+#   * the licence paragraphs can only VETO that candidate, and they fail closed: every sentence
+#     of every element must be a reviewed, complete publisher sentence for exactly that licence
+#     (jats_text.LICENCE_SENTENCES). A condition, a denial, another licence, or simply a
+#     wording nobody reviewed makes the row `unverified`;
+#   * the text of sub-articles, responses, figures and tables is extracted with the article:
+#     a component that carries permissions of its own (another licence, a copyright line for a
+#     reproduced table) must state exactly the article's licence, or the whole document is
+#     `unverified`. A component can veto, never establish, the licence;
+#   * the payload licence is kept only when the discovery record named the same licence or
+#     none; otherwise the row is `unverified`.
+# Collection never depends on it. The decision, the URL with its version and the payload hash go
+# on the row (license, license_url, license_evidence, rights_verified_at, payload_rights) and,
+# in the same checkpoint, into the registry entry (Checkpoints.flush), like a redirect's.
+PAYLOAD_RIGHTS_FORMATS = frozenset({"jats"})
+PAYLOAD_EVIDENCE = "; discovery evidence: "
+
+
+def payload_licence(data: bytes) -> tuple[str | None, str | None, str]:
+    """(exact licence tag, its URL, how it was read) of a JATS payload; (None, None, why)."""
+    try:
+        rights = jats_text.rights_statements(data)
+    except jats_text.NotJats as exc:
+        return None, None, f"the article XML could not be read ({str(exc)[:80]})"
+    statements = rights["article"]
+    if not statements:
+        return None, None, "the article has no <license> element"
+    structured = [url for statement in statements for url in statement["structured"]]
+    if not structured:
+        return None, None, ("the article states no machine-readable licence (no xlink:href on "
+                            "<license>, no <license_ref>); a licence paragraph alone is not "
+                            "evidence")
+    tag, url = licenses.cc_exact(structured)
+    if tag is None:
+        return None, None, ("the machine-readable licence values are not one canonical Creative "
+                            f"Commons licence and version: {' '.join(structured)[:240]}")
+    for statement in statements:
+        if (sentence := jats_text.unreviewed_sentence(statement["sentences"], url)) is not None:
+            return None, None, (f"a licence paragraph sentence is not a reviewed publisher text "
+                                f"for {tag}: {sentence[:200]}")
+    # Text of sub-articles, responses, figures and tables is extracted with the article, so a
+    # component that states rights of its own must state exactly the article's licence; it
+    # can take the classification away, never establish it.
+    for component in rights["components"]:
+        where, own = component["where"], component["statements"]
+        if not own:
+            if component["copyright"]:
+                return None, None, (f"a rendered component (<{where}>) carries its own copyright "
+                                    f"statement and no licence: {component['copyright'][0][:160]}")
+            continue
+        values = [value for statement in own for value in statement["structured"]]
+        if not values or licenses.cc_exact([url, *values])[0] is None:
+            return None, None, (f"a rendered component (<{where}>) states rights of its own that "
+                                f"are not the article's licence {url}: "
+                                f"{' '.join(values)[:200] or 'no machine-readable licence'}")
+        for statement in own:
+            if (sentence := jats_text.unreviewed_sentence(statement["sentences"], url)) is not None:
+                return None, None, (f"a licence paragraph sentence of a rendered component "
+                                    f"(<{where}>) is not a reviewed publisher text for {tag}: "
+                                    f"{sentence[:200]}")
+    return tag, url, ("the <license> element's machine-readable URL; every sentence of the "
+                      "licence paragraphs is a reviewed publisher text for it")
+
+
+def classify_payload_rights(rec: dict, data: bytes) -> None:
+    """Bind the row's rights to these bytes (see the block comment above)."""
+    original = {k: rec[k] for k in REDIRECT_RIGHTS_FIELDS if k in rec}
+    # A later restoration starts from the already classified recipe: decide again from the
+    # discovery evidence, never from our own earlier decision.
+    prior = original.get("license_evidence", "")
+    if prior.startswith("payload:") and PAYLOAD_EVIDENCE in prior:
+        try:
+            initial = json.loads(prior.split(PAYLOAD_EVIDENCE, 1)[1])
+            if isinstance(initial, dict) and "license" in initial:
+                original = initial
+        except ValueError:
+            pass
+    discovered = original.get("license")
+    tag, url, how = payload_licence(data)
+    for key in REDIRECT_RIGHTS_FIELDS:
+        rec.pop(key, None)
+    if tag and discovered in (tag, "unverified", None):
+        rec["license"], rec["license_url"] = tag, url
+        verdict = f"{how} states {url}"
+    elif tag:
+        rec["license"] = "unverified"
+        verdict = (f"conflict: {how} states {url} ({tag}) but the discovery record said "
+                   f"{discovered}")
+    else:
+        rec["license"] = "unverified"
+        verdict = f"no verifiable licence: {how}"
+    rec["payload_rights"] = {"reason": "jats-license", "original": original,
+                             "payload_sha256": rec["sha256"], "licence": tag, "url": url}
+    rec["license_evidence"] = (f"payload: {verdict}; payload sha256={rec['sha256']}"
+                               + PAYLOAD_EVIDENCE
+                               + json.dumps(original, ensure_ascii=False, sort_keys=True))
+    rec["rights_verified_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+
+
 def _read_capped(resp, max_bytes: int, hops: "Hops | None" = None, guard=None) -> None:
     """Materialise a streamed response's decoded body, refusing it past `max_bytes` or past the
     chain's DOCUMENT_DEADLINE, and charging every chunk to the programme byte budget."""
@@ -1686,8 +1813,17 @@ def download_one(src: dict) -> dict:
             if rec["http_status"] in RECOVERABLE_STATUSES:
                 rec["transient"] = True  # a 202/429/503 interstitial, not a fake PDF
             return rec
+        if fmt == "jats" and not jats_text.looks_like_jats(data):
+            # a 200 that is not an <article> is an error / challenge page or a service fault:
+            # without this check it would become an ok row with no text
+            rec["error"] = f"not-jats (got {data[:12]!r})"
+            if rec["http_status"] in RECOVERABLE_STATUSES:
+                rec["transient"] = True
+            return rec
         rec["sha256"] = sha256_bytes(data)
         rec["bytes"] = len(data)
+        if fmt in PAYLOAD_RIGHTS_FORMATS:
+            classify_payload_rights(rec, data)
 
         raw_dir = RAW / source
         raw_path = raw_dir / f"{sid}.{ext}"
@@ -2036,10 +2172,13 @@ def cap_per_host(srcs: list[dict], manifest: dict | None = None) -> tuple[list[d
 
     Restoring a previously successful row (manifest status ok, local files missing, e.g. a fresh
     clone) is never capped: it would otherwise stay "ok without text" and be pruned as no-text.
-    Compliance-programme rows are the exception: their budgets bound restorations too, because
-    an ok programme row without local text is "locally unavailable" (registry.
-    programme_unavailable) — the cleaner does not expect it and the pruner keeps it — so a
-    deferred restoration simply resumes in a later round.
+    Two families are the exception, because their ok rows without local text are "locally
+    unavailable" (registry.programme_unavailable) — the cleaner does not expect them and the
+    pruner keeps them — so a deferred restoration simply resumes in a later round:
+      * compliance-programme rows: their own budgets bound restorations too;
+      * bounded-pilot rows (state_codec.BUDGETED_PREFIXES, e.g. Europe PMC): the host cap is
+        the pilot's traffic promise to the host, so new downloads, restorations and forced
+        refreshes share it — a fresh clone or --force never exceeds it.
     """
     manifest = manifest or {}
     counts: dict[str, int] = defaultdict(int)
@@ -2049,7 +2188,8 @@ def cap_per_host(srcs: list[dict], manifest: dict | None = None) -> tuple[list[d
         host = pace_key(host_policy.canonical_host(src["url"]))
         cap = HOST_RUN_CAP.get(host)
         programme_row = is_programme_row(src["id"])
-        restoring = (manifest.get(src["id"]) or {}).get("status") == "ok" and not programme_row
+        restoring = ((manifest.get(src["id"]) or {}).get("status") == "ok" and not programme_row
+                     and not src["id"].startswith(registry.BUDGETED_PREFIXES))
         if programme_row:
             # the compliance programme's own budgets (count; bytes are capped per download)
             if programme >= PROGRAMME_RUN_CAP or (

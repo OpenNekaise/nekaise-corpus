@@ -75,6 +75,7 @@ SOURCE_GENRE = {
     "brick": "ontology_dataspec", "haystack": "ontology_dataspec", "open223": "ontology_dataspec",
     "unmethours": "practitioner_qa", "diva": "research_papers",
     "zenodo_sim": "research_papers",
+    "europepmc": "research_papers",
     "wikipedia": "encyclopedic",
     "aceee": "industry_ngo_utility",
     "ngo_globalabc": "industry_ngo_utility",

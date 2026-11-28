@@ -414,9 +414,11 @@ def partition_cleaning_rows(
     """The cleaner's inputs: EVERY successful row with extracted text, whatever its use class
     (each is cleaned into its own view, registry.corpus_path_for).
 
-    Successful rows on a fetch-suspended host whose text is not on this machine (e.g. a fresh
-    clone) are "locally unavailable, suspended": neither cleaned nor expected in any view (see
-    registry.suspended_unavailable); ``locally_unavailable`` reports them explicitly.
+    Successful rows whose text is not on this machine (e.g. a fresh clone) and cannot simply be
+    fetched again — on a fetch-suspended host, or waiting for a budgeted restoration (compliance
+    programme, bounded pilots) — are "locally unavailable": neither cleaned nor expected in any
+    view (see registry.suspended_unavailable / programme_unavailable); ``locally_unavailable``
+    reports them explicitly.
     """
     ok = [r for r in rows if r.get("status") == "ok"]
     missing = {r["id"] for r in registry.locally_unavailable_rows(ok, policy, root=HERE)}

@@ -392,7 +392,8 @@ def main(argv=()) -> int:
         errors.extend(readme_stats_errors(readme, stats, collection))
         if unavailable:
             print(f"local availability: {unavailable:,} eligible rows on a fetch-suspended host "
-                  "have no local payload here (README counts are manifest-based)")
+                  "or waiting for a budgeted restoration have no local payload here (README "
+                  "counts are manifest-based)")
         errors.extend(file_layout_contract_errors(root))
         errors.extend(payload_tracking_errors(root))
 

@@ -162,16 +162,18 @@ def restricted_with_corpus_data(view, restrictions: dict) -> tuple[int, str | No
 
 
 def local_unavailable(view, root: Path, restrictions: dict, policy: dict) -> int:
-    """ELIGIBLE successful rows on a fetch-suspended host with no payload on this machine (a
-    local report, never an input to committed statistics). `restrictions` and `policy` come
-    from the same view (store.pinned_policy(view))."""
-    if not policy:
-        return 0
+    """ELIGIBLE successful rows with no payload on this machine that are not expected here: on
+    a fetch-suspended host, or waiting for a budgeted restoration (the compliance programme and
+    the bounded pilots: registry.locally_unavailable_rows). A local report, never an input to
+    committed statistics. `restrictions` and `policy` come from the same view
+    (store.pinned_policy(view)); an empty host policy still leaves the budgeted rows to count."""
     eligible = And(Eq("status", "ok"), store.default_corpus_where(restrictions))
     n, cursor = 0, None
     while True:
+        # id: the budgeted families are id prefixes; raw_path: a row whose raw bytes are held
+        # is repaired locally and is not unavailable
         page = view.scan(store.Table.MANIFEST, where=eligible,
-                         fields=("status", "url", "text_path"), cursor=cursor,
+                         fields=("id", "status", "url", "text_path", "raw_path"), cursor=cursor,
                          limit=store.MAX_PAGE)
         n += len(registry.locally_unavailable_rows(page.rows, policy, root))
         if page.next_cursor is None:

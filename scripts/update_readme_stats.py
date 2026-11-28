@@ -44,12 +44,14 @@ def main(argv: list[str] | None = None) -> None:
         # policy pinned with the data: a wait behind a writer cannot pair old rules with new rows
         restrictions, policy = store.pinned_policy(view)
         stats = corpus_stats.compute(view, restrictions)
-        # README numbers are manifest-derived and identical on every machine; local availability
-        # of suspended-host payloads is reported here only, never in the committed statistics.
+        # README numbers are manifest-derived and identical on every machine; payloads that are
+        # not expected on this machine (a suspended host, a budgeted restoration that waits)
+        # are reported here only, never in the committed statistics.
         unavailable = corpus_stats.local_unavailable(view, HERE, restrictions, policy)
     if unavailable:
-        print(f"local availability: {unavailable:,} eligible rows on a fetch-suspended host "
-              "have no local payload (counted in README; not in local corpus/)", file=sys.stderr)
+        print(f"local availability: {unavailable:,} eligible rows on a fetch-suspended host or "
+              "waiting for a budgeted restoration have no local payload (counted in README; "
+              "not in local corpus/)", file=sys.stderr)
     ok_count, excluded_count = stats.documents, stats.excluded
     chars, tok = stats.text_chars, stats.tokens
     cchars, ctok = stats.corpus_chars, stats.corpus_tokens

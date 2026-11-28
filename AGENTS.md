@@ -156,7 +156,12 @@ Laboratory of the Rockies (ex-NREL) building reports (history walk, then a weekl
 physical simulation query family (licence per record) · `find_osti_aec.py` the general OSTI
 built-environment query family (same runner: title gate, licence per record, then a daily watch
 pass over newly entered records; supersedes `find_osti.py`) · `find_unmethours.py` Unmet Hours
-simulation Q&A pages (CC BY-SA 3.0, sitemap walk) · `find_repo.py` theses, reports and papers from vetted university
+simulation Q&A pages (CC BY-SA 3.0, sitemap walk) · `find_europepmc.py` open-access
+built-environment articles of the Europe PMC open-access subset as JATS full text (format
+`jats`, rendered by `scripts/jats_text.py`; title gate plus a clinical veto, never a patent; the
+loader keeps a Creative Commons tag only when the fetched article's machine-readable licence
+states it and every sentence of its licence paragraphs is a reviewed publisher text, else
+`unverified`; a bounded pilot: 27 content requests per round at the robots Crawl-delay) · `find_repo.py` theses, reports and papers from vetted university
 repositories over OAI-PMH (`registry/repositories.json`, a rights record per repository; adapters
 for DSpace xoai, DSpace METS + DIM, oai_dc, Pure MODS, Lund MODS and xMetaDissPlus; licence per
 record) · `find_diva.py` DiVA

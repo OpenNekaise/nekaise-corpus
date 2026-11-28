@@ -33,7 +33,7 @@ EVIDENCE_PREFIXES = ("arx-", "ope-", "oa-", "arxiv-")
 TOPICS = {"controls_bas", "equipment_systems", "building_energy", "commissioning_fdd",
           "standards_protocols", "structures_civil", "construction", "materials",
           "architecture", "infrastructure", "urban", "simulation_modeling"}
-FORMATS = {"pdf", "html", "md", "rst", "txt", "tex", "troff"}
+FORMATS = {"pdf", "html", "md", "rst", "txt", "tex", "troff", "jats"}
 # Scholarly families require copy-specific evidence (no generic `open` fallback). Restricted
 # and unverified copies are collectable and use the same segregated views as other sources.
 RIGHTS_EVIDENCE_SOURCES = {"openalex_sim", "openalex_ai"}

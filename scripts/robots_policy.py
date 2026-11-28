@@ -290,6 +290,45 @@ def load(url: str, fetcher=None, *, use_disk: bool = True) -> dict:
     return rec
 
 
+def refresh(url: str) -> dict:
+    """Read the robots.txt of url's origin NOW, ignoring every cache, and make that answer the
+    cached record (memory and disk), so a later lookup of the same origin in this round — the
+    loader's — decides from it too. For a finder that must act on the CURRENT policy at the
+    start of each run rather than on a record up to 24 h old. Raises RobotsUnavailable; the
+    cached record is then dropped, so nobody goes on trusting the last readable answer."""
+    org = origin(url)
+    with _lock:
+        origin_lock = _origin_locks.setdefault(org, threading.Lock())
+    with origin_lock:
+        try:
+            rec = _fetch(org)
+        except RobotsUnavailable:
+            with _lock:
+                _memory.pop(org, None)
+            try:
+                _cache_file(org).unlink()
+            except OSError:
+                pass
+            raise
+        with _lock:
+            _memory[org] = rec
+    try:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        ops.atomic_write_text(_cache_file(org), json.dumps(rec))
+    except OSError:
+        pass
+    return rec
+
+
+def judge(rec: dict, url: str) -> tuple[bool, float | None, str | None]:
+    """(allowed, crawl delay, AI-training opt-out or None) for url, all read from ONE robots
+    record (as load() / refresh() return it)."""
+    if rec["status"] == "absent":
+        return True, None, None
+    rules, delay = _select(parse(rec["text"]))
+    return permits(rules, url), delay, ai_opt_out(rec["text"], url)
+
+
 def decision(url: str, fetcher=None) -> tuple[bool, float | None]:
     """(allowed, crawl delay) for url; raises RobotsUnavailable (callers defer)."""
     rec = load(url, fetcher)

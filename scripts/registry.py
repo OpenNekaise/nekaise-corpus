@@ -29,7 +29,8 @@ from pathlib import Path
 import ops
 import store
 from state_codec import (  # noqa: F401 — the shared vocabulary, re-exported for callers
-    CLASS_POLICY_VERSION, CLASSIFIED_VIEWS, COLLECTION_DIR, CORPUS_FIELDS, CURATED,
+    BUDGETED_PREFIXES, CLASS_POLICY_VERSION, CLASSIFIED_VIEWS, COLLECTION_DIR, CORPUS_FIELDS,
+    CURATED,
     DEFAULT_VIEW, DISCOVERED_PREFIXES, ENTRY_RE, FIELDS, HASH_BUCKETS, KNOWN_LICENSES,
     LICENSE_CLASSES, OPEN_USE_LICENSES, OPTIONAL_FIELDS, PROGRAMME_PREFIXES, PRUNE_LEDGER_BUCKETS,
     REQUIRED_FIELDS,
@@ -85,15 +86,23 @@ def suspended_unavailable(row: dict, policy: dict[str, dict], root: Path | None 
     return not text_path or not ((root or ROOT) / text_path).exists()
 
 
+def restoration_budgeted(sid: str) -> bool:
+    """Whether restoring this id's bytes from the network is BUDGETED like new work: the
+    compliance programme (state_codec.PROGRAMME_PREFIXES) and the bounded pilots
+    (state_codec.BUDGETED_PREFIXES). Such a restoration can be deferred to a later round."""
+    return str(sid).startswith(PROGRAMME_PREFIXES + BUDGETED_PREFIXES)
+
+
 def programme_unavailable(row: dict, root: Path | None = None, exists=None) -> bool:
-    """A successful compliance-programme row (state_codec.PROGRAMME_PREFIXES) holding NEITHER its
+    """A successful row whose restoration is budgeted (restoration_budgeted: the compliance
+    programme and the bounded pilots) holding NEITHER its
     extracted text NOR its raw bytes on this machine: its network restoration is budgeted (and
     review-gated) and may be deferred to a later round, and a dated snapshot (URL fragment
     `#tom-…`) may be unrestorable because the upstream serves only the current version. Locally
     unavailable, never re-judged from missing or newer text. A row whose raw bytes ARE held is not
     unavailable: its text is repaired by local re-extraction (build_corpus). `exists(row, stage)`
     answers for versioned staged runs; default: the row's raw_path/text_path under `root`."""
-    if row.get("status") != "ok" or not str(row.get("id", "")).startswith(PROGRAMME_PREFIXES):
+    if row.get("status") != "ok" or not restoration_budgeted(row.get("id", "")):
         return False
     if exists is None:
         def exists(r, stage):

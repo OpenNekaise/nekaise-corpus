@@ -133,3 +133,32 @@ def test_local_unavailable_counts_only_eligible_rows(tmp_path, monkeypatch):
     restrictions = {"cn": {"match": {"id_prefix": "pat-cn"}}}
     with st.read() as v:
         assert corpus_stats.local_unavailable(v, st.root, restrictions, policy) == 1
+
+
+@pytest.mark.parametrize("policy", [{}, {"escholarship.org": {"status": "suspended"}}])
+def test_local_unavailable_counts_budgeted_restorations_with_any_host_policy(tmp_path, policy):
+    """Review regression: a held pilot (epm-) or programme row that waits for its budgeted
+    restoration is reported whether or not a host is suspended — the report needs the row's id
+    (the families are id prefixes) and its raw_path (held raw bytes are repaired locally)."""
+    from test_store_contract import file_store
+    st = file_store(tmp_path / "repo")
+    ebi = "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC{n}/fullTextXML"
+    write(st, "rows", lambda tx: tx.upsert_manifest([
+        mrow("epm-pmc1-waiting", url=ebi.format(n=1), text_path="text/epm-pmc1-waiting.md",
+             raw_path="raw/europepmc/epm-pmc1-waiting.xml"),               # neither file here
+        mrow("epm-pmc2-restored", url=ebi.format(n=2), text_path="text/epm-pmc2-restored.md",
+             raw_path="raw/europepmc/epm-pmc2-restored.xml"),              # text is here
+        mrow("epm-pmc3-raw-held", url=ebi.format(n=3), text_path="text/epm-pmc3-raw-held.md",
+             raw_path="raw/europepmc/epm-pmc3-raw-held.xml"),              # raw is here
+        mrow("epm-pmc4-nc", url=ebi.format(n=4), license="cc-by-nc",
+             text_path="text/epm-pmc4-nc.md"),                             # not default-eligible
+        mrow("umh-9", url="https://unmethours.com/question/9/x/",
+             text_path="text/umh-9.md"),                                   # an ordinary row
+        mrow("reg-waiting", url="https://example.org/law", text_path="text/reg-waiting.md")]))
+    (st.root / "text").mkdir(parents=True, exist_ok=True)
+    (st.root / "text" / "epm-pmc2-restored.md").write_text("x")
+    (st.root / "raw" / "europepmc").mkdir(parents=True, exist_ok=True)
+    (st.root / "raw" / "europepmc" / "epm-pmc3-raw-held.xml").write_text("<article/>")
+    with st.read() as v:
+        # the waiting pilot row and the waiting programme row; nothing else
+        assert corpus_stats.local_unavailable(v, st.root, {}, policy) == 2

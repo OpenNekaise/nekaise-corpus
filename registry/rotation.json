@@ -300,5 +300,12 @@
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-11-28: JSON {r: round-robin position over the enabled venues of registry/crossref_venues.json (sorted keys), s: {key: {d: the Crossref listing is asked from-deposit-date:<d> (absent: from the beginning), t: deposit timestamp (ms) of the last handled work (absent: none in this window yet; works deposited before t are skipped as handled), g: 10-hex sha1(DOI) hashes of EVERY handled work deposited at exactly t, accepted or skipped (the other works of that timestamp are examined, in whatever order Crossref lists them), s: date this pass started, w: date the last pass ended}}}. A Crossref cursor is never stored (it lives minutes). First pass = full history; then a pass every 7 days that starts 7 days before the stored window. A venue whose listing answers unexpectedly keeps its state. START = empty state."
+  },
+  "find_europepmc": {
+    "flag": "--cursor",
+    "next": "q=0 n=0 c=*",
+    "step": 0,
+    "dynamic": true,
+    "note": "NEW 2026-11-28: 'q=<index into find_europepmc.QUERIES (append-only)> n=<records of the completed pages of this pass over the query> c=<Europe PMC cursorMark of the page to read, * = first page>[ r=1 while the query is being replayed][ since=<walk start date>]', then 'watch:<date>' / 'watch:<since>:<until> q=.. n=.. c=..[ r=1]' (a pass every 7 days over the first-index and full-text dates since the last one, 3 days of overlap). Records are read in ascending full-text date order. A run that reaches --max inside a page leaves the cursor on that page and the next run reads it again (no position inside a page is stored). A query that ends below its reported hit count is replayed once from its first page, then HOLDS. The first run stamps since=<today>. Never EXHAUSTED. After appending a query re-aim to 'q=<its index> n=0 c=* since=<current watch date>'."
   }
 }

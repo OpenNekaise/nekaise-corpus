@@ -329,7 +329,7 @@ def decide(manifest: list[dict], reviewed_drop: dict[str, str], policy: dict[str
             continue
         tp = r.get("text_path")
         if not tp or not _text_exists(r):
-            if tp and compliance_common.is_programme_id(r["id"]):
+            if tp and registry.restoration_budgeted(r["id"]):
                 continue  # registry.programme_unavailable: restoration deferred/unrestorable
             drop[r["id"]] = "no-text"
             continue
@@ -362,7 +362,7 @@ def decide(manifest: list[dict], reviewed_drop: dict[str, str], policy: dict[str
     for r in manifest:
         if (r.get("status") == "ok" and r.get("sha256") and r["id"] not in drop
                 and (r["id"] not in protected or _usable_text(r))
-                and not (compliance_common.is_programme_id(r["id"]) and not _usable_text(r))):
+                and not (registry.restoration_budgeted(r["id"]) and not _usable_text(r))):
             by_sha.setdefault(r["sha256"], []).append(r)
     for twins in by_sha.values():
         if len(twins) < 2:

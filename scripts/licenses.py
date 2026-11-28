@@ -29,6 +29,31 @@ _RESTRICTIVE = re.compile(
 _LICENSE_TALK = re.compile(r"creative\s*commons|creativecommons|licen[cs]|\bcc[ -]?(?:by|0)\b",
                            re.I)
 
+_EXACT_TAGS = {"by": "cc-by", "by-sa": "cc-by-sa", "by-nc": "cc-by-nc", "by-nd": "cc-by-nd",
+               "by-nc-sa": "cc-by-nc-sa", "by-nc-nd": "cc-by-nc-nd", "zero": "cc0",
+               "mark": "public-domain"}
+
+
+def cc_exact(urls: list[str]) -> tuple[str, str] | tuple[None, None]:
+    """(exact licence tag, the URL as stated) when EVERY value is a canonical Creative Commons
+    licence / public-domain tool URL and all of them name ONE licence in ONE version — NC and
+    ND variants included, for the collect-all use class (cc_license() answers only the
+    open-use question). (None, None) when there is no value, a value is anything else, or two
+    values name different licences or versions: fail closed, the caller classifies
+    `unverified`."""
+    decided: dict[tuple[str, str], str] = {}
+    for value in urls:
+        match = _CC_URL.fullmatch(value.strip())
+        if match is None:
+            return None, None
+        kind = (match.group("lic") or match.group("pd")).lower()
+        decided.setdefault((kind, match.group("ver") or "1.0"), value.strip())
+    if len(decided) != 1:
+        return None, None
+    (kind, _version), url = next(iter(decided.items()))
+    return _EXACT_TAGS[kind], url
+
+
 def cc_license(rights: list[str]) -> tuple[str, str] | tuple[None, None]:
     """(licence tag, canonical licence URL) or (None, None) — FAIL-CLOSED, order-independent.
 
