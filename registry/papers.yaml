@@ -193087,3 +193087,59 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-27'
+  - id: arx-removal-of-multivariate-environmental-influenc
+    title: Removal of Multivariate Environmental Influences in Structural Health Monitoring
+      through Conditional Covariances and Supervised Learning
+    url: https://arxiv.org/pdf/2606.05026v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-06-03'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.05026
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.05026 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-effect-of-deck-deterioration-on-overall-system
+    title: Effect of Deck Deterioration on Overall System Behavior, Resilience and Remaining
+      Life of Composite Steel Girder Bridges
+    url: https://arxiv.org/pdf/1402.4180v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2014-02-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.1402.4180
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:1402.4180 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: oas-10-66816-pr5363221-53eb40a2
+    title: 'Communities LEAP: Modeling and Analysis of Potential Mount Hope Recreation
+      Center'
+    url: https://www.nlr.gov/docs/fy27osti/97310.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-01'
+    document_type: preprint
+    persistent_id: https://doi.org/10.66816/pr5363221
+    license_evidence: 'redirect: rights of requested copy https://www.nlr.gov/docs/fy27osti/97310.pdf
+      do not transfer to https://docs.nlr.gov/docs/fy27osti/97310.pdf; payload sha256=10e878285e6a9815d5a3babb66efc0827d7657bdc73c967aa449a9c3eb47ccd8;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://www.nlr.gov/docs/fy27osti/97310.pdf; version submittedVersion;
+      rights unknown]", "rights_verified_at": "2026-11-28", "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-28T00:36:19Z'
+    origin_ids: doi:10.66816/pr5363221 openalex:W7225339566
+    resolution: 'sim1: openalex+unpaywall location'
