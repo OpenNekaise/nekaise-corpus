@@ -274,6 +274,23 @@ def repository_contract_errors(config, backends: dict) -> list[str]:
         return [f"registry/repositories.json: {exc}"]
 
 
+def crossref_contract_errors(config, backends: dict) -> list[str]:
+    """registry/crossref_venues.json as PINNED with the data, validated like find_crossref loads
+    it (scripts/crossref_config.py). The document is required when a backend runs
+    find_crossref.py."""
+    import crossref_config
+    doc = config.documents.get("crossref_venues.json")
+    if doc is None:
+        configured = any(isinstance(cfg, dict) and cfg.get("script") == "find_crossref.py"
+                         for cfg in backends.values())
+        return (["registry/crossref_venues.json: missing from the pinned configuration"]
+                if configured else [])
+    try:
+        return [f"registry/crossref_venues.json: {e}" for e in crossref_config.validate(doc)]
+    except Exception as exc:
+        return [f"registry/crossref_venues.json: {exc}"]
+
+
 def staged_gate_contract_errors() -> list[str]:
     """Under PostgreSQL authority the round's gates are the staged set: the versioned claim
     check, lint, contracts, the test suite and the artifact gate — never the file store's SQLite
@@ -390,6 +407,7 @@ def main(argv=()) -> int:
     # vendor-literature config is control plane: schema errors must fail the round, not a fetch
     errors.extend(vendor_contract_errors(config))
     errors.extend(repository_contract_errors(config, backends))
+    errors.extend(crossref_contract_errors(config, backends))
     errors.extend(programme_config_errors(programme_docs, backends))
     errors.extend(host_policy_contract_errors(effective, policy))
     configured_scripts = {cfg["script"] for cfg in backends.values()}

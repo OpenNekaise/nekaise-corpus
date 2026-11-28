@@ -1,0 +1,213 @@
+{
+  "_readme": "Open proceedings and journals of the built environment harvested by scripts/find_crossref.py (backend find_crossref): the papers are enumerated through the Crossref REST API (api.crossref.org/works, the venue's DOI prefix and / or ISSNs, deposit-date order, cursor paging) and the PDFs are downloaded from the venue's own hosts. One entry per venue, vetted by hand: robots.txt of the landing path and of the PDF path (a Disallow for *, an AI / dataset crawler opt-out or a challenge page rejects the venue), the venue's copyright / licence statement and terms (a prohibition of systematic or bulk downloading rejects it), and sample PDFs fetched with the honest loader User-Agent (the answer must start with %PDF). `hosts` are the only hosts the finder and the loader may ask for this venue (landing pages, PDFs, every redirect hop). `pdf.mode` says how a PDF URL is obtained without guessing: `link` (a Crossref link of content-type application/pdf), `template` (a full-match rewrite of the DOI or of the Crossref landing URL), `landing` (ONE polite read of the landing page; the page must state this work's DOI or title, and its citation_pdf_url is taken); the result must fully match `pdf_pattern`. `relevance` is `all` for a venue dedicated to the built environment, `gate` for a general venue (title gate find_osti_aec.relevant). `types` are the Crossref work types kept. `crawl_delay` (minimum 2 s) paces the finder and the loader (scripts/build_corpus.py makes every configured host polite: serial, honest UA, per-run cap; a crf- row never leaves its venue's hosts and is robots-checked on every hop). Licence is classified per work (scripts/find_crossref.py rights): a Crossref licence entry counts only for the published version (content-version vor, valid start date in the past); `licence_statement` is a venue-wide statement that the review found to cover every paper (from `from_year` on); statements must agree, anything else is `unverified`. Collect regardless of licence: the licence decides the use class, never the download. `calibration` holds the numbers measured at review time. `backlog` lists venues that were looked at and not configured, with the reason.",
+  "_policy": {
+    "reject": "robots.txt Disallow covering the landing or PDF path for *; robots.txt Disallow (or Content-Signal ai-train=no) for AI / dataset crawlers; a WAF / JS challenge or an HTTP refusal (403, 202, 429) to the honest tool User-Agent on robots.txt, the landing page or the PDF; terms that prohibit systematic or bulk downloading or text and data mining, or that restrict access to registered users",
+    "go": "works registered at Crossref, PDFs openly downloadable from the venue's own host with an honest User-Agent, no prohibition found; rights are recorded per work"
+  },
+  "venues": {
+    "isarc": {
+      "name": "ISARC Proceedings (International Symposium on Automation and Robotics in Construction, IAARC)",
+      "source": "crossref_isarc",
+      "filter": {
+        "prefix": "10.22260"
+      },
+      "types": [
+        "proceedings-article"
+      ],
+      "hosts": [
+        "www.iaarc.org"
+      ],
+      "pdf": {
+        "mode": "landing",
+        "match": "(?i)^https?://www\\.iaarc\\.org/(publications/[^?#\\s]+\\.html)$",
+        "url": "https://www.iaarc.org/\\1",
+        "landing_pattern": "^https://www\\.iaarc\\.org/publications/[^?#\\s]+\\.html$"
+      },
+      "pdf_pattern": "^https://www\\.iaarc\\.org/publications/fulltext/[^?#\\s/]+\\.pdf$",
+      "crawl_delay": 2,
+      "topic": "construction",
+      "relevance": "all",
+      "language": "en",
+      "enabled": true,
+      "rights": {
+        "robots": "https://www.iaarc.org/robots.txt (2026-11-28): 'User-agent: *' with an empty 'Disallow:' (everything allowed); no Crawl-delay; no AI-crawler group; no Content-Signal.",
+        "terms_url": "https://www.iaarc.org/isarc-2026/review-and-publication-process-2026",
+        "terms_excerpt": "'Papers with be published as part of the ISARC proceeding series (ISSN 2413-5844) Proceedings and paper will be published Open Access through the repository ISARC Proceedings'. Every page footer: '(c) 1984-2024 The International Association for Automation and Robotics in Construction (IAARC)'. No reuse licence is stated on the site, on the landing pages, in Crossref (no licence entry on any of the 5,378 works) or in the sampled PDFs: every work is `unverified`. No terms-of-use page and no download prohibition was found on www.iaarc.org/publications/.",
+        "samples": [
+          "https://www.iaarc.org/publications/fulltext/FFACE-ISARC15-3000387.pdf: HTTP 200 application/pdf, 672,043 bytes, %PDF-1.5 (honest loader UA, 2026-11-28)",
+          "https://www.iaarc.org/publications/fulltext/FFACE-ISARC15-3024536.pdf: HTTP 200 application/pdf, 511,285 bytes, %PDF-1.5 (honest loader UA, 2026-11-28)"
+        ],
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      },
+      "calibration": "2026-11-28: Crossref lists 5,331 proceedings articles (1984-2026; busiest deposit day 695 works). All 5,331 landing URLs match pdf.match. Two dry walks read 45 landing pages: 45 gave a citation_pdf_url on www.iaarc.org/publications/fulltext/ (the page states the work's DOI in dc.identifier); 12 of the 5,331 titles are front matter; 1 of 47 examined works had a known title; no work is held by DOI. Licence: unverified (no licence entry in Crossref)."
+    },
+    "itcon": {
+      "name": "Journal of Information Technology in Construction (ITcon)",
+      "source": "crossref_itcon",
+      "filter": {
+        "prefix": "10.36680"
+      },
+      "types": [
+        "journal-article"
+      ],
+      "hosts": [
+        "www.itcon.org"
+      ],
+      "pdf": {
+        "mode": "landing",
+        "match": "(?i)^https?://(?:www\\.)?itcon\\.org/(?:paper/)?(\\d{4}/\\d{1,4})/?$",
+        "url": "https://www.itcon.org/paper/\\1",
+        "landing_pattern": "^https://www\\.itcon\\.org/paper/\\d{4}/\\d{1,4}$"
+      },
+      "pdf_pattern": "^https://www\\.itcon\\.org/papers/[^?#\\s/]+\\.pdf$",
+      "crawl_delay": 2,
+      "topic": "construction",
+      "relevance": "all",
+      "language": "en",
+      "licence_statement": {
+        "tag": "cc-by",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "from_year": 2019,
+        "source_url": "https://www.itcon.org/for-authors",
+        "evidence": "'ITcon copyright policy: From the beginning of 2009 ITcon has adopted a more explicit copyright policy by using the Creative Commons licence CC-BY for all its full text articles' (the page links http://creativecommons.org/licenses/by/4.0/); the sampled PDFs state on page 1 'This is an open access article distributed under the terms of the Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/)'. The Crossref prefix covers volumes 2019 onward only."
+      },
+      "enabled": true,
+      "rights": {
+        "robots": "https://www.itcon.org/robots.txt (2026-11-28): HTTP 404 (the site's HTML not-found page): no robots.txt, so no exclusion (RFC 9309); https://itcon.org/robots.txt: the same 404.",
+        "terms_url": "https://www.itcon.org/about",
+        "terms_excerpt": "about: 'Journal of Information Technology in Construction is a Diamond Open Access journal which means that all publish material that is made available online in digital format, is free of charge for readers and authors and does not allow commercial and for-profit re-use. Users are allowed to read, download, copy, distribute, print, search, or link to the full texts of the articles, or use them for any other lawful purpose, without asking prior permission from the publisher or the author. This is in accordance with the BOAI definition of Open Access. The copyright of the articles remains with the authors, from the start of 2009 using the Creative Commons Attribution licence.' The first sentence is the general definition of the Diamond publishing model (its link goes to the Wikipedia article); the licence the journal grants per article is CC BY 4.0, stated on the for-authors page, in each sampled PDF and in the Crossref records (387 of 403 carry https://creativecommons.org/licenses/by/4.0/). No prohibition of automated or bulk download was found.",
+        "samples": [
+          "https://www.itcon.org/papers/2019_28-ITcon-Nath.pdf: HTTP 200 application/pdf, 1,814,970 bytes, %PDF-1.7 (honest loader UA, 2026-11-28)",
+          "https://www.itcon.org/papers/2019_32-ITcon-Chowdhury.pdf: HTTP 200 application/pdf, 512,597 bytes, %PDF-1.7; page 1 states CC BY 4.0 (honest loader UA, 2026-11-28)"
+        ],
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      },
+      "calibration": "2026-11-28: Crossref lists 394 journal articles (2019-2026). 393 landing URLs match pdf.match (1 is a /redirect/ record). Three dry walks read 19 landing pages: 19 gave a citation_pdf_url on www.itcon.org/papers/ (the page states the title, not the DOI: matched by title); 2 titles are retraction notices (skipped). Licence: the 12 sampled 2024 works carry a Crossref licence for the published version (vor) and classify cc-by; the 2019 works carry none and classify cc-by through the venue statement."
+    },
+    "iglc": {
+      "name": "IGLC Proceedings (Annual Conference of the International Group for Lean Construction)",
+      "source": "crossref_iglc",
+      "filter": {
+        "prefix": "10.24928"
+      },
+      "types": [
+        "proceedings-article"
+      ],
+      "hosts": [
+        "www.iglc.net",
+        "iglcstorage.blob.core.windows.net"
+      ],
+      "pdf": {
+        "mode": "template",
+        "from": "landing",
+        "match": "(?i)^https?://(?:www\\.)?iglc\\.net/papers/details/(\\d+)/?$",
+        "url": "https://www.iglc.net/papers/details/\\1/pdf"
+      },
+      "pdf_pattern": "^https://www\\.iglc\\.net/papers/details/\\d+/pdf$",
+      "crawl_delay": 2,
+      "topic": "construction",
+      "relevance": "all",
+      "language": "en",
+      "enabled": true,
+      "rights": {
+        "robots": "https://www.iglc.net/robots.txt (2026-11-28; iglc.net redirects to www.iglc.net): 'User-agent: *' disallows /manage/, /django-admin/, /accounts/ only; /papers/ is not disallowed; no Crawl-delay; no AI-crawler group; Sitemap https://www.iglc.net/sitemap.xml. The PDF route /papers/details/<n>/pdf answers 302 to the association's Azure blob container iglcstorage.blob.core.windows.net/papers/, whose robots.txt answers HTTP 404 (no exclusion).",
+        "terms_url": "https://www.iglc.net/copyright/",
+        "terms_excerpt": "'IGLC paper authors transfer the copyright of their papers to the Editor(s) of the Conference Proceedings upon acceptance for publication. However, authors retain all propriety rights (such as patent rights) in their papers other than the copyright transferred to the proceeding Editor(s). IGLC papers can be freely distributed as long as they are kept in their original form. Specifically, it is not necessary to request permission to add IGLC papers into institutional repositories, neither from the IGLC nor from the proceeding editors.' A free-distribution statement, not a licence of the vocabulary; Crossref carries no licence entry: every work is `unverified`.",
+        "samples": [
+          "https://www.iglc.net/papers/details/1367/pdf -> 302 https://iglcstorage.blob.core.windows.net/papers/iglc-e16101d8-a2b9-45f2-8c2e-9ef3882e8ff9.pdf: HTTP 200 application/pdf, 1,361,071 bytes, %PDF-1.6 (honest loader UA, 2026-11-28)",
+          "https://www.iglc.net/papers/details/2006/pdf -> 302 blob: HTTP 200 application/pdf, 293,338 bytes, %PDF-1.7 (honest loader UA, 2026-11-28)",
+          "https://iglc.net/Papers/Details/1371/pdf -> 301 www.iglc.net -> 302 blob: HTTP 200 application/pdf, 602,469 bytes, %PDF-1.3 (honest loader UA, 2026-11-28)"
+        ],
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      },
+      "calibration": "2026-11-28: Crossref lists 1,330 proceedings articles (deposits 2017-2026; busiest deposit day 156 works). 1,213 landing URLs are iglc.net/Papers/Details/<n> and give the PDF URL by template; 117 are LC3 2017 papers whose landing page is on itc.scix.net (skipped: not this venue's host). Full dry walk of the listing (7 Crossref pages, no venue request): 1,207 new, 117 without a PDF route, 5 held by DOI, 1 with a known title. Licence: unverified."
+    },
+    "iafss": {
+      "name": "Fire Safety Science (Proceedings of the IAFSS International Symposia)",
+      "source": "crossref_iafss",
+      "filter": {
+        "prefix": "10.3801"
+      },
+      "types": [
+        "journal-article"
+      ],
+      "hosts": [
+        "publications.iafss.org"
+      ],
+      "pdf": {
+        "mode": "template",
+        "from": "doi",
+        "match": "^10\\.3801/iaf(?:ss|fs)\\.fss\\.(\\d{1,2})-(\\d{1,4})$",
+        "url": "https://publications.iafss.org/publications/fss/\\1/\\2/view/fss_\\1-\\2.pdf"
+      },
+      "pdf_pattern": "^https://publications\\.iafss\\.org/publications/fss/\\d{1,2}/\\d{1,4}/view/fss_\\d{1,2}-\\d{1,4}\\.pdf$",
+      "crawl_delay": 2,
+      "topic": "architecture",
+      "relevance": "all",
+      "language": "en",
+      "enabled": true,
+      "rights": {
+        "robots": "https://publications.iafss.org/robots.txt (2026-11-28): HTTP 404 (Apache not-found page): no robots.txt, so no exclusion (RFC 9309).",
+        "terms_url": "https://publications.iafss.org/publications/fss/info",
+        "terms_excerpt": "Every page and every sampled PDF: 'Copyright (c) International Association for Fire Safety Science'. No reuse licence, no terms-of-use page and no download prohibition was found on publications.iafss.org; Crossref carries no licence entry: every work is `unverified`. The landing URLs Crossref holds (iafss.haifire.com, www.iafss.org/publications/...) are dead (DNS failure / HTTP 404), so the PDF URL is built from the DOI: 10.3801/iafss.fss.<volume>-<first page> is the page publications.iafss.org/publications/fss/<volume>/<first page>, whose 'View Article' link is .../view/fss_<volume>-<first page>.pdf.",
+        "samples": [
+          "https://publications.iafss.org/publications/fss/6/445/view/fss_6-445.pdf: HTTP 200 application/pdf, 728,488 bytes, %PDF-1.6 (honest loader UA, 2026-11-28)",
+          "https://publications.iafss.org/publications/fss/6/219/view/fss_6-219.pdf: HTTP 200 application/pdf, 488,284 bytes, %PDF-1.6 (honest loader UA, 2026-11-28)"
+        ],
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      },
+      "calibration": "2026-11-28: Crossref lists 1,249 journal articles (volumes 1-11, 1986-2014; busiest deposit day 438 works). Every DOI is 10.3801/iafss.fss.<v>-<p> or the misspelled 10.3801/iaffs.fss.<v>-<p> (86 works of volume 10) and gives the PDF URL by template; the template answered %PDF for one sampled paper of each of volumes 1, 3, 5, 6 (2), 8, 9, 10 and 11. Full dry walk of the listing (7 Crossref pages, no venue request): 1,158 new, 89 with a known title (the volume-10 papers are registered under both spellings of the prefix; the second copy is dropped by title), 1 held by DOI, 1 without a title. Licence: unverified."
+    }
+  },
+  "backlog": [
+    {
+      "name": "E3S Web of Conferences / MATEC Web of Conferences (EDP Sciences)",
+      "status": "rejected",
+      "reason": "2026-11-28: www.e3s-conferences.org and www.matec-conferences.org answer HTTP 403 to the honest tool User-Agent (63,416 CC BY works under ISSN 2267-1242 alone). A refusal is a hard stop: no other client, identity or mirror (Codex ruling 2026-11-28). An independently deposited repository copy is a matter for the repository finders, with its own access and rights review."
+    },
+    {
+      "name": "MDPI journals (Buildings, Energies, Sustainability ...)",
+      "status": "rejected",
+      "reason": "2026-11-28: www.mdpi.com answers HTTP 403 to the honest tool User-Agent (robots.txt included)."
+    },
+    {
+      "name": "Springer / SpringerOpen (link.springer.com)",
+      "status": "rejected",
+      "reason": "2026-11-28: robots.txt has a Disallow for a named AI crawler (Amazonbot) covering /content/pdf/: an AI-training opt-out under robots_policy.ai_training_refused."
+    },
+    {
+      "name": "Frontiers in Built Environment (ISSN 2297-3362) / Frontiers in Sustainable Cities (2624-9634) / Frontiers in Energy Research (2296-598X)",
+      "status": "later",
+      "reason": "2026-11-28: robots.txt of www.frontiersin.org allows / for * (only /images/, /production/, /review/, /mail/, /admin/ are disallowed), no Crawl-delay, no AI-crawler group; https://www.frontiersin.org/about/open-access states 'Frontiers' articles, Research Topics, and ebooks are published under the CC-BY license'; Crossref carries https://creativecommons.org/licenses/by/4.0/ for the published version (vor) on the sampled works; the PDF is https://www.frontiersin.org/articles/<DOI>/pdf (200 application/pdf to the honest UA). NOT configured because the site's Terms and Conditions page (https://www.frontiersin.org/legal/terms-and-conditions) is rendered by JavaScript and could not be read with the static honest client (no headless browser): whether it restricts automated bulk download is not established. Relevance sampling (200 works each, title gate find_osti_aec.relevant): Built Environment 2,382 works, 108 of 198 pass the gate although the journal is dedicated (use relevance all), 1 held by DOI; Sustainable Cities 1,160 works, 47 of 198 pass (use the gate), 1 held; Energy Research 6,903 works, not sampled. Configuring www.frontiersin.org also makes it a polite loader host for the OpenAlex rows that already point there: review that side effect when enabling."
+    },
+    {
+      "name": "CumInCAD / eCAADe, CAADRIA, ACADIA, SIGraDi (Crossref prefix 10.52842, papers.cumincad.org)",
+      "status": "rejected",
+      "reason": "2026-11-28: robots.txt is clean and names a sitemap (19,333 pages; 10,028 works at Crossref), but every paper page answers 302 to /verification.php: 'Verification Required. To protect our academic resources from automated bots and ensure optimal performance for researchers worldwide, we need to verify one time that you're a human visitor.' A human-verification gate is a hard stop; it is not submitted or worked around."
+    },
+    {
+      "name": "ISES conference proceedings: EuroSun, Solar World Congress (Crossref prefix 10.18086, proceedings.ises.org)",
+      "status": "later",
+      "reason": "2026-11-28: 3,017 proceedings articles at Crossref, no licence entry, landing URLs http://proceedings.ises.org/citation?doi=<id>. Relevance sampling of 200 works: 62 pass the title gate (solar district heating, building-integrated PV, daylighting, heat pumps), 0 held by DOI; the rest is PV materials, solar resource and CSP. Not reviewed yet: robots.txt, terms and the PDF route of proceedings.ises.org. Needs relevance gate."
+    },
+    {
+      "name": "Linkoping University Electronic Press conference proceedings (Crossref prefix 10.3384, ecp.ep.liu.se / ep.liu.se)",
+      "status": "later",
+      "reason": "2026-11-28: 3,527 proceedings articles under the prefix, of every subject (CLARIN, ice hockey analytics, cryptology ...). scripts/find_modelica_conf.py already sweeps this prefix for the Modelica conferences: a venue here must exclude those containers (skip_container) so that nothing is harvested twice. The built-environment part is the SIMS conference series (simulation of energy and process systems): 45 of 200 sampled works pass the title gate, 1 held. Newer records carry a Crossref PDF link on ecp.ep.liu.se (OJS); older ones only an ep.liu.se landing page. Needs a container allow-list and its own host review."
+    },
+    {
+      "name": "LC3 / CIB W78 / EG-ICE papers on itc.scix.net (117 LC3-2017 works under the IGLC prefix 10.24928 have their landing page there)",
+      "status": "later",
+      "reason": "2026-11-28: not reviewed. itc.scix.net answers 404 for robots.txt; it runs the same SciX software as papers.cumincad.org, which gates paper pages behind a human-verification page: check that first."
+    },
+    {
+      "name": "SAGE journals (for example Building Services Engineering Research and Technology, ISSN 0143-6244)",
+      "status": "rejected",
+      "reason": "2026-11-28: robots.txt of journals.sagepub.com (readable, HTTP 200) has 'Disallow: /' groups for GPTBot, CCBot and Google-Extended: an AI-training opt-out under robots_policy.ai_training_refused, which is the deciding reason. Codex asked for the actual text-and-data-mining terms before a refusal is recorded: the Crossref records name https://journals.sagepub.com/page/policies/text-and-data-mining-license, and that page answers HTTP 403 with a Cloudflare 'Just a moment...' JavaScript challenge to the honest tool User-Agent, so the terms could NOT be read and were not obtained another way. The articles are subscription content apart from a hybrid open-access minority."
+    }
+  ]
+}

@@ -293,5 +293,12 @@
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-10-02: 'q=<index into find_zenodo_sim.QUERIES (append-only)> p=<page of 25>'; query-major to the last short page; HOLD on 429/unexpected; EXHAUSTED past the last query (append queries and re-aim to continue)."
+  },
+  "find_crossref": {
+    "flag": "--cursor",
+    "next": "START",
+    "step": 0,
+    "dynamic": true,
+    "note": "NEW 2026-11-28: JSON {r: round-robin position over the enabled venues of registry/crossref_venues.json (sorted keys), s: {key: {d: the Crossref listing is asked from-deposit-date:<d> (absent: from the beginning), t: deposit timestamp (ms) of the last handled work (absent: none in this window yet; works deposited before t are skipped as handled), h: 10 hex chars of sha1(DOI) of that work (the walk goes on after it among the works deposited at exactly t), s: date this pass started, w: date the last pass ended}}}. A Crossref cursor is never stored (it lives minutes). First pass = full history; then a pass every 7 days that starts 7 days before the stored window. A venue whose listing answers unexpectedly keeps its state. START = empty state."
   }
 }

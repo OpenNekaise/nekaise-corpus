@@ -120,7 +120,8 @@ PREFIX_GENRE = [
     (("wikipedia",), "encyclopedic"),
     (("gov_uk", "sdz_at", "hdz_at", "ademe", "bri_jp", "nilim_jp"), "international_bodies"),
     # repo_*: find_repo (registry/repositories.json)
-    (("kitopen", "ojs_", "repo_"), "research_papers"),
+    # crossref_*: find_crossref (registry/crossref_venues.json)
+    (("kitopen", "ojs_", "repo_", "crossref_"), "research_papers"),
     (("gov_", "doe", "eere", "epa", "fhwa", "fema", "usgs", "osha", "gsa", "nps", "hud", "usda",
       "wbdg", "nist", "nasa", "ornl", "sandia", "access_board", "noaa", "usbr"), "us_gov_lab_reports"),
 ]

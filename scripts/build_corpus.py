@@ -327,7 +327,8 @@ POLITE_HOSTS = POLITE_HOSTS | frozenset(ojs_sites.HOSTS)
 # the paced defaults, and a refusal is never retried through another client. A finder that
 # wants its rows robots-checked appends its id prefix here.
 # rep-: find_repo rows (university repositories, registry/repositories.json)
-ROBOTS_CHECKED_PREFIXES: tuple[str, ...] = ("ojs-", "rep-")
+# crf-: find_crossref rows (open AEC venues listed through Crossref, registry/crossref_venues.json)
+ROBOTS_CHECKED_PREFIXES: tuple[str, ...] = ("ojs-", "rep-", "crf-")
 ROBOTS_MAX_DELAY = 15.0
 
 
@@ -817,6 +818,59 @@ def repository_deferral(sid: str, url: str, source: str | None = None) -> str | 
     if source is not None and host not in REPOSITORY_SOURCE_HOSTS.get(source, frozenset()):
         return (f"{host} is not a reviewed host of the repository of source {source} "
                 "(registry/repositories.json)")
+    return None
+
+
+# Crossref venues (find_crossref, scripts/crossref_config.py; reviewed 2026-11-28): the hosts
+# of every configured venue (enabled or not) are polite hosts with the protections of the
+# repository hosts above — serial, paced at the configured crawl delay, honest UA only, a
+# per-run cap of about RUN_SECONDS of downloads, a challenge opens the per-run circuit. A `crf-`
+# row is downloaded only from the reviewed hosts of ITS venue (download URL, every redirect hop
+# and every robots.txt redirect: download_one -> Hops.hosts) and is robots-checked on every hop
+# (ROBOTS_CHECKED_PREFIXES). With no usable configuration, or on any other host, it is DEFERRED
+# (no request, no manifest change).
+CROSSREF_HOSTS: set[str] = set()
+CROSSREF_SOURCE_HOSTS: dict[str, frozenset[str]] = {}
+CROSSREF_CONFIG_ERROR = ""
+CROSSREF_PREFIX = "crf-"
+
+
+def apply_crossref_hosts(hosts: dict[str, dict]) -> None:
+    global POLITE_HOSTS
+    for host, limits in hosts.items():
+        HOST_CONCURRENCY[host] = 1
+        HOST_DELAY[host] = max(HOST_DELAY.get(host, 0.0), float(limits["delay"]))
+        HOST_UA[host] = HONEST_UA
+        HOST_RUN_CAP[host] = min(HOST_RUN_CAP.get(host, int(limits["cap"])), int(limits["cap"]))
+    POLITE_HOSTS = POLITE_HOSTS | frozenset(hosts)
+    CROSSREF_HOSTS.update(hosts)
+
+
+try:  # venue hosts declare their politeness once, in registry/crossref_venues.json
+    import crossref_config
+    _venues = crossref_config.load_config()
+    apply_crossref_hosts(crossref_config.loader_hosts(_venues))
+    CROSSREF_SOURCE_HOSTS.update(crossref_config.source_hosts(_venues))
+except Exception as exc:
+    CROSSREF_CONFIG_ERROR = f"{type(exc).__name__}: {exc}"[:200]
+    if not isinstance(exc, FileNotFoundError):  # absent: a checkout without the find_crossref vein
+        print(f"crossref_venues.json host settings not applied, crf- rows are deferred: {exc}",
+              file=sys.stderr)
+
+
+def crossref_deferral(sid: str, url: str, source: str | None = None) -> str | None:
+    """Why a `crf-` row must not be requested now, or None. With its source, the URL must be on
+    THAT venue's reviewed hosts."""
+    if not sid.startswith(CROSSREF_PREFIX):
+        return None
+    if CROSSREF_CONFIG_ERROR:
+        return f"venue policy configuration unavailable ({CROSSREF_CONFIG_ERROR})"
+    host = host_policy.canonical_host(url)
+    if host not in CROSSREF_HOSTS:
+        return f"{host} is not a host of a configured venue (registry/crossref_venues.json)"
+    if source is not None and host not in CROSSREF_SOURCE_HOSTS.get(source, frozenset()):
+        return (f"{host} is not a reviewed host of the venue of source {source} "
+                "(registry/crossref_venues.json)")
     return None
 
 
@@ -1591,7 +1645,7 @@ def download_one(src: dict) -> dict:
     url = src["url"]
     host = host_policy.canonical_host(url)
     programme = is_programme_row(sid)
-    if why := repository_deferral(sid, url, source):
+    if why := repository_deferral(sid, url, source) or crossref_deferral(sid, url, source):
         rec["_deferred"] = why
         return rec
     if programme and not PROGRAMME.admit(sid):
@@ -1603,6 +1657,8 @@ def download_one(src: dict) -> dict:
                 if programme else None, sid=sid)
     if sid.startswith(REPOSITORY_PREFIX):
         hops.hosts = REPOSITORY_SOURCE_HOSTS.get(source, frozenset())
+    if sid.startswith(CROSSREF_PREFIX):
+        hops.hosts = CROSSREF_SOURCE_HOSTS.get(source, frozenset())
     _hops.value = hops
     try:
         if "ec.europa.eu/research/participants/documents/downloadPublic" in url:

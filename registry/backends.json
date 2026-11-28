@@ -542,5 +542,21 @@
     "enabled": true,
     "required": false,
     "reason": "NEW 2026-10-02: Zenodo records API, 29 append-only building energy / physical simulation queries (EnergyPlus, OpenStudio, Modelica, TRNSYS, IDA ICE, BOPTEST, UBEM, co-simulation, digital twins, MPC/RL, Radiance, hygrothermal, CFD, CONTAM, calibration; de/fr/es/it), open-access publications with a PDF and a building-science title; licence from metadata.license.id (exact CC tag incl. NC/ND, else unverified); 1 request per 2.5 s, HTTP 429 holds; required=false"
+  },
+  "find_crossref": {
+    "script": "find_crossref.py",
+    "args": [
+      "--venues",
+      "2",
+      "--pages",
+      "3",
+      "--landings",
+      "60",
+      "--max",
+      "120"
+    ],
+    "enabled": true,
+    "required": false,
+    "reason": "NEW 2026-11-28 (Codex wave decision P3): open proceedings and journals of the built environment, enumerated through the Crossref REST API (deposit-date order, cursor paging within a run, one request per second, the repository's polite-pool contact) and downloaded from each venue's own reviewed hosts; one config-driven finder (registry/crossref_venues.json, a rights record per venue: robots.txt, terms, sample downloads; an AI-crawler opt-out, a challenge or an HTTP refusal rejects a venue). Enabled 2026-11-28: ISARC (10.22260, www.iaarc.org; 5,331 papers; PDF from one landing-page read, 45 of 45 sampled pages gave it), ITcon (10.36680, www.itcon.org; 394 articles; landing-page read; CC BY 4.0 in Crossref for the published version), IGLC (10.24928, www.iglc.net; 1,330 papers of which 117 LC3-2017 papers live on itc.scix.net and are skipped; PDF URL from the landing URL), IAFSS Fire Safety Science (10.3801, publications.iafss.org; 1,249 papers; PDF URL from the DOI, the Crossref landing URLs are dead). Full dry walks 2026-11-28: IGLC 1,207 new, IAFSS 1,158 new (89 dropped as title duplicates), all unverified; ISARC and ITcon walk at the landing-page budget. Two venues per round, round-robin, at 2 s per venue host; a known DOI, title or URL costs no venue request; a malformed Crossref answer keeps that venue's state, a refused landing page stops its walk before that work; licence per work (Crossref licence of the published version and / or the venue statement, all agreeing, else unverified); loader hosts polite (serial, honest UA, ~4.5 min per host and run), every hop of a crf- row robots-checked and kept on its venue's hosts; after the history a pass every 7 days with a 7-day overlap, never EXHAUSTED; required=false"
   }
 }

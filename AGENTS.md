@@ -142,6 +142,10 @@ Google Patents sitemap (the biggest open vein) · `find_wiki.py` multilingual Wi
 `find_scielo.py` AEC journals of seven robots-reviewed SciELO collections (Brazil, Mexico,
 Argentina, Portugal, Costa Rica, South Africa, Colombia; the biggest Portuguese and Spanish
 built-environment vein; licence per article, weekly sweep) · `find_ibpsa.py` IBPSA building-simulation proceedings (captcha-paced) ·
+`find_crossref.py` open built-environment proceedings and journals listed through the Crossref
+REST API and fetched from each venue's own reviewed hosts (`registry/crossref_venues.json`, a
+rights record per venue: ISARC, ITcon, IGLC, IAFSS Fire Safety Science; deposit-date window
+cursor, licence per work for the published version, then a weekly overlapping watch) ·
 `find_ojs.py` open-access AEC journals and proceedings on Open Journal Systems via OAI-PMH (the
 reviewed, multilingual venue list is `scripts/ojs_sites.py`; licence per record, backfill then a
 weekly watch cycle) ·

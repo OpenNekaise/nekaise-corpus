@@ -87,6 +87,7 @@ INHERITED_LOCK_ENV = ops.INHERITED_LOCK_ENV
 # Git-owned configuration and policy documents; a store never writes them.
 CONFIG_FILES = ("backends.json", "eligibility.json", "vendors.json", "host_policy.json",
                 "regdocs.json", "eurlex.json", "esef.json", "repositories.json",
+                "crossref_venues.json",
                 "domains/modelica.json",
                 "domains/energy-physical-modeling.json", "domains/sources.json",
                 "domains/building-controls.json", "domains/expansion.json")
