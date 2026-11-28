@@ -193519,3 +193519,71 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-28'
+  - id: arx-opentie-open-vocabulary-sequential-rebar-tying
+    title: 'OpenTie: Open-vocabulary Sequential Rebar Tying System'
+    url: https://arxiv.org/pdf/2509.00064v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2025-08-26'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2509.00064
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2509.00064 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-recognizing-and-reconstructing-a-multi-unit-fl
+    title: Recognizing and Reconstructing a Multi-Unit Floor Plan
+    url: https://arxiv.org/pdf/2408.01526v2
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-08-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2408.01526
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2408.01526 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-towards-graph-based-deep-learning-for-map-gene
+    title: 'Towards Graph-Based Deep Learning for Map Generalization: Insights from
+      Building Footprints Simplification and Aggregation'
+    url: https://arxiv.org/pdf/2606.19956v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.19956
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.19956 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-pcfootprint-a-large-scale-dataset-and-benchmar
+    title: 'PCFootprint: A Large-Scale Dataset and Benchmark for Vectorized Building
+      Footprint Extraction from Aerial LiDAR Point Clouds'
+    url: https://arxiv.org/pdf/2606.20455v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.20455
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.20455 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
