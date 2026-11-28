@@ -1,5 +1,7 @@
 import copy
+import itertools
 import json
+import re
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -772,6 +774,23 @@ XMD = dict(copy.deepcopy(CFG), platform="xmetadissplus", languages=["de", "en"],
            sets=["dnbdelivery"], all_sets=[], types="thesis|report|conferenceobject",
            relevant_fields={"thesis.degree.grantor.department": "^Fak0[23]$"},
            open_access={"field": "ddb.access", "pattern": "^free$"})
+NOTT = "repository.nottingham.ac.uk"
+METS = dict(copy.deepcopy(CFG), platform="dspace-mets", languages=["en"],
+            source="repo_mets_x", oai=f"https://{NOTT}/server/oai/request", hosts=[NOTT],
+            fulltext_pattern=r"^https://repository\.nottingham\.ac\.uk/bitstreams/"
+                             r"[0-9a-f-]{36}/download$",
+            sets=["col_theses"], all_sets=[], types="thesis",
+            relevant_fields={"dc.relation.orgunit": "Architecture and Built Environment"},
+            ignore_fields=["dspace.accessStatus"])
+METS.pop("open_access")
+LUND = dict(copy.deepcopy(CFG), platform="lund-mods", languages=["sv", "en"],
+            source="repo_lund_x", oai="https://lup.lub.lu.se/student-papers/oai",
+            hosts=["lup.lub.lu.se"],
+            fulltext_pattern=r"^https://lup\.lub\.lu\.se/student-papers/record/[0-9]+/file/"
+                             r"[0-9]+\.pdf$",
+            sets=["Technology"], all_sets=[], types="*",
+            relevant_fields={"lup.department": "Civil Engineering|Architecture and Built"})
+LUND.pop("open_access")
 
 
 def fixture(name: str) -> str:
@@ -805,8 +824,11 @@ def test_new_platforms_validate_and_each_names_its_metadata_format():
     assert set(find_repo.PLATFORMS) == set(find_repo.ADAPTERS)
     assert {p: a.prefix for p, a in find_repo.ADAPTERS.items()} == {
         "dspace-xoai": "xoai", "oai-dc": "oai_dc", "pure-mods": "mods",
-        "xmetadissplus": "xMetaDissPlus"}
-    for cfg in (PURE, OAI_DC, PROJECTS, XMD):
+        "xmetadissplus": "xMetaDissPlus", "dspace-mets": "mets", "lund-mods": "mods"}
+    # one platform reads a second format in step with the first
+    assert {p: a.supplement[0] for p, a in find_repo.ADAPTERS.items() if a.supplement} == {
+        "dspace-mets": "dim"}
+    for cfg in (PURE, OAI_DC, PROJECTS, XMD, METS, LUND):
         assert find_repo.validate({"repositories": {"x": cfg}}) == [], cfg["platform"]
     for bad, needle in (("(", "skip_files"), ("*", "skip_files cannot")):
         errors = find_repo.validate({"repositories": {"x": dict(PURE, skip_files=bad)}})
@@ -1042,8 +1064,9 @@ def test_student_projects_skip_assessment_forms_and_gate_by_education():
     ("Master's Thesis", True), ("Master’s thesis", True), ("Bachelor thesis", True),
     ("Bachelors project", True), ("Final report", True), ("Thesis 2", True),
     ("Afgangsprojekt", True), ("MASTER THESIS", True), ("Masterarbeit", True),
+    ("Examensarbete", True), ("Tesis doctoral", True), ("Tesi doctoral", True),
     ("Master thesis on timber bridges", False), ("Report on concrete durability", False),
-    ("Masterplan Aalborg", False),
+    ("Masterplan Aalborg", False), ("Examensarbete om betong", False),
 ])
 def test_generic_titles_of_two_records_never_collide(title, generic):
     assert bool(find_repo.GENERIC_TITLE.fullmatch(registry.norm(title))) == generic
@@ -1242,3 +1265,326 @@ def test_every_live_repository_source_has_its_reviewed_hosts():
     assert not build_corpus.REPOSITORY_CONFIG_ERROR
     assert build_corpus.REPOSITORY_SOURCE_HOSTS == {
         cfg["source"]: frozenset(cfg["hosts"]) for cfg in live.values()}
+
+
+# --------------------------------------------------------------------------------------------
+# dspace-mets (METS files + DIM fields, two formats read in step) and lund-mods
+METS_PAGE, DIM_PAGE, LUND_PAGE = ("mets_nottingham_page.xml", "dim_nottingham_page.xml",
+                                  "lund_mods_page.xml")
+AIR = "Experimental investigation of an indoor air purification"
+PLACES = "Public places: the retail-oriented public realm"
+BYGG = "Bygg- och rivningsavfall"
+STATUS = 'access-status">unknown<'
+NO = '<mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>'
+
+
+def _pair(mets: str, dim: str, platform: str = "dspace-mets") -> list:
+    records, token = find_repo.parse_page(mets.encode(), has_token=False, platform=platform)
+    extra, more = find_repo.parse_page(dim.encode(), has_token=False, platform=platform,
+                                       supplement=True)
+    find_repo.pair_pages(records, extra, token, more, find_repo.ADAPTERS[platform])
+    return records
+
+
+def read_pair(mets: str, dim: str, cfg: dict, setspec: str = "x") -> Titles:
+    out = Titles()
+    for element in _pair(mets, dim, cfg["platform"]):
+        fields, _ = find_repo.adapter_of(cfg).read(element, TODAY)
+        out[fields["dc.title"][0]] = find_repo.candidate(element, "x", cfg, TODAY, setspec)
+    return out
+
+
+def _last(text: str) -> str:
+    """A recorded page as the last page of its list (no resumption token)."""
+    out = re.sub(r"<resumptionToken[^>]*>[^<]*</resumptionToken>", "", text)
+    assert out != text
+    return out
+
+
+def _without(text: str, ident: str) -> str:
+    """A recorded page without the record whose OAI identifier ends with `ident`."""
+    out = re.sub(r"<record>\s*<header[^>]*>\s*<identifier>[^<]*" + re.escape(ident)
+                 + r"</identifier>.*?</record>", "", text, flags=re.S)
+    assert out != text
+    return out
+
+
+def _in_record(text: str, ident: str, old: str, new: str) -> str:
+    """`old` replaced once, inside the record whose OAI identifier ends with `ident`."""
+    start = text.index(ident + "</identifier>")
+    end = text.index("</record>", start)
+    assert old in text[start:end], (ident, old)
+    return text[:start] + text[start:end].replace(old, new, 1) + text[end:]
+
+
+def test_dspace_mets_reads_dim_fields_and_the_original_pdf():
+    got = read_pair(fixture(METS_PAGE), fixture(DIM_PAGE), METS)
+    assert len(got) == 4                                  # the deleted record is no record
+    air = got[AIR]
+    # the PDF of the ORIGINAL file group, never the extracted-text derivative of the TEXT group
+    assert air["url"] == (f"https://{NOTT}/bitstreams/d6ce1ff7-b3b3-4d87-b972-58c08790ffe6/"
+                          "download")
+    assert air["license"] == "cc-by"                      # dc.rights 'CC-BY' + dc.rights.uri
+    assert air["license_url"] == "https://creativecommons.org/licenses/by/4.0"
+    assert "CC-BY" in air["license_evidence"]
+    assert air["document_type"] == "thesis" and air["language"] == "en"
+    assert air["published_at"] == "2023-12-14" and air["source"] == "repo_mets_x"
+    assert registry.shard_filename(air["id"]) == "repositories.yaml"
+    assert not lint_registry.entry_errors(air, "repositories.yaml")
+    places = got[PLACES]
+    assert places["license"] == "unverified" and "license_url" not in places
+    assert "All Rights Reserved" in places["license_evidence"]
+    # another school, and a faculty that is no built-environment unit: no field, no title term
+    assert got["Factors associated with breakfast skipping"] is None
+    assert got["Pre-combustion CO2 capture"] is None
+    # the fields are DIM's, under the paths xoai gives them; computed and embedded values stay out
+    air_element = next(e for e in _pair(fixture(METS_PAGE), fixture(DIM_PAGE))
+                       if e.get("oai-identifier").endswith("/57124"))
+    fields, files = find_repo.read_mets_dim(air_element, TODAY)
+    assert fields["dc.relation.orgunit"] == [
+        "Department of Architecture and Built Environment (UK)"]
+    assert fields["dc.rights.uri"] == ["https://creativecommons.org/licenses/by/4.0"]
+    assert fields["dspace.accessStatus"] == ["unknown"]   # stated twice, kept once
+    assert not any(path.startswith(("others.", "cerif.")) for path in fields)
+    assert len(files) == 1
+
+
+def test_dspace_access_status_is_an_access_statement_and_fails_closed():
+    """`unknown` is not an open statement: only a repository whose review found the field
+    uninformative (ignore_fields) proposes such records."""
+    strict = {k: v for k, v in METS.items() if k != "ignore_fields"}
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    assert dim.count(STATUS) == 8 and read_pair(mets, dim, strict).none()
+    for status, kept in (("open.access", True), ("embargo", False), ("restricted", False),
+                         ("metadata.only", False), ("", False), ("open", False),
+                         ("open.access until 2030", False)):
+        got = read_pair(mets, dim.replace(STATUS, f'access-status">{status}<'), strict)
+        assert bool(got[AIR]) is kept and bool(got[PLACES]) is kept, status
+    # an open and an embargoed statement on one record: closed
+    states = itertools.cycle(("open.access", "embargo"))
+    mixed = re.sub(re.escape(STATUS), lambda m: f'access-status">{next(states)}<', dim)
+    assert read_pair(mets, mixed, strict).none()
+    # the reviewed ignore rule drops the uninformative field only: an embargo FIELD still closes
+    embargoed = _in_record(dim, "/57124", '<dim:field mdschema="dc" element="type">',
+                           '<dim:field mdschema="dc" element="date" qualifier="embargo">'
+                           '2031-01-01</dim:field><dim:field mdschema="dc" element="type">')
+    got = read_pair(mets, embargoed, METS)
+    assert got[AIR] is None and got[PLACES]
+
+
+def test_a_mets_record_without_its_dim_record_proposes_nothing():
+    got = read_all(fixture(METS_PAGE), METS)      # a readable page (MODS titles) ...
+    assert len(got) == 4 and got.none()           # ... of records without a file
+    records, _ = find_repo.parse_page(fixture(METS_PAGE).encode(), has_token=False,
+                                      platform="dspace-mets")
+    assert all(find_repo.read_mets_dim(r, TODAY)[1] == [] for r in records)
+
+
+def test_dspace_mets_takes_only_pdf_url_locators_of_the_original_group():
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    original = '<mets:fileGrp USE="ORIGINAL">'
+    for old, new in ((original, '<mets:fileGrp USE="TEXT">'),
+                     (original, '<mets:fileGrp USE="LICENSE">'),
+                     ('MIMETYPE="application/pdf"', 'MIMETYPE="application/zip"'),
+                     ('LOCTYPE="URL"', 'LOCTYPE="OTHER"'),
+                     (f"https://{NOTT}/bitstreams/d6ce1ff7",
+                      "https://mirror.example.org/bitstreams/d6ce1ff7")):
+        got = read_pair(_in_record(mets, "/57124", old, new), dim, METS)
+        assert got[AIR] is None and got[PLACES], (old, new)
+
+
+@pytest.mark.parametrize("change,needle", [
+    (lambda mets, dim: (mets, _without(dim, "/57124")), "different records"),
+    (lambda mets, dim: (_without(mets, "/57124"), dim), "different records"),
+    (lambda mets, dim: (mets, dim.replace("123456789/46775</identifier>",
+                                          "123456789/57124</identifier>")), "repeats or lacks"),
+    (lambda mets, dim: (mets, _last(dim)), "end on different pages"),
+    (lambda mets, dim: (_last(mets), dim), "end on different pages"),
+    (lambda mets, dim: (mets, re.sub(r'<dim:field mdschema="dc" element="title">[^<]*'
+                                     r"</dim:field>", "", dim)), "readable dim title"),
+    (lambda mets, dim: (mets, mets), "not dim"),
+    (lambda mets, dim: (dim, dim), "not mets"),
+])
+def test_pages_of_the_two_formats_out_of_step_are_unexpected(change, needle):
+    mets, dim = change(fixture(METS_PAGE), fixture(DIM_PAGE))
+    with pytest.raises(find_repo.Unexpected, match=needle):
+        _pair(mets, dim)
+
+
+def test_walk_reads_both_formats_in_step_and_moves_both_tokens(monkeypatch, tmp_path):
+    today = datetime.now(timezone.utc).date()
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE).replace(">tok/2<", ">dimtok/2<")
+    calls, sleeps, appended, files = _setup(monkeypatch, tmp_path,
+                                            [mets.encode(), dim.encode()], repos={"nt": METS})
+    _run(monkeypatch, "--cursor", "START", "--pages", "1", "--append")
+    assert [c[1] for c in calls] == [
+        {"verb": "ListRecords", "metadataPrefix": "mets", "set": "col_theses"},
+        {"verb": "ListRecords", "metadataPrefix": "dim", "set": "col_theses"}]
+    assert len(sleeps) == 1 and 3.9 < sleeps[0] <= 4.0     # one host clock for both formats
+    assert len(calls.robots) == 2
+    assert sorted(e["license"] for e in appended) == ["cc-by", "unverified"]
+    state = _next(files)["s"]["nt"]
+    assert state == {"i": 0, "t": "tok/2", "u": "dimtok/2", "d": today.isoformat()}
+
+    calls, _, appended, files = _setup(monkeypatch, tmp_path,
+                                       [_last(mets).encode(), _last(dim).encode()],
+                                       repos={"nt": METS})
+    _run(monkeypatch, "--cursor", json.dumps({"r": 0, "s": {"nt": state}}), "--append")
+    assert [c[1] for c in calls] == [{"verb": "ListRecords", "resumptionToken": "tok/2"},
+                                     {"verb": "ListRecords", "resumptionToken": "dimtok/2"}]
+    assert len(appended) == 2
+    assert _next(files)["s"]["nt"] == {"i": 0, "w": today.isoformat(),
+                                       "p": (today - timedelta(days=1)).isoformat()}
+    assert not files["exhausted"].exists() and not files["hold"].exists()
+
+
+@pytest.mark.parametrize("second", ["http503", "missing", "ended", "challenge", "timeout",
+                                    "error"])
+def test_a_failing_second_format_keeps_the_state_and_proposes_nothing(monkeypatch, tmp_path,
+                                                                      second):
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    answer = {"http503": SimpleNamespace(status_code=503, content=b"", headers={}),
+              "missing": _without(dim, "/57124").encode(),
+              "ended": _last(dim).encode(),
+              "challenge": b"<html><title>Just a moment...</title></html>",
+              "timeout": requests.ConnectTimeout("timed out"),
+              "error": error("cannotDisseminateFormat")}[second]
+    state = {"i": 0, "t": "tok/1", "u": "dimtok/1", "d": "2026-11-20"}
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [mets.encode(), answer],
+                                       repos={"nt": METS})
+    _run(monkeypatch, "--cursor", json.dumps({"r": 0, "s": {"nt": state}}), "--append")
+    assert [c[1].get("resumptionToken") for c in calls] == ["tok/1", "dimtok/1"]
+    assert appended == [] and _next(files)["s"]["nt"] == state
+
+
+def test_a_rejected_or_lone_token_restarts_both_formats(monkeypatch, tmp_path):
+    today = datetime.now(timezone.utc).date()
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    fresh = [{"verb": "ListRecords", "metadataPrefix": "mets", "set": "col_theses"},
+             {"verb": "ListRecords", "metadataPrefix": "dim", "set": "col_theses"}]
+    done = {"i": 0, "w": today.isoformat(), "p": "2026-11-19"}
+    state = {"i": 0, "t": "old", "u": "olddim", "d": "2026-11-20"}
+    cursor = json.dumps({"r": 0, "s": {"nt": state}})
+    # the first format's token is rejected: both lists start again (once)
+    calls, _, appended, files = _setup(
+        monkeypatch, tmp_path, [error("badResumptionToken"), _last(mets).encode(),
+                                _last(dim).encode()], repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert [c[1] for c in calls] == [{"verb": "ListRecords", "resumptionToken": "old"}, *fresh]
+    assert len(appended) == 2 and _next(files)["s"]["nt"] == done
+    # the second format's token is rejected: the same restart
+    calls, _, appended, files = _setup(
+        monkeypatch, tmp_path, [mets.encode(), error("badResumptionToken"),
+                                _last(mets).encode(), _last(dim).encode()], repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert [c[1] for c in calls] == [{"verb": "ListRecords", "resumptionToken": "old"},
+                                     {"verb": "ListRecords", "resumptionToken": "olddim"},
+                                     *fresh]
+    assert len(appended) == 2 and _next(files)["s"]["nt"] == done
+    # a second rejection is not retried: the state stays
+    _, _, appended, files = _setup(
+        monkeypatch, tmp_path, [error("badResumptionToken"), error("badResumptionToken")],
+        repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert appended == [] and _next(files)["s"]["nt"] == state
+    # one token without the other names no window: no token is sent, the set starts again
+    for lone in ({"i": 0, "t": "old", "d": "2026-11-20"},
+                 {"i": 0, "u": "olddim", "d": "2026-11-20"}):
+        calls, _, appended, files = _setup(
+            monkeypatch, tmp_path, [_last(mets).encode(), _last(dim).encode()],
+            repos={"nt": METS})
+        _run(monkeypatch, "--cursor", json.dumps({"r": 0, "s": {"nt": lone}}), "--append")
+        assert [c[1] for c in calls] == fresh and _next(files)["s"]["nt"] == done
+
+
+def test_cursor_carries_the_second_token_only_for_a_two_format_platform(monkeypatch, tmp_path):
+    cursor = json.dumps({"r": 1, "s": {"nt": {"i": 0, "t": "a", "u": "b", "d": "2026-11-20"}}})
+    position, states = find_repo.parse_cursor(cursor)
+    assert json.loads(find_repo.dump_cursor(position, states))["s"]["nt"]["u"] == "b"
+    with pytest.raises(ValueError):
+        find_repo.parse_cursor(json.dumps({"r": 0, "s": {"nt": {"i": 0, "u": 5}}}))
+    # a one-format repository drops a second token it finds and never writes one
+    state = {"i": 0, "t": "tok1", "u": "stray", "d": "2026-11-20"}
+    calls, _, _, files = _setup(monkeypatch, tmp_path,
+                                [page([record(1, "Concrete slab bridges")], "tok2")])
+    _run(monkeypatch, "--cursor", json.dumps({"r": 0, "s": {"example": state}}), "--pages", "1")
+    assert [c[1] for c in calls] == [{"verb": "ListRecords", "resumptionToken": "tok1"}]
+    assert _next(files)["s"]["example"] == {"i": 0, "t": "tok2", "d": "2026-11-20"}
+
+
+def test_lund_mods_takes_unrestricted_pdfs_of_built_environment_departments():
+    got = read_all(fixture(LUND_PAGE), LUND, "Technology")
+    assert len(got) == 7
+    bygg = got[BYGG]                                  # a civil engineering programme
+    assert bygg["url"] == "https://lup.lub.lu.se/student-papers/record/1322047/file/1322048.pdf"
+    assert bygg["license"] == "unverified" and "states no rights" in bygg["license_evidence"]
+    assert bygg["document_type"] == "thesis" and bygg["language"] == "sv"
+    assert bygg["published_at"] == "2006" and bygg["source"] == "repo_lund_x"
+    assert not lint_registry.entry_errors(bygg, "repositories.yaml")
+    # fire protection is no dedicated department: the Swedish title gate decides
+    assert got["Brandskyddsindex Visby innerstad"]["language"] == "sv"
+    assert got["Militärt stöd till samhället"] is None
+    assert got["Inköps- och lageroptimering"] is None           # another programme
+    assert got["Termisk analys av kompakta jordvärmesystem"] is None
+    assert got["ARKITEKTUR + FUNKTION"] is None                 # the right department, no file
+    assert got["CFD Simulations of Flow"] is None               # its only file is no PDF
+    fields, files = find_repo.read_lund_mods(
+        next(e for e in find_repo.parse_page(fixture(LUND_PAGE).encode(), has_token=False,
+                                             platform="lund-mods")[0]
+             if e.get("oai-identifier").endswith(":1322047")), TODAY)
+    assert fields["lup.department"] == ["Civil Engineering - Architecture (BSc)"]
+    assert fields["dc.type"] == ["studentPublicationsM2"] and len(files) == 1
+    assert "mods.accessCondition" not in fields
+
+
+@pytest.mark.parametrize("old,new", [
+    (NO, NO.replace(">no<", ">yes<")),
+    (NO, NO.replace(">no<", ">LU/LTH access<")),
+    (NO, NO.replace(">no<", "><")),
+    (NO, ""),                                                    # no condition stated
+    (NO, NO + '<mods:accessCondition type="embargo">2031-01-01</mods:accessCondition>'),
+    (NO, NO + NO),                                               # stated twice
+    (NO, NO.replace("restrictionOnAccess", "useAndReproduction")),
+    ("<mods:internetMediaType>application/pdf<", "<mods:internetMediaType>application/msword<"),
+    ("https://lup.lub.lu.se/student-papers/record/1322047/",
+     "https://mirror.example.org/student-papers/record/1322047/"),
+    ("/file/1322048.pdf", "/file/1322048.docx"),
+    # a RECORD-level access condition is not expected: it closes the record, whatever it says
+    ("<mods:originInfo>", NO + "<mods:originInfo>"),
+    ("<mods:originInfo>", NO.replace(">no<", ">yes<") + "<mods:originInfo>"),
+    ("<mods:originInfo>", '<mods:accessCondition type="useAndReproduction">All rights '
+                          "reserved</mods:accessCondition><mods:originInfo>"),
+])
+def test_lund_files_and_access_conditions_fail_closed(old, new):
+    text = fixture(LUND_PAGE)
+    assert read_all(text, LUND, "Technology")[BYGG]
+    got = read_all(_in_record(text, ":1322047", old, new), LUND, "Technology")
+    assert got[BYGG] is None and got["Brandskyddsindex Visby innerstad"], (old, new)
+
+
+@pytest.mark.parametrize("title,kept", [
+    ("Brandteknisk riskanalys vid analytisk dimensionering", True),
+    ("Acceptabel kötid i samband med utrymning", True),
+    ("Brandsäkerhet i småhus", True),
+    ("Skogsbränder och klimat", False),              # wildfires are no fire-safety engineering
+    ("Kommunal samverkan mellan räddningscentral och POSOM", False),
+])
+def test_swedish_fire_safety_terms(title, kept):
+    assert bool(one(record(1, title, lang="swe"))) is kept, title
+
+
+def test_live_two_format_and_lund_repositories_read_their_recorded_pages():
+    live = find_repo.load_config()
+    nott, lund = live["nottingham-etheses"], live["lund-student-papers"]
+    for cfg in (nott, lund, live["tdx"], live["hcu-hamburg"]):
+        assert cfg["enabled"] and cfg["rights"]["decision"] == "go", cfg["source"]
+        assert cfg["rights"]["reviewed_at"] >= "2026-11-28"
+    got = read_pair(fixture(METS_PAGE), fixture(DIM_PAGE), nott, nott["sets"][0])
+    assert sorted(e["license"] for e in got.values() if e) == ["cc-by", "unverified"], got
+    got = read_all(fixture(LUND_PAGE), lund, lund["sets"][0])
+    assert sum(1 for e in got.values() if e) == 2, got
+    # reviewed per repository: these fields are not access statements there
+    assert nott["ignore_fields"] == ["dspace.accessStatus"]
+    assert live["tdx"]["ignore_fields"] == ["dc.embargo.terms"]
+    assert live["tdx"]["open_access"]["field"] == "dc.rights.accessLevel"
+    assert live["hcu-hamburg"]["platform"] == "xmetadissplus"

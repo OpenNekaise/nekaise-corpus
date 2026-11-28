@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:dim="http://www.dspace.org/xmlns/dspace/dim" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+ <responseDate>2026-11-28T12:00:00Z</responseDate>
+ <request verb="ListRecords" metadataPrefix="dim" set="col_123456789_etheses_uk">https://repository.nottingham.ac.uk/server/oai/request</request>
+ <ListRecords>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/59444</identifier>
+    <datestamp>2026-09-16T13:43:46Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <dim:dim xsi:schemaLocation="http://www.dspace.org/xmlns/dspace/dim http://www.dspace.org/schema/dim.xsd">
+     <dim:field mdschema="dc" element="date" qualifier="accessioned">2026-09-16T13:43:46Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="available">2026-09-16T13:43:46Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="issued">2022-12-15</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="uri">https://repository.nottingham.ac.uk/handle/123456789/59444</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="eprintsID">71111</dim:field>
+     <dim:field mdschema="dc" element="language" qualifier="iso">en</dim:field>
+     <dim:field mdschema="dc" element="publisher">University of Nottingham</dim:field>
+     <dim:field mdschema="dc" element="rights">CC-BY</dim:field>
+     <dim:field mdschema="dc" element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0</dim:field>
+     <dim:field mdschema="dc" element="subject">skipping breakfast</dim:field>
+     <dim:field mdschema="dc" element="subject">missing breakfast</dim:field>
+     <dim:field mdschema="dc" element="subject">adolescents</dim:field>
+     <dim:field mdschema="dc" element="subject">Saudi Arabia</dim:field>
+     <dim:field mdschema="dc" element="subject">females</dim:field>
+     <dim:field mdschema="dc" element="subject">home</dim:field>
+     <dim:field mdschema="dc" element="subject">mothers</dim:field>
+     <dim:field mdschema="dc" element="subject">Tabuk</dim:field>
+     <dim:field mdschema="dc" element="subject">meals</dim:field>
+     <dim:field mdschema="dc" element="subject" qualifier="lc" authority="subject-lc:QP" confidence="600">Q Science::QP Physiology</dim:field>
+     <dim:field mdschema="dc" element="subject" qualifier="lc" authority="subject-lc:QU" confidence="600">QS-QZ Preclinical sciences (NLM Classification)::QU Biochemistry</dim:field>
+     <dim:field mdschema="dc" element="title">Factors associated with breakfast skipping and AHB skipping among adolescent Saudi girls in Tabuk city, Saudi Arabia</dim:field>
+     <dim:field mdschema="dc" element="type">ethesis</dim:field>
+     <dim:field mdschema="dc" element="relation" qualifier="orgunit" authority="will be referenced::cris.legacyId::242" confidence="-1">School of Health Sciences</dim:field>
+     <dim:field mdschema="dc" element="format" qualifier="mimetype">application/pdf</dim:field>
+     <dim:field mdschema="uon" element="accessWaiver">TRUE</dim:field>
+     <dim:field mdschema="dspace" element="entity" qualifier="type">Publication</dim:field>
+     <dim:field mdschema="dspace" element="file" qualifier="type">Full-text</dim:field>
+     <dim:field mdschema="dspace" element="workflow" qualifier="startDateTime">2026-02-21T06:35:25.817Z</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+    </dim:dim>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/46775</identifier>
+    <datestamp>2026-02-22T21:12:03Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <dim:dim xsi:schemaLocation="http://www.dspace.org/xmlns/dspace/dim http://www.dspace.org/schema/dim.xsd">
+     <dim:field mdschema="dc" element="date" qualifier="accessioned">2026-02-20T20:07:51Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="available">2026-02-20T20:07:51Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="issued">2012-07-13</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="uri">https://repository.nottingham.ac.uk/handle/123456789/46775</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="eprintsID">14126</dim:field>
+     <dim:field mdschema="dc" element="language" qualifier="iso">en</dim:field>
+     <dim:field mdschema="dc" element="publisher">University of Nottingham</dim:field>
+     <dim:field mdschema="dc" element="rights">All Rights Reserved</dim:field>
+     <dim:field mdschema="dc" element="rights" qualifier="uri">https://copyrightalliance.org/faqs/what-is-all-rights-reserved/</dim:field>
+     <dim:field mdschema="dc" element="subject">stores</dim:field>
+     <dim:field mdschema="dc" element="subject">retail</dim:field>
+     <dim:field mdschema="dc" element="subject">shops</dim:field>
+     <dim:field mdschema="dc" element="subject">public spaces</dim:field>
+     <dim:field mdschema="dc" element="subject">public realm</dim:field>
+     <dim:field mdschema="dc" element="subject">china</dim:field>
+     <dim:field mdschema="dc" element="subject">beijing</dim:field>
+     <dim:field mdschema="dc" element="subject">buildings</dim:field>
+     <dim:field mdschema="dc" element="subject" qualifier="lc" authority="subject-lc:NA" confidence="600">NA Architecture</dim:field>
+     <dim:field mdschema="dc" element="title">Public places: the retail-oriented public realm in Beijing</dim:field>
+     <dim:field mdschema="dc" element="type">ethesis</dim:field>
+     <dim:field mdschema="dc" element="relation" qualifier="orgunit" authority="will be referenced::cris.legacyId::231" confidence="-1">Department of Architecture and Built Environment (UK)</dim:field>
+     <dim:field mdschema="dc" element="format" qualifier="mimetype">application/pdf</dim:field>
+     <dim:field mdschema="dspace" element="entity" qualifier="type">Publication</dim:field>
+     <dim:field mdschema="dspace" element="file" qualifier="type">Full-text</dim:field>
+     <dim:field mdschema="uon" element="accessWaiver">FALSE</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+    </dim:dim>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/57124</identifier>
+    <datestamp>2026-02-22T17:26:50Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <dim:dim xsi:schemaLocation="http://www.dspace.org/xmlns/dspace/dim http://www.dspace.org/schema/dim.xsd">
+     <dim:field mdschema="dc" element="date" qualifier="accessioned">2026-02-21T04:27:43Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="available">2026-02-21T04:27:43Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="issued">2023-12-14</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="uri">https://repository.nottingham.ac.uk/handle/123456789/57124</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="eprintsID">76383</dim:field>
+     <dim:field mdschema="dc" element="language" qualifier="iso">en</dim:field>
+     <dim:field mdschema="dc" element="publisher">University of Nottingham</dim:field>
+     <dim:field mdschema="dc" element="rights">CC-BY</dim:field>
+     <dim:field mdschema="dc" element="rights" qualifier="uri">https://creativecommons.org/licenses/by/4.0</dim:field>
+     <dim:field mdschema="dc" element="subject">Photocatalytic air purification system</dim:field>
+     <dim:field mdschema="dc" element="subject">indoor air quality</dim:field>
+     <dim:field mdschema="dc" element="subject">public health</dim:field>
+     <dim:field mdschema="dc" element="subject">air pollution</dim:field>
+     <dim:field mdschema="dc" element="subject">photocatalytic purifiers</dim:field>
+     <dim:field mdschema="dc" element="subject">filter design</dim:field>
+     <dim:field mdschema="dc" element="subject">catalyst selection</dim:field>
+     <dim:field mdschema="dc" element="subject" qualifier="lc" authority="subject-lc:TH7005" confidence="600">TH Building construction::TH7005 Heating and ventilation. Air conditioning</dim:field>
+     <dim:field mdschema="dc" element="title">Experimental investigation of an indoor air purification system using an innovative photocatalytic mop</dim:field>
+     <dim:field mdschema="dc" element="type">ethesis</dim:field>
+     <dim:field mdschema="dc" element="relation" qualifier="orgunit" authority="will be referenced::cris.legacyId::231" confidence="-1">Department of Architecture and Built Environment (UK)</dim:field>
+     <dim:field mdschema="dc" element="format" qualifier="mimetype">application/pdf</dim:field>
+     <dim:field mdschema="uon" element="accessWaiver">TRUE</dim:field>
+     <dim:field mdschema="dspace" element="entity" qualifier="type">Publication</dim:field>
+     <dim:field mdschema="dspace" element="file" qualifier="type">Full-text</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+    </dim:dim>
+   </metadata>
+  </record>
+  <record>
+   <header status="deleted">
+    <identifier>oai:repository.nottingham.ac.uk:123456789/51538</identifier>
+    <datestamp>2026-03-26T02:31:48Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/30437</identifier>
+    <datestamp>2026-07-27T12:23:08Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <dim:dim xsi:schemaLocation="http://www.dspace.org/xmlns/dspace/dim http://www.dspace.org/schema/dim.xsd">
+     <dim:field mdschema="dc" element="date" qualifier="accessioned">2026-02-20T01:23:17Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="available">2026-02-20T01:23:17Z</dim:field>
+     <dim:field mdschema="dc" element="date" qualifier="issued">2017-07-13</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="uri">https://repository.nottingham.ac.uk/handle/123456789/30437</dim:field>
+     <dim:field mdschema="dc" element="identifier" qualifier="eprintsID">42922</dim:field>
+     <dim:field mdschema="dc" element="language" qualifier="iso">en</dim:field>
+     <dim:field mdschema="dc" element="publisher">University of Nottingham</dim:field>
+     <dim:field mdschema="dc" element="rights">All Rights Reserved</dim:field>
+     <dim:field mdschema="dc" element="rights" qualifier="uri">https://copyrightalliance.org/faqs/what-is-all-rights-reserved/</dim:field>
+     <dim:field mdschema="dc" element="subject">Carbon sequestration</dim:field>
+     <dim:field mdschema="dc" element="subject">Hydrates</dim:field>
+     <dim:field mdschema="dc" element="subject">Silica</dim:field>
+     <dim:field mdschema="dc" element="subject" qualifier="lc" authority="subject-lc:TD" confidence="600">TD Environmental technology. Sanitary engineering</dim:field>
+     <dim:field mdschema="dc" element="title">Pre-combustion CO2 capture by hydrate formation using silica as a promoter</dim:field>
+     <dim:field mdschema="dc" element="type">ethesis</dim:field>
+     <dim:field mdschema="dc" element="relation" qualifier="orgunit" authority="will be referenced::cris.legacyId::23" confidence="-1">Faculty of Engineering</dim:field>
+     <dim:field mdschema="dc" element="format" qualifier="mimetype">application/pdf</dim:field>
+     <dim:field mdschema="uon" element="accessWaiver">FALSE</dim:field>
+     <dim:field mdschema="dspace" element="entity" qualifier="type">Publication</dim:field>
+     <dim:field mdschema="dspace" element="file" qualifier="type">Full-text</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+     <dim:field mdschema="others" element="access-status">unknown</dim:field>
+    </dim:dim>
+   </metadata>
+  </record>
+  <resumptionToken completeListSize="9" cursor="0">tok/2</resumptionToken>
+ </ListRecords>
+</OAI-PMH>

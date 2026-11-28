@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+ <responseDate>2026-11-28T12:00:00Z</responseDate>
+ <request metadataPrefix="mods" set="Technology" verb="ListRecords">https://lup.lub.lu.se/student-papers/oai</request>
+ <ListRecords>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1423731</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsH1</mods:genre>
+     <mods:titleInfo>
+      <mods:title>CFD Simulations of Flow and Pressure Distribution in a Coarse Industrial Self Cleaning Filter</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Department of Energy Sciences</mods:namePart>
+      <mods:identifier type="lucatorg">v1000205</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:relatedItem type="constituent">
+      <mods:location>
+       <mods:url displayLabel="thesis.pdf">https://lup.lub.lu.se/student-papers/record/1423731/file/1423798.doc</mods:url>
+      </mods:location>
+      <mods:physicalDescription>
+       <mods:internetMediaType>application/x-ole-storage</mods:internetMediaType>
+      </mods:physicalDescription>
+      <mods:note type="fileSize">12955136</mods:note>
+      <mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
+     </mods:relatedItem>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2008</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">eng</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>self cleaning</mods:topic>
+      <mods:topic>CFD Simulations</mods:topic>
+      <mods:topic>filter</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1423731</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2009-06-16T14:19:36+02:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2009-06-23T10:39:23+02:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2009-06-23T10:39:23+02:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1321717</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsM2</mods:genre>
+     <mods:titleInfo>
+      <mods:title>Inköps- och lageroptimering - en studie på Bona Kemi AB</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Programmes in Helesingborg</mods:namePart>
+      <mods:identifier type="lucatorg">v1000317</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:relatedItem type="constituent">
+      <mods:location>
+       <mods:url displayLabel="thesis.pdf">https://lup.lub.lu.se/student-papers/record/1321717/file/1321718.pdf</mods:url>
+      </mods:location>
+      <mods:physicalDescription>
+       <mods:internetMediaType>application/pdf</mods:internetMediaType>
+      </mods:physicalDescription>
+      <mods:note type="fileSize">1819194</mods:note>
+      <mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
+     </mods:relatedItem>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2006</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">swe</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>Purchasing</mods:topic>
+      <mods:topic>Stock-optimization</mods:topic>
+      <mods:topic>Order quantity</mods:topic>
+      <mods:topic>SWOT analyze</mods:topic>
+      <mods:topic>Safety Stock</mods:topic>
+      <mods:topic>Wilson Formula</mods:topic>
+      <mods:topic>Technological sciences</mods:topic>
+      <mods:topic>Teknik</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:note type="additionalInfo">Produktionsteknik med inriktning mot logistik (avslutat program)</mods:note>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1321717</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2007-02-14T00:00:00+01:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2011-02-22T16:57:24+01:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2006-01-01T00:00:00+01:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1321882</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsM2</mods:genre>
+     <mods:titleInfo>
+      <mods:title>Brandskyddsindex Visby innerstad</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Fire Protection Engineering 3,5 years</mods:namePart>
+      <mods:identifier type="lucatorg">v1000286</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:name type="corporate">
+      <mods:namePart>Division of Fire Safety Engineering</mods:namePart>
+      <mods:identifier type="lucatorg">v1000219</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:name type="corporate">
+      <mods:namePart>Division of Risk Management and Societal Safety</mods:namePart>
+      <mods:identifier type="lucatorg">v1000224</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:relatedItem type="constituent">
+      <mods:location>
+       <mods:url displayLabel="thesis.pdf">https://lup.lub.lu.se/student-papers/record/1321882/file/1321883.pdf</mods:url>
+      </mods:location>
+      <mods:physicalDescription>
+       <mods:internetMediaType>application/pdf</mods:internetMediaType>
+      </mods:physicalDescription>
+      <mods:note type="fileSize">2299901</mods:note>
+      <mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
+     </mods:relatedItem>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2005</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">swe</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>Fire prevention</mods:topic>
+      <mods:topic>Index method</mods:topic>
+      <mods:topic>Cultural property</mods:topic>
+      <mods:topic>Brandskydd</mods:topic>
+      <mods:topic>Kulturarv</mods:topic>
+      <mods:topic>MADM</mods:topic>
+      <mods:topic>Brandteknik</mods:topic>
+      <mods:topic>Fire Protection Engineering</mods:topic>
+      <mods:topic>Technological sciences</mods:topic>
+      <mods:topic>Teknik</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:relatedItem type="host">
+      <mods:titleInfo>
+       <mods:title>LUTVDG/TVBB--5161--SE</mods:title>
+      </mods:titleInfo>
+      <mods:identifier type="issn">1402-3504</mods:identifier>
+      <mods:part>
+       <mods:detail type="reportNumber">
+        <mods:number>5161</mods:number>
+       </mods:detail>
+      </mods:part>
+     </mods:relatedItem>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1321882</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2007-02-08T00:00:00+01:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2014-03-10T10:40:27+01:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2005-01-01T00:00:00+01:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1321913</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsM2</mods:genre>
+     <mods:titleInfo>
+      <mods:title>Militärt stöd till samhället</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Fire Protection Engineering 3,5 years</mods:namePart>
+      <mods:identifier type="lucatorg">v1000286</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:name type="corporate">
+      <mods:namePart>Division of Fire Safety Engineering</mods:namePart>
+      <mods:identifier type="lucatorg">v1000219</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:name type="corporate">
+      <mods:namePart>Division of Risk Management and Societal Safety</mods:namePart>
+      <mods:identifier type="lucatorg">v1000224</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:relatedItem type="constituent">
+      <mods:location>
+       <mods:url displayLabel="thesis.pdf">https://lup.lub.lu.se/student-papers/record/1321913/file/1321914.pdf</mods:url>
+      </mods:location>
+      <mods:physicalDescription>
+       <mods:internetMediaType>application/pdf</mods:internetMediaType>
+      </mods:physicalDescription>
+      <mods:note type="fileSize">459781</mods:note>
+      <mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
+     </mods:relatedItem>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2005</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">swe</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>Räddninstjänst</mods:topic>
+      <mods:topic>Crisis Management</mods:topic>
+      <mods:topic>Krishantering</mods:topic>
+      <mods:topic>Militär krishantering</mods:topic>
+      <mods:topic>Fire Protection Engineering</mods:topic>
+      <mods:topic>Lag om skydd mot olyckor</mods:topic>
+      <mods:topic>Brandteknik</mods:topic>
+      <mods:topic>Technological sciences</mods:topic>
+      <mods:topic>Teknik</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:relatedItem type="host">
+      <mods:titleInfo>
+       <mods:title>LUTVDG/TVBB--5177--SE</mods:title>
+      </mods:titleInfo>
+      <mods:identifier type="issn">1402-3504</mods:identifier>
+      <mods:part>
+       <mods:detail type="reportNumber">
+        <mods:number>5177</mods:number>
+       </mods:detail>
+      </mods:part>
+     </mods:relatedItem>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1321913</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2007-02-08T00:00:00+01:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2014-03-10T10:40:27+01:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2005-01-01T00:00:00+01:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1322047</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsM2</mods:genre>
+     <mods:titleInfo>
+      <mods:title>Bygg- och rivningsavfall Construction &amp; Demolition Waste</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Civil Engineering - Architecture (BSc)</mods:namePart>
+      <mods:identifier type="lucatorg">LURS00008</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:relatedItem type="constituent">
+      <mods:location>
+       <mods:url displayLabel="thesis.pdf">https://lup.lub.lu.se/student-papers/record/1322047/file/1322048.pdf</mods:url>
+      </mods:location>
+      <mods:physicalDescription>
+       <mods:internetMediaType>application/pdf</mods:internetMediaType>
+      </mods:physicalDescription>
+      <mods:note type="fileSize">546993</mods:note>
+      <mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
+     </mods:relatedItem>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2006</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">swe</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>bygg- och rivningsavfall</mods:topic>
+      <mods:topic>avfallsdeponi</mods:topic>
+      <mods:topic>miljöfarliga ämnen</mods:topic>
+      <mods:topic>Technological sciences</mods:topic>
+      <mods:topic>Teknik</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1322047</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2007-02-20T00:00:00+01:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2011-02-22T16:53:38+01:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2006-01-01T00:00:00+01:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1322219</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsH1</mods:genre>
+     <mods:titleInfo>
+      <mods:title>Termisk analys av kompakta jordvärmesystem - Sensitivitetsanalys och korrektions faktorer baserat på fältmätningar i referensanläggningar i Östergötland</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Mathematical Physics</mods:namePart>
+      <mods:identifier type="lucatorg">v1000630</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:relatedItem type="constituent">
+      <mods:location>
+       <mods:url displayLabel="thesis.pdf">https://lup.lub.lu.se/student-papers/record/1322219/file/1322220.pdf</mods:url>
+      </mods:location>
+      <mods:physicalDescription>
+       <mods:internetMediaType>application/pdf</mods:internetMediaType>
+      </mods:physicalDescription>
+      <mods:note type="fileSize">3658087</mods:note>
+      <mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
+     </mods:relatedItem>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2006</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">swe</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>jordvärme</mods:topic>
+      <mods:topic>fukttransport</mods:topic>
+      <mods:topic>sensitivitetsanalys</mods:topic>
+      <mods:topic>brinetemperatur</mods:topic>
+      <mods:topic>datormodell</mods:topic>
+      <mods:topic>Technological sciences</mods:topic>
+      <mods:topic>Teknik</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1322219</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2007-12-07T00:00:00+01:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2015-12-14T13:32:30+01:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2006-01-01T00:00:00+01:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:lup-student-papers.lub.lu.se:1322806</identifier>
+    <datestamp>2025-07-29T13:03:30Z</datestamp>
+    <setSpec>Medicine</setSpec>
+    <setSpec>Technology</setSpec>
+   </header>
+   <metadata>
+    <mods:mods version="3.3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-3.xsd">
+     <mods:genre>studentPublicationsM3</mods:genre>
+     <mods:titleInfo>
+      <mods:title>ARKITEKTUR + FUNKTION + ENERGIEFFEKTIVITET</mods:title>
+     </mods:titleInfo>
+     <mods:name type="corporate">
+      <mods:namePart>Department of Architecture and Built Environment</mods:namePart>
+      <mods:identifier type="lucatorg">v1000213</mods:identifier>
+      <mods:role>
+       <mods:roleTerm type="text">department</mods:roleTerm>
+      </mods:role>
+     </mods:name>
+     <mods:originInfo>
+      <mods:dateIssued encoding="w3cdtf">2007</mods:dateIssued>
+     </mods:originInfo>
+     <mods:language>
+      <mods:languageTerm authority="iso639-2b" type="code">swe</mods:languageTerm>
+     </mods:language>
+     <mods:subject>
+      <mods:topic>arkitektur</mods:topic>
+      <mods:topic>energieffektivitet</mods:topic>
+      <mods:topic>energiberäkningar</mods:topic>
+      <mods:topic>passivhus</mods:topic>
+      <mods:topic>villa</mods:topic>
+      <mods:topic>bostad</mods:topic>
+      <mods:topic>Environmental health</mods:topic>
+      <mods:topic>Miljömedicin</mods:topic>
+      <mods:topic>Natural science</mods:topic>
+      <mods:topic>Naturvetenskap</mods:topic>
+      <mods:topic>Technological sciences</mods:topic>
+      <mods:topic>Teknik</mods:topic>
+     </mods:subject>
+     <mods:subject authority="lup">
+      <mods:topic>Medicine and Health Sciences</mods:topic>
+      <mods:topic>Technology and Engineering</mods:topic>
+     </mods:subject>
+     <mods:recordInfo>
+      <mods:recordIdentifier>1322806</mods:recordIdentifier>
+      <mods:recordCreationDate encoding="w3cdtf">2007-06-13T00:00:00+02:00</mods:recordCreationDate>
+      <mods:recordChangeDate encoding="w3cdtf">2007-06-26T00:00:00+02:00</mods:recordChangeDate>
+      <mods:recordDateApproved encoding="w3cdtf">2007-01-01T00:00:00+01:00</mods:recordDateApproved>
+     </mods:recordInfo>
+    </mods:mods>
+   </metadata>
+  </record>
+  <resumptionToken cursor="0" completeListSize="9">tok/2</resumptionToken>
+ </ListRecords>
+</OAI-PMH>

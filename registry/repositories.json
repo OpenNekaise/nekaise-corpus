@@ -1,5 +1,5 @@
 {
-  "_readme": "University and institute repositories harvested over OAI-PMH by scripts/find_repo.py (backend find_repo). One entry per repository, vetted by hand: robots.txt (the OAI path and the full-text path must not be disallowed for *; an AI / dataset crawler opt-out or a challenge page rejects the repository), terms of use (a prohibition of systematic or bulk downloading rejects it), and two sample PDFs fetched with the honest tool User-Agent. `sets` is append-only (the rotation cursor indexes it); `all_sets` are sets dedicated to the built environment (no term gate, the off-domain title veto still applies); `relevant_fields` maps a metadata field to a pattern that marks a record as built-environment (a department or faculty name); `open_access` names the field that must state the open value (fail closed); `types` / `skip_types` override the default document types ('*' = a dedicated thesis repository without dc.type). `crawl_delay` is the robots.txt Crawl-delay (minimum 2 s) and paces both the finder and the loader (scripts/build_corpus.py makes every enabled host polite: serial, honest UA, per-run cap). Licence is classified per record (scripts/find_repo.py licence_of): collect regardless of licence, never a generic open. To add a repository: vet it, add the entry with its rights record, run tests/test_find_repo.py and scripts/check_contracts.py. `backlog` records candidates not enabled, with the verified reason. Run-time enforcement: the finder re-reads robots.txt and the pinned host policy before every request and redirect hop, and the loader keeps the polite-host settings for every configured host (also of disabled repositories) and defers rep- rows when this file cannot be loaded.",
+  "_readme": "University and institute repositories harvested over OAI-PMH by scripts/find_repo.py (backend find_repo). One entry per repository, vetted by hand: robots.txt (the OAI path and the full-text path must not be disallowed for *; an AI / dataset crawler opt-out or a challenge page rejects the repository), terms of use (a prohibition of systematic or bulk downloading rejects it), and two sample PDFs fetched with the honest tool User-Agent. `sets` is append-only (the rotation cursor indexes it); `all_sets` are sets dedicated to the built environment (no term gate, the off-domain title veto still applies); `relevant_fields` maps a metadata field to a pattern that marks a record as built-environment (a department or faculty name); `open_access` names the field that must state the open value (fail closed); `ignore_fields` lists fields a review found NOT to be access statements on that repository; `types` / `skip_types` override the default document types ('*' = a dedicated thesis repository without dc.type). `crawl_delay` is the robots.txt Crawl-delay (minimum 2 s) and paces both the finder and the loader (scripts/build_corpus.py makes every enabled host polite: serial, honest UA, per-run cap). Licence is classified per record (scripts/find_repo.py licence_of): collect regardless of licence, never a generic open. To add a repository: vet it, add the entry with its rights record, run tests/test_find_repo.py and scripts/check_contracts.py. `backlog` records candidates not enabled, with the verified reason. Run-time enforcement: the finder re-reads robots.txt and the pinned host policy before every request and redirect hop, and the loader keeps the polite-host settings for every configured host (also of disabled repositories) and defers rep- rows when this file cannot be loaded.",
   "_policy": {
     "reject": "robots.txt Disallow covering the OAI endpoint or the bitstream path for *; robots.txt Disallow: / (or ai-train opt-out) for AI / dataset crawlers such as ClaudeBot, GPTBot, CCBot, anthropic-ai; a WAF / JS / proof-of-work challenge on robots.txt, the OAI endpoint or the PDF; terms that prohibit systematic or bulk downloading or restrict access to registered users",
     "go": "OAI-PMH endpoint published for harvesting, full texts openly downloadable with an honest User-Agent, no prohibition found; rights are recorded per document"
@@ -421,6 +421,148 @@
         "reviewed_at": "2026-10-27",
         "decision": "go"
       }
+    },
+    "tdx": {
+      "name": "TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)",
+      "country": "ES",
+      "languages": [
+        "en"
+      ],
+      "source": "repo_tdx",
+      "platform": "dspace-xoai",
+      "oai": "https://www.tdx.cat/oai/request",
+      "hosts": [
+        "www.tdx.cat"
+      ],
+      "fulltext_pattern": "^https://www\\.tdx\\.cat/bitstream/10803/[0-9]+/[0-9]+/[^?#]+\\.(?:pdf|PDF)$",
+      "sets": [
+        "com_10803_183",
+        ""
+      ],
+      "relevant_fields": {
+        "dc.contributor": "Enginyeria Civil|Ingenier[ií]a Civil|Enginyeria de la Construcci[oó]|Ingenier[ií]a de la Construcci[oó]n|Construccions Arquitect[oò]niques|Construcciones Arquitect[oó]nicas|Estructures a l'Arquitectura|Projectes Arquitect[oò]nics|Proyectos Arquitect[oó]nicos|Urbanisme|Urbanismo|Composici[oó] Arquitect[oò]nica|Composici[oó]n Arquitect[oó]nica|Expressi[oó] Gr[aà]fica Arquitect[oò]nica|Expresi[oó]n Gr[aá]fica Arquitect[oó]nica|Representaci[oó] Arquitect[oò]nica|Tecnologia de l'Arquitectura|Tecnolog[ií]a de la Arquitectura|Teoria i Hist[oò]ria de l'Arquitectura|Enginyeria del Terreny|Ingenier[ií]a del Terreno|Infraestructura del Transport|Resist[eè]ncia de Materials i Estructures|Enginyeria Hidr[aà]ulica|Enginyers de Camins|Ingenieros de Caminos|Escola T[eè]cnica Superior d'Arquitectura|Escuela T[eé]cnica Superior de Arquitectura|Departament d'Arquitectura(?!(?: i Tecnologia)? de Computadors)|Departamento de Arquitectura(?!(?: y Tecnolog[ií]a)? de Computadore?s)|Ingenier[ií]a Estructural",
+        "dc.subject.udc": "^(?:69\\d?|72\\d?|62[4-8]|71[12]|719)(?:\\.\\d+)*$",
+        "dc.subject.other": "Àrees temàtiques de la UPC::(?:Enginyeria civil|Arquitectura|Urbanisme|Edificació)"
+      },
+      "open_access": {
+        "field": "dc.rights.accessLevel",
+        "pattern": "^info:eu-repo/semantics/openAccess$"
+      },
+      "ignore_fields": [
+        "dc.embargo.terms"
+      ],
+      "crawl_delay": 3,
+      "topic": "structures_civil",
+      "enabled": true,
+      "rights": {
+        "robots": "https://www.tdx.cat/robots.txt (2026-11-28): User-agent: * disallows /discover and /search-filter; no Crawl-delay (3 s used); /oai/ and /bitstream/ are not disallowed; no AI-crawler group, no Content-Signal (the named Disallow: / groups are offline-copy and link-check tools: HTTrack, WebCopier, Teleport, Xenu ...).",
+        "terms_url": "https://www.tdx.cat/avislegal",
+        "terms_excerpt": "Legal Disclaimer (read 2026-11-28): 'Both CSUC and these institutions strive to make all the resources of this website available for reuse. In this sense, the metadata and the theses are published with unrestricted reuse. However, any act of reproduction, distribution, public communication or total or partial transformation is subjected to the conditions of use of each one and could require the express and written consent of their authors and/or institutions.' About TDX (https://www.tdx.cat/quees): 'The theses included in TDX are described with Dublin Core metadata, follow the OAI-PMH interoperability protocol [...] The terms and conditions of use are specified when registering each thesis (in the metadata's).' No prohibition of automated or bulk download was found. Per record: dc.rights.accessLevel (only info:eu-repo/semantics/openAccess is proposed; embargoedAccess records carry a future dc.date.embargoEnd), a Creative Commons URL in dc.rights.uri on 43 of 100 sampled records, and a statement in dc.rights.license: the sentence naming that Creative Commons licence, or the standard notice 'ADVERTIMENT. L'accés als continguts d'aquesta tesi doctoral i la seva utilització ha de respectar els drets de la persona autora. Pot ser utilitzada per a consulta o estudi personal, així com en activitats o materials d'investigació i docència [...] No s'autoritza la seva reproducció o altres formes d'explotació efectuades amb finalitats de lucre ni la seva comunicació pública des d'un lloc aliè al servei TDX.' That statement is prose, so licence_of classifies every TDX row unverified, also where dc.rights.uri names a licence (a rights audit can reclassify). dc.embargo.terms is in ignore_fields: its value is a duration ('cap' = none, '33 mesos'), not a date; the embargo state is dc.rights.accessLevel + dc.date.embargoEnd. A thesis in several PDF parts is proposed by its first part. Relevance: the department (dc.contributor), the UDC class (69, 72, 624-628, 711, 712, 719) or the UPC subject area, else the ENGLISH title gate; the Spanish and Catalan title gates are not used (languages: en), because 'arquitectura' also names computer architecture at a polytechnic university (measured on the first page: the only record they added was 'Arquitectura escalable SIMD ...'). The language of a row still comes from its record. Two sample PDFs fetched 2026-11-28 with the honest tool UA (HTTP 301 to /bitstream/handle/... on the same host, then %PDF).",
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      }
+    },
+    "hcu-hamburg": {
+      "name": "repOS - HafenCity Universität Hamburg",
+      "country": "DE",
+      "languages": [
+        "de",
+        "en"
+      ],
+      "source": "repo_hcu",
+      "platform": "xmetadissplus",
+      "oai": "https://repos.hcu-hamburg.de/oai/request",
+      "hosts": [
+        "repos.hcu-hamburg.de"
+      ],
+      "fulltext_pattern": "^https://repos\\.hcu-hamburg\\.de/bitstream/hcu/[0-9]+/[0-9]+/[^?#]+\\.(?:pdf|PDF)$",
+      "sets": [
+        "open_access"
+      ],
+      "relevance": "all",
+      "types": "thesis|report|working ?paper|book|article|conferenceobject|preprint|periodical",
+      "skip_types": "researchdata|dataset|image|sound|video|software|website|carthographic|manuscript|annotation|patent|lecture|poster|review$",
+      "open_access": {
+        "field": "ddb.access",
+        "pattern": "^free$"
+      },
+      "crawl_delay": 3,
+      "topic": "urban",
+      "enabled": true,
+      "rights": {
+        "robots": "https://repos.hcu-hamburg.de/robots.txt (2026-11-28): User-agent: * disallows /discover, /simple-search, /browse, /statistics, /contact, /feedback, /forgot, /login, /register, /request-item, /password-login, /Shibboleth.sso, */simple-search*, */browse*, /cris, /dspace-cris; no Crawl-delay (3 s used); /oai/ and /bitstream/ are not disallowed; no AI-crawler group, no Content-Signal (the named Disallow: / groups are offline-copy and link-check tools: HTTrack, WebCopier, Teleport, Xenu ...).",
+        "terms_url": "https://repos.hcu-hamburg.de/about/tos",
+        "terms_excerpt": "Terms of use (read 2026-11-28): 'The documents and research data on repOS may be stored and copied in general for your own scientific purposes and for private use. You may not reproduce the documents or research data for public or commercial purposes, exhibit them in public, make them accessible to public, distribute them or use them in any other way. However, if the author has made the document or research data available under a Creative Commons (CC) licence, the rights of use granted in the corresponding license apply.' Storing and copying for scientific purposes is allowed; no prohibition of automated or bulk download was found; the corpus never redistributes bytes. HCU is a university of the built environment only (architecture, civil engineering, geomatics, urban planning), so every record of the open_access set is on-topic (relevance all; the off-domain title veto still applies). Records state ddb:rights kind 'free' (100 of 100 sampled; only those are proposed) and no licence field, so rows are unverified. Two sample PDFs fetched 2026-11-28 with the honest tool UA (HTTP 200, %PDF).",
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      }
+    },
+    "nottingham-etheses": {
+      "name": "University of Nottingham Repository (eTheses)",
+      "country": "GB",
+      "languages": [
+        "en"
+      ],
+      "source": "repo_nottingham",
+      "platform": "dspace-mets",
+      "oai": "https://repository.nottingham.ac.uk/server/oai/request",
+      "hosts": [
+        "repository.nottingham.ac.uk"
+      ],
+      "fulltext_pattern": "^https://repository\\.nottingham\\.ac\\.uk/bitstreams/[0-9a-f-]{36}/download$",
+      "sets": [
+        "col_123456789_etheses_uk"
+      ],
+      "types": "thesis|dissertation",
+      "relevant_fields": {
+        "dc.relation.orgunit": "Architecture and Built Environment|Civil Engineering",
+        "dc.subject.lc": "^(?:TH|NA|TE|TG|TC) |TA ?(?:4[0-9]{2}|6[3-9][0-9]|7[0-9]{2}|8[0-2][0-9])(?![0-9])"
+      },
+      "ignore_fields": [
+        "dspace.accessStatus"
+      ],
+      "crawl_delay": 3,
+      "topic": "structures_civil",
+      "enabled": true,
+      "rights": {
+        "robots": "https://repository.nottingham.ac.uk/robots.txt (2026-11-28): User-agent: * disallows /search, /admin/*, /processes, /submit, /workspaceitems, /profile, /workflowitems, /entities/*/*/*, /browse/*, /statistics, /feedback, /forgot, /login, /register, /server/opensearch; no Crawl-delay (3 s used); /server/oai/, /bitstreams/ and /server/api/core/bitstreams/ are not disallowed; no AI-crawler group, no Content-Signal (the named Disallow: / groups are offline-copy and link-check tools: HTTrack, WebCopier, Teleport, Xenu ...). NOTE: the university's main website, another origin (https://www.nottingham.ac.uk/robots.txt), disallows / for GPTBot, ClaudeBot, anthropic-ai, CCBot, Google-Extended and other AI crawlers. That file does not govern this host (robots.txt is per origin, RFC 9309); the finder and the loader read THIS host's robots.txt before every request and hop, so an opt-out added here stops the repository.",
+        "terms_url": "https://repository.nottingham.ac.uk/info/end-user-agreement",
+        "terms_excerpt": "End User Agreement (read 2026-11-28), in full: 'By continuing you agree to abide by the University of Nottingham IT policies here: https://www.nottingham.ac.uk/dts/it-policies.aspx'. The linked page is on www.nottingham.ac.uk, whose robots.txt opts AI crawlers out, so it was NOT requested and its text is not reviewed. No prohibition of automated or bulk download was found on the repository host; it publishes its OAI-PMH endpoint. Records state their rights in dc.rights / dc.rights.uri: 'CC-BY' with https://creativecommons.org/licenses/by/4.0 (27 of 99 sampled) or 'All Rights Reserved' (70 of 99: unverified). DSpace's computed access status is 'unknown' on 99 of 99 sampled records while their files download, so dspace.accessStatus is in ignore_fields: it is not an access statement on this repository. Two sample PDFs fetched 2026-11-28 with the honest tool UA (HTTP 302 to /server/api/core/bitstreams/<uuid>/content on the same host, then %PDF). The eDissertations sets were not added: 85 of the first 100 records of col_123456789_edissertations_uk are deleted.",
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      }
+    },
+    "lund-student-papers": {
+      "name": "Lund University Publications - Student Papers (LUP-SP)",
+      "country": "SE",
+      "languages": [
+        "sv",
+        "en"
+      ],
+      "source": "repo_lund_sp",
+      "platform": "lund-mods",
+      "oai": "https://lup.lub.lu.se/student-papers/oai",
+      "hosts": [
+        "lup.lub.lu.se"
+      ],
+      "fulltext_pattern": "^https://lup\\.lub\\.lu\\.se/student-papers/record/[0-9]+/file/[0-9]+\\.pdf$",
+      "sets": [
+        "Technology"
+      ],
+      "types": "*",
+      "relevant_fields": {
+        "lup.department": "Civil Engineering|Building (?:Materials|Physics|Services|Science|Design|and Environmental Technology)|Structural (?:Mechanics|Engineering)|Construction (?:Management|Sciences)|Geotechnical Engineering|Engineering Geology|Architecture and Built Environment|^Architecture|Energy and Building Design|Real Estate|Engineering Acoustics|Surveying|Urban Design|Housing Development"
+      },
+      "crawl_delay": 7,
+      "topic": "structures_civil",
+      "enabled": true,
+      "rights": {
+        "robots": "https://lup.lub.lu.se/robots.txt (2026-11-28): User-agent: * Crawl-delay: 7; disallows /search/*?*, /student-papers/search/*?*, /lupStat/*?*, /lupStat/record/ and /refmole/ (and the %3F spellings); /student-papers/oai, /student-papers/record/<id>/file/<id>.pdf and the redirect target /luur/download are not disallowed; no named group, no AI-crawler group, no Content-Signal.",
+        "terms_url": "https://lup.lub.lu.se/student-papers/search/",
+        "terms_excerpt": "NO TERMS-OF-USE PAGE WAS FOUND (searched 2026-11-28: the site links a user guide, an accessibility statement and a contact address only). The start page states: 'Lund University Publications Student Papers (LUP-SP) is the institutional repository for master theses and student papers from Lund University. [...] The full texts of the documents are made freely available when possible.' No prohibition of automated or bulk download was found. Every file states its own access condition (restrictionOnAccess no / yes / 'LU/LTH access'): only a PDF whose single condition is `no` is proposed (312 of 369 files on the first page). Records state no reuse licence, so rows are unverified. The set Technology (15,630 records, 500 per page) holds the Faculty of Engineering; a record is on-topic by its department (the divisions and programmes of building, civil engineering, architecture and real estate) or by the title gate in Swedish and English. Fire safety, transport and roads, water resources, risk management and energy sciences are NOT dedicated departments: their papers mix the built environment with driver behaviour, societal safety, hydrology and engines (measured on 1,911 records), so the title gate decides. Two sample PDFs fetched 2026-11-28 with the honest tool UA (HTTP 302 to /luur/download on the same host, then %PDF).",
+        "reviewed_at": "2026-11-28",
+        "decision": "go"
+      }
     }
   },
   "backlog": [
@@ -551,12 +693,6 @@
       "reason": "xoai works and robots.txt is clean, but bitstream URLs redirect with a non-UTF-8 Location header that python-requests cannot follow; needs a URL normalisation"
     },
     {
-      "name": "MIT DSpace / LUTPub / Trepo / Cornell eCommons / Brunel BURA / TUprints / HCU Hamburg / Helda",
-      "url": "https://dspace.mit.edu/server/oai/request",
-      "status": "later",
-      "reason": "DSpace (or successor) without the xoai metadata format (mets / ore / qdc / oai_dc only): needs a dspace-mets or oai_dc adapter. LUTPub Crawl-delay 20, TUprints and Helda Crawl-delay 5. HCU Hamburg is a dedicated built-environment university (high value)"
-    },
-    {
       "name": "Aaltodoc / mediaTUM / UPV RiuNet / Canterbury / ITU Polen / Bauhaus Weimar / Cantabria / UTFPR / UFPR",
       "url": "https://aaltodoc.aalto.fi/server/oai/request",
       "status": "later",
@@ -605,12 +741,6 @@
       "reason": "2026-10-27: Concordia's TLS certificate chain does not verify (unable to get local issuer: an incomplete chain, not worked around); PolyPublie, CaltechTHESIS and OPUS Augsburg connect timeout; UTM connection reset; nrl.northumbria.ac.uk does not resolve"
     },
     {
-      "name": "Nottingham eprints (now DSpace 7: repository.nottingham.ac.uk)",
-      "url": "https://repository.nottingham.ac.uk/server/oai/request",
-      "status": "later",
-      "reason": "eprints.nottingham.ac.uk redirects to a DSpace 7 repository with a clean robots.txt (2026-10-27): a candidate for the dspace-xoai adapter; xoai, terms and sample PDFs not vetted yet"
-    },
-    {
       "name": "Pure portals behind Cloudflare: TU/e (research.tue.nl, OAI at pure.tue.nl), VTT (cris.vtt.fi), Ulster (pure.ulster.ac.uk), Queen's University Belfast (pure.qub.ac.uk), Aarhus School of Architecture / Royal Danish Academy (adk.elsevierpure.com)",
       "url": "https://cris.vtt.fi/ws/oai",
       "status": "rejected",
@@ -621,6 +751,60 @@
       "url": "https://orbit.dtu.dk/ws/oai",
       "status": "later",
       "reason": "2026-10-27: robots.txt is the clean Pure default, but /ws/oai answers 404 on the portal host (the OAI service, if any, is on an unpublished admin host); DTU (civil engineering), Lund (building physics, fire safety) and Aalto would be high value"
+    },
+    {
+      "name": "MIT DSpace",
+      "url": "https://dspace.mit.edu/server/oai/request",
+      "status": "later",
+      "reason": "2026-11-28: robots.txt is clean (no AI group) and the OAI endpoint answers mets and dim (the dspace-mets adapter fits; sets com_1721.1_7749 Architecture, com_1721.1_7797 Civil and Environmental Engineering, com_1721.1_7873 Urban Studies and Planning, col_1721.1_97717 Building Technology Program Theses), but the bitstream downloads answer HTTP 429 from a CloudFront 'Web Firewall' page to the honest tool UA (Retry-After 900; 'The service is under heavy load. Our protection has temporarily kicked in [...] To reach the resource, you can: Log in, then open the item again, or go back to the home page and search for the item from there'), on every sample request across the review; not worked around. Theses state 'MIT retains copyright / free to read' terms: unverified (Codex 2026-11-28) unless dc.rights.uri names a Creative Commons licence"
+    },
+    {
+      "name": "Cornell eCommons",
+      "url": "https://ecommons.cornell.edu/server/oai/request",
+      "status": "rejected",
+      "reason": "2026-11-28: robots.txt is clean and the OAI endpoint answers mets and dim, but the bitstream downloads answer HTTP 405 with x-amzn-waf-action: captcha ('Human Verification [...] you need to verify that you're not a robot by solving a CAPTCHA puzzle') to the honest tool UA; the METS file locators also name the hosting provider's host (cornell-ecommons.eks.prod.4science.cloud), which redirects to the same challenge"
+    },
+    {
+      "name": "LUTPub (LUT University)",
+      "url": "https://lutpub.lut.fi/oai/request",
+      "status": "rejected",
+      "reason": "robots.txt 2026-11-28: a Disallow: / group for Amazonbot (an AI / dataset crawler opt-out by the shared run-time rule, as for Chalmers ODR); Crawl-delay 20"
+    },
+    {
+      "name": "Trepo (Tampere University)",
+      "url": "https://trepo.tuni.fi/oai/request",
+      "status": "later",
+      "reason": "2026-11-28: robots.txt is clean (no AI group) but Crawl-delay 20 (13 downloads per loader run); DSpace 6 with mets, mods and didl but neither xoai nor dim, so neither DSpace adapter reads its qualified fields"
+    },
+    {
+      "name": "Brunel BURA",
+      "url": "https://bura.brunel.ac.uk/oai/request",
+      "status": "later",
+      "reason": "2026-11-28: connection error on robots.txt from this network; retry"
+    },
+    {
+      "name": "TUprints (TU Darmstadt)",
+      "url": "https://tuprints.ulb.tu-darmstadt.de/server/oai/request",
+      "status": "later",
+      "reason": "2026-11-28: now DSpace-CRIS 7 (earliest datestamp 2025-10-29) whose OAI endpoint offers oai_dc only, which names no file; robots.txt is clean (Crawl-delay 5)"
+    },
+    {
+      "name": "Helda (University of Helsinki; Finnish Environment Institute archive)",
+      "url": "https://helda.helsinki.fi/server/oai/request",
+      "status": "later",
+      "reason": "2026-11-28: xoai works (set com_10138_29865, the Finnish Environment Institute and Ministry of the Environment publication archive, 7,638 records; types Kirja / Raportti) and robots.txt is clean (Crawl-delay 5, no AI group), but the file URLs xoai lists (/bitstreams/<uuid>/download) answer the JavaScript application shell (HTTP 200 text/html, 805 bytes) to a client without JavaScript; the file itself is served by the REST route /server/api/core/bitstreams/<uuid>/content. Needs a reviewed decision on asking that route directly. Rights are licence names without a URL ('CC BY 4.0'), so rows would be unverified"
+    },
+    {
+      "name": "OAPEN Library (open-access books)",
+      "url": "https://library.oapen.org/oai/request",
+      "status": "rejected",
+      "reason": "2026-11-28: xoai works (59,742 records; Thema subjects in dc.subject.classification; the licence is a field of each bitstream), and robots.txt allows /oai/ and /bitstream/ (Crawl-delay 10, no AI group), but two sample PDF downloads 10 s apart answered HTTP 403 (HTML) to the honest tool UA and the next request HTTP 429: 'We've detected an unusually high rate of requests from your IP address [...] Continued violations may result in a 24 hours restriction or permanent ban. Daily request limit is 1000.' Not worked around and not asked again. scripts/find_books.py (the REST route, 403 since 2026-10-12) stays paused for the same host. If the host opens: an OAPEN entry here would be deduplicated against the 3,069 held oer- rows by title (they carry no handle)"
+    },
+    {
+      "name": "Lund University Publications, research publications (LUP)",
+      "url": "https://lup.lub.lu.se/oai",
+      "status": "rejected",
+      "reason": "2026-11-28: the OAI endpoint answers MODS (set thesis:ftxt 6,946 records) and both robots.txt files are clean, but the files are on the Pure portal (https://portal.research.lu.se/files/...), which answers HTTP 403 with an HTML page to the honest tool UA (as the other Elsevier-hosted Pure portals). The student papers (lup.lub.lu.se/student-papers) are served by the library host itself and are enabled"
     }
   ]
 }

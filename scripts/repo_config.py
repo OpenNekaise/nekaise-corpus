@@ -19,8 +19,9 @@ CONFIG_PATH = store.config_path("repositories.json", registry.ROOT)
 MIN_DELAY = 2.0        # seconds between requests when robots.txt states no Crawl-delay
 RUN_SECONDS = 270.0    # loader budget per host and run (HOST_RUN_CAP = RUN_SECONDS / delay)
 # OAI metadata formats find_repo reads (find_repo.ADAPTERS): DSpace xoai, plain Dublin Core
-# (OPUS 4, Pure student projects, EPrints), Pure research outputs in MODS, xMetaDissPlus
-PLATFORMS = ("dspace-xoai", "oai-dc", "pure-mods", "xmetadissplus")
+# (OPUS 4, Pure student projects, EPrints), Pure research outputs in MODS, xMetaDissPlus,
+# DSpace without xoai (METS files + DIM fields, two formats in step), Lund University MODS
+PLATFORMS = ("dspace-xoai", "oai-dc", "pure-mods", "xmetadissplus", "dspace-mets", "lund-mods")
 DECISIONS = ("go", "rejected", "later")
 # languages a repository may declare: English plus the languages find_repo.AEC_LANG has terms for
 LANGUAGES = ("en", "de", "fr", "es", "ca", "pt", "it", "nl", "sv", "no", "da", "fi")

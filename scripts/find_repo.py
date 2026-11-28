@@ -31,7 +31,17 @@ files in document order, so the gates below are shared:
     and it brings its own licence key;
   * `xmetadissplus` — the German National Library's xMetaDissPlus (RWTH, OPUS): the files are
     the ddb:transfer URLs (an http URL on a reviewed host is asked over https), the access
-    is ddb:rights ddb:kind, the faculty is the thesis grantor's department.
+    is ddb:rights ddb:kind, the faculty is the thesis grantor's department;
+  * `dspace-mets` — a DSpace repository that does not offer xoai, read in TWO formats page by
+    page in step: `mets` names the files (the PDFs of the fileGrp USE="ORIGINAL"; DSpace's METS
+    carries only a few unqualified fields and no licence URL) and `dim` gives every qualified
+    DSpace field under the path xoai gives it ("dc.rights.uri", "dc.relation.orgunit"). The two
+    pages of a window must list the same records (pair_pages), else the window is read again
+    on the repository's next turn; DSpace's computed access status (`others.access-status`)
+    becomes the access statement dspace.accessStatus;
+  * `lund-mods` — Lund University Publications (LUP Student Papers) in MODS: the department is
+    the corporate name with the role `department`, a file is a `constituent` PDF whose only
+    access condition is restrictionOnAccess `no`.
 A record whose metadata root is not the adapter's format is Unexpected. `skip_files` drops
 files by name (assessment forms, cover pages, appendices) before the first match is taken.
 
@@ -67,8 +77,9 @@ PURE_LICENCE_KEYS (cc_by ... cc_by_nc_nd, with or without a 2.0 / 2.5 / 3.0 / 4.
 gives that tag; any other key, a second key or another vocabulary is unverified.
 
 Rotation (dynamic `--cursor`, a JSON object): {"r": <round-robin position>, "s": {<key>: state}}.
-A repository's state is {"i": set index, "t": resumption token, "f": OAI from-date of this pass,
-"d": date this pass started, "w": date the last pass ended}. The first pass walks every set's
+A repository's state is {"i": set index, "t": resumption token, "u": resumption token of the
+second format of a two-format platform, "f": OAI from-date of this pass, "d": date this pass
+started, "w": date the last pass ended}. The first pass walks every set's
 history; after it the repository is revisited WATCH_DAYS later with `from=` the previous pass's
 start date, so new and changed records keep arriving. The backend never reports EXHAUSTED. An
 unexpected answer or a network failure keeps that repository's state and proposes nothing for
@@ -118,6 +129,8 @@ OAI_DC_NS = "{http://www.openarchives.org/OAI/2.0/oai_dc/}"
 DC_NS = "{http://purl.org/dc/elements/1.1/}"
 DCTERMS_NS = "{http://purl.org/dc/terms/}"
 MODS_NS = "{http://www.loc.gov/mods/v3}"
+METS_NS = "{http://www.loc.gov/METS/}"
+DIM_NS = "{http://www.dspace.org/xmlns/dspace/dim}"
 XLINK_HREF = "{http://www.w3.org/1999/xlink}href"
 XSI_TYPE = "{http://www.w3.org/2001/XMLSchema-instance}type"
 XMD_NS = "{http://www.d-nb.de/standards/xmetadissplus/}"
@@ -146,7 +159,8 @@ GENERIC_TITLE = re.compile(
     r"(?:thesis|dissertation|report|project|projekt|rapport|hovedrapport|speciale|"
     r"kandidatspeciale|specialeafhandling|bachelorprojekt|masterprojekt|afgangsprojekt|"
     r"bachelor|master|masterarbeit|bachelorarbeit|diplomarbeit|abschlussarbeit|appendix|"
-    r"appendiks|bilag|untitled|no title|ohne titel|final)(?: \d{1,4})?")
+    r"appendiks|bilag|untitled|no title|ohne titel|final|examensarbete|kandidatarbete|"
+    r"exjobb|uppsats|tesis doctoral|tesi doctoral|tesis|tesi)(?: \d{1,4})?")
 
 # Document types harvested by default (dc.type values in any of the repositories' languages).
 TYPES = re.compile(
@@ -240,7 +254,8 @@ AEC_LANG = {
           r"konstruktionsteknik|\bbroar?\b|\bbro(?:byggnad|konstruktion)|tunnel|geoteknik|"
           r"grundläggning|vägbyggnad|stadsplanering|samhällsbyggnad|arkitektur|bostad|bostäder|"
           r"renovering|värmepump|uppvärmning|ventilation|inomhusklimat|fjärrvärme|brandskydd|"
-          r"avloppsvatten|fastighet",
+          r"brandtekni|brandsäkerhet|brandförlopp|brandbelastning|brandmotstånd|brandgas|"
+          r"utrymning|avloppsvatten|fastighet",
     "no": r"bygning|\bbygg|betong|murverk|trekonstruksjon|stålkonstruksjon|\bbruer?\b|tunnel|"
           r"geoteknikk|fundamentering|vegbygging|byplanlegging|arkitektur|bolig|rehabilitering|"
           r"varmepumpe|oppvarming|ventilasjon|inneklima|fjernvarme|brannsikkerhet|avløp",
@@ -402,11 +417,15 @@ def polite_get(url: str, params: dict, cfg: dict) -> bytes:
     raise Unexpected(f"more than {MAX_REDIRECTS} redirects from {url}")
 
 
-def fetch_page(cfg: dict, setspec: str, token: str, from_date: str) -> bytes:
+def fetch_page(cfg: dict, setspec: str, token: str, from_date: str,
+               supplement: bool = False) -> bytes:
+    """One ListRecords page in the platform's format, or (supplement) in its second format."""
+    adapter = adapter_of(cfg)
     if token:
         params = {"verb": "ListRecords", "resumptionToken": token}
     else:
-        params = {"verb": "ListRecords", "metadataPrefix": adapter_of(cfg).prefix}
+        params = {"verb": "ListRecords",
+                  "metadataPrefix": adapter.supplement[0] if supplement else adapter.prefix}
         if setspec:
             params["set"] = setspec
         if from_date:
@@ -414,12 +433,14 @@ def fetch_page(cfg: dict, setspec: str, token: str, from_date: str) -> bytes:
     return polite_get(cfg["oai"], params, cfg)
 
 
-def parse_page(body: bytes, *, has_token: bool,
-               platform: str = "dspace-xoai") -> tuple[list[ET.Element], str]:
+def parse_page(body: bytes, *, has_token: bool, platform: str = "dspace-xoai",
+               supplement: bool = False) -> tuple[list[ET.Element], str]:
     """(metadata elements of non-deleted records, next token or ''). An initial noRecordsMatch is
     an empty finished window; badResumptionToken raises LookupError; anything that is not an
-    OAI-PMH ListRecords answer in the platform's metadata format raises Unexpected."""
-    root_tag = ADAPTERS[platform].root
+    OAI-PMH ListRecords answer in the platform's metadata format (supplement: in its second
+    format) raises Unexpected."""
+    adapter = ADAPTERS[platform]
+    prefix, root_tag = adapter.supplement if supplement else (adapter.prefix, adapter.root)
     try:
         root = ET.fromstring(body)
     except ET.ParseError as exc:
@@ -453,27 +474,56 @@ def parse_page(body: bytes, *, has_token: bool,
         if len(metadata) != 1 or metadata[0].tag != root_tag:
             # another format (oai_dc after a repository change) has no files and no fields
             # the adapter reads: it would look like a page without full texts
-            raise Unexpected(f"OAI record metadata is {metadata[0].tag!r}, not "
-                             f"{ADAPTERS[platform].prefix}")
+            raise Unexpected(f"OAI record metadata is {metadata[0].tag!r}, not {prefix}")
         if not len(metadata[0]):
             # an empty <oai_dc:dc/> or <mods:mods/> is no record: never a page without texts
-            raise Unexpected(f"a non-deleted OAI record carries empty "
-                             f"{ADAPTERS[platform].prefix} metadata")
+            raise Unexpected(f"a non-deleted OAI record carries empty {prefix} metadata")
         metadata[0].set("oai-identifier", header.findtext(f"{OAI_NS}identifier") or "")
         out.append(metadata[0])
-    if out:
+    if out and not supplement:
         # a page none of whose records the adapter can read a title from is malformed (a
         # changed format or a broken export), not a page of off-topic records: it must never
         # move the walk on. A single untitled record among readable ones is just skipped.
-        today = datetime.now(timezone.utc).date().isoformat()
-        read = ADAPTERS[platform].read
-        if not any(_first(read(element, today)[0], "dc.title", "dcterms.title").strip()
-                   for element in out):
-            raise Unexpected(f"no record of the page has a readable "
-                             f"{ADAPTERS[platform].prefix} title")
+        # (A second-format page is checked by pair_pages, once its records are attached.)
+        _require_title(out, adapter, prefix)
     token_el = listing.find(f"{OAI_NS}resumptionToken")
     token = (token_el.text or "").strip() if token_el is not None else ""
     return out, token
+
+
+def _require_title(records: list[ET.Element], adapter: "Adapter", prefix: str) -> None:
+    today = datetime.now(timezone.utc).date().isoformat()
+    if not any(_first(adapter.read(element, today)[0], "dc.title", "dcterms.title").strip()
+               for element in records):
+        raise Unexpected(f"no record of the page has a readable {prefix} title")
+
+
+def pair_pages(records: list[ET.Element], extra: list[ET.Element], token: str, more: str,
+               adapter: "Adapter") -> None:
+    """Attach to every record of a page its record of the second format's page (same OAI
+    identifier), as a child element the adapter reads. The two pages are one window of one
+    result list in two formats, asked seconds apart: a record in one page only, a repeated or
+    missing identifier, or one list ending where the other goes on means the list changed
+    between the two requests (or the repository filters the two formats differently) —
+    Unexpected: the window is read again on the repository's next turn, and nothing is ever
+    proposed from half a record. As for a single page, a window none of whose records has a
+    readable title in the second format is malformed, not off-topic."""
+    prefix = adapter.supplement[0]
+    ids = [record.get("oai-identifier") or "" for record in records]
+    by_id = {element.get("oai-identifier") or "": element for element in extra}
+    if "" in by_id or "" in ids or len(by_id) != len(extra) or len(set(ids)) != len(ids):
+        raise Unexpected(f"a {adapter.prefix} or {prefix} page repeats or lacks an OAI "
+                         "identifier")
+    if set(ids) != set(by_id):
+        raise Unexpected(f"the {adapter.prefix} and {prefix} pages of one window list "
+                         f"different records ({len(set(ids) ^ set(by_id))} unmatched)")
+    if bool(token) != bool(more):
+        raise Unexpected(f"the {adapter.prefix} and {prefix} lists of one window end on "
+                         "different pages")
+    for record in records:
+        record.append(by_id[record.get("oai-identifier") or ""])
+    if records:
+        _require_title(records, adapter, prefix)
 
 
 def flatten(xoai: ET.Element) -> dict[str, list[str]]:
@@ -674,6 +724,118 @@ def read_xmetadissplus(xmd: ET.Element, today: str) -> tuple[dict[str, list[str]
     return fields, files
 
 
+# DSpace's computed access status (`others.access-status` in DIM) as access terms. Any other
+# value ("unknown", a status of a later DSpace version) is kept as it is: it is not an open
+# statement, so it closes the record unless the repository's review found the field
+# uninformative and lists dspace.accessStatus in ignore_fields.
+DSPACE_ACCESS = {"open.access": "openAccess", "embargo": "embargoedAccess",
+                 "restricted": "restrictedAccess", "metadata.only": "closedAccess"}
+DIM_SKIP_SCHEMAS = frozenset({"cerif", "others"})   # an embedded CERIF export; computed values
+
+
+def read_mets_dim(mets: ET.Element, today: str) -> tuple[dict[str, list[str]], Files]:
+    """A DSpace item in METS with its DIM record attached (pair_pages). Fields come from DIM
+    only: every field of every schema under the path xoai gives it (mdschema.element[.qualifier]:
+    "dc.rights.uri", "dc.relation.orgunit", "thesis.degree.name"), without the embedded CERIF
+    export and DSpace's placeholder values, plus dspace.accessStatus (DSPACE_ACCESS). Files: the
+    application/pdf files of the METS file group USE="ORIGINAL" (the bundle of the deposited
+    work; TEXT, THUMBNAIL and LICENSE groups are derivatives), in order, by their URL locator.
+    A METS element WITHOUT its DIM record has a title (the MODS title of its descriptive
+    section, enough for parse_page's readable-page check) and NO file: nothing is proposed
+    from a record whose rights, access and type fields were not read."""
+    fields: dict[str, list[str]] = {}
+    dim = mets.find(f"{DIM_NS}dim")
+    if dim is None:
+        _add(fields, "dc.title", _text(mets.find(
+            f"{METS_NS}dmdSec/{METS_NS}mdWrap/{METS_NS}xmlData/{MODS_NS}mods/"
+            f"{MODS_NS}titleInfo/{MODS_NS}title")))
+        return fields, []
+    for field in dim.findall(f"{DIM_NS}field"):
+        schema, element, qualifier = ((field.get(k) or "").strip()
+                                      for k in ("mdschema", "element", "qualifier"))
+        value = _text(field)
+        if schema == "others" and element == "access-status":
+            status = DSPACE_ACCESS.get(value.lower(), value or "?")
+            if status not in fields.get("dspace.accessStatus", ()):
+                _add(fields, "dspace.accessStatus", status)
+            continue
+        if not schema or not element or schema in DIM_SKIP_SCHEMAS:
+            continue
+        if value.startswith("#PLACEHOLDER_") and value.endswith("#"):
+            continue    # DSpace-CRIS filler for an unset virtual field
+        _add(fields, ".".join(part for part in (schema, element, qualifier) if part), value)
+    files: Files = []
+    for group in mets.findall(f"{METS_NS}fileSec/{METS_NS}fileGrp"):
+        if (group.get("USE") or "").strip() != "ORIGINAL":
+            continue
+        for item in group.findall(f"{METS_NS}file"):
+            if (item.get("MIMETYPE") or "").strip() != "application/pdf":
+                continue
+            for locator in item.findall(f"{METS_NS}FLocat"):
+                href = (locator.get(XLINK_HREF) or "").strip()
+                if (locator.get("LOCTYPE") or "").strip() == "URL" and href:
+                    files.append((href, {}))
+                    break
+    return fields, files
+
+
+def read_lund_mods(mods: ET.Element, today: str) -> tuple[dict[str, list[str]], Files]:
+    """A Lund University Publications record (LUP Student Papers) in MODS. Fields: dc.title
+    (title: subtitle of the first untyped titleInfo), dc.type (every genre:
+    studentPublicationsH2 ...), lup.department (every corporate name whose role is
+    `department`: the division or programme the paper was written at), dc.subject (topics;
+    those of the `lup` subject authority as dc.subject.lup), dc.language.iso, dc.date.issued,
+    dc.identifier.doi / .uri (typed identifiers) and mods.accessCondition (the type and the
+    text of every RECORD-level accessCondition: the reviewed records carry none, so one closes
+    the record until it is understood). Files: the `constituent` related items that are
+    application/pdf, have a URL and state exactly ONE access condition, restrictionOnAccess
+    `no`. A file with `yes`, "LU/LTH access", a second condition, another condition type or
+    no condition at all is not a file."""
+    m = MODS_NS
+    fields: dict[str, list[str]] = {}
+    for info in mods.findall(f"{m}titleInfo"):
+        if info.get("type"):
+            continue
+        title, sub = _text(info.find(f"{m}title")), _text(info.find(f"{m}subTitle"))
+        _add(fields, "dc.title", f"{title}: {sub}" if title and sub else title)
+        break
+    for genre in mods.findall(f"{m}genre"):
+        _add(fields, "dc.type", _text(genre))
+    for name in mods.findall(f"{m}name"):
+        roles = {_text(term).lower() for term in name.findall(f"{m}role/{m}roleTerm")}
+        if name.get("type") == "corporate" and "department" in roles:
+            for part in name.findall(f"{m}namePart"):
+                _add(fields, "lup.department", _text(part))
+    for subject in mods.findall(f"{m}subject"):
+        path = "dc.subject.lup" if subject.get("authority") == "lup" else "dc.subject"
+        for topic in subject.findall(f"{m}topic"):
+            _add(fields, path, _text(topic))
+    for term in mods.findall(f"{m}language/{m}languageTerm"):
+        _add(fields, "dc.language.iso", _text(term))
+    for issued in mods.findall(f"{m}originInfo/{m}dateIssued"):
+        _add(fields, "dc.date.issued", _text(issued))
+    for ident in mods.findall(f"{m}identifier"):
+        if ident.get("type") in ("doi", "uri"):
+            _add(fields, f"dc.identifier.{ident.get('type')}", _text(ident))
+    for cond in mods.findall(f"{m}accessCondition"):
+        _add(fields, "mods.accessCondition", (cond.get("type") or "").strip() or "?")
+        _add(fields, "mods.accessCondition", _text(cond))
+    files: Files = []
+    for item in mods.findall(f"{m}relatedItem"):
+        if item.get("type") != "constituent":
+            continue
+        if _text(item.find(f"{m}physicalDescription/{m}internetMediaType")) != "application/pdf":
+            continue
+        conditions = [((cond.get("type") or "").strip(), _text(cond))
+                      for cond in item.findall(f"{m}accessCondition")]
+        if conditions != [("restrictionOnAccess", "no")]:
+            continue
+        urls = [_text(url) for url in item.findall(f"{m}location/{m}url")]
+        if len(urls) == 1 and urls[0]:
+            files.append((urls[0], {}))
+    return fields, files
+
+
 def pure_licence(fields: dict[str, list[str]]) -> tuple[str, str | None, list[str]]:
     """(tag, licence URL, statements) from the chosen file's Pure licence key."""
     keys = fields.get("pure.file.license") or []
@@ -690,6 +852,9 @@ class Adapter(NamedTuple):
     read: Callable[[ET.Element, str], tuple[dict[str, list[str]], Files]]
     licence: Callable[[dict[str, list[str]]], tuple[str, str | None, list[str]]]
     https_upgrade: bool = False     # an http file URL on a reviewed host is asked over https
+    # (metadataPrefix, metadata element) of a SECOND format read page by page in step with the
+    # first one and attached to its records (pair_pages); None for a one-format platform
+    supplement: tuple[str, str] | None = None
 
 
 def adapter_of(cfg: dict) -> "Adapter":
@@ -869,6 +1034,9 @@ ADAPTERS: dict[str, Adapter] = {
     "pure-mods": Adapter("mods", f"{MODS_NS}mods", read_pure_mods, pure_licence),
     "xmetadissplus": Adapter("xMetaDissPlus", f"{XMD_NS}xMetaDiss", read_xmetadissplus,
                              licence_of, https_upgrade=True),
+    "dspace-mets": Adapter("mets", f"{METS_NS}mets", read_mets_dim, licence_of,
+                           supplement=("dim", f"{DIM_NS}dim")),
+    "lund-mods": Adapter("mods", f"{MODS_NS}mods", read_lund_mods, licence_of),
 }
 assert set(ADAPTERS) == set(PLATFORMS), "repo_config.PLATFORMS is out of step"
 
@@ -1036,7 +1204,7 @@ def parse_cursor(cursor: str) -> tuple[int, dict[str, dict]]:
         for key, state in states.items():
             if (not isinstance(state, dict) or not isinstance(state.get("i"), int)
                     or state["i"] < 0
-                    or not all(isinstance(state.get(k, ""), str) for k in "tfdwp")
+                    or not all(isinstance(state.get(k, ""), str) for k in "tufdwp")
                     or not all(not state.get(k) or DATE.fullmatch(state[k]) for k in "fdwp")):
                 raise ValueError(f"bad state for {key}")
     except (ValueError, KeyError, TypeError) as exc:
@@ -1063,11 +1231,13 @@ def walk(key: str, cfg: dict, state: dict, pages: int, limit: int, keys,
     raises Unexpected / LookupError / a network error with nothing changed: `state` is copied
     and `keys` is only READ here. The entries' URLs, titles and identities are reserved in sets
     local to this walk; main() merges them into `keys` when it accepts the repository, so a
-    repository that fails on a later page never hides a record from the next repository."""
+    repository that fails on a later page never hides a record from the next repository.
+    On a two-format platform a page is one window read in both formats (two requests, tokens
+    `t` and `u`), and both tokens move together or not at all."""
     state = dict(state)
     if not state.get("d"):       # a new pass starts
         previous = state.get("p", "")
-        state.update(i=0, t="", d=today, f=previous)
+        state.update(i=0, t="", u="", d=today, f=previous)
     sets = cfg["sets"]
     out: list[dict] = []
     stats = {"pages": 0, "scanned": 0}
@@ -1075,15 +1245,30 @@ def walk(key: str, cfg: dict, state: dict, pages: int, limit: int, keys,
     urls: set[str] = set()
     titles: set[str] = set()
     pids: set[str] = set()
+    adapter = adapter_of(cfg)
+    paired = adapter.supplement is not None   # a page is then one window in two formats
+    if not paired:
+        state["u"] = ""
+    elif bool(state.get("t")) != bool(state.get("u")):
+        # one token without the other names no window (this finder never writes that): the
+        # set starts again, and the records already walked are deduplicated
+        state["t"] = state["u"] = ""
     while state["i"] < len(sets) and stats["pages"] < pages and len(out) < limit:
         try:
             records, token = parse_page(
                 fetch_page(cfg, sets[state["i"]], state.get("t", ""), state.get("f", "")),
                 has_token=bool(state.get("t")), platform=cfg["platform"])
+            more = ""
+            if paired:
+                extra, more = parse_page(
+                    fetch_page(cfg, sets[state["i"]], state.get("u", ""), state.get("f", ""),
+                               supplement=True),
+                    has_token=bool(state.get("u")), platform=cfg["platform"], supplement=True)
+                pair_pages(records, extra, token, more, adapter)
         except LookupError:
             if restarted or not state.get("t"):
                 raise
-            restarted, state["t"] = True, ""
+            restarted, state["t"], state["u"] = True, "", ""
             stats["pages"] += 1
             continue
         stats["pages"] += 1
@@ -1102,9 +1287,9 @@ def walk(key: str, cfg: dict, state: dict, pages: int, limit: int, keys,
             pids |= own
             out.append(entry)
         if token:
-            state["t"] = token
+            state["t"], state["u"] = token, more
         else:
-            state["i"], state["t"] = state["i"] + 1, ""
+            state["i"], state["t"], state["u"] = state["i"] + 1, "", ""
     if state["i"] >= len(sets):  # pass complete: watch from this pass's start date next time
         start = date.fromisoformat(state["d"]) - timedelta(days=1)
         state = {"i": 0, "t": "", "f": "", "d": "", "w": today, "p": start.isoformat()}

@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:mets="http://www.loc.gov/METS/" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+ <responseDate>2026-11-28T12:00:00Z</responseDate>
+ <request verb="ListRecords" metadataPrefix="mets" set="col_123456789_etheses_uk">https://repository.nottingham.ac.uk/server/oai/request</request>
+ <ListRecords>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/59444</identifier>
+    <datestamp>2026-09-16T13:43:46Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <mets:mets ID="&#10;&#09;&#09;&#09;&#09;DSpace_ITEM_123456789-59444" TYPE="DSpace ITEM" PROFILE="DSpace METS SIP Profile 1.0" xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd" OBJID="&#10;&#09;&#09;&#09;&#09;hdl:123456789/59444">
+     <mets:dmdSec ID="DMD_123456789_59444">
+      <mets:mdWrap MDTYPE="MODS">
+       <mets:xmlData xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+        <mods:mods xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+         <mods:extension>
+          <mods:dateAccessioned encoding="iso8601">2026-09-16T13:43:46Z</mods:dateAccessioned>
+         </mods:extension>
+         <mods:extension>
+          <mods:dateAvailable encoding="iso8601">2026-09-16T13:43:46Z</mods:dateAvailable>
+         </mods:extension>
+         <mods:originInfo>
+          <mods:dateIssued encoding="iso8601">2022-12-15</mods:dateIssued>
+         </mods:originInfo>
+         <mods:identifier type="uri">https://repository.nottingham.ac.uk/handle/123456789/59444</mods:identifier>
+         <mods:identifier type="eprintsID">71111</mods:identifier>
+         <mods:language>
+          <mods:languageTerm authority="rfc3066">en</mods:languageTerm>
+         </mods:language>
+         <mods:accessCondition type="useAndReproduction">CC-BY</mods:accessCondition>
+         <mods:subject>
+          <mods:topic>skipping breakfast</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>missing breakfast</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>adolescents</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>Saudi Arabia</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>females</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>home</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>mothers</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>Tabuk</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>meals</mods:topic>
+         </mods:subject>
+         <mods:titleInfo>
+          <mods:title>Factors associated with breakfast skipping and AHB skipping among adolescent Saudi girls in Tabuk city, Saudi Arabia</mods:title>
+         </mods:titleInfo>
+         <mods:genre>ethesis</mods:genre>
+        </mods:mods>
+       </mets:xmlData>
+      </mets:mdWrap>
+     </mets:dmdSec>
+     <mets:fileSec>
+      <mets:fileGrp USE="ORIGINAL">
+       <mets:file ID="BITSTREAM_ORIGINAL_123456789_59444_1" MIMETYPE="application/pdf" SEQ="1" SIZE="5305884" CHECKSUM="c3039545de8478d48fbadad7b8ff551f" CHECKSUMTYPE="MD5" ADMID="FO_123456789_59444_1" GROUPID="GROUP_BITSTREAM_123456789_59444_1">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/7ff2771c-69d5-4f38-8ca0-03ef9cc8a895/download" />
+       </mets:file>
+      </mets:fileGrp>
+     </mets:fileSec>
+    </mets:mets>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/46775</identifier>
+    <datestamp>2026-02-22T21:12:03Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <mets:mets ID="&#10;&#09;&#09;&#09;&#09;DSpace_ITEM_123456789-46775" TYPE="DSpace ITEM" PROFILE="DSpace METS SIP Profile 1.0" xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd" OBJID="&#10;&#09;&#09;&#09;&#09;hdl:123456789/46775">
+     <mets:dmdSec ID="DMD_123456789_46775">
+      <mets:mdWrap MDTYPE="MODS">
+       <mets:xmlData xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+        <mods:mods xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+         <mods:extension>
+          <mods:dateAccessioned encoding="iso8601">2026-02-20T20:07:51Z</mods:dateAccessioned>
+         </mods:extension>
+         <mods:extension>
+          <mods:dateAvailable encoding="iso8601">2026-02-20T20:07:51Z</mods:dateAvailable>
+         </mods:extension>
+         <mods:originInfo>
+          <mods:dateIssued encoding="iso8601">2012-07-13</mods:dateIssued>
+         </mods:originInfo>
+         <mods:identifier type="uri">https://repository.nottingham.ac.uk/handle/123456789/46775</mods:identifier>
+         <mods:identifier type="eprintsID">14126</mods:identifier>
+         <mods:language>
+          <mods:languageTerm authority="rfc3066">en</mods:languageTerm>
+         </mods:language>
+         <mods:accessCondition type="useAndReproduction">All Rights Reserved</mods:accessCondition>
+         <mods:subject>
+          <mods:topic>stores</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>retail</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>shops</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>public spaces</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>public realm</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>china</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>beijing</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>buildings</mods:topic>
+         </mods:subject>
+         <mods:titleInfo>
+          <mods:title>Public places: the retail-oriented public realm in Beijing</mods:title>
+         </mods:titleInfo>
+         <mods:genre>ethesis</mods:genre>
+        </mods:mods>
+       </mets:xmlData>
+      </mets:mdWrap>
+     </mets:dmdSec>
+     <mets:fileSec>
+      <mets:fileGrp USE="ORIGINAL">
+       <mets:file ID="BITSTREAM_ORIGINAL_123456789_46775_1" MIMETYPE="application/pdf" SEQ="1" SIZE="45450865" CHECKSUM="" CHECKSUMTYPE="" ADMID="FO_123456789_46775_1" GROUPID="GROUP_BITSTREAM_123456789_46775_1">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/a32e7ad2-a5ed-4732-af64-288e43868ee2/download" />
+       </mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="TEXT">
+       <mets:file ID="BITSTREAM_TEXT_123456789_46775_2" MIMETYPE="text/plain" SEQ="2" SIZE="100203" CHECKSUM="7d59ecb59fd9f51ffdc58aa9a07cb40f" CHECKSUMTYPE="MD5" ADMID="FT_123456789_46775_2" GROUPID="GROUP_BITSTREAM_123456789_46775_2">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/7c76e818-bd4f-4e6a-b6d1-14af12c58713/download" />
+       </mets:file>
+      </mets:fileGrp>
+     </mets:fileSec>
+    </mets:mets>
+   </metadata>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/57124</identifier>
+    <datestamp>2026-02-22T17:26:50Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <mets:mets ID="&#10;&#09;&#09;&#09;&#09;DSpace_ITEM_123456789-57124" TYPE="DSpace ITEM" PROFILE="DSpace METS SIP Profile 1.0" xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd" OBJID="&#10;&#09;&#09;&#09;&#09;hdl:123456789/57124">
+     <mets:dmdSec ID="DMD_123456789_57124">
+      <mets:mdWrap MDTYPE="MODS">
+       <mets:xmlData xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+        <mods:mods xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+         <mods:extension>
+          <mods:dateAccessioned encoding="iso8601">2026-02-21T04:27:43Z</mods:dateAccessioned>
+         </mods:extension>
+         <mods:extension>
+          <mods:dateAvailable encoding="iso8601">2026-02-21T04:27:43Z</mods:dateAvailable>
+         </mods:extension>
+         <mods:originInfo>
+          <mods:dateIssued encoding="iso8601">2023-12-14</mods:dateIssued>
+         </mods:originInfo>
+         <mods:identifier type="uri">https://repository.nottingham.ac.uk/handle/123456789/57124</mods:identifier>
+         <mods:identifier type="eprintsID">76383</mods:identifier>
+         <mods:language>
+          <mods:languageTerm authority="rfc3066">en</mods:languageTerm>
+         </mods:language>
+         <mods:accessCondition type="useAndReproduction">CC-BY</mods:accessCondition>
+         <mods:subject>
+          <mods:topic>Photocatalytic air purification system</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>indoor air quality</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>public health</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>air pollution</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>photocatalytic purifiers</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>filter design</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>catalyst selection</mods:topic>
+         </mods:subject>
+         <mods:titleInfo>
+          <mods:title>Experimental investigation of an indoor air purification system using an innovative photocatalytic mop</mods:title>
+         </mods:titleInfo>
+         <mods:genre>ethesis</mods:genre>
+        </mods:mods>
+       </mets:xmlData>
+      </mets:mdWrap>
+     </mets:dmdSec>
+     <mets:fileSec>
+      <mets:fileGrp USE="ORIGINAL">
+       <mets:file ID="BITSTREAM_ORIGINAL_123456789_57124_1" MIMETYPE="application/pdf" SEQ="1" SIZE="7919795" CHECKSUM="8249a0f671e9311916f397effae6f21f" CHECKSUMTYPE="MD5" ADMID="FO_123456789_57124_1" GROUPID="GROUP_BITSTREAM_123456789_57124_1">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/d6ce1ff7-b3b3-4d87-b972-58c08790ffe6/download" />
+       </mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="TEXT">
+       <mets:file ID="BITSTREAM_TEXT_123456789_57124_2" MIMETYPE="text/plain" SEQ="2" SIZE="100105" CHECKSUM="da5b9e4c2734f3978ba1603ee0abd74e" CHECKSUMTYPE="MD5" ADMID="FT_123456789_57124_2" GROUPID="GROUP_BITSTREAM_123456789_57124_2">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/0e82fcf8-c580-429a-b408-e7d584fa12a7/download" />
+       </mets:file>
+      </mets:fileGrp>
+     </mets:fileSec>
+    </mets:mets>
+   </metadata>
+  </record>
+  <record>
+   <header status="deleted">
+    <identifier>oai:repository.nottingham.ac.uk:123456789/51538</identifier>
+    <datestamp>2026-03-26T02:31:48Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+  </record>
+  <record>
+   <header>
+    <identifier>oai:repository.nottingham.ac.uk:123456789/30437</identifier>
+    <datestamp>2026-07-27T12:23:08Z</datestamp>
+    <setSpec>com_10.17639_1</setSpec>
+    <setSpec>col_123456789_etheses_uk</setSpec>
+   </header>
+   <metadata>
+    <mets:mets ID="&#10;&#09;&#09;&#09;&#09;DSpace_ITEM_123456789-30437" TYPE="DSpace ITEM" PROFILE="DSpace METS SIP Profile 1.0" xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd" OBJID="&#10;&#09;&#09;&#09;&#09;hdl:123456789/30437">
+     <mets:dmdSec ID="DMD_123456789_30437">
+      <mets:mdWrap MDTYPE="MODS">
+       <mets:xmlData xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+        <mods:mods xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-1.xsd">
+         <mods:extension>
+          <mods:dateAccessioned encoding="iso8601">2026-02-20T01:23:17Z</mods:dateAccessioned>
+         </mods:extension>
+         <mods:extension>
+          <mods:dateAvailable encoding="iso8601">2026-02-20T01:23:17Z</mods:dateAvailable>
+         </mods:extension>
+         <mods:originInfo>
+          <mods:dateIssued encoding="iso8601">2017-07-13</mods:dateIssued>
+         </mods:originInfo>
+         <mods:identifier type="uri">https://repository.nottingham.ac.uk/handle/123456789/30437</mods:identifier>
+         <mods:identifier type="eprintsID">42922</mods:identifier>
+         <mods:language>
+          <mods:languageTerm authority="rfc3066">en</mods:languageTerm>
+         </mods:language>
+         <mods:accessCondition type="useAndReproduction">All Rights Reserved</mods:accessCondition>
+         <mods:subject>
+          <mods:topic>Carbon sequestration</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>Hydrates</mods:topic>
+         </mods:subject>
+         <mods:subject>
+          <mods:topic>Silica</mods:topic>
+         </mods:subject>
+         <mods:titleInfo>
+          <mods:title>Pre-combustion CO2 capture by hydrate formation using silica as a promoter</mods:title>
+         </mods:titleInfo>
+         <mods:genre>ethesis</mods:genre>
+        </mods:mods>
+       </mets:xmlData>
+      </mets:mdWrap>
+     </mets:dmdSec>
+     <mets:fileSec>
+      <mets:fileGrp USE="ORIGINAL">
+       <mets:file ID="BITSTREAM_ORIGINAL_123456789_30437_1" MIMETYPE="application/pdf" SEQ="1" SIZE="9596543" CHECKSUM="e4bf24957a4d87b2cbf1bf9cda871440" CHECKSUMTYPE="MD5" ADMID="FO_123456789_30437_1" GROUPID="GROUP_BITSTREAM_123456789_30437_1">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/2d1266f6-c328-4cc1-8749-c008dcaa04cb/download" />
+       </mets:file>
+      </mets:fileGrp>
+      <mets:fileGrp USE="TEXT">
+       <mets:file ID="BITSTREAM_TEXT_123456789_30437_2" MIMETYPE="text/plain" SEQ="2" SIZE="100304" CHECKSUM="36965993d0469b183f9443f64bb6331a" CHECKSUMTYPE="MD5" ADMID="FT_123456789_30437_2" GROUPID="GROUP_BITSTREAM_123456789_30437_2">
+        <mets:FLocat LOCTYPE="URL" xlink:type="simple" xlink:href="https://repository.nottingham.ac.uk/bitstreams/2a2135ee-cd1c-477e-aa41-22def4e9fe90/download" />
+       </mets:file>
+      </mets:fileGrp>
+     </mets:fileSec>
+    </mets:mets>
+   </metadata>
+  </record>
+  <resumptionToken completeListSize="9" cursor="0">tok/2</resumptionToken>
+ </ListRecords>
+</OAI-PMH>
