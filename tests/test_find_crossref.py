@@ -104,9 +104,11 @@ def one(w, cfg=CFG, *, page=None, known=lambda *a: "", landings=5):
             raise AssertionError(f"unexpected venue request {url}")
         return (200, page, url, {}) if isinstance(page, bytes) else page
 
-    import pytest as _pytest
-    with _pytest.MonkeyPatch.context() as patch:
+    with pytest.MonkeyPatch.context() as patch:
         patch.setattr(find_crossref, "polite_get", get)
+        patch.setattr(find_crossref.robots_policy, "decision", lambda url: (True, None))
+        patch.setattr(find_crossref.robots_policy, "ai_training_refused", lambda url: None)
+        patch.setattr(find_crossref, "POLICY", {})
         return find_crossref.candidate(w, "example", cfg, known, {"landings": landings}, TODAY,
                                        NOW)
 
@@ -156,15 +158,8 @@ def test_live_config_is_valid_and_every_enabled_venue_is_vetted():
     (lambda c: c.update(language="english"), "language"),
     (lambda c: c.update(source="example"), "source"),
     (lambda c: c.update(container="("), "container"),
-    (lambda c: c.update(licence_statement={"tag": "cc-by", "url": "https://example.org/cc",
-                                           "evidence": "x", "source_url": "https://x"}),
-     "canonical"),
-    (lambda c: c.update(licence_statement={"tag": "cc-by-sa", "url": CC_BY, "evidence": "x",
-                                           "source_url": "https://x"}), "canonical"),
-    (lambda c: c.update(licence_statement={"tag": "cc-by", "url": CC_BY}), "evidence"),
     (lambda c: c.update(licence_statement={"tag": "cc-by", "url": CC_BY, "evidence": "x",
-                                           "source_url": "https://x", "from_year": "2009"}),
-     "from_year"),
+                                           "source_url": "https://x"}), "not supported"),
     (lambda c: c["rights"].update(decision="later"), "decision 'go'"),
     (lambda c: c["rights"].update(samples=["one"]), "2 sample"),
     (lambda c: c["rights"].pop("terms_excerpt"), "terms_excerpt"),
@@ -178,20 +173,28 @@ def test_validate_rejects_bad_venue_configs(mutate, needle):
     assert errors and any(needle in e for e in errors), errors
 
 
-def test_validate_top_level_keys_sources_statements_and_backlog():
+def test_validate_top_level_keys_sources_and_backlog():
     assert find_crossref.validate([]) and find_crossref.validate({"venues": []})
     assert find_crossref.validate({"venues": {"Bad Key": copy.deepcopy(CFG)}})
     twice = {"venues": {"a": copy.deepcopy(CFG), "b": copy.deepcopy(CFG)}}
     assert any("also used" in e for e in find_crossref.validate(twice))
     assert find_crossref.validate({"venues": {}, "backlog": [{"name": "x", "status": "maybe",
                                                              "reason": "y"}]})
-    good = copy.deepcopy(CFG)
-    good["licence_statement"] = {"tag": "cc-by-nc-nd", "from_year": 2019, "evidence": "quoted",
-                                 "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-                                 "source_url": "https://papers.example.org/terms"}
-    assert find_crossref.validate({"venues": {"example": good, "template": TEMPLATE},
+    assert find_crossref.validate({"venues": {"example": copy.deepcopy(CFG),
+                                              "template": TEMPLATE},
                                    "backlog": [{"name": "x", "status": "rejected",
                                                 "reason": "HTTP 403"}]}) == []
+
+
+def test_no_live_venue_classifies_by_a_venue_wide_statement():
+    """Codex review round 1: ITcon's website states both CC BY and 'does not allow commercial
+    and for-profit re-use'; the conflict is recorded and a work is classified from its own
+    Crossref record only."""
+    venues = json.loads((REPO / "registry" / "crossref_venues.json").read_text())["venues"]
+    assert all("licence_statement" not in cfg for cfg in venues.values())
+    excerpt = venues["itcon"]["rights"]["terms_excerpt"]
+    assert "does not allow commercial and for-profit re-use" in excerpt
+    assert "CC-BY for all its full text articles" in excerpt and "CONFLICTING" in excerpt
 
 
 def test_contracts_validate_the_pinned_config_and_the_store_pins_it():
@@ -582,49 +585,38 @@ def _licence(url=CC_BY, version="vor", start=(2020, 5, 17), **extra):
 
 
 NC = "https://creativecommons.org/licenses/by-nc/4.0/"
-STATEMENT = {"tag": "cc-by", "url": CC_BY, "from_year": 2019, "evidence": "quoted",
-             "source_url": "https://papers.example.org/terms"}
 
 
-@pytest.mark.parametrize("licences,statement,tag", [
-    ([_licence()], None, "cc-by"),                            # the published version's grant
-    ([_licence("https://creativecommons.org/licenses/by/4.0")], None, "cc-by"),
-    ([_licence(NC)], None, "cc-by-nc"),                       # restricted, but exactly known
-    ([_licence(start=(2031, 1, 1))], None, "unverified"),     # an embargo is not a grant yet
-    ([_licence(start=None)], None, "unverified"),             # no effective date
-    ([_licence(start=(2020,))], None, "unverified"),          # a partial date
-    ([_licence(version="unspecified")], None, "unverified"),  # version not stated
-    ([_licence(version="am")], None, "unverified"),           # another copy's licence
-    ([_licence(version="tdm")], None, "unverified"),
-    ([_licence("https://papers.example.org/terms")], None, "unverified"),
-    ([], None, "unverified"),
-    ([], STATEMENT, "cc-by"),                                 # the reviewed venue statement
-    ([_licence(version="unspecified")], STATEMENT, "cc-by"),  # corroborated
-    ([_licence()], STATEMENT, "cc-by"),
-    ([_licence(NC)], STATEMENT, "unverified"),                # the two statements disagree
-    ([_licence(NC, version="unspecified")], STATEMENT, "unverified"),
-    ([_licence(), _licence(NC)], None, "unverified"),
-    ([_licence(), _licence("https://papers.example.org/terms")], None, "unverified"),
-    ([_licence(), _licence(NC, version="am")], None, "cc-by"),  # the manuscript's licence
+@pytest.mark.parametrize("licences,tag", [
+    ([_licence()], "cc-by"),                            # the published version's grant
+    ([_licence("https://creativecommons.org/licenses/by/4.0")], "cc-by"),
+    ([_licence(NC)], "cc-by-nc"),                       # restricted, but exactly known
+    ([_licence(), _licence(version="unspecified")], "cc-by"),     # corroborated
+    ([_licence(start=(2031, 1, 1))], "unverified"),     # an embargo is not a grant yet
+    ([_licence(start=None)], "unverified"),             # no effective date
+    ([_licence(start=(2020,))], "unverified"),          # a partial date
+    ([_licence(version="unspecified")], "unverified"),  # version not stated: no grant
+    ([_licence(version="am")], "unverified"),           # another copy's licence
+    ([_licence(version="tdm")], "unverified"),
+    ([_licence("https://papers.example.org/terms")], "unverified"),
+    ([], "unverified"),
+    ([_licence(), _licence(NC)], "unverified"),         # two grants disagree
+    ([_licence(), _licence(NC, version="unspecified")], "unverified"),
+    ([_licence(), _licence("https://papers.example.org/terms")], "unverified"),
+    ([_licence(), _licence(NC, version="am")], "cc-by"),  # the manuscript's licence is not ours
 ])
-def test_licence_counts_only_for_the_published_copy_and_fails_closed(licences, statement, tag):
-    cfg = dict(TEMPLATE, **({"licence_statement": statement} if statement else {}))
-    entry, _ = one(work(3, license=licences), cfg)
+def test_licence_comes_from_the_works_own_published_version_evidence(licences, tag):
+    entry, _ = one(work(3, license=licences), TEMPLATE)
     assert entry["license"] == tag
     assert ("license_url" in entry) == (tag != "unverified")
     assert entry["license_evidence"].startswith("Example Construction Conference, Crossref record")
     assert not lint_registry.entry_errors(entry, "crossref.yaml")
 
 
-def test_a_venue_statement_applies_only_from_its_first_year_and_unspecified_is_explained():
-    cfg = dict(TEMPLATE, licence_statement=dict(STATEMENT, from_year=2021))
-    assert one(work(3), cfg)[0]["license"] == "unverified"            # issued 2020
-    later = dict(work(3), issued={"date-parts": [[2021, 2]]})
-    assert one(later, cfg)[0]["license"] == "cc-by"
-    undated = {k: v for k, v in work(3).items() if k != "issued"}
-    assert one(undated, cfg)[0]["license"] == "unverified"
+def test_unspecified_and_missing_licences_are_explained_in_the_evidence():
     entry, _ = one(work(3, license=[_licence(version="unspecified")]), TEMPLATE)
-    assert "version not stated" in entry["license_evidence"]
+    assert entry["license"] == "unverified" and "version not stated" in entry["license_evidence"]
+    assert CC_BY in entry["license_evidence"]          # the statement itself is preserved
     assert "no licence statement" in one(work(3), TEMPLATE)[0]["license_evidence"]
 
 
@@ -711,7 +703,7 @@ def _today():
     return datetime.now(timezone.utc).date()
 
 
-def test_history_walk_resumes_at_its_anchor_and_ends_in_a_watch_state(monkeypatch, tmp_path):
+def test_history_walk_resumes_at_its_position_and_ends_in_a_watch_state(monkeypatch, tmp_path):
     today = _today().isoformat()
     first = [work(1), work(2), work(3)]
     second = [work(4, day="2020-01-02"), work(5, day="2020-01-02")]
@@ -728,9 +720,9 @@ def test_history_walk_resumes_at_its_anchor_and_ends_in_a_watch_state(monkeypatc
     assert [round(s) for s in sleeps] == [3, 6] and 2.9 < sleeps[0] <= 3.0
     state = _next(files)["s"]["example"]
     assert state == {"d": "2020-01-01", "t": stamp(3), "s": today,
-                     "h": find_crossref.doi_hash(work(3))}
+                     "g": [find_crossref.doi_hash(work(3))]}
 
-    # the next run reads the window again from its start and goes on after the anchor
+    # the next run reads the window again from its start and skips what is handled
     calls, _, appended, files = _setup(
         monkeypatch, tmp_path, [api_page(first, 5, "c1"), api_page(second, 5, "c2")],
         _pages(4, 5))
@@ -741,7 +733,7 @@ def test_history_walk_resumes_at_its_anchor_and_ends_in_a_watch_state(monkeypatc
     assert [e["persistent_id"][-1] for e in appended] == ["4", "5"]
     done = _next(files)["s"]["example"]
     assert done == {"d": "2020-01-02", "t": stamp(5, "2020-01-02"), "w": today,
-                    "h": find_crossref.doi_hash(work(5))}
+                    "g": [find_crossref.doi_hash(work(5))]}
     assert not files["exhausted"].exists() and not files["hold"].exists()
 
 
@@ -750,7 +742,7 @@ def test_a_finished_venue_waits_then_reads_an_overlapping_window(monkeypatch, tm
     anchor = find_crossref.doi_hash(work(5))
 
     def state(ended):
-        return {"d": "2020-01-10", "t": stamp(5, "2020-01-10"), "h": anchor,
+        return {"d": "2020-01-10", "t": stamp(5, "2020-01-10"), "g": [anchor],
                 "w": ended.isoformat()}
 
     waiting = state(today - timedelta(days=find_crossref.WATCH_DAYS - 1))
@@ -772,12 +764,13 @@ def test_a_finished_venue_waits_then_reads_an_overlapping_window(monkeypatch, tm
     assert [e["persistent_id"] for e in appended] == ["doi:10.5555/conf.0006"]
     assert _next(files)["s"]["example"] == {
         "d": "2020-02-01", "t": stamp(6, "2020-02-01"), "w": today.isoformat(),
-        "h": find_crossref.doi_hash(work(6))}
+        "g": [find_crossref.doi_hash(work(6))]}
 
 
 def test_the_position_is_a_deposit_time_not_a_count(monkeypatch, tmp_path):
     today = _today().isoformat()
-    state = {"d": "2020-01-01", "t": stamp(3), "h": find_crossref.doi_hash(work(3)), "s": today}
+    state = {"d": "2020-01-01", "t": stamp(3), "g": [find_crossref.doi_hash(work(3))],
+             "s": today}
     # work 2 was redeposited: it left the head of the window and came back at the end
     moved = [work(1), work(3), work(4)]
     tail = [work(5), work(2, day="2020-03-01")]
@@ -789,57 +782,115 @@ def test_the_position_is_a_deposit_time_not_a_count(monkeypatch, tmp_path):
     assert calls.venue == [f"https://papers.example.org/paper/{n}" for n in (4, 5)]
     assert [e["persistent_id"][-1] for e in appended] == ["4", "5"]
 
-    # the anchor work itself is gone: everything deposited before its time stays handled
+    # the last handled work itself is gone: everything deposited before its time stays handled
     gone = [work(1), work(2), work(4)]
     calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(gone, 4, "c1"),
                                                                api_page([work(5)], 4, "c2")],
                                        _pages(4, 5))
     _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
     assert calls.venue == [f"https://papers.example.org/paper/{n}" for n in (4, 5)]
-    assert _next(files)["s"]["example"]["h"] == find_crossref.doi_hash(work(5))
+    assert _next(files)["s"]["example"]["g"] == [find_crossref.doi_hash(work(5))]
 
 
-def test_works_deposited_in_the_same_second_never_depend_on_their_order(monkeypatch, tmp_path):
-    """Three works share one deposit second and the walk stopped after the second of them."""
+def _tie(*numbers):
+    """Works that share ONE deposit second (2020-01-01T00:00:07Z), in the given order."""
+    return [work(n, second=7) for n in numbers]
+
+
+def test_a_reordered_tie_never_loses_a_work_even_weeks_before_the_next_window(monkeypatch,
+                                                                              tmp_path):
+    """Codex review round 1, finding 1: A and B handled at timestamp T, then the listing is
+    C, A, B and goes on to a deposit a month later. C must be handled in THAT run: the next
+    watch window (7 days before the last handled work) would never show it again."""
     today = _today().isoformat()
-    same = [work(n, second=7) for n in (1, 2, 3)]
-    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(same, 4, "c1")],
-                                       venues={"example": TEMPLATE})
+    venues = {"example": TEMPLATE}
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(_tie(1, 2, 3), 4, "c1")],
+                                       venues=venues)
     _run(monkeypatch, "--cursor", "START", "--max", "2", "--append")
     state = _next(files)["s"]["example"]
     assert state == {"d": "2020-01-01", "t": stamp(0, second=7), "s": today,
-                     "h": find_crossref.doi_hash(work(2))}
-    # same order: the walk goes on after the anchor
-    rest = [api_page(same, 4, "c1"), api_page([work(4, second=60)], 4, "c2")]
-    calls, _, appended, files = _setup(monkeypatch, tmp_path, rest, venues={"example": TEMPLATE})
+                     "g": [find_crossref.doi_hash(work(1)), find_crossref.doi_hash(work(2))]}
+
+    later = work(4, day="2020-02-01")
+    reordered = [api_page(_tie(3, 1, 2), 4, "c1"), api_page([later], 4, "c2")]
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, reordered, venues=venues)
     _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
+    assert [e["persistent_id"][-1] for e in appended] == ["3", "4"]       # 3 is not lost
+    done = _next(files)["s"]["example"]
+    assert done == {"d": "2020-02-01", "t": stamp(4, "2020-02-01"), "w": today,
+                    "g": [find_crossref.doi_hash(work(4))]}
+    # the next watch window starts on 2020-01-25: January 1 is never listed again
+    done["w"] = (_today() - timedelta(days=find_crossref.WATCH_DAYS)).isoformat()
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page([later], 1, "c1")],
+                                       venues=venues,
+                                       known=(set(), set(), set(), {"doi:10.5555/conf.0004"}))
+    _run(monkeypatch, "--cursor", _cursor(example=done), "--append")
+    assert "from-deposit-date:2020-01-25" in calls[0]["filter"] and appended == []
+
+
+def test_a_tie_group_resumes_by_doi_and_keeps_skipped_decisions(monkeypatch, tmp_path, capsys):
+    """Inside one deposit second the landing budget runs out, a page is gone (a durable skip)
+    and the order changes: every work is asked exactly once over the runs."""
+    today = _today().isoformat()
+    pages = _pages(1, 3, 4)                      # the landing page of work 2 answers 404
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(_tie(1, 2, 3), 4, "c1")],
+                                       pages)
+    _run(monkeypatch, "--cursor", "START", "--landings", "2", "--append")
+    assert calls.venue == [f"https://papers.example.org/paper/{n}" for n in (1, 2)]
+    assert [e["persistent_id"][-1] for e in appended] == ["1"]
+    state = _next(files)["s"]["example"]
+    assert state["t"] == stamp(0, second=7) and state["g"] == [
+        find_crossref.doi_hash(work(1)), find_crossref.doi_hash(work(2))]   # the skip is kept
+    assert "landing-gone 1" in capsys.readouterr().out
+
+    api = [api_page(_tie(2, 3, 1), 4, "c1"), api_page([work(4, second=60)], 4, "c2")]
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, api, pages)
+    _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
+    # neither the accepted work 1 nor the gone page of work 2 is asked again
+    assert calls.venue == [f"https://papers.example.org/paper/{n}" for n in (3, 4)]
     assert [e["persistent_id"][-1] for e in appended] == ["3", "4"]
-    # the anchor withdrawn: every work of that second is examined again (1 is held, 3 is new)
-    held = (set(), set(), set(), {"doi:10.5555/conf.0001"})
-    regrouped = [work(3, second=7), work(1, second=7), work(4, second=60)]
-    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(regrouped, 3, "c1"),
-                                                               api_page([], 3, "c2")],
-                                       venues={"example": TEMPLATE}, known=held)
+    assert "2 skipped as handled" in capsys.readouterr().out
+    assert _next(files)["s"]["example"] == {
+        "d": "2020-01-01", "t": stamp(0, second=60), "w": today,
+        "g": [find_crossref.doi_hash(work(4, second=60))]}
+
+
+def test_a_late_work_at_the_boundary_timestamp_is_still_examined(monkeypatch, tmp_path):
+    state = {"d": "2020-01-01", "t": stamp(0, second=7), "s": _today().isoformat(),
+             "g": [find_crossref.doi_hash(work(n)) for n in (1, 2)]}
+    api = [api_page(_tie(1, 2, 9), 3, "c1"), api_page([], 3, "c2")]
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, api, venues={"example": TEMPLATE})
     _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
-    assert [e["persistent_id"][-1] for e in appended] == ["3", "4"]
-    # Crossref breaks ties by DOI, so their order is stable. If it ever changed (3 listed
-    # before the anchor), work 3 would wait for the next pass: its overlap window starts
-    # before that second with no anchor, so every work there is examined
-    held = (set(), set(), set(), {"doi:10.5555/conf.0001", "doi:10.5555/conf.0002",
-                                  "doi:10.5555/conf.0004"})
-    reordered = [work(3, second=7), work(1, second=7), work(2, second=7)]
-    api = [api_page(reordered, 4, "c1"), api_page([work(4, second=60)], 4, "c2")]
-    calls, _, appended, files = _setup(monkeypatch, tmp_path, api,
-                                       venues={"example": TEMPLATE}, known=held)
+    assert [e["persistent_id"][-1] for e in appended] == ["9"]
+    assert len(_next(files)["s"]["example"]["g"]) == 3
+
+
+def test_too_many_works_in_one_deposit_second_hold_the_venue(monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(find_crossref, "MAX_GROUP", 2)
+    state = {"d": "2019-12-31", "s": "2026-11-20"}
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(_tie(1, 2, 3), 3, "c1")],
+                                       venues={"example": TEMPLATE})
     _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
-    assert appended == []
-    finished = _next(files)["s"]["example"]
-    finished["w"] = (_today() - timedelta(days=find_crossref.WATCH_DAYS)).isoformat()
-    calls, _, appended, files = _setup(monkeypatch, tmp_path, api,
-                                       venues={"example": TEMPLATE}, known=held)
-    _run(monkeypatch, "--cursor", _cursor(example=finished), "--append")
-    assert "from-deposit-date:2019-12-25" in calls[0]["filter"]
-    assert [e["persistent_id"][-1] for e in appended] == ["3"]
+    assert appended == [] and _next(files)["s"]["example"] == state
+    assert "share the deposit timestamp" in capsys.readouterr().err
+
+
+def test_pages_read_only_to_reach_the_position_do_not_use_the_page_budget(monkeypatch,
+                                                                          tmp_path):
+    works = [work(n) for n in range(1, 10)]
+    state = {"d": "2020-01-01", "t": stamp(7), "g": [find_crossref.doi_hash(work(7))],
+             "s": _today().isoformat()}
+    api = [api_page(works[0:3], 9, "c1"), api_page(works[3:6], 9, "c2"),
+           api_page(works[6:9], 9, "c3"), api_page([], 9, "c4")]
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, api, venues={"example": TEMPLATE})
+    _run(monkeypatch, "--cursor", _cursor(example=state), "--pages", "1", "--append")
+    assert len(calls) == 3 and [e["persistent_id"][-1] for e in appended] == ["8", "9"]
+    assert _next(files)["s"]["example"]["t"] == stamp(9)
+    # a position further than MAX_SKIP_PAGES pages into its window holds the venue
+    monkeypatch.setattr(find_crossref, "MAX_SKIP_PAGES", 2)
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, api, venues={"example": TEMPLATE})
+    _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
+    assert appended == [] and _next(files)["s"]["example"] == state
 
 
 def test_the_window_moves_to_the_last_handled_deposit_day(monkeypatch, tmp_path):
@@ -852,8 +903,8 @@ def test_the_window_moves_to_the_last_handled_deposit_day(monkeypatch, tmp_path)
     _run(monkeypatch, "--cursor", "START", "--max", "3", "--append")
     state = _next(files)["s"]["example"]
     # stopped after work 3: the next window starts on its day, at its deposit time
-    assert (state["d"], state["t"], state["h"]) == (
-        "2020-01-05", stamp(3, "2020-01-05"), find_crossref.doi_hash(work(3)))
+    assert (state["d"], state["t"], state["g"]) == (
+        "2020-01-05", stamp(3, "2020-01-05"), [find_crossref.doi_hash(work(3))])
     calls, _, appended, files = _setup(
         monkeypatch, tmp_path, [api_page(works[1:4], 4, "c1"), api_page(works[4:], 4, "c2")],
         venues=venues)
@@ -867,6 +918,7 @@ def test_the_window_moves_to_the_last_handled_deposit_day(monkeypatch, tmp_path)
     ([b"<html>Bad gateway</html>"], "not JSON"),
     ([Resp(500), Resp(500)], "HTTP 500"),
     ([Resp(429, headers={"Retry-After": "7"}), Resp(429)], "HTTP 429"),
+    ([Resp(429, headers={"Retry-After": "86400"})], "not retried now"),
     ([Resp(403)], "HTTP 403"),
     ([api_page([work(1), work(2), work(3)], 9, "c1"), api_page([work(4)], 9, "c2")],
      "ended after 4 of 9"),
@@ -883,15 +935,49 @@ def test_an_unexpected_crossref_answer_keeps_that_venues_state(monkeypatch, tmp_
     assert needle in capsys.readouterr().err and not files["hold"].exists()
 
 
-def test_a_crossref_overload_answer_is_retried_once_after_the_stated_wait(monkeypatch,
-                                                                         tmp_path):
+def test_a_crossref_overload_answer_is_retried_once_after_exactly_the_stated_wait(
+        monkeypatch, tmp_path, capsys):
     api = [Resp(429, headers={"Retry-After": "12"}), api_page([work(1)], 1, "c1")]
     calls, sleeps, appended, files = _setup(monkeypatch, tmp_path, api, _pages(1))
     _run(monkeypatch, "--cursor", "START", "--append")
     assert len(calls) == 2 and 12.0 in sleeps and len(appended) == 1
-    assert find_crossref.retry_after({"Retry-After": "9999"}) == find_crossref.RETRY_MAX
-    assert find_crossref.retry_after({"retry-after": "soon"}) == find_crossref.RETRY_MIN
-    assert find_crossref.retry_after({}) == find_crossref.RETRY_MIN
+    # no Retry-After: one retry after the default wait; a second failure holds the venue
+    api = [Resp(503), Resp(503), api_page([work(1)], 1, "c1")]
+    calls, sleeps, appended, files = _setup(monkeypatch, tmp_path, api, _pages(1))
+    _run(monkeypatch, "--cursor", "START", "--append")
+    assert len(calls) == 2 and find_crossref.RETRY_DEFAULT in sleeps and appended == []
+    assert "HTTP 503" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("header", [
+    "3600",                                   # longer than a run may wait
+    "Wed, 21 Oct 2099 07:28:00 GMT",          # an HTTP date far in the future
+    "soon", "", "-5", "1e3", "12.5",          # not delay-seconds and not an HTTP date
+])
+def test_a_long_or_unreadable_retry_after_is_never_shortened(monkeypatch, tmp_path, capsys,
+                                                             header):
+    state = {"d": "2019-12-30", "s": "2026-11-20"}
+    api = [Resp(429, headers={"Retry-After": header}), api_page([work(1)], 1, "c1")]
+    calls, sleeps, appended, files = _setup(monkeypatch, tmp_path, api, _pages(1))
+    _run(monkeypatch, "--cursor", _cursor(example=state), "--append")
+    assert len(calls) == 1 and appended == []          # no second request in this run
+    assert not any(s >= find_crossref.RETRY_DEFAULT for s in sleeps)
+    assert _next(files)["s"]["example"] == state
+    assert "not retried now" in capsys.readouterr().err
+
+
+def test_retry_after_forms():
+    now = datetime(2026, 11, 28, 12, 0, 0, tzinfo=timezone.utc)
+    wait = find_crossref.retry_after
+    assert wait({}, now) == find_crossref.RETRY_DEFAULT
+    assert wait({"Retry-After": "0"}, now) == 0.0 and wait({"retry-after": " 30 "}, now) == 30.0
+    assert wait({"Retry-After": "60"}, now) == 60.0 == find_crossref.RETRY_MAX
+    assert wait({"Retry-After": "61"}, now) is None
+    assert wait({"Retry-After": "Sat, 28 Nov 2026 12:00:45 GMT"}, now) == 45.0
+    assert wait({"Retry-After": "Sat, 28 Nov 2026 11:00:00 GMT"}, now) == 0.0   # already past
+    assert wait({"Retry-After": "Sat, 28 Nov 2026 12:02:00 GMT"}, now) is None
+    for bad in ("soon", "", "-5", "1e3", "12.5", "28/11/2026"):
+        assert wait({"Retry-After": bad}, now) is None
 
 
 def test_one_failing_venue_neither_blocks_nor_reserves_for_the_other(monkeypatch, tmp_path):
@@ -928,7 +1014,7 @@ def test_landing_budget_and_refusals_stop_the_walk_before_that_work(monkeypatch,
     assert len(calls.venue) == 2 and len(appended) == 2
     state = _next(files)["s"]["example"]
     assert state == {"d": "2020-01-01", "t": stamp(2), "s": today,
-                     "h": find_crossref.doi_hash(work(2))}
+                     "g": [find_crossref.doi_hash(work(2))]}
     assert "stopped: landing budget" in capsys.readouterr().out
 
     pages = _pages(1, 3)
@@ -965,9 +1051,11 @@ def test_known_dois_titles_and_urls_cost_no_venue_request(monkeypatch, tmp_path,
         monkeypatch, tmp_path, [api_page(works, 4, "c1"), api_page([], 4, "c2")],
         _pages(1, 2, 3), known=known, rows=4)
     _run(monkeypatch, "--cursor", "START", "--append")
-    # only work 3 needs its landing page (its URL is known afterwards); the repeat is known
-    assert calls.venue == ["https://papers.example.org/paper/3"] * 2 and appended == []
-    assert "known 3, known-title 1" in capsys.readouterr().out
+    # only work 3 needs its landing page (its PDF URL turns out to be known); the listing's
+    # repeat of the same work (same DOI, same deposit time) is not examined a second time
+    assert calls.venue == ["https://papers.example.org/paper/3"] and appended == []
+    out = capsys.readouterr().out
+    assert "known 2, known-title 1" in out and "1 skipped as handled" in out
 
     # the same DOI twice in one listing (a redeposit during the walk) is proposed once
     twice = [work(1), work(2), work(1, day="2020-03-01")]
@@ -1011,6 +1099,34 @@ def test_a_venue_host_robots_refusal_or_ai_opt_out_defers_the_landing_page(monke
     _run(monkeypatch, "--cursor", "START", "--append")
     assert calls.venue == [] and appended == []
     assert "opts out of AI training" in capsys.readouterr().out
+
+
+def test_the_pdf_host_rules_are_checked_before_a_work_is_proposed(monkeypatch, tmp_path,
+                                                                 capsys):
+    works = [work(1), work(2)]
+    venues = {"example": TEMPLATE}
+    for kwargs, needle in [
+        ({"robots": lambda url: (False, None) if "files.example.net" in url else (True, None)},
+         "robots.txt disallows the PDF path"),
+        ({"robots": lambda url: (robots_policy.RobotsUnavailable("HTTP 503")
+                                 if "files.example.net" in url else (True, None))},
+         "robots.txt unavailable for the PDF host"),
+        ({"ai_opt_out": lambda url: "Content-Signal: ai-train=no" if "files." in url else None},
+         "opts out of AI training"),
+        ({"policy": {"files.example.net": {"status": "suspended", "reason": "test",
+                                           "decided_at": "2026-11-28"}}}, "fetch-suspended"),
+    ]:
+        calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(works, 2, "c1")],
+                                           venues=venues, **kwargs)
+        _run(monkeypatch, "--cursor", "START", "--append")
+        assert appended == [] and calls.venue == [], needle
+        assert needle in capsys.readouterr().out
+        assert _next(files)["s"]["example"] == {"s": _today().isoformat()}
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [api_page(works, 2, "c1")],
+                                       venues=venues)
+    _run(monkeypatch, "--cursor", "START", "--append")
+    assert len(appended) == 2 and calls.venue == []           # a template venue asks no page
+    assert any("files.example.net/pdf/0001.pdf" in url for url in calls.robots)
 
 
 def test_a_robots_crawl_delay_above_the_configured_one_paces_the_requests(monkeypatch,
@@ -1069,20 +1185,23 @@ def test_a_too_large_or_slow_answer_is_unexpected(monkeypatch, tmp_path, capsys)
 def test_cursor_forms():
     assert find_crossref.parse_cursor("START") == (0, {}) == find_crossref.parse_cursor(" ")
     at = stamp(5)
-    state = {"d": "2020-01-01", "t": at, "h": "0123456789", "s": "2026-11-28"}
-    text = find_crossref.dump_cursor(1, {"b": state, "a": {"w": "2026-11-28", "t": 0, "h": ""}})
+    state = {"d": "2020-01-01", "t": at, "g": ["0123456789", "abcdef0123"], "s": "2026-11-28"}
+    text = find_crossref.dump_cursor(1, {"b": state, "a": {"w": "2026-11-28", "t": 0, "g": []}})
     assert text == ('{"r":1,"s":{"a":{"w":"2026-11-28"},"b":{"d":"2020-01-01",'
-                    '"h":"0123456789","s":"2026-11-28","t":%d}}}' % at)
+                    '"g":["0123456789","abcdef0123"],"s":"2026-11-28","t":%d}}}' % at)
     assert find_crossref.parse_cursor(text) == (1, {"a": {"w": "2026-11-28"}, "b": state})
     for bad in ("{", "[]", '{"r":-1,"s":{}}', '{"r":0,"s":[]}', '{"r":true,"s":{}}',
                 '{"r":0,"s":{"a":{"d":"2020-1-1"}}}', '{"r":0,"s":{"a":{"t":-1}}}',
                 '{"r":0,"s":{"a":{"t":"%d"}}}' % at, '{"r":0,"s":{"a":{"t":12}}}',
-                '{"r":0,"s":{"a":{"t":%d,"d":"2020-01-01"}}}' % at,       # t without its anchor
-                '{"r":0,"s":{"a":{"h":"0123456789"}}}',                   # anchor without t
-                '{"r":0,"s":{"a":{"t":%d,"h":"0123456789"}}}' % at,       # no window date
-                '{"r":0,"s":{"a":{"t":%d,"h":"0123456789","d":"2020-01-02"}}}' % at,
-                '{"r":0,"s":{"a":{"t":%d,"h":"xyz","d":"2020-01-01"}}}' % at,
-                '{"r":0,"s":{"a":{"n":2}}}', '{"r":0,"s":{"a":"x"}}'):
+                '{"r":0,"s":{"a":{"t":%d,"d":"2020-01-01"}}}' % at,       # t without a group
+                '{"r":0,"s":{"a":{"g":["0123456789"]}}}',                 # a group without t
+                '{"r":0,"s":{"a":{"t":%d,"g":["0123456789"]}}}' % at,     # no window date
+                '{"r":0,"s":{"a":{"t":%d,"g":["0123456789"],"d":"2020-01-02"}}}' % at,
+                '{"r":0,"s":{"a":{"t":%d,"g":["xyz"],"d":"2020-01-01"}}}' % at,
+                '{"r":0,"s":{"a":{"t":%d,"g":"0123456789","d":"2020-01-01"}}}' % at,
+                '{"r":0,"s":{"a":{"t":%d,"g":["0123456789","0123456789"],"d":"2020-01-01"}}}'
+                % at,
+                '{"r":0,"s":{"a":{"h":"0123456789"}}}', '{"r":0,"s":{"a":"x"}}'):
         with pytest.raises(ValueError, match="find_crossref JSON cursor"):
             find_crossref.parse_cursor(bad)
     today = _today()

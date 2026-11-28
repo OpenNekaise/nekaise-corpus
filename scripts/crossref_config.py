@@ -13,7 +13,6 @@ import json
 import re
 from pathlib import Path
 
-import oa_resolution
 import registry
 import store
 
@@ -142,24 +141,11 @@ def validate(data: object) -> list[str]:
         for field in ("container", "skip_container", "skip_titles"):
             if field in cfg and _pattern(cfg[field]) is None:
                 errors.append(f"{label}: {field} must be a regular expression")
-        statement = cfg.get("licence_statement")
-        if statement is not None:
-            if not isinstance(statement, dict):
-                errors.append(f"{label}: licence_statement must be an object")
-            else:
-                for field in ("url", "evidence", "source_url"):
-                    if not isinstance(statement.get(field), str) or not statement[field].strip():
-                        errors.append(f"{label}: licence_statement.{field} is required")
-                stated = oa_resolution.structured_licence(
-                    "venue", str(statement.get("url") or ""))
-                if (stated is None or stated.status not in ("accepted", "restricted")
-                        or not stated.url or stated.tag != statement.get("tag")):
-                    errors.append(f"{label}: licence_statement.url must be a canonical Creative "
-                                  "Commons URL that names licence_statement.tag")
-                year = statement.get("from_year")
-                if year is not None and (not isinstance(year, int) or isinstance(year, bool)
-                                         or not 1900 <= year <= 2100):
-                    errors.append(f"{label}: licence_statement.from_year must be a year")
+        if "licence_statement" in cfg:
+            # Codex review 2026-11-28: a venue-wide statement never classifies a work; an open
+            # class needs copy-specific evidence (the Crossref record of the published version)
+            errors.append(f"{label}: licence_statement is not supported: a licence comes from "
+                          "copy-specific evidence only; quote venue statements in rights")
         if not isinstance(cfg.get("enabled"), bool):
             errors.append(f"{label}: enabled must be true or false")
         rights = cfg.get("rights")

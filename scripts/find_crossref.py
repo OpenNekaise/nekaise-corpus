@@ -24,24 +24,31 @@ and / or ISSNs and its work types. The listing is sorted by `deposited` ascendin
 is never stored. The stored position of a venue is a point in deposit time:
   d  the listing is asked `from-deposit-date:<d>` (absent: from the beginning);
   t  the deposit timestamp (ms) of the last handled work (absent: none in this window yet);
-  h  a short hash of that work's DOI (the anchor).
-A run reads the window from its start and skips every work deposited before `t` — the listing
-is sorted by deposit time (checked on every page) and was walked in that order, so those works
-are handled. Among the works deposited at exactly `t` it goes on after the anchor; when the
-anchor is not among them any more (it was redeposited or withdrawn) those few works are
-examined again, where a known DOI costs no request. The position never depends on how Crossref
-orders works with equal deposit times. When a run stops, the window moves to the deposit day of
-the last handled work, so the skipped head stays within one day. The deposit time changes when
-a publisher corrects a record (a new PDF link, a licence, a landing URL), so the same listing
-shows new works and changed works: after the full history a pass starts every WATCH_DAYS and
-first moves the window back by OVERLAP_DAYS (records that Crossref indexed late are read again;
-a known DOI is skipped without a venue request). The backend never reports EXHAUSTED.
+  g  short hashes of the DOIs of EVERY handled work deposited at exactly `t` — accepted or
+     skipped, the decision is durable either way.
+A run reads the window from its start. Works deposited before `t` are handled: the listing is
+sorted by deposit time (checked on every page) and was walked in that order, and `t` moves on
+only when a work with a later deposit time is handled. A work deposited at exactly `t` is
+handled when its hash is in `g`, whatever its place among the works of that timestamp; every
+other work is examined. So the position never depends on how Crossref orders works with equal
+deposit times, and a run that stops inside such a group (a budget, a refused page) goes on
+with the rest of the group next time, without repeating a request. More than MAX_GROUP works
+with one deposit timestamp hold the venue (the largest group seen at review time has 9). When a
+run stops, the window moves to the deposit day of the last handled work, so the skipped head
+stays within one day. The deposit time changes when a publisher corrects a record (a new PDF
+link, a licence, a landing URL), so the same listing shows new works and changed works: after
+the full history a pass starts every WATCH_DAYS and first moves the window back by
+OVERLAP_DAYS (records that Crossref indexed late are read again; a known DOI is skipped without
+a venue request). The backend never reports EXHAUSTED.
 
 An answer that is not the expected work list — not JSON, an error message, items without a DOI
 or deposit time, a full page without a next cursor, a listing that ends before
 `total-results`, is not sorted or holds a work outside the venue's filter — raises Unexpected:
 that venue keeps the state it had before the run and proposes nothing; the other venues go on.
-An overloaded Crossref (HTTP 429 / 5xx) gets ONE retry after its Retry-After wait.
+An overloaded Crossref (HTTP 429 / 5xx) gets ONE retry, after exactly the wait its
+Retry-After header states (seconds or an HTTP date) when that is at most RETRY_MAX seconds, or
+after RETRY_DEFAULT seconds when it states none; a longer or unreadable Retry-After is not
+retried in this run.
 
 A work is kept only when
   * its type is one of the venue's `types` and its title is not front matter (preface,
@@ -59,18 +66,21 @@ A work is kept only when
                 else its title), and its citation_pdf_url must match the venue's `pdf_pattern`.
     A work without such a URL is skipped and counted. A landing page that is gone (404 / 410)
     is skipped; any other refusal stops the venue's walk before that work (progress so far is
-    kept) and is asked again on the venue's next turn.
+    kept) and is asked again on the venue's next turn. The same holds when the current
+    robots.txt of the PDF host disallows the proposed URL, opts out of AI training, or cannot
+    be read (checked before a work is proposed; the loader checks every hop again).
 
-Licence (collect regardless of licence, classify exactly): Crossref licence entries count only
-for the version that is fetched — the venue's own published version (`content-version: vor`,
-with a valid start date that has passed; scripts/oa_resolution.crossref_evidence). A venue-wide
-statement recorded by the review (`licence_statement`) is a second statement about the same
-copy. `unspecified` Crossref entries never grant on their own; they are read only next to
-another statement. All statements must agree (oa_resolution.combine, fail closed): one licence
-gives that tag and its canonical URL, anything unknown or conflicting gives `unverified`.
+Licence (collect regardless of licence, classify exactly): only copy-specific evidence counts.
+Crossref licence entries are read for the version that is fetched — the venue's own published
+version (`content-version: vor`, with a valid start date that has passed;
+scripts/oa_resolution.crossref_evidence). `unspecified` entries never grant on their own; they
+are read only next to a `vor` entry. All statements must agree (oa_resolution.combine, fail
+closed): one licence gives that tag and its canonical URL, anything unknown, missing or
+conflicting gives `unverified`. A venue-wide licence statement on a website is recorded in the
+venue's rights record as context; it never classifies a work.
 
 Rotation (dynamic, `--cursor`): JSON {r: round-robin position over the enabled venues (sorted
-keys), s: {key: {d, t, h, s: date this pass started, w: date the last pass ended}}}. START =
+keys), s: {key: {d, t, g, s: date this pass started, w: date the last pass ended}}}. START =
 empty state.
 
     python scripts/find_crossref.py --only isarc --pages 1 --landings 5 --max 5
@@ -87,6 +97,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 from difflib import SequenceMatcher
+from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlsplit
 
 import requests
@@ -121,12 +132,14 @@ MAX_REDIRECTS = 5
 REDIRECTS = frozenset({301, 302, 303, 307, 308})
 REQUEST_DEADLINE = 120.0   # hard total seconds per request (headers and body)
 RETRY_STATUSES = frozenset({429, 500, 502, 503, 504})   # one retry of a Crossref page
-RETRY_MIN, RETRY_MAX = 5.0, 60.0
+RETRY_DEFAULT = 10.0   # seconds before the retry when the answer states no Retry-After
+RETRY_MAX = 60.0       # a longer stated wait is not waited out in a run: the venue is held
 MAX_API_BYTES = 16 * 1024 * 1024
 MAX_LANDING_BYTES = 4 * 1024 * 1024
 WATCH_DAYS = 7         # a walked venue is listed again this many days after its pass ended
 OVERLAP_DAYS = 7       # a new pass re-reads this many days before the stored window
 MAX_SKIP_PAGES = 60    # pages a run may read only to reach its position (12,000 works)
+MAX_GROUP = 200        # works with ONE deposit timestamp whose hashes the cursor may hold
 PREFIX = "crf-"
 MIN_STAMP, MAX_STAMP = 946684800000, 4102444800000   # 2000-01-01 .. 2100-01-01, in ms
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
@@ -151,7 +164,7 @@ CHALLENGE = re.compile(rb"sgcaptcha|g-recaptcha|hcaptcha|challenge-platform|cf-c
                        rb"<title>\s*(?:access denied|request rejected|just a moment|"
                        rb"attention required)", re.I)
 MOJIBAKE = re.compile(r"[Â-ô][\u0080-¿]")
-STATE_KEYS = ("d", "t", "h", "s", "w")
+STATE_KEYS = ("d", "t", "g", "s", "w")
 
 
 class Unexpected(RuntimeError):
@@ -287,8 +300,11 @@ def fetch_page(cfg: dict, since: str, cursor: str) -> bytes:
     hosts = frozenset({API_HOST})
     status, body, _final, headers = polite_get(API, params, hosts, API_DELAY, MAX_API_BYTES)
     if status in RETRY_STATUSES:
-        # one bounded retry: Crossref asks an overloaded client to come back later
-        time.sleep(retry_after(headers))
+        wait = retry_after(headers, datetime.now(timezone.utc))
+        if wait is None:
+            raise Unexpected(f"Crossref answered HTTP {status} with a Retry-After that is "
+                             f"longer than {RETRY_MAX:g} s or unreadable: not retried now")
+        time.sleep(wait)      # one bounded retry, never sooner than the server asked
         status, body, _final, headers = polite_get(API, params, hosts, API_DELAY,
                                                    MAX_API_BYTES)
     if status != 200:
@@ -296,15 +312,26 @@ def fetch_page(cfg: dict, since: str, cursor: str) -> bytes:
     return body
 
 
-def retry_after(headers: dict) -> float:
-    """Seconds to wait before the one retry: the Retry-After header (seconds), within
-    [RETRY_MIN, RETRY_MAX]."""
-    value = next((v for k, v in headers.items() if k.lower() == "retry-after"), "")
-    try:
+def retry_after(headers: dict, now: datetime) -> float | None:
+    """Seconds to wait before the one retry, or None when no retry may be made in this run.
+    No Retry-After header: RETRY_DEFAULT. A header in delay-seconds or as an HTTP date: exactly
+    that wait (a date in the past: 0), or None when it is longer than RETRY_MAX. An unreadable
+    header: None — the wait the server asked for is never shortened or guessed."""
+    values = [v for k, v in headers.items() if k.lower() == "retry-after"]
+    if not values:
+        return RETRY_DEFAULT
+    value = str(values[0]).strip()
+    if re.fullmatch(r"\d{1,9}", value):
         seconds = float(value)
-    except (TypeError, ValueError):
-        seconds = RETRY_MIN
-    return min(max(seconds, RETRY_MIN), RETRY_MAX)
+    else:
+        try:
+            when = parsedate_to_datetime(value)
+        except (TypeError, ValueError):
+            return None
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        seconds = max(0.0, (when - now).total_seconds())
+    return seconds if seconds <= RETRY_MAX else None
 
 
 def deposited(work: dict) -> int:
@@ -577,25 +604,39 @@ def pdf_url(work: dict, cfg: dict, doi: str, title: str, budget: dict) -> tuple[
     return read_landing(body, final, doi, title, cfg)
 
 
-def rights(work: dict, cfg: dict, key: str, now: datetime) -> tuple[str, str | None, str]:
+def pdf_permitted(url: str, cfg: dict) -> None:
+    """Raise Deferred when the proposed PDF URL may not be fetched now: its host is not a
+    reviewed host of the venue or is fetch-suspended, or the CURRENT robots.txt disallows the
+    path, opts it out of AI training or cannot be read. The loader checks every hop again; this
+    check stops a venue as soon as its host changes its rules, before rows are registered that
+    the loader could only defer. robots.txt is cached: at most one request per host and day."""
+    host = host_policy.canonical_host(url)
+    if urlsplit(url).scheme != "https" or host not in venue_hosts(cfg):
+        raise Deferred(f"PDF URL on an unreviewed destination: {url[:120]}")
+    if host_policy.suspended(url, POLICY):
+        raise Deferred(f"{host} is fetch-suspended (registry/host_policy.json)")
+    try:
+        allowed, _delay = robots_policy.decision(url)
+        opt_out = robots_policy.ai_training_refused(url)
+    except robots_policy.RobotsUnavailable as exc:
+        raise Deferred(f"robots.txt unavailable for the PDF host: {exc}") from exc
+    if not allowed:
+        raise Deferred(f"robots.txt disallows the PDF path {url[:120]}")
+    if opt_out:
+        raise Deferred(f"robots.txt of {host} opts out of AI training ({opt_out})")
+
+
+def rights(work: dict, cfg: dict, now: datetime) -> tuple[str, str | None, str]:
     """(licence tag, canonical licence URL or None, evidence text) for the venue's published
-    copy of a work — see the module docstring; fail closed to `unverified`."""
+    copy of a work, from the Crossref record of that work alone — see the module docstring;
+    fail closed to `unverified`."""
     direct, corroborating = oa_resolution.crossref_evidence(work, VERSION, now)
-    evidence = list(direct)
-    statement = cfg.get("licence_statement")
-    year = issued(work)[:4]
-    if statement and (not statement.get("from_year")
-                      or (year.isdigit() and int(year) >= statement["from_year"])):
-        stated = oa_resolution.structured_licence(f"venue[{key}]", statement["url"])
-        if stated:
-            evidence.append(stated)
-    if evidence:
-        evidence += corroborating
+    evidence = [*direct, *corroborating] if direct else []
     combined = oa_resolution.combine(evidence)
     text = combined.evidence
-    if not evidence and corroborating:
+    if not direct and corroborating:
         text = ("; ".join(f"{e.provider}={e.value}" for e in corroborating)
-                + " (version not stated: no grant for the fetched copy on its own)")
+                + " (version not stated: no grant for the fetched copy)")
     doi = oa_resolution.normalize_doi(work.get("DOI"))
     text = f"{cfg['name']}, Crossref record {doi}, published version: {text}"[:300]
     if combined.status in ("accepted", "restricted") and combined.url:
@@ -638,7 +679,8 @@ def candidate(work: dict, key: str, cfg: dict, known, budget: dict, today: str,
         return None, why
     if why := known(None, None, url):
         return None, why
-    tag, licence_url, evidence = rights(work, cfg, key, now)
+    pdf_permitted(url, cfg)
+    tag, licence_url, evidence = rights(work, cfg, now)
     base = f"{PREFIX}{key[:10]}-"
     entry = {
         "id": f"{base}{registry.slug(title)[:50 - len(base)]}".rstrip("-"),
@@ -679,14 +721,17 @@ def parse_cursor(cursor: str) -> tuple[int, dict[str, dict]]:
             if (not isinstance(stamp, int) or isinstance(stamp, bool)
                     or (stamp and not MIN_STAMP <= stamp <= MAX_STAMP)):
                 raise ValueError(f"bad t for {key}")
-            if not all(isinstance(state.get(k, ""), str) for k in "dhsw"):
+            if not all(isinstance(state.get(k, ""), str) for k in "dsw"):
                 raise ValueError(f"bad state for {key}")
             if not all(not state.get(k) or DATE.fullmatch(state[k]) for k in "dsw"):
                 raise ValueError(f"bad date for {key}")
-            if state.get("h") and not HASH.fullmatch(state["h"]):
-                raise ValueError(f"bad anchor for {key}")
-            if bool(stamp) != bool(state.get("h")) or (stamp and state.get("d") != day_of(stamp)):
-                raise ValueError(f"t, h and d of {key} do not belong together")
+            group = state.get("g", [])
+            if (not isinstance(group, list) or len(group) > MAX_GROUP
+                    or len(set(map(str, group))) != len(group)
+                    or not all(isinstance(h, str) and HASH.fullmatch(h) for h in group)):
+                raise ValueError(f"bad g for {key}")
+            if bool(stamp) != bool(group) or (stamp and state.get("d") != day_of(stamp)):
+                raise ValueError(f"t, g and d of {key} do not belong together")
     except (ValueError, KeyError, TypeError) as exc:
         raise ValueError(f"cursor must be START or a find_crossref JSON cursor: {exc}") from exc
     return position, states
@@ -705,38 +750,6 @@ def due(state: dict, today: date) -> bool:
     return today >= date.fromisoformat(state["w"]) + timedelta(days=WATCH_DAYS)
 
 
-def locate(listing: Listing, stamp: int, anchor: str) -> int:
-    """The index of the first work that is not handled yet. Works deposited before `stamp` are
-    handled: the listing is sorted by deposit time and was walked in that order. Among the
-    works deposited at exactly `stamp`, the walk goes on after the one whose DOI hashes to
-    `anchor`; when the anchor is not there any more (redeposited, withdrawn), those works are
-    examined again. Nothing here depends on the order of works with equal deposit times."""
-    def more() -> None:
-        if listing.pages >= MAX_SKIP_PAGES:
-            raise Unexpected(f"the stored position is beyond {MAX_SKIP_PAGES} listing pages")
-        listing.fetch_next()
-
-    works = listing.works
-    first = 0
-    while True:      # the first work deposited at or after `stamp`
-        while first < len(works) and deposited(works[first]) < stamp:
-            first += 1
-        if first < len(works) or listing.done:
-            break
-        more()
-    last = first
-    while True:      # one past the last work deposited at exactly `stamp`
-        while last < len(works) and deposited(works[last]) == stamp:
-            last += 1
-        if last < len(works) or listing.done:
-            break
-        more()
-    for index in range(last - 1, first - 1, -1):
-        if doi_hash(works[index]) == anchor:
-            return index + 1
-    return first
-
-
 def walk(key: str, cfg: dict, state: dict, pages: int, landings: int, limit: int, keys,
          now: datetime) -> tuple[dict, list[dict], dict]:
     """Read one venue for one run. Returns (new state, entries, stats); raises Unexpected or a
@@ -749,13 +762,16 @@ def walk(key: str, cfg: dict, state: dict, pages: int, landings: int, limit: int
         if state.get("w") and state.get("d"):
             # every pass after the first re-reads the days before the stored window
             start = date.fromisoformat(state["d"]) - timedelta(days=OVERLAP_DAYS)
-            state.update(d=start.isoformat(), t=0, h="")
+            state.update(d=start.isoformat(), t=0, g=[])
         state["s"] = today
     listing = Listing(cfg, state.get("d", ""))
-    stats: dict = {"pages": 0, "examined": 0, "landings": 0, "why": {}, "stopped": ""}
-    index = locate(listing, state["t"], state["h"]) if state.get("t") else 0
-    stats["skipped"] = index
-    positioned = listing.pages
+    stats: dict = {"pages": 0, "examined": 0, "skipped": 0, "landings": 0, "why": {},
+                   "stopped": ""}
+    # the boundary: works deposited before `stamp` are handled; of those deposited AT `stamp`,
+    # exactly the ones whose DOI hash is in `group` (in whatever order Crossref lists them)
+    stamp, group = state.get("t", 0), list(state.get("g", []))
+    index = 0
+    examined_pages = 0      # pages fetched after the position was reached
     urls: set[str] = set()
     titles: set[str] = set()
     pids: set[str] = set()
@@ -779,9 +795,13 @@ def walk(key: str, cfg: dict, state: dict, pages: int, landings: int, limit: int
         if index >= len(listing.works):
             if listing.done:
                 break
-            if listing.pages - positioned >= pages:
-                stats["stopped"] = "page budget"
-                break
+            if stats["examined"]:
+                if examined_pages >= pages - 1:
+                    stats["stopped"] = "page budget"
+                    break
+                examined_pages += 1
+            elif listing.pages >= MAX_SKIP_PAGES:
+                raise Unexpected(f"the stored position is beyond {MAX_SKIP_PAGES} listing pages")
             listing.fetch_next()
             continue
         if prefetched < len(listing.works):   # one batched store lookup per page of works
@@ -791,6 +811,13 @@ def walk(key: str, cfg: dict, state: dict, pages: int, landings: int, limit: int
                           ids=[i for i in map(dedup.identity_id, fresh_pids) if i])
             prefetched = len(listing.works)
         work = listing.works[index]
+        at, mark = deposited(work), doi_hash(work)
+        if at < stamp or (at == stamp and mark in group):
+            index += 1
+            stats["skipped"] += 1      # handled by an earlier run
+            continue
+        if at == stamp and len(group) >= MAX_GROUP:
+            raise Unexpected(f"more than {MAX_GROUP} works share the deposit timestamp {at}")
         try:
             entry, why = candidate(work, key, cfg, known, budget, today, now)
         except BudgetSpent:
@@ -802,6 +829,10 @@ def walk(key: str, cfg: dict, state: dict, pages: int, landings: int, limit: int
         index += 1
         stats["examined"] += 1
         stats["why"][why] = stats["why"].get(why, 0) + 1
+        if at == stamp:
+            group.append(mark)         # one more work of the boundary timestamp is handled
+        else:
+            stamp, group = at, [mark]  # every work deposited before `at` is handled
         if entry:
             urls.add(entry["url"].rstrip("/"))
             titles.add(registry.norm(entry["title"]))
@@ -811,8 +842,7 @@ def walk(key: str, cfg: dict, state: dict, pages: int, landings: int, limit: int
     stats["landings"] = budget.get("read", 0)
     stats["total"] = listing.total
     if stats["examined"]:
-        last = listing.works[index - 1]
-        state.update(d=day_of(deposited(last)), t=deposited(last), h=doi_hash(last))
+        state.update(d=day_of(stamp), t=stamp, g=group)
     if listing.done and index >= len(listing.works) and not stats["stopped"]:
         state["w"] = today               # pass complete; the next one starts after WATCH_DAYS
         state.pop("s", None)
