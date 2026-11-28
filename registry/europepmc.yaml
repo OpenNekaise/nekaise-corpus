@@ -3808,3 +3808,468 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-28"}'
     rights_verified_at: '2026-11-28T22:15:27Z'
+  - id: epm-pmc7794901-an-assessment-of-the-thermal-behavior-of-env
+    title: An Assessment of the Thermal Behavior of Envelope Surface Coatings with Different
+      Colors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7794901/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2020-12-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym13010082
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1328120af2ddcc61224988bf5f674f9cf976d1acfd1e24ac6c445f4d8b9700e6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7794901 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:00:34Z'
+  - id: epm-pmc7795857-investigating-the-dynamics-of-china-s-green
+    title: Investigating the Dynamics of China's Green Building Policy Development from
+      1986 to 2019
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7795857/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2020-12-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18010196
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=09ffbea787c519ed5c77439070ccd5b088f6fa4130f04b6e7f1624589799d12b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7795857 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:00:42Z'
+  - id: epm-pmc7865763-an-automatic-aggregator-of-power-flexibility
+    title: An Automatic Aggregator of Power Flexibility in Smart Buildings Using Software
+      Based Orchestration
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7865763/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-01-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21030867
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d06270db495d38275b854f3ac074fb0ba58e1619f2a829781906f096a936ac37;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7865763 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:01:00Z'
+  - id: epm-pmc7883428-the-impact-of-energy-retrofits-on-pediatric
+    title: 'The impact of energy retrofits on pediatric asthma exacerbation in a Boston
+      multi-family housing complex: a systems science approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7883428/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-02-14'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12940-021-00699-x
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=2b99128170560f5a90d2bde216da5d6ee43c64981522cd592f78582b1d22914d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7883428 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:01:16Z'
+  - id: epm-pmc7922072-a-framework-for-the-automatic-integration-an
+    title: A Framework for the Automatic Integration and Diagnosis of Building Energy
+      Consumption Data
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7922072/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: commissioning_fdd
+    format: jats
+    language: en
+    published_at: '2021-02-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21041395
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a25d5d5adc76e7d94bfcf5617e1307fa315927a18b17449956c29bb92c308aaf;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7922072 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:01:30Z'
+  - id: epm-pmc7998234-cooling-system-with-pcm-storage-for-an-offic
+    title: 'Cooling System with PCM Storage for an Office Building: Experimental Investigation
+      Aided by a Model of the Office Thermal Dynamics'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7998234/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-03-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14061356
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=01e359382ea2802f8f0c74ef0718ad2063a727b6678d947ddf170b8dcee2aec7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7998234 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:02:19Z'
+  - id: epm-pmc7961453-fibre-optic-fbg-sensors-for-monitoring-of-th
+    title: Fibre Optic FBG Sensors for Monitoring of the Temperature of the Building
+      Envelope
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7961453/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-03-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14051207
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=ea7ec3d08a03d416e4a40cf582db377a05fc5368e0dc2e8e3b0f70a70dbcc7cf;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7961453 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:01:45Z'
+  - id: epm-pmc7967301-a-study-of-optimal-specifications-for-light
+    title: A Study of Optimal Specifications for Light Shelves with Photovoltaic Modules
+      to Improve Indoor Comfort and Save Building Energy
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7967301/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-03-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18052574
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=bf0f503d337f5ac380620934b67201bbaa82abcc8c49cf4726a53b882f4d0a45;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7967301 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:01:59Z'
+  - id: epm-pmc8003568-recent-advances-in-internet-of-things-iot-in
+    title: 'Recent Advances in Internet of Things (IoT) Infrastructures for Building
+      Energy Systems: A Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8003568/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-03-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21062152
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=dac617443d446baf53929165cdf7e2a3b5c6424492b61d11d30aeb7c971921e2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8003568 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:02:29Z'
+  - id: epm-pmc7996136-n-octadecane-fumed-silica-phase-change-compo
+    title: n-Octadecane/Fumed Silica Phase Change Composite as Building Envelope for
+      High Energy Efficiency
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7996136/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-02-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/nano11030566
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=08ef8bbf41a451d7b5218072d25ed2f89539a576a5020604367ec885ebf9dad8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7996136 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:02:07Z'
+  - id: epm-pmc8075986-pruning-chemicals-from-the-green-building-la
+    title: Pruning chemicals from the green building landscape
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8075986/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2019-10-07'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41370-019-0174-x
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=0fc3a2d117983f3bd64c2604d5d722892484ccaa1a834b97ffd62af50212ffe9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8075986 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:02:39Z'
+  - id: epm-pmc8126234-probabilistic-load-forecasting-optimization
+    title: Probabilistic Load Forecasting Optimization for Building Energy Models via
+      Day Characterization
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8126234/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-05-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21093299
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d97c46861fa8b2363ff565ab7d66f70670fab36b3e9aebe2b50d13a9768c234f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8126234 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:02:53Z'
+  - id: epm-pmc8142860-fostering-cultures-of-sustainability-in-a-mu
+    title: 'Fostering Cultures of Sustainability in a Multi-Unit Office Building: A
+      Theory of Change'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8142860/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-05-10'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2021.624311
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=cfead9bfba7302016a016a519dcbd0804a1e34cbb6665c40cfd710d81106648a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8142860 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:03:07Z'
+  - id: epm-pmc8175493-changes-in-energy-consumption-according-to-b
+    title: Changes in energy consumption according to building use type under COVID-19
+      pandemic in South Korea
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8175493/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-06-04'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.rser.2021.111294
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8c0f0cb2f864ebf3c055ffa7628e7bd6be66f1acfccb669ac7e12f63f8a72b5c;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8175493 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:03:17Z'
+  - id: epm-pmc8197299-the-energy-impact-of-building-materials-in-r
+    title: The Energy Impact of Building Materials in Residential Buildings in Turkey
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8197299/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-05-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14112793
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6cfe043f8da96375745b75ddc97ce642541757e5910bd8aa7e0b0dc613583c87;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8197299 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:03:24Z'
+  - id: epm-pmc8200039-life-cycle-impact-assessment-of-load-bearing
+    title: Life Cycle Impact Assessment of Load-Bearing Straw Bale Residential Building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8200039/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-06-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14113064
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=db75cdba108e5fed1c4ea7406cb9783305f14494d58daa82beb4d7d768c89837;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8200039 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:03:33Z'
+  - id: epm-pmc8309780-privacy-preserving-energy-management-of-a-sh
+    title: 'Privacy-Preserving Energy Management of a Shared Energy Storage System for
+      Smart Buildings: A Federated Deep Reinforcement Learning Approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8309780/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-07-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21144898
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=8a042d7f9b51c2c48d2bd4dcf46a0ce1e20c266096c0df5111498960783de3b0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8309780 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:03:40Z'
+  - id: epm-pmc8378816-the-climate-and-health-benefits-from-intensi
+    title: The climate and health benefits from intensive building energy efficiency
+      improvements
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8378816/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-08-20'
+    document_type: journal-article
+    persistent_id: doi:10.1126/sciadv.abg0947
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=007e33cb606def46ce85d43bc7f5c7e8e3629f4a10a0f55a9eb38d809dc314dc;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC8378816 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:03:53Z'
+  - id: epm-pmc8451983-the-impact-of-covid-19-on-higher-education-b
+    title: The impact of COVID-19 on higher education building energy use and implications
+      for future education building energy studies
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8451983/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-08-12'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.enbuild.2021.111346
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=95fa54a5e34e9952cae6221916239965d6395d7ceafd271b038c592b6f2fef02;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8451983 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:04:14Z'
+  - id: epm-pmc8450751-impacts-of-covid-19-on-residential-building
+    title: Impacts of COVID-19 on residential building energy use and performance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8450751/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-08-03'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2021.108200
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=78b144093b0dddc6ceccb6ba4557d3841ec8f3d5cd653d1fff83a90a0dc327c0;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8450751 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:04:04Z'
+  - id: epm-pmc8531392-global-greenhouse-gas-emissions-from-residen
+    title: Global greenhouse gas emissions from residential and commercial building
+      materials and mitigation strategies to 2060
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8531392/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-10-21'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41467-021-26212-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=30684187a7a98dca705b9f97427733e38d056bd2ac666e83e954f62f786299a6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8531392 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:04:45Z'
+  - id: epm-pmc8550629-mind-the-energy-performance-gap-testing-the
+    title: 'Mind the Energy Performance Gap: testing the accuracy of building Energy
+      Performance Certificates in Ireland'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8550629/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-07-17'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12053-021-09960-1
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=922b486aa6d363b1c7447edb2066e530d117b0d21d8488e33980893f0354bc47;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8550629 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:04:57Z'
+  - id: epm-pmc8603009-data-identification-of-determinants-affectin
+    title: 'Data identification of determinants affecting the adoption of sustainable
+      construction: The perspective of residential building developers'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8603009/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2021-11-07'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2021.107556
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=5551f2af1e6e71a1752ed8892c657603c1e1acbf803f935f2274c1fa0e7bd844;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8603009 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-28"}'
+    rights_verified_at: '2026-11-28T23:05:09Z'

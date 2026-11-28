@@ -292217,19 +292217,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-28'
-  - id: rep-lund-student-p-brandteknisk-riskv-rdering-sundsp-lan
-    title: Brandteknisk Riskvärdering, Sundspälan
-    url: https://lup.lub.lu.se/student-papers/record/1775878/file/1780269.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2005'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-28'
   - id: rep-lund-student-p-brandteknisk-riskv-rdering-av-gr-nby-cen
     title: Brandteknisk riskvärdering av Gränby Centrum, Uppsala
     url: https://lup.lub.lu.se/student-papers/record/1775897/file/1780325.pdf
@@ -292865,20 +292852,6 @@ sources:
     format: pdf
     language: sv
     published_at: '2008'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-28'
-  - id: rep-lund-student-p-brandteknisk-riskv-rdering-av-v-rdavdeln
-    title: Brandteknisk riskvärdering av Vårdavdelning 043, Barn & Ungdom, på Centralsjukhuset
-      i Kristianstad
-    url: https://lup.lub.lu.se/student-papers/record/1776258/file/1779672.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2010'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
@@ -293886,19 +293859,6 @@ sources:
   - id: rep-lund-student-p-stress-and-strength-analysis-of-curved-g
     title: Stress and Strength Analysis of Curved Glulam Beams With Box Cross-Section
     url: https://lup.lub.lu.se/student-papers/record/3566885/file/3957577.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: en
-    published_at: '2008'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-28'
-  - id: rep-lund-student-p-implementing-a-component-based-parallel-
-    title: Implementing a Component Based Parallel Distributed Finite Element Solver
-    url: https://lup.lub.lu.se/student-papers/record/3566891/file/3957567.pdf
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
@@ -295823,4 +295783,148 @@ sources:
     persistent_id: doi:10.52842/conf.ecaade.2026.3.079
     license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
       rights: Pure file licence key unspecified'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-bbark-issue-10-special-issue-hidden-effe
+    title: 'BBARK - Issue 10: Special Issue: Hidden Effects - Our Unconscious Mind in
+      Architecture'
+    url: https://vbn.aau.dk/ws/files/863210321/Newsletter_Vol1_Issue10.pdf
+    source: repo_aau_vbn
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-10-13'
+    document_type: report
+    persistent_id: doi:10.54337/aau.bbark10
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key unspecified'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-fall-risk-increasing-drugs-and-falls-in-
+    title: 'Fall-Risk-Increasing drugs and falls in community-dwelling older adults:
+      a prospective cohort study in a single Danish municipality'
+    url: https://vbn.aau.dk/ws/files/869006301/Mortensen_et_al._2026_._Fall-Risk-Increasing_drugs_and_falls_in_community-dwelling_older_adults.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s41999-026-01568-x
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-carbonation-hydration-interplay-in-co2-c
+    title: 'Carbonation–hydration interplay in CO2-cured Portland cement: Mechanistic
+      insights into early-stage strength development'
+    url: https://vbn.aau.dk/ws/files/862052308/Open_Access_Article.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-12-01'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.jobe.2026.117667
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-user-panels-in-universal-design-staging-
+    title: 'User Panels in Universal Design: Staging Outcomes'
+    url: https://vbn.aau.dk/ws/files/863420812/Open_Access_Article.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.3233/shti261031
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-i-would-also-have-looked-at-the-eight-go
+    title: “I Would Also Have Looked at the Eight Goals” – Client’s Reflections on the
+      Initial Phase of a Building Project
+    url: https://vbn.aau.dk/ws/files/863421080/Open_Access_Article.pdf
+    source: repo_aau_vbn
+    license: cc-by-nc
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.3233/shti261034
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by_nc'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-et-privatlivsbeskyttende-roadpricingsyst
+    title: Et Privatlivsbeskyttende Roadpricingsystem for Personbiler i Danmark (PRPD)
+    url: https://vbn.aau.dk/ws/files/863202873/Et_Privatlivsbeskyttende_Roadpricingsystem_for_Personbiler_i_Danmark_02_11_2026.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: da
+    published_at: '2026-11-02'
+    document_type: report
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-impact-of-climate-change-on-long-term-co
+    title: Impact of climate change on long-term corrosion of offshore wind turbine
+      monopiles
+    url: https://vbn.aau.dk/ws/files/864057035/Open_Access_Article.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2027-01-15'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.engstruct.2026.124062
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-evaluating-the-techno-economic-potential
+    title: Evaluating the techno-economic potential of a cyclorotor wave energy converter
+    url: https://vbn.aau.dk/ws/files/864655481/Open_Access_Article.pdf
+    source: repo_aau_vbn
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.seta.2026.105530
+    license_evidence: 'VBN - Aalborg University research portal (publications) OAI record
+      rights: Pure file licence key cc_by'
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-renovering-af-almene-boligomr-der-en-eva
+    title: 'Renovering af almene boligområder: En evaluering af ti renoveringer gennemført
+      med støtte fra Landsbyggefonden.'
+    url: https://vbn.aau.dk/ws/files/864697268/BUILD_RAPPORT_2026_27_Renovering_af_almene_boligbebyggelser.pdf
+    source: repo_aau_vbn
+    license: unverified
+    topic: urban
+    format: pdf
+    language: da
+    published_at: '2026'
+    document_type: report
+    license_evidence: VBN - Aalborg University research portal (publications) OAI record
+      states no rights; the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-28'
+  - id: rep-aau-vbn-n-gletal-for-renhold-og-vedligehold-af-b
+    title: 'Nøgletal for renhold og vedligehold af bygninger: Erfaringsbaserede data
+      til LCCbyg'
+    url: https://vbn.aau.dk/ws/files/865144113/BUILD_rapport_2026_26_N_gletal_for_renhold_og_vedligehold_af_bygninger.pdf
+    source: repo_aau_vbn
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: da
+    published_at: '2026'
+    document_type: report
+    license_evidence: VBN - Aalborg University research portal (publications) OAI record
+      states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-28'

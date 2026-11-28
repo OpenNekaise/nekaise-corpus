@@ -195240,3 +195240,78 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-28'
+  - id: arx-software-engineering-for-ai-driven-building-op
+    title: Software Engineering for AI-driven Building Operation
+    url: https://arxiv.org/pdf/2608.16237v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.16237
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.16237 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-evaluation-of-ai-based-visual-crack-detection-
+    title: Evaluation of AI-based Visual Crack Detection in Steel Bridges Using Probability
+      of Detection
+    url: https://arxiv.org/pdf/2608.17726v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-08-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.17726
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.17726 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-fusing-bluetooth-with-pedestrian-dead-reckonin
+    title: 'Fusing Bluetooth With Pedestrian Dead Reckoning: A Floor Plan-Assisted Positioning
+      Approach'
+    url: https://arxiv.org/pdf/2504.09905v3
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-04-14'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2504.09905
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2504.09905 (v3, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1109/tmc.2026.3725270
+  - id: oas-10-3389-fenrg-2024-1279491-a1eb665f
+    title: Research and optimisation of focused solar heating system with phase change
+      thermal storage
+    url: https://www.frontiersin.org/articles/10.3389/fenrg.2024.1279491/pdf?isPublishedV2=False
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-05-30'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fenrg.2024.1279491
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fenrg.2024.1279491/pdf?isPublishedV2=False
+      do not transfer to https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1279491/pdf;
+      payload sha256=4559ee43294e7c46171caf20d7a92f356bfea61783420822017defb139f353bf;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fenrg.2024.1279491/pdf?isPublishedV2=False;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-11-28",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-11-28T23:00:23Z'
+    origin_ids: doi:10.3389/fenrg.2024.1279491 openalex:W4399158264
+    resolution: 'sim1: openalex location'
