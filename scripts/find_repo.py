@@ -505,6 +505,17 @@ def _require_title(records: list[ET.Element], adapter: "Adapter", prefix: str) -
         raise Unexpected(f"no record of the page has a readable {prefix} title")
 
 
+def _oai_datestamp(value: str) -> bool:
+    """Whether a header datestamp is a real OAI-PMH UTC datestamp (day or seconds
+    granularity): YYYY-MM-DD or YYYY-MM-DDThh:mm:ssZ naming an existing date and time."""
+    for layout in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(value, layout).strftime(layout) == value
+        except ValueError:
+            continue
+    return False
+
+
 def pair_pages(records: list[ET.Element], extra: list[ET.Element], token: str, more: str,
                adapter: "Adapter", heads: list[tuple[str, str, str]],
                more_heads: list[tuple[str, str, str]]) -> None:
@@ -514,9 +525,11 @@ def pair_pages(records: list[ET.Element], extra: list[ET.Element], token: str, m
     `more_heads` from parse_page: identifier, datestamp and deleted status of every record,
     deleted ones included) must be the same: a record in one page only, a repeated or missing
     identifier, a record with another datestamp (changed between the two requests: its files
-    and its rights fields would be two revisions) or deleted in one format only, or one list
-    ending where the other goes on — Unexpected: the window is read again on the repository's
-    next turn, and nothing is ever proposed from half a record or from two revisions of one.
+    and its rights fields would be two revisions) or deleted in one format only, a header
+    without a valid OAI datestamp (missing or malformed stamps compare equal and prove
+    nothing), or one list ending where the other goes on — Unexpected: the window is read
+    again on the repository's next turn, and nothing is ever proposed from half a record or
+    from two revisions of one.
     As for a single page, a window none of whose records has a readable title in the second
     format is malformed, not off-topic."""
     prefix = adapter.supplement[0]
@@ -527,6 +540,12 @@ def pair_pages(records: list[ET.Element], extra: list[ET.Element], token: str, m
         if "" in names or len(set(names)) != len(names):
             raise Unexpected(f"a {adapter.prefix} or {prefix} page repeats or lacks an OAI "
                              "identifier")
+        # equal EMPTY datestamps would prove nothing: every header, also of a deleted record,
+        # must state the revision it describes
+        if not all(_oai_datestamp(stamp) for _, stamp, _ in page):
+            raise Unexpected(f"a {adapter.prefix} or {prefix} record header carries no valid "
+                             "OAI datestamp: the two formats cannot be shown to describe the "
+                             "same revision")
     if "" in by_id or "" in ids or len(by_id) != len(extra) or len(set(ids)) != len(ids):
         raise Unexpected(f"a {adapter.prefix} or {prefix} page repeats or lacks an OAI "
                          "identifier")

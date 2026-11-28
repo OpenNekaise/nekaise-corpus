@@ -1471,11 +1471,52 @@ def test_dspace_mets_takes_only_pdf_url_locators_of_the_original_group():
      "no metadata"),
     (lambda mets, dim: (_without(mets, "/51538"), dim), "different records"),
     (lambda mets, dim: (mets, _deleted(dim, "/46775")), "different revisions"),
+    # Codex round 2: equal MISSING revision evidence is no evidence — every header of both
+    # pages (also of the deleted record) needs a valid OAI datestamp
+    (lambda mets, dim: (_stamps(mets, None), _stamps(dim, None)), "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, ""), _stamps(dim, "")), "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, "  "), _stamps(dim, "  ")), "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, "yesterday"), _stamps(dim, "yesterday")),
+     "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, "2026-02-30T00:00:00Z"),
+                        _stamps(dim, "2026-02-30T00:00:00Z")), "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, "2026-02-22T21:54:56+01:00"),
+                        _stamps(dim, "2026-02-22T21:54:56+01:00")), "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, None, "/57124"), _stamps(dim, None, "/57124")),
+     "valid OAI datestamp"),
+    (lambda mets, dim: (_stamps(mets, "", "/51538"), _stamps(dim, "", "/51538")),
+     "valid OAI datestamp"),                               # the deleted record's header
+    (lambda mets, dim: (mets, _stamps(dim, None)), "valid OAI datestamp"),
 ])
 def test_pages_of_the_two_formats_out_of_step_are_unexpected(change, needle):
     mets, dim = change(fixture(METS_PAGE), fixture(DIM_PAGE))
     with pytest.raises(find_repo.Unexpected, match=needle):
         _pair(mets, dim)
+
+
+def _stamps(text: str, value: str | None, ident: str = "") -> str:
+    """A recorded page whose header datestamps (of the record ending with `ident`, else of
+    every record) are replaced by `value`, or removed when it is None."""
+    new = "" if value is None else f"<datestamp>{value}</datestamp>"
+    pattern = re.compile(r"<datestamp>[^<]*</datestamp>")
+    if not ident:
+        out = pattern.sub(new, text)
+    else:
+        start = text.index(ident + "</identifier>")
+        end = text.index("</header>", start)
+        out = text[:start] + pattern.sub(new, text[start:end]) + text[end:]
+    assert out != text
+    return out
+
+
+@pytest.mark.parametrize("value,valid", [
+    ("2026-02-22T21:54:56Z", True), ("2026-02-22", True), ("1903-01-01T00:00:00Z", True),
+    ("", False), (" ", False), ("2026-02-22T21:54:56", False), ("2026-02-22 21:54:56Z", False),
+    ("2026-02-22T21:54:56+01:00", False), ("2026-2-2", False), ("2026-02-30", False),
+    ("2026-13-01T00:00:00Z", False), ("yesterday", False), ("20260222", False),
+])
+def test_oai_datestamps_are_validated(value, valid):
+    assert find_repo._oai_datestamp(value) is valid
 
 
 def _deleted(text: str, ident: str) -> str:
@@ -1525,6 +1566,31 @@ def test_a_record_changed_between_the_two_requests_is_read_again_next_turn(monke
     _run(monkeypatch, "--cursor", cursor, "--append")
     assert [c[1].get("resumptionToken") for c in calls] == ["tok/1", "dimtok/1"]
     assert sorted(e["license"] for e in appended) == ["unverified", "unverified"]
+    assert _next(files)["s"]["nt"] == {"i": 0, "w": today.isoformat(), "p": "2026-11-19"}
+
+
+@pytest.mark.parametrize("value", [None, "", "yesterday", "2026-02-30T00:00:00Z"])
+def test_a_window_without_valid_datestamps_proposes_nothing_and_keeps_the_cursor(
+        monkeypatch, tmp_path, value):
+    """Codex round 2: a malformed export whose headers carry no (valid) datestamp in BOTH
+    formats cannot show that files and rights belong to one revision — also on the last page,
+    where accepting it would end the history."""
+    today = datetime.now(timezone.utc).date()
+    mets, dim = _last(fixture(METS_PAGE)), _last(fixture(DIM_PAGE))
+    state = {"i": 0, "t": "tok/1", "u": "dimtok/1", "d": "2026-11-20"}
+    cursor = json.dumps({"r": 0, "s": {"nt": state}})
+    calls, _, appended, files = _setup(
+        monkeypatch, tmp_path, [_stamps(mets, value).encode(), _stamps(dim, value).encode()],
+        repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert len(calls) == 2 and appended == [] and _next(files)["s"]["nt"] == state
+    assert not files["exhausted"].exists()
+    # the next turn, with a well-formed export, reads the same window and goes on
+    calls, _, appended, files = _setup(monkeypatch, tmp_path, [mets.encode(), dim.encode()],
+                                       repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert [c[1].get("resumptionToken") for c in calls] == ["tok/1", "dimtok/1"]
+    assert sorted(e["license"] for e in appended) == ["cc-by", "unverified"]
     assert _next(files)["s"]["nt"] == {"i": 0, "w": today.isoformat(), "p": "2026-11-19"}
 
 
