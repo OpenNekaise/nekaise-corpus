@@ -1500,6 +1500,15 @@ def drop_empty_spool() -> None:
 
 
 CHECKPOINT_EVERY = 25
+# Rows whose RIGHTS were decided at fetch time (a redirect to another copy: redirect_rights; a
+# payload-bound licence decision: payload_rights) change their registry entry in the same
+# transaction as their manifest row, and the file store answers an entry lookup or update by
+# loading the WHOLE registry: minutes at 1.8M entries (measured 2026-11-28: 445 s for each
+# such checkpoint, ten of them in one round = 74 of the fetch step's 80 minutes). They are
+# therefore collected in their own checkpoint sequence ("rights-NNNN") and committed together,
+# once this many wait and at the end of the run: one registry load per run instead of one per
+# 25 documents. An interrupted run loses at most these rows; they are fetched again.
+RIGHTS_CHECKPOINT_EVERY = 200
 # Rows per --reextract transaction (bounded, in manifest shard order).
 REEXTRACT_BATCH_ROWS = 5_000
 
@@ -2563,6 +2572,9 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     # raw originals are released only after the checkpoint holding their rows has committed
     checkpoints = Checkpoints(session, before_commit=note_release,
                               after_commit=released_after_commit)
+    # rows whose registry entry changes with them (RIGHTS_CHECKPOINT_EVERY): same release rule
+    rights_rows = Checkpoints(session, prefix="rights", before_commit=note_release,
+                              after_commit=released_after_commit)
     # successful rows kept through a refused restoration / refresh (keep_ok_provenance): this
     # load fetched nothing for them, so their commit carries no release intent and frees no file
     kept_rows = Checkpoints(session, prefix="kept")
@@ -2601,7 +2613,10 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
         done += 1
         note_retry(rec, manifest.get(rec["id"]))
         manifest[rec["id"]] = rec
-        checkpoints.record(rec)
+        if rec.get("redirect_rights") or rec.get("payload_rights"):
+            rights_rows.record(rec)
+        else:
+            checkpoints.record(rec)
         if rec["status"] == "ok":
             exp = expected.get(rec["id"])
             tag = "reproduced" if exp == rec["sha256"] else ("DRIFTED" if exp else "new")
@@ -2621,6 +2636,8 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
             )
         if done % CHECKPOINT_EVERY == 0:
             checkpoints.flush()  # an interrupted run loses <25 extractions
+        if len(rights_rows.pending) >= RIGHTS_CHECKPOINT_EVERY:
+            rights_rows.flush()
 
     def record_kept(kept: dict, rec: dict) -> None:
         """A document that already succeeded and whose restoration / refresh was refused at a
@@ -2718,6 +2735,7 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
                     for duplicate in waiting_by_sha.pop(digest, []):
                         record_extracted(reuse_extraction(duplicate, extracted))
     checkpoints.flush()
+    rights_rows.flush()
     kept_rows.flush()
     drop_empty_spool()  # both pools are done: nothing is being downloaded into raw/ any more
     if budget_deferred:

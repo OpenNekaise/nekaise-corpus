@@ -1076,3 +1076,87 @@ def test_a_waiting_pilot_row_never_displaces_an_available_copy(tmp_path, monkeyp
     documents = {"regdocs.json": {}, "eurlex.json": {}, "esef.json": {}}
     plan = prune_corpus.decide([waiting, available], {}, {}, set(), documents)
     assert waiting["id"] not in plan.drop and available["id"] not in plan.drop
+
+
+# ------------------------------------ rights rows commit together (round duration, 2026-11-28)
+def test_rights_rows_commit_in_one_checkpoint_not_one_per_batch(tmp_path, monkeypatch):
+    """Each transaction that updates a registry entry loads the whole registry in the file
+    store (445 s at 1.8M entries). With a checkpoint after every document, five articles must
+    still cost ONE entry update, at the end, holding all five; their raw files are released
+    only after that commit; an ordinary row keeps its ordinary checkpoints."""
+    import pipeline_repo
+    import store
+    from test_openalex_sim import fake_transport
+
+    rows = _epm_rows([1, 2, 3, 4, 5])
+    plain = {"id": "umh-7-how-to-model", "title": "Unmet Hours Q7: how to model",
+             "url": "https://unmethours.com/question/7/how-to-model/", "source": "unmethours",
+             "license": "cc-by-sa", "topic": "simulation_modeling", "format": "html"}
+    root = pipeline_repo.write_repo(tmp_path / "repo", entries=[*rows, plain], policy={})
+    pipeline_repo.point(monkeypatch, root, policy={})
+    body = _article(_licence(href=CC_BY, prose=ELS_BY))
+    page = b"<html><body><main>" + b"<p>Ventilation of the office building.</p>" * 80 \
+        + b"</main></body></html>"
+    fake_transport(monkeypatch, {**{r["url"]: (200, {}, body) for r in rows},
+                                 plain["url"]: (200, {}, page)})
+    monkeypatch.setattr(robots_policy, "decision", lambda url: (True, None))
+    monkeypatch.setattr(robots_policy, "ai_training_refused", lambda url: None)
+    for name in ("_robots_down", "_tripped_hosts", "HOST_DELAY"):
+        monkeypatch.setattr(build_corpus, name, {})
+    monkeypatch.setattr(build_corpus, "CHECKPOINT_EVERY", 1)
+    entry_updates, manifest_batches = [], []
+    upsert_entries, upsert_manifest = store.WriteView.upsert_entries, store.WriteView.upsert_manifest
+
+    def spy_entries(self, entries):
+        entries = list(entries)
+        entry_updates.append([e["id"] for e in entries])
+        # nothing of these rows is durable before this commit: their raw files are still here
+        assert all((root / f"raw/europepmc/{e['id']}.xml").exists() for e in entries)
+        return upsert_entries(self, entries)
+
+    def spy_manifest(self, manifest_rows):
+        manifest_rows = list(manifest_rows)
+        manifest_batches.append([r["id"] for r in manifest_rows])
+        return upsert_manifest(self, manifest_rows)
+
+    monkeypatch.setattr(store.WriteView, "upsert_entries", spy_entries)
+    monkeypatch.setattr(store.WriteView, "upsert_manifest", spy_manifest)
+    monkeypatch.setattr(_sys, "argv", ["build_corpus.py", "--workers", "1"])
+    build_corpus.main()
+    assert len(entry_updates) == 1 and sorted(entry_updates[0]) == sorted(r["id"] for r in rows)
+    # the ordinary row went through an ordinary checkpoint of its own, the five rows together
+    assert [plain["id"]] in manifest_batches
+    assert sorted(max(manifest_batches, key=len)) == sorted(r["id"] for r in rows)
+    after = pipeline_repo.manifest_rows(root)
+    assert all(after[r["id"]]["status"] == "ok" and after[r["id"]]["license"] == "cc-by"
+               for r in rows)
+    with store.FileStore(root).read() as stored:
+        entries = stored.get_entries([r["id"] for r in rows])
+    assert all(e["license_evidence"].startswith("payload: ") for e in entries.values())
+    assert not list((root / "raw").rglob("*.xml")) if (root / "raw").exists() else True
+
+
+def test_rights_rows_are_flushed_when_enough_wait(tmp_path, monkeypatch):
+    import pipeline_repo
+    import store
+    from test_openalex_sim import fake_transport
+
+    rows = _epm_rows([1, 2, 3, 4, 5])
+    root = pipeline_repo.write_repo(tmp_path / "repo", entries=rows, policy={})
+    pipeline_repo.point(monkeypatch, root, policy={})
+    body = _article(_licence(href=CC_BY, prose=ELS_BY))
+    fake_transport(monkeypatch, {r["url"]: (200, {}, body) for r in rows})
+    monkeypatch.setattr(robots_policy, "decision", lambda url: (True, None))
+    monkeypatch.setattr(robots_policy, "ai_training_refused", lambda url: None)
+    for name in ("_robots_down", "_tripped_hosts", "HOST_DELAY"):
+        monkeypatch.setattr(build_corpus, name, {})
+    monkeypatch.setattr(build_corpus, "RIGHTS_CHECKPOINT_EVERY", 2)
+    sizes = []
+    upsert_entries = store.WriteView.upsert_entries
+    monkeypatch.setattr(store.WriteView, "upsert_entries",
+                        lambda self, entries: sizes.append(len(entries := list(entries)))
+                        or upsert_entries(self, entries))
+    monkeypatch.setattr(_sys, "argv", ["build_corpus.py", "--workers", "1"])
+    build_corpus.main()
+    assert sizes == [2, 2, 1]
+    assert len(pipeline_repo.manifest_rows(root)) == 5
