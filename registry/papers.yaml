@@ -194392,3 +194392,145 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
+  - id: ope-a-reliability-study-concerning-the-acoustic-si
+    title: A reliability study concerning the acoustic simulations of timber elements
+      for buildings
+    url: https://zenodo.org/records/7982183/files/1-s2.0-S095006182103498X-main.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-11-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2021.125765
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/7982183/files/1-s2.0-S095006182103498X-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2021.125765 openalex:W3216817911
+    resolution: 'legacy: openalex location'
+  - id: ope-the-environmental-value-of-transport-infrastru
+    title: 'The environmental value of transport infrastructure in the UK: an EXIOBASE
+      analysis'
+    url: https://arxiv.org/pdf/2504.20098
+    source: openalex
+    license: cc-by-nc-sa
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-04-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/jensu.24.00023
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa
+      [copy https://arxiv.org/pdf/2504.20098; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1680/jensu.24.00023 openalex:W4409828967
+    resolution: 'legacy: openalex location'
+  - id: ope-seismic-behaviour-of-inter-storey-isolation-sy
+    title: Seismic behaviour of inter-storey isolation systems in super high-rise buildings
+      including soil-structure interaction
+    url: https://discovery.ucl.ac.uk/id/eprint/10208841/1/Fang%20et%20al%20%282025%29%20FINAL.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-04-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.soildyn.2025.109445
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/id/eprint/10208841/1/Fang%20et%20al%20%282025%29%20FINAL.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.soildyn.2025.109445 openalex:W4409578144
+    resolution: 'legacy: openalex location'
+  - id: ope-design-for-structural-adaptation-economic-feas
+    title: 'Design for Structural Adaptation: economic feasibility of an implementation
+      for Swedish timber buildings'
+    url: https://research.chalmers.se/publication/546023/file/546023_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-04-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/09613218.2025.2478063
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/546023/file/546023_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/09613218.2025.2478063 openalex:W4409372252
+    resolution: 'legacy: openalex location'
+  - id: ope-circular-industrialised-housing-insights-from-
+    title: 'Circular Industrialised Housing: Insights from Solar Decathlon Europe 2022'
+    url: https://dau.url.edu/bitstream/20.500.14342/5559/1/sustainability-17-00638-v2.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-01-15'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su17020638
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://dau.url.edu/bitstream/20.500.14342/5559/1/sustainability-17-00638-v2.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su17020638 openalex:W4406390192
+    resolution: 'legacy: openalex location'
+  - id: arx-stereochemical-vacuum-gap-explains-out-of-plan
+    title: Stereochemical Vacuum Gap Explains Out-of-Plane Thermal Insulation in MXenes
+    url: https://arxiv.org/pdf/2607.18963v1
+    source: arxiv
+    license: cc0
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.18963
+    license_url: http://creativecommons.org/publicdomain/zero/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.18963 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/publicdomain/zero/1.0/
+      -> cc0 (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-vg3s-visual-geometry-grounded-gaussian-splatti
+    title: 'VG3S: Visual Geometry Grounded Gaussian Splatting for Semantic Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2603.06210v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-03-06'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2603.06210
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2603.06210 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-how-does-urban-context-relate-to-residential-b
+    title: How Does Urban Context Relate to Residential Building Health? A Vision-POI
+      Fusion Framework for Building-Level Housing Inspection
+    url: https://arxiv.org/pdf/2607.20263v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-07-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.20263
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.20263 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
