@@ -193587,3 +193587,141 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
+  - id: oas-10-1016-j-buildenv-2021-108628-d2eb0c13
+    title: Impact of inter-building longwave radiative exchanges on building energy
+      performance and indoor overheating
+    url: https://centaur.reading.ac.uk/101466/1/2021-10-28-Revised_paper_clean.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-11-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2021.108628
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://centaur.reading.ac.uk/101466/1/2021-10-28-Revised_paper_clean.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-11-28'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.buildenv.2021.108628 openalex:W3216821428
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-dplan-minimal-connectivity-to-floorplan-genera
+    title: 'DPLAN: Minimal Connectivity to Floorplan Generation'
+    url: https://arxiv.org/pdf/2606.21159v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.21159
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.21159 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-flm-occ-feed-forward-likelihood-maximization-f
+    title: 'FLM-Occ: Feed-forward Likelihood Maximization for Efficient Indoor Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2606.21373v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-06-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.21373
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.21373 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-lightocc-lightweight-spatial-embedding-for-eff
+    title: 'LightOcc: Lightweight Spatial Embedding for Efficient Vision-based 3D Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2412.05976v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2024-12-08'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2412.05976
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2412.05976 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-streaming-dense-voxel-representations-for-3d-o
+    title: Streaming Dense Voxel Representations for 3D Occupancy Prediction
+    url: https://arxiv.org/pdf/2503.22087v3
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-03-28'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2503.22087
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2503.22087 (v3, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-time-vertex-machine-learning-for-optimal-senso
+    title: 'Time-Vertex Machine Learning for Optimal Sensor Placement in Temporal Graph
+      Signals: Applications in Structural Health Monitoring'
+    url: https://arxiv.org/pdf/2512.19309v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-12-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2512.19309
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2512.19309 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1016/j.ress.2025.112153
+  - id: arx-agentdse-reasoning-augmented-architectural-des
+    title: 'AgentDSE: Reasoning-Augmented Architectural Design Space Exploration'
+    url: https://arxiv.org/pdf/2606.21836v1
+    source: arxiv
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-06-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.21836
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.21836 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-semantic-aware-autonomous-exploration-for-uavs
+    title: Semantic-Aware Autonomous Exploration for UAVs in Unknown Indoor Environments
+    url: https://arxiv.org/pdf/2606.22670v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.22670
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.22670 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'

@@ -22799,3 +22799,31 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); robots.txt explicitly ALLOWS ClaudeBot/G'
     rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-velfac-500-entrance-door-certifications-dop-500
+    title: 'SpecifiedBy (UK manufacturer documents): Velfac_500-Entrance-Door_Certifications_DoP-500.pdf'
+    url: https://www.specifiedby.com/velfac/500-entrance-door/Velfac_500-Entrance-Door_Certifications_DoP-500.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: architecture
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-nordan-ntech-1-2-outward-opening-ty-technical-pds
+    title: 'SpecifiedBy (UK manufacturer documents): NorDan_NTech-1.2-Outward-Opening-TY_Technical_PDS.pdf'
+    url: https://www.specifiedby.com/nordan-uk-ltd/ntech-1-2-outward-opening-villa-top-swing-window-ty/NorDan_NTech-1.2-Outward-Opening-TY_Technical_PDS.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: architecture
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
