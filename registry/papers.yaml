@@ -194060,3 +194060,144 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
+  - id: oas-10-1007-s12273-017-0347-2-895a5ab9
+    title: Simulation-based analysis of the use of PCM-wallboards to reduce cooling
+      energy demand and peak-loads in low-rise residential heavyweight buildings in
+    url: https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download
+    source: openalex_sim
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-01-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12273-017-0347-2
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
+      unpaywall.license=cc-by-nc-sa [copy https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: arx-can-we-trust-unreliable-voxels-exploring-3d-se
+    title: Can we Trust Unreliable Voxels? Exploring 3D Semantic Occupancy Prediction
+      under Label Noise
+    url: https://arxiv.org/pdf/2603.06279v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-03-06'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2603.06279
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2603.06279 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-4dr360-state-reasoning-for-joint-3d-detection-
+    title: '4DR360: State Reasoning for Joint 3D Detection and Occupancy Prediction
+      in 4D Radar-Camera Full-Scene Perception'
+    url: https://arxiv.org/pdf/2607.09629v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-07-10'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.09629
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.09629 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-uncertainty-quantification-for-eo-regression-t
+    title: 'Uncertainty Quantification for EO Regression Tasks: Building Height, Tree
+      Canopy Height and Above-ground Biomass Estimation'
+    url: https://arxiv.org/pdf/2607.11412v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.11412
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.11412 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-haste-a-platform-for-rapid-post-disaster-build
+    title: 'HASTE: A Platform for Rapid Post-Disaster Building Damage Assessment'
+    url: https://arxiv.org/pdf/2607.11838v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.11838
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.11838 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-enhanced-geological-prediction-for-tunnel-exca
+    title: Enhanced Geological Prediction for Tunnel Excavation Using Full Waveform
+      Inversion Integrating Sobolev Space Regularization with a Quadratic Penalty M
+    url: https://arxiv.org/pdf/2405.16812v3
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-05-27'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2405.16812
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2405.16812 (v3, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1016/j.tust.2025.107323
+  - id: arx-text-aided-multi-modal-panoptic-symbol-spottin
+    title: Text-Aided Multi-Modal Panoptic Symbol Spotting for CAD Floor Plan Drawings
+    url: https://arxiv.org/pdf/2607.12678v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-14'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.12678
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.12678 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-high-precision-hybrid-fa-pso-based-inversion-o
+    title: High-Precision Hybrid FA-PSO Based Inversion of Building Material Parameters
+      for Fundamental Wireless Performance Evaluation
+    url: https://arxiv.org/pdf/2607.12721v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-14'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.12721
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.12721 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
