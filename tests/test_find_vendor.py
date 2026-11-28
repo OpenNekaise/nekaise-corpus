@@ -89,6 +89,38 @@ def vendor(**over):
     return cfg
 
 
+@pytest.mark.parametrize('body', [
+    b'<!DOCTYPE html><html><title>Page not found</title><link crossorigin></html>',
+    b'<html><body>Verify you are human<loc>https://acme.example/fake.pdf</loc></body></html>',
+    b'<error><loc>https://acme.example/fake.pdf</loc></error>',
+    b'<urlset><url><loc>https://acme.example/?a=1&b=2</loc></url></urlset>',
+])
+def test_sitemap_rejects_html_wrong_roots_and_malformed_xml(body):
+    with pytest.raises(find_vendor.InvalidSitemap):
+        find_vendor._xml_locs(body)
+
+
+def test_sitemap_preserves_valid_urls_and_empty_urlsets():
+    assert find_vendor._xml_locs(b'<urlset/>') == ('urlset', [])
+    assert find_vendor._xml_locs(
+        b'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        b'<url><loc>https://acme.example/manual.pdf?a=1&amp;b=2</loc></url></urlset>'
+    ) == ('urlset', ['https://acme.example/manual.pdf?a=1&b=2'])
+
+
+def test_invalid_child_sitemap_does_not_cache_partial_universe(tmp_path, monkeypatch):
+    monkeypatch.setattr(find_vendor, 'CACHE_DIR', tmp_path / 'cache')
+    responses = iter([
+        b'<sitemapindex><sitemap><loc>https://acme.example/good.xml</loc></sitemap>'
+        b'<sitemap><loc>https://acme.example/bad.xml</loc></sitemap></sitemapindex>',
+        b'<urlset><url><loc>https://acme.example/manual.pdf</loc></url></urlset>',
+        b'<html><body>Challenge</body></html>',
+    ])
+    with pytest.raises(find_vendor.InvalidSitemap, match='bad.xml'):
+        find_vendor.universe_for('a', vendor(), fetcher=lambda *a: next(responses))
+    assert find_vendor.cached_universe('a') is None
+
+
 def http_error(status):
     response = requests.Response()
     response.status_code = status

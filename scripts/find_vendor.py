@@ -31,6 +31,8 @@ round commits unfinished page URLs and exponential host backoff in the vendor ro
 together with its cursor advance; the next vendor gets its normal turn. Backoff is 1 hour to
 1 day, with one probe on a due visit and an operator-attention diagnostic after 7 days. Read
 timeouts and HTTP/access failures retain their existing handling. Manual runs still fail closed.
+Invalid sitemap XML or HTML responses also receive a durable vendor-specific backoff; the
+shared cursor advances, and a due visit retries enumeration from its configured sitemap roots.
 
     python scripts/find_vendor.py --vendor carrier --max 20            # propose one vendor
     python scripts/find_vendor.py --cursor 7 --max 200 --append        # what run_round does
@@ -277,10 +279,21 @@ def store_state(key: str, kind: str, state: dict) -> None:
 
 
 # ------------------------------------------------------------------------------------ enumerate
+class InvalidSitemap(ValueError):
+    """The endpoint answered, but its body cannot be used as a sitemap."""
+
+
 def _xml_locs(data: bytes) -> tuple[str, list[str]]:
-    """(kind, locs): kind is 'index' for a sitemapindex, 'urlset' otherwise."""
-    root = ElementTree.fromstring(data)
+    """Strict sitemap XML only; never salvage URLs from HTML/error/challenge pages."""
+    if re.search(br"<!doctype\s+html\b|<html\b", data[:1024], re.I):
+        raise InvalidSitemap("HTML response instead of sitemap XML")
+    try:
+        root = ElementTree.fromstring(data)
+    except ElementTree.ParseError as exc:
+        raise InvalidSitemap(f"invalid sitemap XML: {exc}") from exc
     tag = root.tag.rsplit("}", 1)[-1]
+    if tag not in ("sitemapindex", "urlset"):
+        raise InvalidSitemap(f"unexpected sitemap root: {tag[:100]}")
     locs = [
         (el.text or "").strip()
         for el in root.iter()
@@ -294,8 +307,15 @@ def enumerate_sitemap(cfg: dict, fetcher=fetch) -> list[str]:
     seen: list[str] = []
     children_budget = MAX_CHILD_SITEMAPS
     child_filter = re.compile(cfg["sitemap_filter"]) if cfg.get("sitemap_filter") else None
+    def read(url):
+        data = fetcher(url, delay)
+        try:
+            return _xml_locs(data)
+        except InvalidSitemap as exc:
+            raise InvalidSitemap(f"{url}: {exc}") from exc
+
     for top in cfg["sitemaps"]:
-        kind, locs = _xml_locs(fetcher(top, delay))
+        kind, locs = read(top)
         if kind == "urlset":
             seen.extend(locs)
             continue
@@ -307,7 +327,7 @@ def enumerate_sitemap(cfg: dict, fetcher=fetch) -> list[str]:
                       "narrow it with sitemap_filter", file=sys.stderr)
                 break
             children_budget -= 1
-            _, locs2 = _xml_locs(fetcher(child, delay))
+            _, locs2 = read(child)
             seen.extend(locs2)
     return seen
 
@@ -715,6 +735,7 @@ def main() -> None:
     retry_input = os.environ.get(vendor_retry.INPUT_ENV)
     retry_output = os.environ.get(vendor_retry.OUTPUT_ENV)
     retry = None
+    enumeration = {}
     if retry_input or retry_output:
         if not (retry_input and retry_output and args.cursor is not None and not args.vendor):
             ap.error("vendor retries require both round side channels and an automated cursor")
@@ -722,10 +743,24 @@ def main() -> None:
         if state["next"] != args.cursor:
             ap.error("vendor retry input has a stale cursor")
         retry = vendor_retry.Connections(state.get("vendor_retry", {}).get(key, {}), fetch)
+        enumeration = state.get("vendor_enumeration_retry", {}).get(key, {})
+        vendor_retry.validate_enumeration(enumeration)
     try:
         fetcher = retry if retry is not None else fetch
-        universe = universe_for(key, cfg, refresh=args.refresh, fetcher=fetcher)
-        docs = candidate_documents(key, cfg, universe, args.pages, fetcher=fetcher)
+        if enumeration.get("next_retry_at", 0) > time.time():
+            universe, docs = [], []
+        else:
+            # A due hold always probes the source, even if a workspace cache appeared.
+            universe = universe_for(key, cfg, refresh=args.refresh or bool(enumeration), fetcher=fetcher)
+            docs = candidate_documents(key, cfg, universe, args.pages, fetcher=fetcher)
+            enumeration = {}
+    except InvalidSitemap as exc:
+        detail = f"{cfg['name']} ({key}): {exc}"
+        if retry is None:
+            print(f"# ERROR: {detail}", file=sys.stderr)
+            raise SystemExit(1)
+        enumeration = vendor_retry.defer_enumeration(enumeration, detail)
+        universe, docs = [], []
     except (requests.ConnectTimeout, vendor_retry.Deferred) as exc:
         if retry is None:
             print(f"# ERROR: {cfg['name']}: enumeration failed: {exc}", file=sys.stderr)
@@ -739,15 +774,21 @@ def main() -> None:
         print(f"# DEGRADED: {cfg['name']}: {exc}", file=sys.stderr)
         universe, docs = [], []
     except Exception as exc:
-        print(f"# ERROR: {cfg['name']}: enumeration failed: {exc}", file=sys.stderr)
+        detail = f"{cfg['name']} ({key}): enumeration failed: {exc}"
+        print(f"# ERROR: {detail}", file=sys.stderr)
+        if hold := os.environ.get("NEKAISE_ROTATION_HOLD_FILE"):
+            ops.atomic_write_text(Path(hold), detail[:1000])
         raise SystemExit(1)  # abort WITHOUT advancing rotation
     if retry is not None:
-        report = {"cursor": args.cursor, "vendor": key, "hosts": retry.hosts}
+        report = {"cursor": args.cursor, "vendor": key, "hosts": retry.hosts,
+                  "enumeration": enumeration}
         # Only a successful finder may have this report merged. The runner commits it
         # and the next cursor in the same store transaction as accepted proposals.
         ops.atomic_write_text(Path(retry_output), json.dumps(report))
         for detail in vendor_retry.summaries(report):
             print(f"# DEGRADED: {cfg['name']}: {json.dumps(detail)}", file=sys.stderr)
+        if enumeration:
+            print(f"# DEGRADED: {json.dumps(enumeration)}", file=sys.stderr)
     keys.prefetch(urls=[url.rstrip("/") for url in docs])
     out = entries_for(key, cfg, docs, urls, titles, args.max, known_titles_for(key, cfg))
     keys.uniquify_ids(out)

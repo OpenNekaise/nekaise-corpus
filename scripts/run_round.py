@@ -563,6 +563,15 @@ def plan_discovery(view, batch, successful: list[dict], selected: list[str],
                 import vendor_retry
                 report = json.loads(retry_report.read_text())
                 entry = vendor_retry.apply_report(entry, report)
+                if hold := report.get("enumeration"):
+                    detail = (f"{hold['detail']}; next retry at {hold['next_retry_at']} "
+                              f"on this vendor's next due turn (failures={hold['failures']})")
+                    notes.append((f"vendor held: {detail}", "vendor_held",
+                                  {"backend": name, "vendor": report["vendor"],
+                                   "reason": hold["reason"], "detail": detail}))
+                    notes.append((None, "discovery_degraded",
+                                  {"failures": {name: "invalid_sitemap"},
+                                   "vendor": report["vendor"], "detail": detail}))
                 details = vendor_retry.summaries(report)
                 if details:
                     notes.append((f"discovery degraded: find_vendor: {details}",

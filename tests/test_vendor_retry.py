@@ -132,7 +132,8 @@ def test_connect_timeout_preserves_slow_read_budgets(monkeypatch):
     assert [x['timeout'] for x in calls] == [(15, 60), (15, 90)]
 
 
-def test_retry_state_and_rotation_are_one_store_transaction(tmp_path, monkeypatch):
+@pytest.mark.parametrize('enumeration', [False, True])
+def test_retry_state_and_rotation_are_one_store_transaction(tmp_path, monkeypatch, enumeration):
     backends = {'find_vendor': {'script': 'find_vendor.py'}}
     state = {'find_vendor': {'flag': '--cursor', 'next': 0}}
     st = fixture_store(tmp_path, backends, state)
@@ -140,7 +141,10 @@ def test_retry_state_and_rotation_are_one_store_transaction(tmp_path, monkeypatc
     retry.defer('a.example')
     retry.hosts['a.example']['pages'] = ['https://a.example/product/1']
     path = tmp_path / 'retry-output'
-    path.write_text(json.dumps({'cursor': 0, 'vendor': 'a', 'hosts': retry.hosts}))
+    report = {'cursor': 0, 'vendor': 'a', 'hosts': retry.hosts}
+    if enumeration:
+        report['enumeration'] = vendor_retry.defer_enumeration({}, 'a: invalid sitemap', 1800000000)
+    path.write_text(json.dumps(report))
     proposal = tmp_path / 'proposal'
     proposal.write_text('[]')
     result = {'name': 'find_vendor', 'index': 0, 'proposal': proposal,
@@ -159,6 +163,10 @@ def test_retry_state_and_rotation_are_one_store_transaction(tmp_path, monkeypatc
             entry = view.rotation_get('find_vendor')
             assert entry['next'] == 1
             assert entry['vendor_retry']['a'] == retry.hosts
+            if enumeration:
+                assert entry['vendor_enumeration_retry']['a'] == report['enumeration']
+                assert any(event == 'vendor_held' and 'a: invalid sitemap' in fields['detail']
+                           for _, event, fields in notes)
     assert any(event == 'discovery_degraded' and fields['failures'].get('find_vendor')
                for _, event, fields in notes)
     with pytest.raises(ValueError, match='stale'):
@@ -229,6 +237,96 @@ def test_no_enabled_vendor_holds_without_erasing_retry_state(tmp_path, monkeypat
     monkeypatch.setattr(sys, 'argv', ['find_vendor.py', '--cursor', '0', '--append'])
     find_vendor.main()
     assert 'retry state preserved' in hold.read_text()
+
+
+def test_invalid_sitemap_rotates_retains_hold_and_reprobes_after_cache_loss(tmp_path, monkeypatch):
+    monkeypatch.setattr(find_vendor, 'CACHE_DIR', tmp_path / 'cache')
+    monkeypatch.setattr(find_vendor, 'load_vendors', lambda: {'a': vendor(), 'b': vendor(name='Bee')})
+    monkeypatch.setattr(find_vendor.dedup, 'open_keys',
+                        lambda: find_vendor.dedup.from_sets(set(), set(), set()))
+    retry_input, retry_output = tmp_path / 'input', tmp_path / 'output'
+    monkeypatch.setenv(vendor_retry.INPUT_ENV, str(retry_input))
+    monkeypatch.setenv(vendor_retry.OUTPUT_ENV, str(retry_output))
+    monkeypatch.setenv('NEKAISE_PROPOSAL_FILE', str(tmp_path / 'proposal'))
+    clock = [1800000000.0]
+    monkeypatch.setattr(vendor_retry.time, 'time', lambda: clock[0])
+    calls = []
+    body = [b'<html><body>Challenge<loc>https://acme.example/fake.pdf</loc></body></html>']
+    def fetch(url, *args):
+        calls.append(url)
+        return body[0]
+    monkeypatch.setattr(find_vendor, 'fetch', fetch)
+    def visit(entry):
+        # The round gives every finder invocation fresh side-channel files.
+        (tmp_path / 'proposal').unlink(missing_ok=True)
+        retry_output.unlink(missing_ok=True)
+        retry_input.write_text(json.dumps(entry))
+        monkeypatch.setattr(sys, 'argv', ['find_vendor.py', '--cursor', str(entry['next']), '--append'])
+        find_vendor.main()
+        return vendor_retry.apply_report(entry, json.loads(retry_output.read_text()))
+
+    entry = visit({'flag': '--cursor', 'next': 0})
+    hold = entry['vendor_enumeration_retry']['a']
+    assert entry['next'] == 1 and hold['failures'] == 1
+    assert 'Acme HVAC (a)' in hold['detail'] and 'HTML' in hold['detail']
+    assert find_vendor.cached_universe('a') is None
+    assert not (tmp_path / 'proposal').exists()  # challenge URL never proposed
+    find_vendor.store_universe('b', ['https://acme.example/hvac-manual.pdf'])
+    entry = visit(entry)
+    assert entry['next'] == 2 and entry['vendor_enumeration_retry']['a'] == hold
+    assert json.loads((tmp_path / 'proposal').read_text())[0]['id'].startswith('vnd-b-')
+    find_vendor.store_universe('a', ['https://acme.example/stale.pdf'])
+    entry = visit(entry)  # a is still cooling down; no request
+    assert len(calls) == 1 and entry['next'] == 3
+    assert not (tmp_path / 'proposal').exists()
+    entry = visit(entry)  # b
+    clock[0] = hold['next_retry_at']
+    entry = visit(entry)  # one due probe of a, still invalid
+    hold = entry['vendor_enumeration_retry']['a']
+    assert len(calls) == 2 and hold['failures'] == 2
+    assert hold['next_retry_at'] == clock[0] + 2 * vendor_retry.INITIAL_BACKOFF
+    entry = visit(entry)  # b
+    clock[0] = hold['next_retry_at']
+    body[0] = b'<urlset><url><loc>https://acme.example/recovered.pdf</loc></url></urlset>'
+    entry = visit(entry)
+    assert len(calls) == 3 and entry['next'] == 7
+    assert 'vendor_enumeration_retry' not in entry
+    assert json.loads((tmp_path / 'proposal').read_text())[0]['url'].endswith('/recovered.pdf')
+
+
+@pytest.mark.parametrize('failure', ['429', '503', 'read_timeout'])
+def test_transient_enumeration_failure_still_pins_cursor_with_detail(tmp_path, monkeypatch, failure):
+    from test_find_vendor import http_error
+    monkeypatch.setattr(find_vendor, 'CACHE_DIR', tmp_path / 'cache')
+    monkeypatch.setattr(find_vendor, 'load_vendors', lambda: {'a': vendor()})
+    monkeypatch.setattr(find_vendor.dedup, 'open_keys',
+                        lambda: find_vendor.dedup.from_sets(set(), set(), set()))
+    state = {'flag': '--cursor', 'next': 0}
+    (tmp_path / 'input').write_text(json.dumps(state))
+    monkeypatch.setenv(vendor_retry.INPUT_ENV, str(tmp_path / 'input'))
+    monkeypatch.setenv(vendor_retry.OUTPUT_ENV, str(tmp_path / 'output'))
+    monkeypatch.setenv('NEKAISE_ROTATION_HOLD_FILE', str(tmp_path / 'hold'))
+    monkeypatch.setenv('NEKAISE_PROPOSAL_FILE', str(tmp_path / 'proposal'))
+    def fetch(*args):
+        raise requests.ReadTimeout('slow read') if failure == 'read_timeout' else http_error(int(failure))
+    monkeypatch.setattr(find_vendor, 'fetch', fetch)
+    monkeypatch.setattr(sys, 'argv', ['find_vendor.py', '--cursor', '0', '--append'])
+    with pytest.raises(SystemExit) as exc:
+        find_vendor.main()
+    assert exc.value.code == 1
+    assert not (tmp_path / 'output').exists() and not (tmp_path / 'proposal').exists()
+    assert 'Acme HVAC (a): enumeration failed' in (tmp_path / 'hold').read_text()
+
+
+@pytest.mark.parametrize('hold', [[], {'failures': 1},
+    {'failures': 1, 'first_failure_at': 1, 'next_retry_at': float('nan'),
+     'reason': 'invalid_sitemap', 'detail': 'invalid XML'},
+    {'failures': 1, 'first_failure_at': 1, 'next_retry_at': 2,
+     'reason': 'invalid_sitemap', 'detail': ''}])
+def test_invalid_enumeration_hold_fails_contracts(hold):
+    import rotation
+    assert rotation.validate_entry('find_vendor', {
+        'flag': '--cursor', 'next': 1, 'vendor_enumeration_retry': {'a': hold}})
 
 
 @pytest.mark.parametrize('mode', ['success', 'failed', 'missing', 'stale'])

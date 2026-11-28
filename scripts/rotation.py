@@ -103,6 +103,18 @@ def _prev_unskipped_week(bucket: str, skip: object) -> str:
 
 def validate_entry(name: str, entry: dict) -> list[str]:
     """Return control-plane errors for optional rotation features."""
+    if "vendor_enumeration_retry" in entry:
+        import vendor_retry
+        holds = entry["vendor_enumeration_retry"]
+        if name != "find_vendor" or not isinstance(holds, dict):
+            return [f"{name}: invalid vendor enumeration retry state"]
+        try:
+            for key, hold in holds.items():
+                if not isinstance(key, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,30}", key):
+                    raise ValueError("invalid vendor enumeration retry key")
+                vendor_retry.validate_enumeration(hold)
+        except ValueError as exc:
+            return [f"{name}: {exc}"]
     if "vendor_retry" in entry:
         import vendor_retry
         retries = entry["vendor_retry"]

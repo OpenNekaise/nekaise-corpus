@@ -232,6 +232,29 @@ def test_backend_health_retains_hold_detail_after_advance_and_resets_on_legacy_h
         )
 
 
+def test_backend_health_reports_vendor_hold_without_claiming_cursor_is_held(tmp_path):
+    history = tmp_path / 'history.jsonl'
+    write_history(history,
+        {'run_id': 'ok', 'event': 'discovery_merged', 'accepted': {'find_vendor': 0}},
+        {'run_id': 'ok', 'event': 'discovery_degraded', 'failures': {'find_vendor': 'invalid_sitemap'}},
+        {'run_id': 'ok', 'event': 'vendor_held', 'backend': 'find_vendor',
+         'reason': 'invalid_sitemap', 'detail': 'Acme (a): HTML; next retry at 1800003600'},
+        {'run_id': 'ok', 'event': 'rotation_advanced', 'backend': 'find_vendor'},
+        {'run_id': 'ok', 'event': 'run_completed'},
+        {'run_id': 'failed', 'event': 'vendor_held', 'backend': 'find_vendor',
+         'reason': 'invalid_sitemap', 'detail': 'must not replace committed diagnostic'},
+        {'run_id': 'failed', 'event': 'run_failed'},
+    )
+    health = maintainer.summarize_backend_health(
+        history, {'find_vendor': {'enabled': True}}
+    )['backends']['find_vendor']
+    assert health['last_rotation']['status'] == 'advanced'
+    assert health['pointer_advanced_in_window'] is True
+    assert health['consecutive_degraded_rounds'] == 1
+    assert health['last_hold_reason'] == 'invalid_sitemap'
+    assert health['last_hold_detail'] == 'Acme (a): HTML; next retry at 1800003600'
+
+
 def test_backend_health_skips_malformed_lines(tmp_path):
     history = tmp_path / "history.jsonl"
     write_history(

@@ -596,6 +596,7 @@ def summarize_backend_health(
                 "discovery_degraded",
                 "rotation_advanced",
                 "rotation_held",
+                "vendor_held",
                 "backend_disabled",
                 "run_completed",
                 "run_failed",
@@ -627,16 +628,17 @@ def summarize_backend_health(
                 failures = row.get("failures")
                 if isinstance(failures, dict):
                     state["degraded"].update(name for name in failures if isinstance(name, str))
-            elif event in {"rotation_advanced", "rotation_held"}:
+            elif event in {"rotation_advanced", "rotation_held", "vendor_held"}:
                 backend = row.get("backend")
                 if isinstance(backend, str):
                     rotation = {
-                        "status": "advanced" if event == "rotation_advanced" else "held",
+                        "status": {"rotation_advanced": "advanced", "rotation_held": "held",
+                                   "vendor_held": "vendor_held"}[event],
                         "at": row.get("at") if isinstance(row.get("at"), str) else None,
                     }
-                    if event == "rotation_held" and isinstance(row.get("reason"), str):
+                    if event != "rotation_advanced" and isinstance(row.get("reason"), str):
                         rotation["reason"] = row["reason"]
-                    if event == "rotation_held" and isinstance(row.get("detail"), str):
+                    if event != "rotation_advanced" and isinstance(row.get("detail"), str):
                         rotation["detail"] = row["detail"]
                     state["rotations"].append((backend, rotation))
             elif event == "backend_disabled":
@@ -681,8 +683,9 @@ def summarize_backend_health(
                         "last_hold_reason": None,
                         "last_hold_detail": None,
                     })
-                    health["last_rotation"] = rotation
-                    if rotation["status"] == "held":
+                    if rotation["status"] != "vendor_held":
+                        health["last_rotation"] = rotation
+                    if rotation["status"] in {"held", "vendor_held"}:
                         health["last_hold_reason"] = rotation.get("reason")
                         health["last_hold_detail"] = rotation.get("detail")
                 completed.append(state)

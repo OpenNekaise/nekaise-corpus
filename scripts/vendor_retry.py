@@ -1,8 +1,10 @@
-"""Vendor connection-outage state, committed with rotation by the discovery transaction.
+"""Vendor retry state, committed with rotation by the discovery transaction.
 
 The finder exchanges an isolated report with run_round; workspace caches are never the
 authority for deferred pages. Only ConnectTimeout trips the breaker. HTTP/read failures
 retain their existing handling and never acquire a connection backoff.
+Invalid sitemap responses have a separate vendor-level hold: retry the whole enumeration
+on a due visit, without caching partial results or treating sitemap URLs as product pages.
 """
 from __future__ import annotations
 
@@ -26,19 +28,45 @@ class Deferred(RuntimeError):
     pass
 
 
+def validate_enumeration(state):
+    if not isinstance(state, dict):
+        raise ValueError("vendor enumeration retry must be an object")
+    if not state:
+        return
+    _validate_backoff(state)
+    if state["failures"] < 1 or state.get("reason") != "invalid_sitemap":
+        raise ValueError("invalid vendor enumeration retry reason/failures")
+    if not isinstance(state.get("detail"), str) or not 0 < len(state["detail"]) <= 1000:
+        raise ValueError("invalid vendor enumeration retry detail")
+
+
+def defer_enumeration(previous, detail, now=None):
+    validate_enumeration(previous)
+    now = time.time() if now is None else now
+    failures = previous.get("failures", 0) + 1
+    return {"failures": failures,
+            "first_failure_at": previous.get("first_failure_at", now),
+            "next_retry_at": now + min(MAX_BACKOFF, INITIAL_BACKOFF * 2 ** min(failures - 1, 10)),
+            "reason": "invalid_sitemap", "detail": detail[:1000]}
+
+
+def _validate_backoff(state):
+    for field in ("failures", "first_failure_at", "next_retry_at"):
+        value = state.get(field)
+        if (not isinstance(value, (int, float)) or isinstance(value, bool)
+                or not math.isfinite(value) or value < 0):
+            raise ValueError(f"invalid vendor retry {field}")
+    if not isinstance(state["failures"], int):
+        raise ValueError("invalid vendor retry failures")
+
+
 def validate_hosts(hosts):
     if not isinstance(hosts, dict):
         raise ValueError("vendor retry hosts must be an object")
     for host, state in hosts.items():
         if not isinstance(host, str) or not host or not isinstance(state, dict):
             raise ValueError("invalid vendor retry host")
-        for field in ("failures", "first_failure_at", "next_retry_at"):
-            value = state.get(field)
-            if (not isinstance(value, (int, float)) or isinstance(value, bool)
-                    or not math.isfinite(value) or value < 0):
-                raise ValueError(f"invalid vendor retry {field}")
-        if not isinstance(state["failures"], int):
-            raise ValueError("invalid vendor retry failures")
+        _validate_backoff(state)
         pages = state.get("pages")
         if not isinstance(pages, list) or any(
                 not isinstance(p, str) or urlsplit(p).scheme not in ("https", "http")
@@ -118,6 +146,17 @@ def apply_report(entry, report):
         result["vendor_retry"] = retries
     else:
         result.pop("vendor_retry", None)
+    if "enumeration" in report:
+        validate_enumeration(report["enumeration"])
+        holds = copy.deepcopy(entry.get("vendor_enumeration_retry", {}))
+        if report["enumeration"]:
+            holds[report["vendor"]] = report["enumeration"]
+        else:
+            holds.pop(report["vendor"], None)
+        if holds:
+            result["vendor_enumeration_retry"] = holds
+        else:
+            result.pop("vendor_enumeration_retry", None)
     return result
 
 
