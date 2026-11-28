@@ -23,15 +23,21 @@ locally and retain their original licenses.
 _The default training view, auto-generated from the manifest. Another **123,604** rows (collected and kept) stay outside it: policy-held or restricted licences. The bytes are not shipped; run the loader to fetch your own copy._
 <!-- STATS:END -->
 
-### Engine status (2026-11-27)
+### Engine status (2026-11-28)
 
 - **Growth is running.** The continuous dig (cron, one verified round after another) resumed on
   2026-11-27 after a capacity hold that lasted from 2026-11-02.
 - **Raw originals are not stored.** Each download is deleted once its text is extracted, verified
   and recorded; the one-time purge freed 1.55 TB. `text/` is the only local copy of a document and
   is in the daily SSD backup.
-- **Discovery:** 23 backends are active, every source type except patents. The two OSTI query
-  families resumed on 2026-11-27 after an access outage that began on 2026-10-18.
+- **Discovery:** 25 backends are active, every source type except patents. The two OSTI
+  query families resumed on 2026-11-27 after an access outage that began on 2026-10-18.
+- **New crawlers (2026-11-28):** proceedings and journals listed through Crossref (ISARC
+  construction automation, ITcon, IGLC lean construction, IAFSS fire safety science); three more
+  university repositories (TDX Catalonia, HafenCity University Hamburg, Lund student papers);
+  Europe PMC open-access articles read from the publisher's XML, as a bounded pilot of 24
+  articles per round. An article keeps a Creative Commons class only when its machine-readable
+  licence states it; all others are collected as `unverified`.
 - **No new patents** (operator decision 2026-09-24, made final 2026-11-27). The patent documents
   already collected stay; the patent backends are closed.
 

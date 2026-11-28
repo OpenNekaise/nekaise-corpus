@@ -365,7 +365,8 @@ for the stage-4 rollback.
   WAF/JS challenges (SSRN, eScholarship, HAL, FEMA, ERDC …), suspended hosts
   (`registry/host_policy.json`), explicit ToS prohibitions of systematic/bulk downloading
   (J-STAGE, NRC Canada, ROSA P, DTIC), robots-based exclusions outside the manufacturer
-  exception (SciELO Chile/Peru, Buildings & Cities, CISBAT/IOP), crawl delays and host caps.
+  exception (SciELO Chile/Peru, Buildings & Cities, CISBAT/IOP, the WBDG document-delivery
+  bucket: see `registry/host_policy.json`), crawl delays and host caps.
   **No new patents** (operator decision 2026-09-24, final 2026-11-27: "no more patent"): never
   enable a patent backend or add a patent source; the patent rows already held stay. Paywalled standards without public bytes stay
   `proprietary-internal` pointers, held by an explicit collection-deny rule.
