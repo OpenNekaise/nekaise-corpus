@@ -195047,3 +195047,112 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-28'
+  - id: arx-easy3d-labels-supervising-semantic-occupancy-e
+    title: 'Easy3D-Labels: Supervising Semantic Occupancy Estimation with 3D Pseudo-Labels
+      for Automotive Perception'
+    url: https://arxiv.org/pdf/2509.26087v5
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-09-30'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2509.26087
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2509.26087 (v5, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1109/ojvt.2026.3705622
+  - id: arx-superquadricocc-real-time-self-supervised-sema
+    title: 'SuperQuadricOcc: Real-Time Self-Supervised Semantic Occupancy Estimation
+      with Superquadric Volume Rendering'
+    url: https://arxiv.org/pdf/2511.17361v5
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-11-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2511.17361
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2511.17361 (v5, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-from-prompts-to-pavement-through-time-temporal
+    title: 'From Prompts to Pavement Through Time: Temporal Grounding in Agentic Scene-to-Plan
+      Reasoning'
+    url: https://arxiv.org/pdf/2605.19824v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-05-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.19824
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.19824 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1109/iv66570.2026.11624109
+  - id: arx-click2poly-a-vlm-for-vector-mapping-buildings-
+    title: 'Click2Poly: A VLM for vector mapping buildings and walls'
+    url: https://arxiv.org/pdf/2608.11424v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.11424
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.11424 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-polarsym-polar-geometry-aware-attention-for-ca
+    title: 'PolarSym: Polar Geometry-aware Attention for CAD Floorplan Parsing'
+    url: https://arxiv.org/pdf/2608.11793v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.11793
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.11793 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: ope-power-plants-as-megaprojects-using-empirics-to
+    title: 'Power plants as megaprojects: Using empirics to shape policy, planning,
+      and construction management'
+    url: http://eprints.whiterose.ac.uk/90267/3/JUP%2015-00036r1%20Final%20V01.pdf
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2015-09-27'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jup.2015.09.005
+    license_evidence: 'redirect: rights of requested copy http://eprints.whiterose.ac.uk/90267/3/JUP%2015-00036r1%20Final%20V01.pdf
+      do not transfer to https://eprints.whiterose.ac.uk/id/eprint/90267/3/JUP%2015-00036r1%20Final%20V01.pdf;
+      payload sha256=0732ba4f655594661a9cd226e9903a647012ce8a243d12a5725cc82c763171ef;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy http://eprints.whiterose.ac.uk/90267/3/JUP%2015-00036r1%20Final%20V01.pdf;
+      version acceptedVersion; rights unknown]", "rights_verified_at": "2026-11-28",
+      "selected_version": "acceptedVersion"}'
+    rights_verified_at: '2026-11-28T21:17:21Z'
+    origin_ids: doi:10.1016/j.jup.2015.09.005 openalex:W2167835439
+    resolution: 'legacy: openalex location'
