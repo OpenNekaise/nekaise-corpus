@@ -193307,3 +193307,109 @@ sources:
     rights_verified_at: '2026-11-28T04:16:42Z'
     origin_ids: doi:10.1016/j.enbuild.2013.03.045 openalex:W2017395150
     resolution: 'ai1: openalex+unpaywall location'
+  - id: oas-10-1016-j-scs-2021-103590-5a5607a9
+    title: Integrating courtyard microclimate in building performance to mitigate extreme
+      urban heat impacts
+    url: https://ora.ox.ac.uk/objects/uuid:3af7d978-034d-4e9b-b43d-f05e349c274e/files/sbc386k34t
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-12-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2021.103590
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://ora.ox.ac.uk/objects/uuid:3af7d978-034d-4e9b-b43d-f05e349c274e/files/sbc386k34t;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-11-28'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.scs.2021.103590 openalex:W4200344377
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbuild-2023-113322-65786da7
+    title: Empirical evaluation of EnergyPlus infiltration model for a case study in
+      a high-rise residential building
+    url: https://dadun.unav.edu/bitstreams/35095cf6-b706-4888-bd6c-ac206cbde8dd/download
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-07-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2023.113322
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://dadun.unav.edu/bitstreams/35095cf6-b706-4888-bd6c-ac206cbde8dd/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2023.113322 openalex:W4383956690
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-balancing-real-and-synthetic-data-for-cnn-base
+    title: Balancing Real and Synthetic Data for CNN-based Masonry Crack Detection
+    url: https://arxiv.org/pdf/2606.08033v1
+    source: arxiv
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-06-06'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.08033
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.08033 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-ishigaki-ids-an-open-weight-verifier-aware-mod
+    title: 'Ishigaki-IDS: An Open-Weight Verifier-Aware Model for Information Delivery
+      Specification Drafting in Building Information Modeling'
+    url: https://arxiv.org/pdf/2606.08545v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.08545
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.08545 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-a-modular-reference-architecture-for-mcp-serve
+    title: A Modular Reference Architecture for MCP-Servers Enabling Agentic BIM Interaction
+    url: https://arxiv.org/pdf/2601.00809v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2025-12-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2601.00809
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2601.00809 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.14459/2026md1851873
+  - id: arx-approaching-the-limit-of-intrinsic-crystalline
+    title: Approaching the Limit of Intrinsic Crystalline Thermal Insulation
+    url: https://arxiv.org/pdf/2606.11072v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-09'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.11072
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.11072 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
