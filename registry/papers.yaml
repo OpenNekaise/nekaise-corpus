@@ -191177,24 +191177,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.aei.2018.01.003 openalex:W2786237248
     resolution: 'sim1: openalex+unpaywall location; resolution retry'
-  - id: oas-10-1080-14733315-2011-11683954-da689e67
-    title: Natural Personalised Ventilation - A Novel Approach
-    url: https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2011-12-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1080/14733315.2011.11683954
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-27'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: arx-cooperative-informative-sensing-for-monitoring
     title: Cooperative Informative Sensing for Monitoring Dynamic Indoor Environments
       via Multi-Agent Reinforcement Learning
@@ -193125,3 +193107,203 @@ sources:
       to arXiv only))'
     rights_verified_at: '2026-11-28'
     origin_ids: doi:10.1016/j.ymssp.2016.07.012
+  - id: oas-10-5281-zenodo-1043416-b96bf6f8
+    title: Brain Journal - Brain-Like Artificial Intelligence For Automation – Foundations,
+      Concepts And Implementation Examples
+    url: https://zenodo.org/records/1043417/files/BRAIN_EDUSOFT_ro_Brain-Like%20Artificial%20Intelligence%20for%20Automation%20%E2%80%93%20Foundations,%20Concepts%20and.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2013-10-05'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.1043416
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/1043417/files/BRAIN_EDUSOFT_ro_Brain-Like%20Artificial%20Intelligence%20for%20Automation%20%E2%80%93%20Foundations,%20Concepts%20and.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5281/zenodo.1043416 openalex:W2773947623
+    resolution: 'ai1: openalex location'
+  - id: arx-a-polynomial-based-approach-for-architectural-
+    title: A Polynomial-Based Approach for Architectural Design and Learning with Deep
+      Neural Networks
+    url: https://arxiv.org/pdf/1905.10457v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2019-05-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.1905.10457
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:1905.10457 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-using-street-view-images-and-visual-llms-to-pr
+    title: 'Using street view images and visual LLMs to predict heritage values for
+      governance support: Risks, ethics, and policy implications'
+    url: https://arxiv.org/pdf/2601.06056v2
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-12-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2601.06056
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2601.06056 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-the-role-of-instructional-guidance-in-generati
+    title: 'The Role of Instructional Guidance in Generative AI-Assisted Learning: Empirical
+      Evidence from Construction Engineering Education'
+    url: https://arxiv.org/pdf/2606.05509v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-06-03'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.05509
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.05509 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-multi-task-crack-foundation-model-for-engineer
+    title: Multi-Task Crack Foundation Model for Engineering-Reliable Crack Representation
+      and Topology Preservation in Civil Infrastructure
+    url: https://arxiv.org/pdf/2606.05641v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-06-04'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.05641
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.05641 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-higher-order-multivariate-environmental-influe
+    title: Higher-Order Multivariate Environmental Influences in Structural Health Monitoring
+    url: https://arxiv.org/pdf/2603.22950v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-03-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2603.22950
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2603.22950 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-computational-modeling-of-human-adaptation-in-
+    title: 'Computational Modeling of Human Adaptation in Urban Infrastructure Management
+      under Extreme Conditions: A Case Study of Subway Flood Scenarios'
+    url: https://arxiv.org/pdf/2606.06429v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-06-04'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.06429
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.06429 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-a-fuzzy-adaptive-metaheuristic-algorithm-for-i
+    title: A fuzzy adaptive metaheuristic algorithm for identifying sustainable, economical,
+      lightweight, and earthquake-resistant reinforced concrete cantilever
+    url: https://arxiv.org/pdf/2302.00198v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-02-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2302.00198
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2302.00198 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1016/j.jocs.2023.101978
+  - id: arx-generalised-hermite-einstein-fibre-metrics-and
+    title: Generalised Hermite-Einstein Fibre Metrics and Slope Stability for Holomorphic
+      Vector Bundles
+    url: https://arxiv.org/pdf/2512.24932v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-12-31'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2512.24932
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2512.24932 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-quasi-deterministic-modeling-of-sub-thz-band-a
+    title: Quasi-Deterministic Modeling of Sub-THz Band Access Channels in Street Canyon
+      Environments
+    url: https://arxiv.org/pdf/2509.10752v3
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-09-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2509.10752
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2509.10752 (v3, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+    origin_ids: doi:10.1109/tap.2026.3680565
+  - id: oas-10-1016-j-enbuild-2013-03-045-36533ff3
+    title: Intelligent multi-agent system for building heat distribution control with
+      combined gas boilers and ground source heat pump
+    url: https://clok.uclan.ac.uk/id/eprint/7827/1/7827_Mokhtar.pdf
+    source: openalex_ai
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2013-04-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2013.03.045
+    license_evidence: 'redirect: rights of requested copy https://clok.uclan.ac.uk/id/eprint/7827/1/7827_Mokhtar.pdf
+      do not transfer to https://knowledge.lancashire.ac.uk/id/eprint/7827/1/7827_Mokhtar.pdf;
+      payload sha256=881dec2bce3b6d2043ac5050db091b82d35ef9a4a17f4de1746cb36230039e46;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://clok.uclan.ac.uk/id/eprint/7827/1/7827_Mokhtar.pdf;
+      version acceptedVersion; rights unknown]", "rights_verified_at": "2026-11-28",
+      "selected_version": "acceptedVersion"}'
+    rights_verified_at: '2026-11-28T04:16:42Z'
+    origin_ids: doi:10.1016/j.enbuild.2013.03.045 openalex:W2017395150
+    resolution: 'ai1: openalex+unpaywall location'
