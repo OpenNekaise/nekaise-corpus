@@ -194534,3 +194534,91 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
+  - id: ope-combined-insar-and-terrestrial-structural-moni
+    title: Combined InSAR and Terrestrial Structural Monitoring of Bridges
+    url: https://www.repository.cam.ac.uk/bitstreams/19c6548d-2968-4ed7-877a-c35d6bc27d1c/download
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2020-04-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/tgrs.2020.2979961
+    license_evidence: no licence statement for this copy [copy https://www.repository.cam.ac.uk/bitstreams/19c6548d-2968-4ed7-877a-c35d6bc27d1c/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/tgrs.2020.2979961 openalex:W3014287811
+    resolution: 'legacy: openalex location'
+  - id: ope-modelling-the-relationship-between-digital-twi
+    title: 'Modelling the relationship between digital twins implementation barriers
+      and sustainability pillars: Insights from building and construction sector'
+    url: https://pure.manchester.ac.uk/ws/files/278378240/1-s2.0-S2210670723005413-main.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-09-10'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2023.104930
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://pure.manchester.ac.uk/ws/files/278378240/1-s2.0-S2210670723005413-main.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-28'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.scs.2023.104930 openalex:W4386583449
+    resolution: 'legacy: openalex location'
+  - id: arx-calibration-free-3d-multi-camera-people-tracki
+    title: Calibration-Free 3D Multi-Camera People Tracking for Indoor Environment
+    url: https://arxiv.org/pdf/2607.22731v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.22731
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.22731 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-advancing-all-weather-building-damage-mapping-
+    title: 'Advancing All-Weather Building Damage Mapping to the Instance Level: Outcomes
+      and Insights from the 2026 Bright Challenge'
+    url: https://arxiv.org/pdf/2607.22746v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.22746
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.22746 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-gaussianseed-hierarchical-gaussian-seeding-for
+    title: 'GaussianSeed: Hierarchical Gaussian Seeding for High-Resolution 3D Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2607.20071v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-07-22'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.20071
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.20071 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
