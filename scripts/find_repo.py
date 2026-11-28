@@ -434,11 +434,14 @@ def fetch_page(cfg: dict, setspec: str, token: str, from_date: str,
 
 
 def parse_page(body: bytes, *, has_token: bool, platform: str = "dspace-xoai",
-               supplement: bool = False) -> tuple[list[ET.Element], str]:
+               supplement: bool = False,
+               headers: list[tuple[str, str, str]] | None = None
+               ) -> tuple[list[ET.Element], str]:
     """(metadata elements of non-deleted records, next token or ''). An initial noRecordsMatch is
     an empty finished window; badResumptionToken raises LookupError; anything that is not an
     OAI-PMH ListRecords answer in the platform's metadata format (supplement: in its second
-    format) raises Unexpected."""
+    format) raises Unexpected. `headers` collects (identifier, datestamp, status) of EVERY
+    record of the page, deleted ones included: the revision a two-format window is joined on."""
     adapter = ADAPTERS[platform]
     prefix, root_tag = adapter.supplement if supplement else (adapter.prefix, adapter.root)
     try:
@@ -466,6 +469,10 @@ def parse_page(body: bytes, *, has_token: bool, platform: str = "dspace-xoai",
         header = record.find(f"{OAI_NS}header")
         if header is None:
             raise Unexpected("an OAI record carries no header")
+        if headers is not None:
+            headers.append(((header.findtext(f"{OAI_NS}identifier") or "").strip(),
+                            (header.findtext(f"{OAI_NS}datestamp") or "").strip(),
+                            (header.get("status") or "").strip()))
         if header.get("status") == "deleted":
             continue
         metadata = record.find(f"{OAI_NS}metadata")
@@ -499,21 +506,36 @@ def _require_title(records: list[ET.Element], adapter: "Adapter", prefix: str) -
 
 
 def pair_pages(records: list[ET.Element], extra: list[ET.Element], token: str, more: str,
-               adapter: "Adapter") -> None:
+               adapter: "Adapter", heads: list[tuple[str, str, str]],
+               more_heads: list[tuple[str, str, str]]) -> None:
     """Attach to every record of a page its record of the second format's page (same OAI
     identifier), as a child element the adapter reads. The two pages are one window of one
-    result list in two formats, asked seconds apart: a record in one page only, a repeated or
-    missing identifier, or one list ending where the other goes on means the list changed
-    between the two requests (or the repository filters the two formats differently) —
-    Unexpected: the window is read again on the repository's next turn, and nothing is ever
-    proposed from half a record. As for a single page, a window none of whose records has a
-    readable title in the second format is malformed, not off-topic."""
+    result list in two formats, asked seconds apart, so their record HEADERS (`heads`,
+    `more_heads` from parse_page: identifier, datestamp and deleted status of every record,
+    deleted ones included) must be the same: a record in one page only, a repeated or missing
+    identifier, a record with another datestamp (changed between the two requests: its files
+    and its rights fields would be two revisions) or deleted in one format only, or one list
+    ending where the other goes on — Unexpected: the window is read again on the repository's
+    next turn, and nothing is ever proposed from half a record or from two revisions of one.
+    As for a single page, a window none of whose records has a readable title in the second
+    format is malformed, not off-topic."""
     prefix = adapter.supplement[0]
     ids = [record.get("oai-identifier") or "" for record in records]
     by_id = {element.get("oai-identifier") or "": element for element in extra}
+    for page in (heads, more_heads):
+        names = [identifier for identifier, _, _ in page]
+        if "" in names or len(set(names)) != len(names):
+            raise Unexpected(f"a {adapter.prefix} or {prefix} page repeats or lacks an OAI "
+                             "identifier")
     if "" in by_id or "" in ids or len(by_id) != len(extra) or len(set(ids)) != len(ids):
         raise Unexpected(f"a {adapter.prefix} or {prefix} page repeats or lacks an OAI "
                          "identifier")
+    if {name for name, _, _ in heads} != {name for name, _, _ in more_heads}:
+        raise Unexpected(f"the {adapter.prefix} and {prefix} pages of one window list "
+                         "different records")
+    if sorted(heads) != sorted(more_heads):
+        raise Unexpected(f"the {adapter.prefix} and {prefix} pages of one window carry "
+                         "different revisions of a record (datestamp or deleted status)")
     if set(ids) != set(by_id):
         raise Unexpected(f"the {adapter.prefix} and {prefix} pages of one window list "
                          f"different records ({len(set(ids) ^ set(by_id))} unmatched)")
@@ -761,9 +783,15 @@ def read_mets_dim(mets: ET.Element, today: str) -> tuple[dict[str, list[str]], F
             continue
         if not schema or not element or schema in DIM_SKIP_SCHEMAS:
             continue
-        if value.startswith("#PLACEHOLDER_") and value.endswith("#"):
-            continue    # DSpace-CRIS filler for an unset virtual field
-        _add(fields, ".".join(part for part in (schema, element, qualifier) if part), value)
+        path = ".".join(part for part in (schema, element, qualifier) if part)
+        if not value or (value.startswith("#PLACEHOLDER_") and value.endswith("#")):
+            # a blank value or DSpace-CRIS's filler for an unset field says nothing — except
+            # in a field that IS an access statement: there it is a statement that was not
+            # understood ('?', as in read_oai_dc), so restricted() closes the record
+            if ACCESS_FIELD.search(path):
+                _add(fields, path, "?")
+            continue
+        _add(fields, path, value)
     files: Files = []
     for group in mets.findall(f"{METS_NS}fileSec/{METS_NS}fileGrp"):
         if (group.get("USE") or "").strip() != "ORIGINAL":
@@ -906,13 +934,21 @@ def restricted(fields: dict[str, list[str]], cfg: dict, today: str) -> str | Non
     fields), a field that IS an access statement (ACCESS_FIELD: dcterms.accessRights,
     mods.accessCondition, ddb.access ...) whose value is not a recognised open statement —
     'Campus only', a blank statement ('?') or prose; or a missing / different value in the
-    repository's open-access field."""
+    repository's open-access field. Two reviewed, per-repository exemptions: `ignore_fields`
+    (a field that is no access statement there at all, e.g. an embargo DURATION next to the
+    real access field) and `ignore_values` (field -> pattern: ONLY a value that is exactly
+    that pattern says nothing there, e.g. a computed status that is `unknown` on every
+    record; every other value of the field — a restriction, a blank, an unfamiliar word —
+    still counts)."""
     strict = adapter_of(cfg) is not ADAPTERS["dspace-xoai"]
+    silent = cfg.get("ignore_values") or {}
     for path, values in fields.items():
         lowered = path.lower()
         if path in (cfg.get("ignore_fields") or ()):
             continue    # reviewed per repository: a field that is not an access statement
         for value in values:
+            if path in silent and re.fullmatch(silent[path], value):
+                continue    # reviewed per repository: exactly this value states nothing
             if "embargo" in lowered and not _embargo_over(value, today):
                 return f"embargo ({path}: {value[:40]})"
             if not RIGHTS_PATH.search(lowered):
@@ -1255,16 +1291,19 @@ def walk(key: str, cfg: dict, state: dict, pages: int, limit: int, keys,
         state["t"] = state["u"] = ""
     while state["i"] < len(sets) and stats["pages"] < pages and len(out) < limit:
         try:
+            heads: list[tuple[str, str, str]] = []
+            more_heads: list[tuple[str, str, str]] = []
             records, token = parse_page(
                 fetch_page(cfg, sets[state["i"]], state.get("t", ""), state.get("f", "")),
-                has_token=bool(state.get("t")), platform=cfg["platform"])
+                has_token=bool(state.get("t")), platform=cfg["platform"], headers=heads)
             more = ""
             if paired:
                 extra, more = parse_page(
                     fetch_page(cfg, sets[state["i"]], state.get("u", ""), state.get("f", ""),
                                supplement=True),
-                    has_token=bool(state.get("u")), platform=cfg["platform"], supplement=True)
-                pair_pages(records, extra, token, more, adapter)
+                    has_token=bool(state.get("u")), platform=cfg["platform"], supplement=True,
+                    headers=more_heads)
+                pair_pages(records, extra, token, more, adapter, heads, more_heads)
         except LookupError:
             if restarted or not state.get("t"):
                 raise

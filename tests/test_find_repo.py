@@ -132,6 +132,14 @@ def test_live_config_is_valid_and_every_enabled_repository_is_vetted():
     (lambda c: c.update(source="example"), "source"),
     (lambda c: c.update(relevant_fields={"dc.x": "("}), "relevant_fields"),
     (lambda c: c.update(open_access={"field": "dc.rights"}), "open_access"),
+    (lambda c: c.update(ignore_values=["dspace.accessStatus"]), "ignore_values"),
+    (lambda c: c.update(ignore_values={"dspace.accessStatus": "("}), "ignore_values"),
+    # an exemption may never swallow a blank statement or a restriction
+    (lambda c: c.update(ignore_values={"dspace.accessStatus": ".*"}), "would ignore"),
+    (lambda c: c.update(ignore_values={"dspace.accessStatus": "unknown|embargo"}),
+     "would ignore"),
+    (lambda c: c.update(ignore_values={"dcterms.accessRights": r"\w+Access"}), "would ignore"),
+    (lambda c: c.update(ignore_values={"dspace.accessStatus": r"\?"}), "would ignore"),
     (lambda c: c["rights"].update(decision="later"), "decision 'go'"),
     (lambda c: c["rights"].pop("terms_excerpt"), "terms_excerpt"),
     (lambda c: c["rights"].update(reviewed_at="yesterday"), "reviewed_at"),
@@ -781,7 +789,7 @@ METS = dict(copy.deepcopy(CFG), platform="dspace-mets", languages=["en"],
                              r"[0-9a-f-]{36}/download$",
             sets=["col_theses"], all_sets=[], types="thesis",
             relevant_fields={"dc.relation.orgunit": "Architecture and Built Environment"},
-            ignore_fields=["dspace.accessStatus"])
+            ignore_values={"dspace.accessStatus": "unknown"})
 METS.pop("open_access")
 LUND = dict(copy.deepcopy(CFG), platform="lund-mods", languages=["sv", "en"],
             source="repo_lund_x", oai="https://lup.lub.lu.se/student-papers/oai",
@@ -1279,10 +1287,13 @@ NO = '<mods:accessCondition type="restrictionOnAccess">no</mods:accessCondition>
 
 
 def _pair(mets: str, dim: str, platform: str = "dspace-mets") -> list:
-    records, token = find_repo.parse_page(mets.encode(), has_token=False, platform=platform)
+    heads, more_heads = [], []
+    records, token = find_repo.parse_page(mets.encode(), has_token=False, platform=platform,
+                                          headers=heads)
     extra, more = find_repo.parse_page(dim.encode(), has_token=False, platform=platform,
-                                       supplement=True)
-    find_repo.pair_pages(records, extra, token, more, find_repo.ADAPTERS[platform])
+                                       supplement=True, headers=more_heads)
+    find_repo.pair_pages(records, extra, token, more, find_repo.ADAPTERS[platform], heads,
+                         more_heads)
     return records
 
 
@@ -1349,27 +1360,69 @@ def test_dspace_mets_reads_dim_fields_and_the_original_pdf():
     assert len(files) == 1
 
 
+def _statuses(dim: str, *statuses: str) -> str:
+    """The DIM page with the access statuses of every record replaced, in turn, by `statuses`
+    (each record states its status twice)."""
+    values = itertools.cycle(statuses)
+    return re.sub(re.escape(STATUS), lambda m: f'access-status">{next(values)}<', dim)
+
+
+CLOSED_STATUSES = ("embargo", "restricted", "metadata.only", "", "open", "UNKNOWN",
+                   "unknown status", "open.access until 2030", "campus only")
+
+
 def test_dspace_access_status_is_an_access_statement_and_fails_closed():
-    """`unknown` is not an open statement: only a repository whose review found the field
-    uninformative (ignore_fields) proposes such records."""
-    strict = {k: v for k, v in METS.items() if k != "ignore_fields"}
+    """`unknown` is not an open statement: without a reviewed exemption nothing passes. The
+    exemption (ignore_values) is for EXACTLY that value: a restriction, a blank or an
+    unfamiliar status still closes the record, also next to an `unknown` (Codex round 1)."""
+    strict = {k: v for k, v in METS.items() if k != "ignore_values"}
     mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
     assert dim.count(STATUS) == 8 and read_pair(mets, dim, strict).none()
-    for status, kept in (("open.access", True), ("embargo", False), ("restricted", False),
-                         ("metadata.only", False), ("", False), ("open", False),
-                         ("open.access until 2030", False)):
-        got = read_pair(mets, dim.replace(STATUS, f'access-status">{status}<'), strict)
-        assert bool(got[AIR]) is kept and bool(got[PLACES]) is kept, status
-    # an open and an embargoed statement on one record: closed
-    states = itertools.cycle(("open.access", "embargo"))
-    mixed = re.sub(re.escape(STATUS), lambda m: f'access-status">{next(states)}<', dim)
-    assert read_pair(mets, mixed, strict).none()
-    # the reviewed ignore rule drops the uninformative field only: an embargo FIELD still closes
+    for cfg in (strict, METS):
+        got = read_pair(mets, _statuses(dim, "open.access"), cfg)
+        assert got[AIR] and got[PLACES]
+        for status in CLOSED_STATUSES:
+            for values in ((status,), ("open.access", status), ("unknown", status),
+                           (status, "unknown")):
+                assert read_pair(mets, _statuses(dim, *values), cfg).none(), (values, cfg)
+    got = read_pair(mets, dim, METS)                        # the reviewed exemption itself
+    assert got[AIR] and got[PLACES]
+    # the exemption is one value of one field: an embargo FIELD still closes the record
     embargoed = _in_record(dim, "/57124", '<dim:field mdschema="dc" element="type">',
                            '<dim:field mdschema="dc" element="date" qualifier="embargo">'
                            '2031-01-01</dim:field><dim:field mdschema="dc" element="type">')
     got = read_pair(mets, embargoed, METS)
     assert got[AIR] is None and got[PLACES]
+    # a field-wide exemption would let a restriction through: the exact-value one does not
+    wide = dict(strict, ignore_fields=["dspace.accessStatus"])
+    assert read_pair(mets, _statuses(dim, "embargo"), wide)[AIR]
+    assert read_pair(mets, _statuses(dim, "embargo"), METS).none()
+
+
+RIGHTS = '<dim:field mdschema="dcterms" element="accessRights">{}</dim:field>'
+TYPE = '<dim:field mdschema="dc" element="type">'
+
+
+@pytest.mark.parametrize("statement,kept", [
+    ("info:eu-repo/semantics/openAccess", True), ("openAccess", True),
+    ("http://purl.org/coar/access_right/c_abf2", True),
+    ("", False),                                        # a blank statement is not understood
+    ("   ", False),
+    ("#PLACEHOLDER_PARENT_METADATA_VALUE#", False),     # DSpace-CRIS filler in an access field
+    ("Campus only", False), ("info:eu-repo/semantics/embargoedAccess", False),
+    ("http://purl.org/coar/access_right/c_16ec", False),
+])
+def test_dim_access_statements_fail_closed_also_when_blank(statement, kept):
+    """Codex round 1: a blank or placeholder value of a field that IS an access statement is a
+    statement that was not understood, never a missing field."""
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    changed = _in_record(dim, "/57124", TYPE, RIGHTS.format(statement) + TYPE)
+    got = read_pair(mets, changed, METS)
+    assert bool(got[AIR]) is kept and got[PLACES], statement
+    # a blank value of an ordinary field stays what it was: no value
+    blank = _in_record(dim, "/57124", TYPE,
+                       '<dim:field mdschema="dc" element="subject"></dim:field>' + TYPE)
+    assert read_pair(mets, blank, METS)[AIR]
 
 
 def test_a_mets_record_without_its_dim_record_proposes_nothing():
@@ -1404,11 +1457,75 @@ def test_dspace_mets_takes_only_pdf_url_locators_of_the_original_group():
                                      r"</dim:field>", "", dim)), "readable dim title"),
     (lambda mets, dim: (mets, mets), "not dim"),
     (lambda mets, dim: (dim, dim), "not mets"),
+    # Codex round 1: the same identifiers are not enough, the REVISIONS must be the same —
+    # a record changed between the two requests (its datestamp moved) ...
+    (lambda mets, dim: (mets, _in_record(dim, "/57124", "<datestamp>2", "<datestamp>3")),
+     "different revisions"),
+    (lambda mets, dim: (_in_record(mets, "/46775", "<datestamp>2", "<datestamp>1"), dim),
+     "different revisions"),
+    # ... a deleted record that changed, a record deleted in one format only, or a deleted
+    # record that only one page lists
+    (lambda mets, dim: (mets, _in_record(dim, "/51538", "<datestamp>2", "<datestamp>3")),
+     "different revisions"),
+    (lambda mets, dim: (mets, dim.replace('<header status="deleted">', "<header>")),
+     "no metadata"),
+    (lambda mets, dim: (_without(mets, "/51538"), dim), "different records"),
+    (lambda mets, dim: (mets, _deleted(dim, "/46775")), "different revisions"),
 ])
 def test_pages_of_the_two_formats_out_of_step_are_unexpected(change, needle):
     mets, dim = change(fixture(METS_PAGE), fixture(DIM_PAGE))
     with pytest.raises(find_repo.Unexpected, match=needle):
         _pair(mets, dim)
+
+
+def _deleted(text: str, ident: str) -> str:
+    """A recorded page in which the record ending with `ident` is a deleted record."""
+    out = re.sub(r"<record>\s*<header>(\s*<identifier>[^<]*" + re.escape(ident)
+                 + r"</identifier>.*?</header>).*?</record>",
+                 r'<record><header status="deleted">\1</record>', text, flags=re.S)
+    assert out != text
+    return out
+
+
+def test_parse_page_collects_every_header_also_of_deleted_records():
+    heads = []
+    records, _ = find_repo.parse_page(fixture(METS_PAGE).encode(), has_token=False,
+                                      platform="dspace-mets", headers=heads)
+    assert len(records) == 4 and len(heads) == 5
+    assert [status for _, _, status in heads].count("deleted") == 1
+    assert all(name.startswith("oai:repository.nottingham.ac.uk:") and stamp.endswith("Z")
+               for name, stamp, _ in heads)
+    other = []
+    find_repo.parse_page(fixture(DIM_PAGE).encode(), has_token=False, platform="dspace-mets",
+                         supplement=True, headers=other)
+    assert sorted(heads) == sorted(other)      # the recorded window: one revision of each record
+
+
+def test_a_record_changed_between_the_two_requests_is_read_again_next_turn(monkeypatch,
+                                                                           tmp_path):
+    """Codex round 1: files of one revision and rights of another are never joined. The window
+    is refused (state kept, nothing proposed) and read whole on the next turn."""
+    today = datetime.now(timezone.utc).date()
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    # the item was edited after the METS page was served: its DIM carries a later datestamp
+    # and, here, another licence
+    moved = _in_record(dim, "/57124", "<datestamp>2", "<datestamp>3").replace(
+        "https://creativecommons.org/licenses/by/4.0", "https://example.org/all-rights-reserved")
+    state = {"i": 0, "t": "tok/1", "u": "dimtok/1", "d": "2026-11-20"}
+    cursor = json.dumps({"r": 0, "s": {"nt": state}})
+    _, _, appended, files = _setup(monkeypatch, tmp_path, [mets.encode(), moved.encode()],
+                                   repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert appended == [] and _next(files)["s"]["nt"] == state
+    # next turn: both pages show the new revision; the window is read and the walk goes on
+    newer = _in_record(mets, "/57124", "<datestamp>2", "<datestamp>3")
+    calls, _, appended, files = _setup(monkeypatch, tmp_path,
+                                       [_last(newer).encode(), _last(moved).encode()],
+                                       repos={"nt": METS})
+    _run(monkeypatch, "--cursor", cursor, "--append")
+    assert [c[1].get("resumptionToken") for c in calls] == ["tok/1", "dimtok/1"]
+    assert sorted(e["license"] for e in appended) == ["unverified", "unverified"]
+    assert _next(files)["s"]["nt"] == {"i": 0, "w": today.isoformat(), "p": "2026-11-19"}
 
 
 def test_walk_reads_both_formats_in_step_and_moves_both_tokens(monkeypatch, tmp_path):
@@ -1576,15 +1693,25 @@ def test_swedish_fire_safety_terms(title, kept):
 def test_live_two_format_and_lund_repositories_read_their_recorded_pages():
     live = find_repo.load_config()
     nott, lund = live["nottingham-etheses"], live["lund-student-papers"]
-    for cfg in (nott, lund, live["tdx"], live["hcu-hamburg"]):
+    for cfg in (lund, live["tdx"], live["hcu-hamburg"]):
         assert cfg["enabled"] and cfg["rights"]["decision"] == "go", cfg["source"]
         assert cfg["rights"]["reviewed_at"] >= "2026-11-28"
-    got = read_pair(fixture(METS_PAGE), fixture(DIM_PAGE), nott, nott["sets"][0])
+    # Nottingham is configured but NOT enabled: its agreement incorporates policies that were
+    # not read (Codex round 1). Its reviewed gates are still held to the recorded pages.
+    assert not nott["enabled"] and nott["rights"]["decision"] == "later"
+    assert "ACTIVATION NEEDS" in nott["rights"]["terms_excerpt"]
+    mets, dim = fixture(METS_PAGE), fixture(DIM_PAGE)
+    got = read_pair(mets, dim, nott, nott["sets"][0])
     assert sorted(e["license"] for e in got.values() if e) == ["cc-by", "unverified"], got
+    # the live exemption is for exactly `unknown`: every other status closes the record
+    assert nott["ignore_values"] == {"dspace.accessStatus": "unknown"}
+    assert "ignore_fields" not in nott
+    for status in CLOSED_STATUSES:
+        for values in ((status,), ("unknown", status), (status, "unknown")):
+            assert read_pair(mets, _statuses(dim, *values), nott, nott["sets"][0]).none(), values
     got = read_all(fixture(LUND_PAGE), lund, lund["sets"][0])
     assert sum(1 for e in got.values() if e) == 2, got
-    # reviewed per repository: these fields are not access statements there
-    assert nott["ignore_fields"] == ["dspace.accessStatus"]
+    # reviewed per repository: this field is a duration, not an access statement, there
     assert live["tdx"]["ignore_fields"] == ["dc.embargo.terms"]
     assert live["tdx"]["open_access"]["field"] == "dc.rights.accessLevel"
     assert live["hcu-hamburg"]["platform"] == "xmetadissplus"

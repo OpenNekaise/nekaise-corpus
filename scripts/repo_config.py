@@ -25,6 +25,17 @@ PLATFORMS = ("dspace-xoai", "oai-dc", "pure-mods", "xmetadissplus", "dspace-mets
 DECISIONS = ("go", "rejected", "later")
 # languages a repository may declare: English plus the languages find_repo.AEC_LANG has terms for
 LANGUAGES = ("en", "de", "fr", "es", "ca", "pt", "it", "nl", "sv", "no", "da", "fi")
+# values an `ignore_values` pattern may never match: the blank statement, the sentinel of one
+# that was not understood, and the restrictive access terms in the spellings find_repo reads
+NEVER_IGNORED = ("", "?", "embargo", "embargoed", "restricted", "closed", "metadata.only",
+                 "embargoedAccess", "restrictedAccess", "closedAccess", "embargoed access",
+                 "restricted access", "closed access",
+                 "info:eu-repo/semantics/embargoedAccess",
+                 "info:eu-repo/semantics/restrictedAccess",
+                 "info:eu-repo/semantics/closedAccess",
+                 "http://purl.org/coar/access_right/c_f1cf",
+                 "http://purl.org/coar/access_right/c_16ec",
+                 "http://purl.org/coar/access_right/c_14cb")
 KEY = re.compile(r"[a-z0-9][a-z0-9-]{0,30}")
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
@@ -109,6 +120,23 @@ def validate(data: object) -> list[str]:
         ignore = cfg.get("ignore_fields", [])
         if not isinstance(ignore, list) or not all(isinstance(f, str) and f for f in ignore):
             errors.append(f"{label}: ignore_fields must be a list of field paths")
+        silent = cfg.get("ignore_values", {})
+        if not isinstance(silent, dict) or not all(
+                isinstance(k, str) and k and isinstance(v, str) and v for k, v in silent.items()):
+            errors.append(f"{label}: ignore_values must map a field path to a pattern")
+        else:
+            for field, pattern_ in silent.items():
+                try:
+                    compiled = re.compile(pattern_)
+                except re.error as exc:
+                    errors.append(f"{label}: ignore_values.{field}: {exc}")
+                    continue
+                # the exemption is for a value that states nothing; it can never swallow a
+                # blank statement or a restriction
+                swallowed = [v for v in NEVER_IGNORED if compiled.fullmatch(v)]
+                if swallowed:
+                    errors.append(f"{label}: ignore_values.{field} would ignore the access "
+                                  f"statement {swallowed[0]!r}")
         for field in ("skip_types", "skip_files"):
             if cfg.get(field) == "*":
                 errors.append(f"{label}: {field} cannot be '*'")
