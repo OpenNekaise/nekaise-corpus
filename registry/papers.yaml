@@ -193725,3 +193725,41 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
+  - id: oas-10-1109-access-2023-3262934-07d066b6
+    title: Design of an EnergyPlus Model-Based Smart Controller for Maintaining Thermal
+      Comfortable Environment in Non-Domestic Building
+    url: https://e-space.mmu.ac.uk/632483/1/10086530.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/access.2023.3262934
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://e-space.mmu.ac.uk/632483/1/10086530.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-11-28'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-est-2023-108377-ec8a77d8
+    title: Low-energy resilient cooling through geothermal heat dissipation and latent
+      heat storage
+    url: https://ora.ox.ac.uk/objects/uuid:356f1cde-66b9-4207-9a83-d11c64642c38/files/sqb98mg88p
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-07-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.est.2023.108377
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ora.ox.ac.uk/objects/uuid:356f1cde-66b9-4207-9a83-d11c64642c38/files/sqb98mg88p;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-28'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.est.2023.108377 openalex:W4385184104
+    resolution: 'sim1: openalex location'
