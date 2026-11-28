@@ -22339,3 +22339,18 @@ sources:
       operator decision 2026-08-30 (local training use, no redistribution); robots permissive
       for /documents/FileLibrary/
     rights_verified_at: '2026-08-30'
+  - id: vnd-schneider-ww-sw-cross-sell-expansion-guide
+    title: 'Schneider Electric (WW download center): files — SW Cross Sell Expansion
+      Guide'
+    url: https://download.se.com/files?p_Doc_Ref=SW-Cross-Sell_Expansion_Guide
+    source: vendor_schneider
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.se.com/ww/en/about-us/legal/terms-of-use.jsp
+    license_evidence: personal-use ToS; download-api paths robots-disallowed — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution)
+    rights_verified_at: '2026-08-30'

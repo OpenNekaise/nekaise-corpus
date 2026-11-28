@@ -22827,3 +22827,45 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
+  - id: vnd-schneider-ww-seea-impactreport-2026
+    title: 'Schneider Electric (WW download center): files — SEEA ImpactReport 2026'
+    url: https://download.se.com/files?p_Doc_Ref=SEEA_ImpactReport_2026
+    source: vendor_schneider
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.se.com/ww/en/about-us/legal/terms-of-use.jsp
+    license_evidence: personal-use ToS; download-api paths robots-disallowed — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution)
+    rights_verified_at: '2026-08-30'
+  - id: vnd-schneider-ww-tla-li-se-energytech-1
+    title: 'Schneider Electric (WW download center): files — TLA LI SE EnergyTech 1'
+    url: https://download.se.com/files?p_Doc_Ref=TLA_LI_SE_EnergyTech_1
+    source: vendor_schneider
+    license: open
+    topic: building_energy
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.se.com/ww/en/about-us/legal/terms-of-use.jsp
+    license_evidence: personal-use ToS; download-api paths robots-disallowed — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution)
+    rights_verified_at: '2026-08-30'
+  - id: vnd-schneider-ww-spd-wp238-en
+    title: 'Schneider Electric (WW download center): files — SPD WP238 EN'
+    url: https://download.se.com/files?p_Doc_Ref=SPD_WP238_EN
+    source: vendor_schneider
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.se.com/ww/en/about-us/legal/terms-of-use.jsp
+    license_evidence: personal-use ToS; download-api paths robots-disallowed — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution)
+    rights_verified_at: '2026-08-30'
