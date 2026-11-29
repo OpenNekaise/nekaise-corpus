@@ -197521,3 +197521,71 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-29'
+  - id: arx-modres-a-modification-of-the-resplan-dataset-r
+    title: 'ModRes: A modification of the ResPlan dataset ready for floor plan analysis
+      and graph machine learning'
+    url: https://arxiv.org/pdf/2610.17178v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.17178
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.17178 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-radargsocc-doppler-aware-3d-semantic-occupancy
+    title: 'RadarGSOcc: Doppler-Aware 3D Semantic Occupancy Prediction Using 4D Radar
+      Tensor with Geometric-Semantic Feature Extraction'
+    url: https://arxiv.org/pdf/2610.18686v1
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-10-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.18686
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.18686 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-engineering-color-and-angular-stability-in-bui
+    title: Engineering Color and Angular Stability in Building-Integrated Photovoltaics
+      Using Metal-Oxide Photonic Glasses
+    url: https://arxiv.org/pdf/2610.18759v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.18759
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.18759 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-mvffn-multi-view-floor-plan-feed-forward-netwo
+    title: 'MvFFN: Multi-view Floor plan Feed-forward Network for Unposed Wide-Baseline
+      Panorama Layout Reconstruction'
+    url: https://arxiv.org/pdf/2610.14315v2
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-09'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.14315
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.14315 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
