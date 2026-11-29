@@ -197350,3 +197350,174 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-29'
+  - id: oas-10-1080-19401490701868448-01e208a7
+    title: Development of an adaptive window-opening algorithm to predict the thermal
+      comfort, energy use and overheating in buildings
+    url: https://strathprints.strath.ac.uk/7487/1/Tuohy_P_Pure_Development_of_an_adaptive_window_opening_algorithm_to_predict_the_thermal_comfort_energy_use_and_overheating_in_buildings_Jan_2008.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2008-03-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/19401490701868448
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/7487/1/Tuohy_P_Pure_Development_of_an_adaptive_window_opening_algorithm_to_predict_the_thermal_comfort_energy_use_and_overheating_in_buildings_Jan_2008.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-11-29'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1080/19401490701868448 openalex:W2035993355
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbuild-2013-06-004-dd3394eb
+    title: The potential for office buildings with mixed-mode ventilation and low energy
+      cooling systems in arid climates
+    url: https://eprints.whiterose.ac.uk/89700/1/EzeldinRees_ManuscriptText_Preview.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2013-06-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2013.06.004
+    license_evidence: no licence statement for this copy [copy https://eprints.whiterose.ac.uk/89700/1/EzeldinRees_ManuscriptText_Preview.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-11-29'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.enbuild.2013.06.004 openalex:W1988425148
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1177-0143624407087286-5134ccda
+    title: Sub-hourly simulation of residential ground coupled heat pump systems
+    url: https://strathprints.strath.ac.uk/5993/6/strathprints005993.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2008-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/0143624407087286
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/5993/6/strathprints005993.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-11-29'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1177/0143624407087286 openalex:W1994554025
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-adaocc-adaptive-3d-occupancy-prediction-for-em
+    title: 'AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks'
+    url: https://arxiv.org/pdf/2609.38864v2
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-09-30'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.38864
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.38864 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-towards-privacy-preserving-thermal-human-perce
+    title: Towards Privacy-Preserving Thermal Human Perception from Dataset to Deployment
+    url: https://arxiv.org/pdf/2610.14846v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-10'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.14846
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.14846 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-control-consistency-losses-for-diffusion-bridg
+    title: Control Consistency Losses for Diffusion Bridges
+    url: https://arxiv.org/pdf/2512.05070v3
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-12-04'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2512.05070
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2512.05070 (v3, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-a-critical-pragmatism-approach-for-ai-ethics-l
+    title: 'A Critical Pragmatism Approach for AI Ethics: Lessons from Urban Planning
+      Theory'
+    url: https://arxiv.org/pdf/2605.02773v2
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-05-04'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2605.02773
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2605.02773 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-gnformer-gaussian-neural-field-transformer-for
+    title: 'GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2610.15522v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-10-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.15522
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.15522 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-comparative-study-of-canvas-and-coordinate-bas
+    title: Comparative Study of Canvas- and Coordinate-Based Geometry-Conditioned Neural
+      Networks for Real-Time Prediction of Indoor Environments with Varying Ro
+    url: https://arxiv.org/pdf/2610.15885v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.15885
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.15885 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-towards-a-benchmark-for-fire-safety-code-inter
+    title: Towards a Benchmark for Fire Safety Code Interpretation in the Hong Kong
+      AEC Industry
+    url: https://arxiv.org/pdf/2610.16127v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2026-10-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.16127
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.16127 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
