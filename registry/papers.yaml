@@ -196585,3 +196585,123 @@ sources:
     rights_verified_at: '2026-11-29T10:34:36Z'
     origin_ids: doi:10.3389/fenvs.2024.1393694 openalex:W4396676594
     resolution: 'legacy: openalex location'
+  - id: oas-10-1680-jensu-17-00072-c229b17b
+    title: 'Assessment of solar shading strategies in low-income tropical housing: the
+      case of Uganda'
+    url: https://cris.brighton.ac.uk/ws/files/5037378/Assessment_of_solar_shading_strategies_in_lowincome.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-09-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/jensu.17.00072
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://cris.brighton.ac.uk/ws/files/5037378/Assessment_of_solar_shading_strategies_in_lowincome.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-29'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1680/jensu.17.00072 openalex:W2889637845
+    resolution: 'sim1: openalex location'
+  - id: arx-residential-electricity-consumption-dataset-fo
+    title: Residential Electricity Consumption Dataset for Sri Lanka (RECON-SL)
+    url: https://arxiv.org/pdf/2609.28783v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.28783
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.28783 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-an-automated-georeferencing-technique-for-mult
+    title: An Automated Georeferencing Technique for Multi-Temporal Stope Point Clouds
+      for Downstream Geotechnical Analysis
+    url: https://arxiv.org/pdf/2609.29186v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-09-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.29186
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.29186 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-limited-structural-reliability-in-public-educa
+    title: 'Limited Structural Reliability in Public Educational Prediction Benchmarks:
+      A Four-Dimension Audit of Seven Datasets'
+    url: https://arxiv.org/pdf/2609.29625v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-08-28'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.29625
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.29625 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-low-altitude-aircraft-will-reshape-noise-expos
+    title: Low-altitude aircraft will reshape noise exposure across global cities
+    url: https://arxiv.org/pdf/2609.29763v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-09-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.29763
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.29763 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-deepc4-deep-conditional-census-constrained-clu
+    title: 'DeepC4: Deep Conditional Census-Constrained Clustering for Large-scale Multitask
+      Spatial Disaggregation of Urban Morphology'
+    url: https://arxiv.org/pdf/2507.22554v4
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2025-07-30'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2507.22554
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2507.22554 (v4, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-shroom-a-python-framework-for-ambisonics-room-
+    title: 'SHroom: A Python Framework for Ambisonics Room Acoustics Simulation and
+      Binaural Rendering'
+    url: https://arxiv.org/pdf/2603.27342v2
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-03-28'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2603.27342
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2603.27342 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
