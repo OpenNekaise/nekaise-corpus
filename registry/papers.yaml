@@ -196846,3 +196846,54 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-29'
+  - id: arx-sketch2bim-a-multi-agent-human-ai-collaborativ
+    title: 'Sketch2BIM: A Multi-Agent Human-AI Collaborative Pipeline to Convert Hand-Drawn
+      Floor Plans to 3D BIM'
+    url: https://arxiv.org/pdf/2510.20838v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2025-10-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2510.20838
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2510.20838 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+    origin_ids: doi:10.1016/j.autcon.2026.106984
+  - id: arx-bim-informed-visual-slam-for-construction-envi
+    title: BIM Informed Visual SLAM for Construction Environments
+    url: https://arxiv.org/pdf/2509.13972v4
+    source: arxiv
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2025-09-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2509.13972
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2509.13972 (v4, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-mvp-slam-multi-camera-visual-inertial-floorpla
+    title: 'MVP-SLAM: Multi-Camera Visual-Inertial Floorplan-Prior SLAM'
+    url: https://arxiv.org/pdf/2609.39596v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-30'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.39596
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.39596 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
