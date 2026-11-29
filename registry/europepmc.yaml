@@ -7635,37 +7635,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-29"}'
     rights_verified_at: '2026-11-29T04:50:29Z'
-  - id: epm-pmc9760276-does-historical-data-still-count-exploring-t
-    title: Does historical data still count? Exploring the applicability of smart building
-      applications in the post-pandemic period
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9760276/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: controls_bas
-    format: jats
-    language: en
-    published_at: '2021-03-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scs.2021.102804
-    license_evidence: 'discovery: Europe PMC search record PMC9760276 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-29'
-  - id: epm-pmc9824457-a-review-of-data-driven-approaches-and-techn
-    title: A Review of Data-Driven Approaches and Techniques for Fault Detection and
-      Diagnosis in HVAC Systems
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9824457/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: controls_bas
-    format: jats
-    language: en
-    published_at: '2022-12-20'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s23010001
-    license_evidence: 'discovery: Europe PMC search record PMC9824457 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-29'
   - id: epm-pmc9653744-heating-control-strategy-based-on-dynamic-pr
     title: Heating Control Strategy Based on Dynamic Programming for Building Energy
       Saving and Emission Reduction
@@ -8622,3 +8591,528 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-29"}'
     rights_verified_at: '2026-11-29T06:29:29Z'
+  - id: epm-pmc9962525-a-novel-social-distancing-approach-for-limit
+    title: A Novel Social Distancing Approach for Limiting the Number of Vehicles in
+      Smart Buildings Using LiFi Hybrid-Network
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9962525/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2023-02-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph20043438
+    license_evidence: 'discovery: Europe PMC search record PMC9962525 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-29'
+  - id: epm-pmc9988203-fsplo-a-fast-sensor-placement-location-optim
+    title: 'FSPLO: a fast sensor placement location optimization method for cloud-aided
+      inspection of smart buildings'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9988203/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2023-03-06'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s13677-023-00410-0
+    license_evidence: 'discovery: Europe PMC search record PMC9988203 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-29'
+  - id: epm-pmc9760276-does-historical-data-still-count-exploring-t
+    title: Does historical data still count? Exploring the applicability of smart building
+      applications in the post-pandemic period
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9760276/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-03-01'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.scs.2021.102804
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1a071900c580d69f4830e74b4e735c855211591cb332043a25fb35458eaeec9f;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9760276 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:19:29Z'
+  - id: epm-pmc9824457-a-review-of-data-driven-approaches-and-techn
+    title: A Review of Data-Driven Approaches and Techniques for Fault Detection and
+      Diagnosis in HVAC Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9824457/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-12-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23010001
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=7e01fdc4fc8d9aa5883ade9f8f735692c5ac24445fbb8e1883f285adafd0ed09;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9824457 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:19:44Z'
+  - id: epm-pmc10007205-home-chimney-pinwheels-hcp-as-steh-and-remot
+    title: Home Chimney Pinwheels (HCP) as Steh and Remote Monitoring for Smart Building
+      IoT and WSN Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10007205/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2023-03-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23052858
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a0ee38aeddac9dbc6b0bde9d1c01d7ee4959e377a2dcc16fdd18161449e779e7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10007205 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:13:55Z'
+  - id: epm-pmc10336264-protocol-for-a-distributed-smart-building-so
+    title: Protocol for a distributed smart building solution using semi-physical simulation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10336264/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2023-06-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.xpro.2023.102390
+    license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=261d4761e7c8d4fcc8cb7a9886a365c3ff8e2c61d3f1f4ce0c50b9df09c19a66;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC10336264 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:14:21Z'
+  - id: epm-pmc11014381-fundamentals-algorithms-and-technologies-of
+    title: Fundamentals, Algorithms, and Technologies of Occupancy Detection for Smart
+      Buildings Using IoT Sensors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11014381/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2024-03-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s24072123
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=94a0497168fd61e1fe91c004dd4553a5e6a7c178e15717cf37abc47f591f2e34;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11014381 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:14:29Z'
+  - id: epm-pmc11122358-integration-of-smart-home-and-building-autom
+    title: 'Integration of Smart Home and Building Automation Systems in Virtual Reality
+      and Robotics-Based Technological Environment for Neurorehabilitation: A P'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11122358/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2024-05-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/jpm14050522
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=bb6f8872c48c8a40dfc87a62491997f76f0ea5b303404862f45b8c7cb4d2aa03;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11122358 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:14:40Z'
+  - id: epm-pmc6680506-development-of-a-low-cost-wireless-smart-the
+    title: Development of a Low-Cost, Wireless Smart Thermostat for Isothermal DNA Amplification
+      in Lab-On-A-Chip Devices
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6680506/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2019-06-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/mi10070437
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=7710ffc48cacb1546efc6aab3d3bc664d424c374ad5db5fe0037c0a13f72ff24;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6680506 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:18:05Z'
+  - id: epm-pmc11516046-multimodal-intelligent-flooring-system-for-a
+    title: Multimodal Intelligent Flooring System for Advanced Smart-Building Monitoring
+      and Interactions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11516046/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2024-08-22'
+    document_type: journal-article
+    persistent_id: doi:10.1002/advs.202406190
+    license_evidence: 'payload: no verifiable licence: a rendered component (<table-wrap>)
+      carries its own copyright statement and no licence: John Wiley & Sons, Ltd.; payload
+      sha256=8cfa57a3222042384c5f4549348c3d798549f7e7aad6174d00880feeb506ae7d; discovery
+      evidence: {"license": "cc-by", "license_evidence": "discovery: Europe PMC search
+      record PMC11516046 (open-access subset), licence field ''cc by''; the loader verifies
+      the fetched article''s own <license> statement", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:14:49Z'
+  - id: epm-pmc7371880-cu-bems-smart-building-electricity-consumpti
+    title: CU-BEMS, smart building electricity consumption and indoor environmental
+      sensor datasets
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7371880/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-07-20'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41597-020-00582-3
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=34c5c910ab9a859187c8f15a22c39ba2b6408f3355e93882b005b330d6e48d31;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7371880 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:18:41Z'
+  - id: epm-pmc7341348-dataset-of-an-in-use-tertiary-building-colle
+    title: Dataset of an in-use tertiary building collected from a detailed 3D mobile
+      monitoring system and building automation system for indoor and outdoor air
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7341348/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-06-23'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2020.105907
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by/4.0/; payload sha256=8b4d6070cd95c9e0cd01c0a66d22a147b5e709ba2de69079c518fba907cf5415;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7341348 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:18:06Z'
+  - id: epm-pmc7412434-performance-evaluations-of-lora-wireless-com
+    title: Performance Evaluations of LoRa Wireless Communication in Building Environments
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7412434/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-07-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20143828
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=e98040216a7d28f4ccd9988e3dc0cc3561d6b1f65da05f60ba23216ba42a0304;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7412434 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:19:11Z'
+  - id: epm-pmc12158376-towards-a-novel-digital-twin-framework-propo
+    title: 'Towards a Novel Digital Twin Framework Proposal Within the Engineering Design
+      Process for Future Engineers: An IoT Smart Building Use Case'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12158376/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-06-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25113504
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=39dd3aa8d1cbe408464b8bd1ff38599b67fe256624e3e926654cc38b32629e73;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12158376 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:15:46Z'
+  - id: epm-pmc12431068-composite-vulnerabilities-and-hybrid-threats
+    title: 'Composite Vulnerabilities and Hybrid Threats for Smart Sensors and Field
+      Busses in Building Automation: A Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12431068/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-08-22'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25175218
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8f0c9dbb2332813d7c8347f0dd94306b1a5dbd14a9618b10aeb545858bbd2464;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12431068 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:16:44Z'
+  - id: epm-pmc11639320-dataset-of-iot-based-energy-and-environmenta
+    title: Dataset of IoT-based energy and environmental parameters in a smart building
+      infrastructure
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11639320/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2024-07-29'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2024.110769
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a8152a9ae9ab0c7837648d7b4148c8a5b789add9965c719687b2669a57de48de;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11639320 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:15:01Z'
+  - id: epm-pmc12221587-a-framework-to-evaluate-the-thermal-and-ener
+    title: 'A framework to evaluate the thermal and energy performance of smart building
+      systems in existing buildings: A case study on automated interior insulat'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12221587/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-05-19'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.mex.2025.103378
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=ac9c388059853f53864d97c68b3bfc87e9e7f91d434e51ae198d63945636b4e3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12221587 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:16:02Z'
+  - id: epm-pmc11683266-developing-a-comprehensive-bacnet-attack-dat
+    title: 'Developing a comprehensive BACnet attack dataset: A step towards improved
+      cybersecurity in building automation systems'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11683266/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2024-12-03'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2024.111192
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a256c14e62681937ee2b8b4614d34fce58f8a061a5366d8c39e3ee943642b159;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11683266 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:15:18Z'
+  - id: epm-pmc11685571-utilizing-artificial-neural-networks-ann-to
+    title: Utilizing Artificial neural networks (ANN) to regulate Smart cities for sustainable
+      Urban Development and Safeguarding Citizen rights
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11685571/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2024-12-30'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-024-76964-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e65e9aa8f8e48627ce3e9f5073aeff2ab7bc55aee8dc509514a108e1c868575b;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11685571 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:15:24Z'
+  - id: epm-pmc12339848-cement-based-thermoelectric-materials-device
+    title: Cement-Based Thermoelectric Materials, Devices and Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12339848/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-08-11'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s40820-025-01866-2
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=d7c6be49af0c27799b363cf31e12d73ff19455839c5fbe4f2dadfca6f469c0ec;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12339848 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:16:15Z'
+  - id: epm-pmc12394581-scattering-and-dynamic-stress-concentration
+    title: Scattering and dynamic stress concentration analysis of elastic waves around
+      arbitrarily shaped holes in piezoelectric smart building materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12394581/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-08-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-16974-7
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=4d10c3530758ed7924903db07a66e8f9c785217d160794c2e9b4715bc144feac;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12394581 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:16:36Z'
+  - id: epm-pmc12349689-sensor-based-monitoring-of-fire-precursors-i
+    title: 'Sensor-Based Monitoring of Fire Precursors in Timber Wall and Ceiling Assemblies:
+      Research Towards Smarter Embedded Detection Systems'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12349689/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-07-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25154730
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c836bddc70b42245b4d0f5876f08a0df2ac8ab421591ce977fb62bc4a9122abd;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12349689 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:16:26Z'
+  - id: epm-pmc12693821-smartbuildsim-an-open-source-synthetic-twin
+    title: 'SmartBuildSim: An Open-Source Synthetic-Twin Framework for Reproducible
+      AI Benchmarking in Smart-Building Analytics'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12693821/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-11-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25237263
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=188829f475e3b56abfec25ad5dbf994f58cdee0a8de2316c2519bd38a5e63fc5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12693821 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:16:51Z'
+  - id: epm-pmc12737155-ai-enabled-dynamic-edge-cloud-resource-alloc
+    title: AI-Enabled Dynamic Edge-Cloud Resource Allocation for Smart Cities and Smart
+      Buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12737155/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-12-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25247438
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a47ca4ae055038c5f99d42cc6fed76188fcecea3320608bbcc2ab3aeef16a974;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12737155 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:17:02Z'
+  - id: epm-pmc12864960-an-improved-african-vulture-optimization-alg
+    title: An improved African vulture optimization algorithm for energy comfort management
+      in occupancy driven smart buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12864960/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2026-01-08'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-34440-2
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=4603ee4f695c79584e4f8d1d77885efad3627b6e037ef7cb074d72734e6589b7;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12864960 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:17:09Z'
+  - id: epm-pmc12884778-a-formable-wood-based-phase-change-materials
+    title: A Formable Wood-Based Phase Change Materials with Enhanced Mechanical Properties
+      and Thermal Efficiency for Smart Building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12884778/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2025-11-25'
+    document_type: journal-article
+    persistent_id: doi:10.1002/advs.202519262
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1704cfe9a1223169cc300aea9e1c41fcface52d3ea681aeb6bead2c1046694ab;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12884778 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T07:17:41Z'

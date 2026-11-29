@@ -365276,3 +365276,30 @@ sources:
     license_evidence: 'Internet Archive item metadata date/year [''1913'']: published
       in 1913, US copyright expired (publications up to 1928); the item states no licence'
     rights_verified_at: '2026-11-29'
+  - id: arc-b20423494-efc2c4b9
+    title: Report to the General Board of Health on a preliminary inquiry into the sewerage,
+      drainage, and supply of water, and the (1850)
+    url: https://archive.org/download/b20423494/b20423494_djvu.txt
+    source: internet_archive
+    license: unverified
+    topic: infrastructure
+    format: txt
+    language: en
+    published_at: '1850'
+    license_evidence: 'Internet Archive item metadata rights [''<a href="http://creativecommons.org/publicdomain/mark/1.0/"
+      rel="ugc nofollow">This work is available under the Creative Commons, Public Domain
+      Mark</a>''] date/year [''1850'']: a rights statement is not a recognized licence
+      or public-domain statement'
+    rights_verified_at: '2026-11-29'
+  - id: arc-metropolitan-water-and-sewerage-board-1901-2a3adbd8
+    title: 'Metropolitan Water and Sewerage Board 1901-01-01: Vol 1, v. 1 (1901)'
+    url: https://archive.org/download/metropolitan-water-and-sewerage-board_1901-01-01_1/metropolitan-water-and-sewerage-board_1901-01-01_1_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: infrastructure
+    format: txt
+    language: en
+    published_at: '1901'
+    license_evidence: 'Internet Archive item metadata date/year [''1901-01-01'']: published
+      in 1901, US copyright expired (publications up to 1928); the item states no licence'
+    rights_verified_at: '2026-11-29'
