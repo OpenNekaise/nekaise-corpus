@@ -193725,25 +193725,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
-  - id: oas-10-1109-access-2023-3262934-07d066b6
-    title: Design of an EnergyPlus Model-Based Smart Controller for Maintaining Thermal
-      Comfortable Environment in Non-Domestic Building
-    url: https://e-space.mmu.ac.uk/632483/1/10086530.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2023-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1109/access.2023.3262934
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://e-space.mmu.ac.uk/632483/1/10086530.pdf;
-      version acceptedVersion; rights restricted]
-    rights_verified_at: '2026-11-28'
-    selected_version: acceptedVersion
-    origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
-    resolution: 'sim1: openalex+unpaywall location'
   - id: oas-10-1016-j-est-2023-108377-ec8a77d8
     title: Low-energy resilient cooling through geothermal heat dissipation and latent
       heat storage
@@ -195315,3 +195296,125 @@ sources:
     rights_verified_at: '2026-11-28T23:00:23Z'
     origin_ids: doi:10.3389/fenrg.2024.1279491 openalex:W4399158264
     resolution: 'sim1: openalex location'
+  - id: arx-adapt-physics-aware-diffusion-based-world-mode
+    title: 'ADAPT: Physics-Aware Diffusion-based World Models for Adaptive Predictive
+      Transferable HVAC Control'
+    url: https://arxiv.org/pdf/2608.19804v1
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-08-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.19804
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.19804 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-uav-based-infrastructure-inspections-a-literat
+    title: 'UAV-Based Infrastructure Inspections: A Literature Review and Proposed Framework
+      for AEC+FM'
+    url: https://arxiv.org/pdf/2601.11665v3
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2601.11665
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2601.11665 (v3, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-evaluating-neural-cartographic-relief-shading-
+    title: 'Evaluating Neural Cartographic Relief Shading for Urban Environments: A
+      Downtown Calgary Study Using High-Resolution DEM and DSM Data'
+    url: https://arxiv.org/pdf/2608.20149v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-08-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.20149
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.20149 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-edge-based-agentic-retrieval-augmented-generat
+    title: Edge-Based Agentic Retrieval-Augmented Generation for Autonomous FHWA Bridge
+      Inspection Compliance
+    url: https://arxiv.org/pdf/2608.20372v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-06-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.20372
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.20372 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-from-thermal-preference-prediction-to-adaptive
+    title: 'From Thermal Preference Prediction to Adaptive Thermal Intervention: A Reinforcement
+      Learning Approach Using Physiological and Environmental Sensing'
+    url: https://arxiv.org/pdf/2608.20423v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.20423
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.20423 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-28'
+  - id: arx-keep-your-friends-close-and-the-right-neighbou
+    title: 'Keep Your Friends Close, and the Right Neighbours Closer: Disaster-Conditioned
+      Kernel-Regularized Graph Attention for Building Damage Classification'
+    url: https://arxiv.org/pdf/2608.20548v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.20548
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.20548 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
+  - id: arx-bimscript-material-aware-structured-scene-prog
+    title: 'BIMScript: Material-Aware Structured Scene Programs for BIM Ingestion'
+    url: https://arxiv.org/pdf/2608.21447v1
+    source: arxiv
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-08-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.21447
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.21447 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-28'
