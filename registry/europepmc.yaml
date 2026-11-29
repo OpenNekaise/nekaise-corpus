@@ -8150,3 +8150,475 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-29"}'
     rights_verified_at: '2026-11-29T05:33:49Z'
+  - id: epm-pmc6641229-iron-oxide-nps-facilitated-a-smart-building
+    title: Iron Oxide NPs Facilitated a Smart Building Composite for Heavy-Metal Removal
+      and Dye Degradation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6641229/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2018-01-26'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.7b01545
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ef1363cb0385fee052f40eac542a89aac2a8e93232ec928b9fce3d50105f3aa7;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC6641229 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:23:13Z'
+  - id: epm-pmc6651497-a-novel-chiller-sensors-fault-diagnosis-meth
+    title: A Novel Chiller Sensors Fault Diagnosis Method Based on Virtual Sensors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6651497/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2019-07-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19133013
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=4c4748586a39dba44028f8737f3c4eeeab9ec23dd72c6c69b72ae6a180710ebc;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6651497 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:23:42Z'
+  - id: epm-pmc6879639-room-level-occupant-counts-and-environmental
+    title: Room-level occupant counts and environmental quality from heterogeneous sensing
+      modalities in a smart building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6879639/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2019-11-26'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41597-019-0274-4
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6b76eddff9a2835157f7c041da296597974c29a6eee0ba4ef485fb84c1b76439;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6879639 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:23:49Z'
+  - id: epm-pmc7070257-data-driven-living-spaces-heating-dynamics-m
+    title: Data-Driven Living Spaces' Heating Dynamics Modeling in Smart Buildings using
+      Machine Learning-Based Identification
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7070257/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-02-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20041071
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=51bda17076026352ae3e6f318a2a98e06972a87736a3deea0977b55684b99d4a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7070257 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:24:15Z'
+  - id: epm-pmc7250604-applying-knowledge-graphs-as-integrated-sema
+    title: Applying Knowledge Graphs as Integrated Semantic Information Model for the
+      Computerized Engineering of Building Automation Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7250604/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-05-07'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2dd47dc2ebe11d180ce7b740f3917af0cddbe0f0b119421d355a7325fd04126c;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7250604 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:24:17Z'
+  - id: epm-pmc7338156-putting-attacks-in-context-a-building-automa
+    title: 'Putting Attacks in Context: A Building Automation Testbed for Impact Assessment
+      from the Victim’s Perspective'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7338156/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-06-11'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9e6a9dab9a03213a4639b63f67579f02a3271c1fe536e58bedc55f16f88e4765;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7338156 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:24:37Z'
+  - id: epm-pmc7362249-multiple-electric-energy-consumption-forecas
+    title: Multiple Electric Energy Consumption Forecasting Using a Cluster-Based Strategy
+      for Transfer Learning in Smart Building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7362249/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-05-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20092668
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=87b325f8250369606d1c396c494e82c7deb02ce1250877e36d1d67d74855566a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7362249 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:24:37Z'
+  - id: epm-pmc7517271-entropy-based-metrics-for-occupancy-detectio
+    title: Entropy-Based Metrics for Occupancy Detection Using Energy Demand
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7517271/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-06-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/e22070731
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f0d80ce34af2437b65c91479649eed535b543f2bbdcb665085f621df905c9958;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7517271 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:25:07Z'
+  - id: epm-pmc7531345-application-of-internet-of-things-in-academi
+    title: Application of Internet of Things in academic buildings for space use efficiency
+      using occupancy and booking data
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7531345/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-10-02'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2020.107355
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f9a7fb9dcc7002b5c54460adf533dfe0d00b5dd4c8bdb57ed2c3c2b5ec95dcf2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7531345 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:25:17Z'
+  - id: epm-pmc7718086-enabling-remote-patient-monitoring-through-t
+    title: 'Enabling Remote Patient Monitoring Through the Use of Smart Thermostat Data
+      in Canada: Exploratory Study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7718086/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2020-11-20'
+    document_type: journal-article
+    persistent_id: doi:10.2196/21016
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: This is an open-access article distributed
+      under the terms of the Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/),
+      which permits unrestricted use, distribution, and; payload sha256=f6f1b9ab5b8e9f02dc346762cdf5444b0e3b65eb2fa56eab77a02050c433e187;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7718086 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:25:40Z'
+  - id: epm-pmc7795232-possibilities-of-broadband-power-line-commun
+    title: Possibilities of Broadband Power Line Communications for Smart Home and Smart
+      Building Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7795232/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21010240
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=198d8bab304c1a6340e48f3d771a5d0d89fecc2eb64613feb3cb21bff701814b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7795232 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:25:59Z'
+  - id: epm-pmc7913641-thermal-sensors-for-contactless-temperature
+    title: 'Thermal Sensors for Contactless Temperature Measurements, Occupancy Detection,
+      and Automatic Operation of Appliances during the COVID-19 Pandemic: A R'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7913641/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-02-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/mi12020148
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3a01fbc1e00603145311321dcd553a296fc362eb7b24dc5857bb5ebb07156ff3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7913641 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:26:20Z'
+  - id: epm-pmc8193100-hvac-system-attack-detection-dataset
+    title: HVAC system attack detection dataset
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8193100/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-05-28'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2021.107166
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7522d62282a83db4bca44444920db2124a595117627333a193466fef266355af;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8193100 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:26:38Z'
+  - id: epm-pmc8228661-self-sustained-autonomous-wireless-sensor-ne
+    title: Self-Sustained Autonomous Wireless Sensor Network with Integrated Solar Photovoltaic
+      System for Internet of Smart Home-Building (IoSHB) Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8228661/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-06-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/mi12060653
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ea4646e78144f219c3b357bea5ad93a6bb59263968d8488b6595e3efb1944cf0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8228661 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:26:53Z'
+  - id: epm-pmc8402539-iot-sensor-networks-in-smart-buildings-a-per
+    title: 'IoT Sensor Networks in Smart Buildings: A Performance Assessment Using Queuing
+      Models'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8402539/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-08-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21165660
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=26162176b15bc6764fd9637ac8e3a46ff8863eb503168faa5574090defac201e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8402539 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:26:54Z'
+  - id: epm-pmc8538911-multi-view-data-analysis-techniques-for-moni
+    title: Multi-View Data Analysis Techniques for Monitoring Smart Building Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8538911/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-10-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21206775
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d9943ff32a788667bad6164eda3b5179196ade00801bf9f03bd5829c2335b26e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8538911 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:27:21Z'
+  - id: epm-pmc8642022-research-on-evaluation-of-green-smart-buildi
+    title: Research on Evaluation of Green Smart Building Based on Improved AHP-FCE
+      Method
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8642022/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2021-11-26'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2021/5485671
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f155d63a022dc69507a474d9c47dc943fd21dec662296d66b28eb06afdf4f490;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8642022 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:27:22Z'
+  - id: epm-pmc8743085-the-covid-19-impact-on-air-condition-usage-a
+    title: 'The COVID-19 impact on air condition usage: a shift towards residential
+      energy saving'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8743085/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-01-10'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-021-17862-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3e16eee88109d66336e518dc32c31767146827b971e8dd0391e5bc6ecf040496;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8743085 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:27:48Z'
+  - id: epm-pmc8955263-using-stream-data-processing-for-real-time-o
+    title: Using Stream Data Processing for Real-Time Occupancy Detection in Smart Buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8955263/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-03-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22062371
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a31cfc3d6874fda81eb1a9cc3f456b19be25a80127f0b1723e8db4a81c05c640;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8955263 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:27:49Z'
+  - id: epm-pmc8962991-decision-support-system-to-classify-and-opti
+    title: 'Decision Support System to Classify and Optimize the Energy Efficiency in
+      Smart Buildings: A Data Analytics Approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8962991/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-02-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22041380
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=72f5e25fbd67aa5f7011e8be7b435e0d73a750fab67e56e1c6940f491b689e58;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8962991 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:28:12Z'
+  - id: epm-pmc9436742-automatic-detection-of-indoor-occupancy-base
+    title: Automatic detection of indoor occupancy based on improved YOLOv5 model
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9436742/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-09-02'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s00521-022-07730-3
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0d676d97637ac727d2547548e3d6b6e672342c11c7a21b4b50957882c40635da;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9436742 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:28:23Z'
+  - id: epm-pmc9559120-a-secured-internet-of-robotic-things-iort-fo
+    title: A secured internet of robotic things (IoRT) for long-term care services in
+      a smart building
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9559120/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-10-13'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11227-022-04845-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ccb1ba8fcd93662d1c1ae2c7509a7fdd75a2525addea3e86c9555a62064407b1;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9559120 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:28:23Z'
+  - id: epm-pmc9609043-internet-of-things-based-hardware-in-the-loo
+    title: Internet-of-Things Based Hardware-in-the-Loop Framework for Model-Predictive-Control
+      of Smart Building Ventilation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9609043/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-10-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22207978
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=742b80cad0f29a52fb7e78b8b2255ff3a996d8e9d4d7146edea690f90c7d4a6c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9609043 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:29:03Z'
+  - id: epm-pmc9676562-honeycomb-an-open-source-distributed-system
+    title: 'Honeycomb: An open-source distributed system for smart buildings'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9676562/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2022-10-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.patter.2022.100605
+    license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=f3662649cca1febf9ca023b8babc0c0f9080af8764249d63ec00183b6232c8d1;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9676562 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T06:29:29Z'
