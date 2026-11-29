@@ -365314,3 +365314,16 @@ sources:
     license_evidence: 'Internet Archive item metadata date/year [''1922'']: published
       in 1922, US copyright expired (publications up to 1928); the item states no licence'
     rights_verified_at: '2026-11-29'
+  - id: arc-thomas-adams-the-beginningsof-town-planning-1d5c3f67
+    title: Thomas Adams, The Beginnings of Town Planning in Canada (1916)
+    url: https://archive.org/download/thomas-adams-the-beginningsof-town-planningin-canada/Thomas%20Adams%20TheBeginningsofTownPlanninginCanada_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: urban
+    format: txt
+    language: en
+    published_at: '1916'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1916-06-07']
+    rights_verified_at: '2026-11-29'
