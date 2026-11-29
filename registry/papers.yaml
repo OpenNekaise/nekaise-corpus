@@ -196014,3 +196014,176 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-29'
+  - id: oas-10-1016-j-apenergy-2019-113759-128ef111
+    title: Framework for emulation and uncertainty quantification of a stochastic building
+      performance simulator
+    url: https://eprints.whiterose.ac.uk/155406/8/paper_draft13_second_revised_version_with_no_changes_marked.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-11-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2019.113759
+    license_evidence: no licence statement for this copy [copy https://eprints.whiterose.ac.uk/155406/8/paper_draft13_second_revised_version_with_no_changes_marked.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-11-29'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.apenergy.2019.113759 openalex:W2989743522
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-instance-segmentation-and-fine-grained-classif
+    title: Instance Segmentation and Fine-grained Classification for Urban Buildings
+      with Adaptive Region Dividing and Spatially-Supervised Contrastive Learning
+    url: https://arxiv.org/pdf/2609.19631v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-09-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.19631
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.19631 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-slugtrails-an-egocentric-benchmark-for-floor-p
+    title: 'SlugTrails: An Egocentric Benchmark for Floor Plan Localization in Large
+      Buildings'
+    url: https://arxiv.org/pdf/2609.19876v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.19876
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.19876 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-needles-in-a-raystack-ultra-sparse-lidar-occup
+    title: 'Needles in a Raystack: Ultra-Sparse LiDAR Occupancy Detection for Bat Tracks'
+    url: https://arxiv.org/pdf/2609.20160v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-09-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.20160
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.20160 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-visual-sim-to-real-learning-for-robotic-insert
+    title: 'Visual Sim-to-Real Learning for Robotic Insertion under Geometric Variations:
+      Application to Rebar Installation'
+    url: https://arxiv.org/pdf/2609.20477v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-09-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.20477
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.20477 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-architectural-design-not-only-model-intelligen
+    title: Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM
+      Performance
+    url: https://arxiv.org/pdf/2602.03128v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-02-03'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2602.03128
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2602.03128 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-beyond-the-townhall-spatial-anchoring-and-llm-
+    title: 'Beyond the Townhall: Spatial Anchoring and LLM Agents for Scalable Participatory
+      Urban Planning'
+    url: https://arxiv.org/pdf/2604.16348v2
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-03-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.16348
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.16348 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-marinecraft-enabling-rapid-prototyping-of-unde
+    title: 'MarineCraft: Enabling Rapid Prototyping of Underwater Robots via Modular
+      Construction'
+    url: https://arxiv.org/pdf/2609.21396v1
+    source: arxiv
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-09-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.21396
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.21396 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-citylearn-v3-a-configurable-simulation-and-eva
+    title: 'CityLearn v3: A Configurable Simulation and Evaluation Framework for Realistic
+      Control Studies of Renewable Energy Communities'
+    url: https://arxiv.org/pdf/2609.21570v1
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-09-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.21570
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.21570 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-touvigation-embodied-adaptive-object-acquisiti
+    title: 'Touvigation: Embodied Adaptive Object Acquisition for Blind and Low-Vision
+      Users in Unfamiliar Indoor Environments'
+    url: https://arxiv.org/pdf/2609.21828v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.21828
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.21828 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
