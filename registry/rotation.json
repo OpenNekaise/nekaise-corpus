@@ -14,7 +14,7 @@
   },
   "find_archive_scrape": {
     "flag": "--cursor",
-    "next": "t=19 a=START",
+    "next": "t=22 a=START",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-10-12: 't=<index into find_archive_scrape.TARGETS (append-only)> a=<addeddate> i=<identifier>' = the full ordered key of the last item the walk dealt with ('a=START' at the start of a target); each target is read in (addeddate, identifier) order and a run seeks past the key with a service cursor built from it (the marker item need not exist; no stored service answer). 'watch:<YYYY-MM-DD>' after the last target: the walk restarts from target 0 thirty days later to find new uploads."
@@ -114,7 +114,7 @@
   },
   "find_repo": {
     "flag": "--cursor",
-    "next": "{\"r\":11,\"s\":{\"aau-projects\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"aau-vbn\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-28\"},\"auburn-etd\":{\"i\":0,\"p\":\"2026-10-26\",\"w\":\"2026-10-27\"},\"hcu-hamburg\":{\"d\":\"2026-11-28\",\"i\":0,\"t\":\"xMetaDissPlus///open_access/700\"},\"kluedo\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"luh-repo\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"lund-student-papers\":{\"d\":\"2026-11-28\",\"i\":0,\"t\":\"Technology!!!mods!3500\"},\"rwth-publications\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"tdx\":{\"d\":\"2026-11-28\",\"i\":0,\"t\":\"xoai///com_10803_183/1000\"},\"umanitoba-mspace\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"uminho\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"vtechworks\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"}}}",
+    "next": "{\"r\":1,\"s\":{\"aau-projects\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"aau-vbn\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-28\"},\"auburn-etd\":{\"i\":0,\"p\":\"2026-10-26\",\"w\":\"2026-10-27\"},\"hcu-hamburg\":{\"d\":\"2026-11-28\",\"i\":0,\"t\":\"xMetaDissPlus///open_access/800\"},\"kluedo\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"luh-repo\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"lund-student-papers\":{\"d\":\"2026-11-28\",\"i\":0,\"t\":\"Technology!!!mods!3500\"},\"rwth-publications\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"tdx\":{\"d\":\"2026-11-28\",\"i\":0,\"t\":\"xoai///com_10803_183/1000\"},\"umanitoba-mspace\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"uminho\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"},\"vtechworks\":{\"i\":0,\"p\":\"2026-11-26\",\"w\":\"2026-11-27\"}}}",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-10-12: JSON {r: round-robin position over the enabled repositories of registry/repositories.json (sorted keys), s: {key: {i: index into that repository's sets (append-only), t: OAI resumptionToken, f: from-date of this pass, d: date this pass started, w: date the last pass ended, p: from-date for the next pass}}}. First pass = full history per set; then a from= pass every 7 days. A failing repository keeps its state and is retried on its next turn. START = empty state."
@@ -183,28 +183,28 @@
   },
   "find_openalex_sim": {
     "flag": "--family-cursor",
-    "next": "sim1 t=1793 q=2 w=1 p=16 k=0 sq=9 sw=2 sp=1 sk=0",
+    "next": "sim1 t=1794 q=2 w=1 p=17 k=0 sq=9 sw=2 sp=1 sk=0",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-09-25: openalex_families cursor 'sim1 t=<runs> q=<query> w=<date window> p=<page> k=<results finished on that page>' for the simulation walk plus sq/sw/sp/sk for the SSRN-origin walk. Which walk searches in a round comes from the round id (openalex_families.budget_slot), never from this cursor. A --max or lookup-cap stop keeps the page with its k; a failed or malformed search keeps the whole cursor. Changing openalex_families.SIMULATION queries/windows needs a new version and a reviewed cursor migration."
   },
   "find_openalex_ai": {
     "flag": "--family-cursor",
-    "next": "ai1 t=1861 q=2 w=0 p=2 k=0",
+    "next": "ai1 t=1862 q=2 w=0 p=2 k=0",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-09-25: openalex_families BUILDING_AI cursor 'ai1 t q w p k' (same semantics as find_openalex_sim's main walk)."
   },
   "find_arxiv": {
     "flag": "--cursor",
-    "next": "s=5 t=verb%3DListRecords%26metadataPrefix%3DarXivRaw%26from%3D2026-09-07%26skip%3D1023 f=2026-10-12,2026-10-12,2026-10-12,2026-10-12,2026-10-12,2026-09-07 w=-",
+    "next": "s=5 t=verb%3DListRecords%26metadataPrefix%3DarXivRaw%26from%3D2026-09-09%26skip%3D3276 f=2026-10-12,2026-10-12,2026-10-12,2026-10-12,2026-10-12,2026-09-09 w=-",
     "step": 0,
     "dynamic": true,
     "note": "RE-AIMED 2026-10-12 from search-API page 8 to arXiv OAI-PMH: 's=<index into find_arxiv.SETS (append-only; the last entry is all of arXiv)> t=<resumptionToken|START> f=<harvested-through datestamp per set, '-' = from the beginning> w=<day the last full cycle ended|->'. A rejected token restarts its set from the stored datestamp; an unexpected answer (HTTP 429/503, non-OAI body) holds. After the last set the cursor waits 2 days, then harvests all of arXiv with from=<its datestamp>."
   },
   "find_vendor": {
     "flag": "--cursor",
-    "next": 3998,
+    "next": 3999,
     "step": 1,
     "note": "Round-robin over ENABLED vendors in registry/vendors.json (cursor % V); progress inside a vendor is the registry/manifest/blocklist dedup, so the pointer only spreads consecutive rounds across hosts. No rotation hold by design. NEW 2026-08-28 (operator: ingest HVAC/AEC manufacturer product literature).",
     "vendor_enumeration_retry": {
@@ -219,7 +219,7 @@
   },
   "find_ojs": {
     "flag": "--cursor",
-    "next": "f=2026-11-01 s=2026-11-28 i=140 a=147 d=111111111110111111111111011101110111111111111011111111110110111011111111111111100111111110101111111111111111111011111111011111111111111011111011110111111111111111111111111111111111101111111111111111",
+    "next": "f=2026-11-01 s=2026-11-28 i=144 a=29 d=111111111110111111111111011101110111111111111011111111110110111011111111111111100111111110101111111111111111111011111111011111111111111011111011110111111111111111111111111111111111101111111111111111",
     "step": 0,
     "dynamic": true,
     "note": "RE-AIMED 2026-10-12 from the integer --site index. Every venue starts with bit 0, the first 8 too: the old finder kept only CC BY/BY-SA/CC0 records, so they are backfilled again under the classify-all licence policy (dedup skips what is held). 'f=<OAI from date of the current watch cycle> s=<day the cycle started> i=<next venue of the cycle> a=<round-robin start of the backfill> d=<one completion bit per index into ojs_sites.SITES (append-only); a missing bit is 0>'. Venues with bit 0 are backfilled round-robin (a capped walk resumes from a scratch resumption token; only a walk from the first OAI page that reaches the end sets the bit). Complete venues are re-read with from=f; after the last one the cursor idles until s + 7 days, then f = s - 1 day. A venue that fails in a watch cycle loses its bit and is walked again. Never EXHAUSTED: append venues to ojs_sites.SITES and they are backfilled."
@@ -261,7 +261,7 @@
   },
   "find_osti_aec": {
     "flag": "--cursor",
-    "next": "q=20 p=122 since=2026-10-12",
+    "next": "q=20 p=142 since=2026-10-12",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-10-12: same cursor grammar as find_osti_sim (shared runner): 'q=<index into find_osti_aec.QUERIES (append-only)> p=<API page>[ since=<walk start date>]', then 'watch:<date>' / 'watch:<since>:<until> q=<i> p=<page>'. The first run stamps since=<today>. Never EXHAUSTED. After appending a query re-aim to 'q=<its index> p=1 since=<current watch date>'."
@@ -282,7 +282,7 @@
   },
   "find_diva_aec": {
     "flag": "--cursor",
-    "next": "3@2026-10-12:2021:1795924216304/diva/swepub_mods/100/100/report/2021-01-01T00:00:00Z/2021-12-31T23:59:59Z/",
+    "next": "3@2026-10-12:2021:1795927030275/diva/swepub_mods/1300/100/report/2021-01-01T00:00:00Z/2021-12-31T23:59:59Z/",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-10-12: find_diva.py --family aec; same cursor grammar as find_diva over find_diva.AEC_SETS (append-only): history '<set index>@<walk start date>:<datestamp year>:<OAI resumptionToken|START>' down to 1995, then 'watch:<walk start date>' (the first watch harvests every datestamp since the walk began)."
@@ -296,14 +296,14 @@
   },
   "find_crossref": {
     "flag": "--cursor",
-    "next": "{\"r\":0,\"s\":{\"iafss\":{\"d\":\"2021-09-06\",\"g\":[\"2e9a7008e6\"],\"s\":\"2026-11-28\",\"t\":1630934168000},\"iglc\":{\"d\":\"2025-09-26\",\"g\":[\"054a509805\",\"41270b927d\"],\"s\":\"2026-11-28\",\"t\":1758867844000},\"isarc\":{\"d\":\"2017-10-14\",\"g\":[\"5ec06c66fe\"],\"s\":\"2026-11-28\",\"t\":1507977246000},\"itcon\":{\"d\":\"2026-11-26\",\"g\":[\"9e5a5df266\"],\"t\":1795693048000,\"w\":\"2026-11-29\"}}}",
+    "next": "{\"r\":2,\"s\":{\"iafss\":{\"d\":\"2025-02-07\",\"g\":[\"7e15a4a0ae\"],\"t\":1738952350000,\"w\":\"2026-11-29\"},\"iglc\":{\"d\":\"2026-08-18\",\"g\":[\"082519566a\"],\"s\":\"2026-11-28\",\"t\":1787037302000},\"isarc\":{\"d\":\"2017-10-14\",\"g\":[\"5ec06c66fe\"],\"s\":\"2026-11-28\",\"t\":1507977246000},\"itcon\":{\"d\":\"2026-11-26\",\"g\":[\"9e5a5df266\"],\"t\":1795693048000,\"w\":\"2026-11-29\"}}}",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-11-28: JSON {r: round-robin position over the enabled venues of registry/crossref_venues.json (sorted keys), s: {key: {d: the Crossref listing is asked from-deposit-date:<d> (absent: from the beginning), t: deposit timestamp (ms) of the last handled work (absent: none in this window yet; works deposited before t are skipped as handled), g: 10-hex sha1(DOI) hashes of EVERY handled work deposited at exactly t, accepted or skipped (the other works of that timestamp are examined, in whatever order Crossref lists them), s: date this pass started, w: date the last pass ended}}}. A Crossref cursor is never stored (it lives minutes). First pass = full history; then a pass every 7 days that starts 7 days before the stored window. A venue whose listing answers unexpectedly keeps its state. START = empty state."
   },
   "find_europepmc": {
     "flag": "--cursor",
-    "next": "q=1 n=400 c=AoJ4kau/6JsDKDU0NDYwOTE0 since=2026-11-28",
+    "next": "q=2 n=0 c=* since=2026-11-28",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-11-28: 'q=<index into find_europepmc.QUERIES (append-only)> n=<records of the completed pages of this pass over the query> c=<Europe PMC cursorMark of the page to read, * = first page>[ r=1 while the query is being replayed][ since=<walk start date>]', then 'watch:<date>' / 'watch:<since>:<until> q=.. n=.. c=..[ r=1]' (a pass every 7 days over the first-index and full-text dates since the last one, 3 days of overlap). Records are read in ascending full-text date order. A run that reaches --max inside a page leaves the cursor on that page and the next run reads it again (no position inside a page is stored). A query that ends below its reported hit count is replayed once from its first page, then HOLDS. The first run stamps since=<today>. Never EXHAUSTED. After appending a query re-aim to 'q=<its index> n=0 c=* since=<current watch date>'."

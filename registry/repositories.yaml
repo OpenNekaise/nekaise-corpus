@@ -291805,19 +291805,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-28'
-  - id: rep-lund-student-p-uttorkning-av-prefabricerade-bj-lklag
-    title: Uttorkning av prefabricerade bjälklag
-    url: https://lup.lub.lu.se/student-papers/record/1690779/file/1970001.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: construction
-    format: pdf
-    language: sv
-    published_at: '2003'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-28'
   - id: rep-lund-student-p-inverkan-av-regn-och-avj-mningsmassa-p-u
     title: Inverkan av regn och avjämningsmassa på uttorkning av betong
     url: https://lup.lub.lu.se/student-papers/record/1690782/file/1970004.pdf
@@ -293073,19 +293060,6 @@ sources:
     format: pdf
     language: sv
     published_at: '2014'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-28'
-  - id: rep-lund-student-p-utrymning-och-v-gval-i-virtual-reality
-    title: Utrymning och vägval i Virtual Reality
-    url: https://lup.lub.lu.se/student-papers/record/4276230/file/4276233.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2013'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
@@ -298117,19 +298091,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-utrymningsprogram-program-och-anv-ndares
-    title: Utrymningsprogram – Program och användares påverkan på utrymningstiden
-    url: https://lup.lub.lu.se/student-papers/record/3806714/file/3806721.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2013'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-kunskapsuppbyggnad-och-erfarenhets-terf-
     title: Kunskapsuppbyggnad och erfarenhetsåterföring i byggprojekt
     url: https://lup.lub.lu.se/student-papers/record/3807434/file/8961636.pdf
@@ -298165,19 +298126,6 @@ sources:
     topic: structures_civil
     format: pdf
     language: en
-    published_at: '2012'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-utv-rdering-av-sikaaer-solid-luftporbild
-    title: Utvärdering av SikaAer Solid - luftporbildare i betong
-    url: https://lup.lub.lu.se/student-papers/record/2701844/file/2701851.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: materials
-    format: pdf
-    language: sv
     published_at: '2012'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
@@ -299483,19 +299431,6 @@ sources:
   - id: rep-lund-student-p-dr-nering-av-elastiska-mjukfogar-en-stud
     title: Dränering av elastiska mjukfogar - En studie om TDV-öppningar
     url: https://lup.lub.lu.se/student-papers/record/3909947/file/8961670.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2013'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-unders-kning-och-utveckling-av-ett-mobil
-    title: Undersökning och utveckling av ett mobilt GIS-system för kommunal verksamhet
-    url: https://lup.lub.lu.se/student-papers/record/3910318/file/3910327.pdf
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
@@ -301409,6 +301344,909 @@ sources:
     language: en
     published_at: '2013'
     document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-from-body-to-space-an-architectural-rela
+    title: 'From Body To Space : An Architectural Relation'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/830/2/2022-12-16_from-body-to-space.pdf
+    source: repo_hcu
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2022-12-16'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-classifying-transit-oriented-development
+    title: Classifying Transit-Oriented Development Neighborhoods Based on Network Analysis
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/835/2/2022-12-05_Chen-Hsiao-Hui-Dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-12-06'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-extrusion-foaming-behavior-of-polybutene
+    title: Extrusion foaming behavior of polybutene-1. Toward single-material multifunctional
+      sandwich structures
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/834/1/J%20of%20Applied%20Polymer%20Sci%20-%202021%20-%20Doyle%20-%20Extrusion%20foaming%20behavior%20of%20polybutene%e2%80%901%20%20Toward%20single%e2%80%90material.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-03-20'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-performance-of-operating-district-heatin
+    title: Performance of operating district heating pipelines subjected to thermal
+      aging and fatigue
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/836/1/2022-02-14_TIM_Kapitel-Performance-of-operating-district-heating-pipelines.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-02-14'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-vergleichende-bilanzierung-des-treibhaus
+    title: Vergleichende Bilanzierung des Treibhauspotenzials und des Primärenergiebedarfs
+      verschiedener Rohrwerkstoffe bei dem Bau von Abwasserkanälen
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/837/1/2022-02-14_TIM_Kapitel-Vergleichende_bilanzierung_des_Treibhauspotenzials.pdf
+    source: repo_hcu
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: de
+    published_at: '2022-02-14'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-w-rmeverluste-von-kunstoffmantelrohrverb
+    title: Wärmeverluste von Kunstoffmantelrohrverbindungen
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/838/1/2022-02-14_TIM_Kapitel-Waermeverluste-von-Kunstoffmantelrohrverbindungen.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: de
+    published_at: '2022-02-14'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-nachhaltigkeit-im-tiefbau-zeitweise-flie
+    title: 'Nachhaltigkeit im Tiefbau : zeitweise fließfähige, selbstverdichtende Verfüllbaustoffe
+      unter Verwendung von Recycling-Material'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/839/1/2022-02-14_TIM_Kapitel-Nachhaltigkeit-im-Tiefbau.pdf
+    source: repo_hcu
+    license: unverified
+    topic: materials
+    format: pdf
+    language: de
+    published_at: '2022-02-14'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-struktur-als-parameter-zur-ganzheitliche
+    title: Struktur als Parameter zur ganzheitlichen Beschreibung des Materialverhaltens
+      fließfähiger Baustoffe
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/840/1/2022-02-14_TIM_Kapitel-Struktur-als-Parameter-zur-ganzheitlichen-Beschreibung.pdf
+    source: repo_hcu
+    license: unverified
+    topic: materials
+    format: pdf
+    language: de
+    published_at: '2022-02-14'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-erddruckmessung-in-einer-sandkiste-nach-
+    title: Erddruckmessung in einer Sandkiste nach EN 489
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/841/1/2022-02-14_TIM_Kapitel-Erddruckmessung-in-einer-Sandkiste.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    published_at: '2022-02-14'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-unsettling-planning-practices-from-accom
+    title: 'Unsettling planning practices: From accommodation to dwelling in Hamburg'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/842/1/10.4324_9780429290237-6_chapterpdf.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-10-26'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-integrated-collaborative-governance-appr
+    title: 'Integrated Collaborative Governance Approaches towards Urban Transformation:
+      Experiences from the CLEVER Cities Project'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/844/1/sustainability-14-15566.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-11-23'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-transformation-pathways-towards-climate-
+    title: 'Transformation Pathways Towards Climate Resilient Cities: A Comparative
+      Analysis of Halle (Saale) and Mannheim, Germany'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/845/1/thj-article-p216_6.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-09-01'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-the-unexpected-persistence-of-non-corpor
+    title: 'The unexpected persistence of non-corporate platforms: The role of local
+      and network embeddedness'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/846/1/1-s2.0-S2666378321000118-main.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2021-10-04'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-selective-inclusion-civil-society-involv
+    title: 'Selective inclusion: Civil society involvement in the smart city ecology
+      of Amsterdam'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/847/1/09697764221092587.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-resilience-and-path-dependence-a-compara
+    title: 'Resilience and Path Dependence: A Comparative Study of the Port Cities of
+      London, Hamburg, and Philadelphia'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/848/1/0096144220925098.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2021'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-forgotten-fun-recollecting-the-working-c
+    title: 'Forgotten Fun: Recollecting the Working-Class Pleasurescape of Hamburg’s
+      East End, 1880s-1950s'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/849/1/00961442221089873.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-digital-detox-tourism-practices-of-analo
+    title: 'Digital detox tourism: Practices of analogization'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/850/2/staheli-stoltenberg-2022-digital-detox-tourism-practices-of-analogization.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-pleasurescapes-on-the-edge-performing-mo
+    title: 'Pleasurescapes on the Edge: Performing Modernity on Urban Waterfronts (1880-1960)'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/851/1/00961442221089860.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-bathymetric-survey-for-assessing-and-for
+    title: Bathymetric Survey for Assessing and Forecasting the Rate of Sediment Deposits
+      in Kainji Reservoir Across River Niger in Nigeria
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/852/2/2023-01-10_Ibrahim-Pius-Onoja_Dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-01-17'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-tactical-urbanism-and-its-potential-to-f
+    title: Tactical Urbanism and its potential to foster mobility transition on neighborhood
+      level. Development of an institutional program that facilitates citi
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/854/2/2023-01-02_hiller-jasmin_masterarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-01-02'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-builddigicraft-new-mindset-for-high-qual
+    title: 'BuildDigiCraft : New Mindset for High-quality Baukultur in Europe: Bridging
+      Craft and Digital'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/858/2/BuildDigiCraft_New%20Mindset%20for%20High-quality%20Baukultur.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-01-19'
+    document_type: book
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-resource-efficient-and-climate-responsiv
+    title: 'Resource Efficient and Climate Responsive Planning : New Northern Boulevard
+      and River Development in Tirana and Oberbillwerder Urban Development in Ha'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/859/2/2023-02-20_Resource-Efficient-and-Climate-Responsive-Planning.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-02-20'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-evaluation-of-class-distribution-and-cla
+    title: Evaluation of Class Distribution and Class Combinations on Semantic Segmentation
+      of 3D Point Clouds With PointNet
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/860/1/Evaluation_of_Class_Distribution_and_Class_Combinations_on_Semantic_Segmentation_of_3D_Point_Clouds_With_PointNet.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-01-12'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-using-satellite-based-terrestrial-water-
+    title: 'Using Satellite-Based Terrestrial Water Storage Data: A Review'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/861/1/s10712-022-09754-9.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-das-zentrum-der-agglo-die-st-dtebauliche
+    title: 'Das Zentrum der Agglo : die städtebauliche Konfiguration transformativer
+      Zentren in der Agglomeration Zürich'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/862/2/2023-02-09_grimm-simon_masterarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: de
+    published_at: '2023-02-14'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-enjoying-climate-change-jouissance-as-a-
+    title: 'Enjoying climate change: Jouissance as a political factor'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/864/1/1-s2.0-S0962629822002347-main.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-a-holistic-workflow-for-semi-automated-o
+    title: A Holistic Workflow for Semi-automated Object Extraction from Large-Scale
+      Historical Maps
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/865/1/s42489-023-00131-z.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-resource-efficient-planning-in-tirana-al
+    title: 'Resource Efficient Planning in Tirana, Albania: New Northern Boulevard And
+      River Development'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/867/2/2023-07-05_Resource-Efficient-Planning-in-Tirana.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-07-05'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-the-concept-of-copy-in-art-and-architect
+    title: 'The concept of copy in art and architecture and its application in reconstruction
+      projects: A study on Ernesto Basile and one of his lost works'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/871/2/2023-04-12_quattropani-pietro_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-04-12'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-abwasser-und-energiemanagement-im-hospit
+    title: Abwasser- und Energiemanagement im Hospital zum Heiligen Geist Hamburg
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/872/2/2023-04-05_Eggers-Hjoerdis-Sophia_Uelsmann-Emma_bachelorarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: de
+    published_at: '2023-04-05'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-geometric-accuracy-investigations-of-ter
+    title: Geometric accuracy investigations of terrestrial laser scanner systems in
+      the laboratory and in the field
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/876/1/s12518-022-00442-2.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-the-tosca-case-how-open-source-spatial-a
+    title: 'The TOSCA Case: How Open-Source Spatial and Digital Decision Support Tools
+      Help Urban Agglomerations to Leapfrog Towards Smart Sustainable Cities'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/878/1/The-TOSCA-Case_-How-Open-Source-Spatial-and-Digital-Decision-Support-Tools-Help-Urban-Agglomerations-to-Leapfrog-Towards-Smart-Sustainable-Cities.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-a-liveable-life-index-a-study-about-the-
+    title: 'A Liveable Life Index: A study about the potentials for participation in
+      slum upgrading. Case Study Bhubaneswar/India'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/881/2/2023-04-25_eicker-berrit-neele_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-04-25'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-uncertainties-of-grace-based-terrestrial
+    title: Uncertainties of GRACE-Based Terrestrial Water Storage Anomalies for Arbitrary
+      Averaging Regions
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/884/1/JGR%20Solid%20Earth%20-%202022%20-%20Boergens%20-%20Uncertainties%20of%20GRACE%e2%80%90Based%20Terrestrial%20Water%20Storage%20Anomalies%20for%20Arbitrary.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-02-09'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-employing-machine-learning-techniques-in
+    title: Employing machine learning techniques in monitoring autocorrelated profiles
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/885/1/s00521-023-08483-3.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-semi-automated-extraction-of-information
+    title: Semi-automated extraction of information from large-scale historical maps
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/888/3/2023-05-30_schlegel-inga_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-05-30'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-empirical-study-for-a-deployment-of-a-me
+    title: Empirical Study for a Deployment of a Methodology for Improving the Comparability
+      Between Historical and Current Maps
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/889/1/s42489-019-00016-0.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2019-06-01'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-towards-a-post-foundational-geography-sp
+    title: 'Towards a post-foundational geography: Spaces of negativity, contingency,
+      and antagonism'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/896/1/landau-donnelly-pohl-2023-towards-a-post-foundational-geography-spaces-of-negativity-contingency-and-antagonism.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-single-family-homes-in-campau-banglatown
+    title: 'Single-Family Homes in Campau/Banglatown: Values of Placemaking, Homemaking
+      and Placekeeping in a Neighborhood of Artists and Immigrants in 21st Centu'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/902/2/2023-07-14_niemann-kerstin_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-07-14'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-entwicklung-momententragf-higer-eckverbi
+    title: Entwicklung momententragfähiger Eckverbindungen für pultrudierte GFK-Profile
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/903/1/2023-08-08_behrens-matthias_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: de
+    published_at: '2023-08-08'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-urban-data-harnessing-subjective-sociocu
+    title: 'Urban data: harnessing subjective sociocultural data from local newspapers'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/905/1/649ea310455b4.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-06-30'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-a-three-stage-nonparametric-kernel-based
+    title: A Three-Stage Nonparametric Kernel-Based Time Series Model Based on Fuzzy
+      Data
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/906/1/mathematics-11-02800.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-06-21'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-entwicklung-eines-umnutzungskonzepts-f-r
+    title: 'Entwicklung eines Umnutzungskonzepts für das Bauhofgelände im Altonaer Volkspark:
+      Zusammenspiel von Ressourcenschutz, gesundheitsfördernder Raumgestal'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/907/2/2024-01-15_zillikens-carolin_masterarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: de
+    published_at: '2024-01-15'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-entwicklung-eines-fem-diffusionsmodells-
+    title: Entwicklung eines FEM - Diffusionsmodells für Chloridtransport in Beton
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/909/2/2023-08-03_rokoss-nils-christian_bachelorarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: materials
+    format: pdf
+    language: de
+    published_at: '2023-08-03'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-modellierung-eines-frostangriffes-auf-be
+    title: Modellierung eines Frostangriffes auf Beton als Zweischichtsystem mittels
+      FEM auf Basis von empirischen Daten aus CDF und modifizierten Migrationsprüf
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/910/2/2023-08-03_prischtscheptschuk-manuel_masterarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: materials
+    format: pdf
+    language: de
+    published_at: '2023-08-03'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-abolish-accept-apply-coping-with-ignoran
+    title: 'Abolish, Accept, Apply: Coping With Ignorance in Project Ecologies'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/911/1/thiel-grabher-2023-abolish-accept-apply-coping-with-ignorance-in-project-ecologies.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-long-term-performance-of-blue-green-roof
+    title: Long-Term Performance of Blue-Green Roof Systems—Results of a Building-Scale
+      Monitoring Study in Hamburg, Germany
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/912/1/water-15-02806.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-08-03'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-urban-building-energy-modelling-with-com
+    title: 'Urban Building Energy Modelling with Combinatorial Optimisation and Microsimulation:
+      Application and Policy Analysis for Hamburg, Germany'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/914/2/2023-08-10_dochev-ivan_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-08-10'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-underwater-imaging-dataset-in-a-very-sha
+    title: Underwater imaging dataset in a very shallow water environment of Pramuka
+      Island, Seribu Island District, Indonesia
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/915/1/Underwater-imaging-dataset-in-a-very-shallow-water-environment-_2023_Data-in.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-solararchitektur-kriterien-f-r-die-gesta
+    title: 'Solararchitektur: Kriterien für die Gestaltung von bauwerkintegrierter Photovoltaik
+      in der Wechselwirkung von Form, Funktion und Technik'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/916/2/2023-08-23_Tausend-Mona_Dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: de
+    published_at: '2023-08-23'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-automated-segmentation-and-classificatio
+    title: Automated segmentation and classification with artificial neural networks
+      of objects in 3D point clouds
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/917/2/2023-09-20_barnefske-eike_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: de
+    published_at: '2023-09-20'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-a-global-analysis-of-water-storage-varia
+    title: A global analysis of water storage variations from remotely sensed soil moisture
+      and daily satellite gravimetry
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/919/1/hess-27-2413-2023.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-07-04'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-social-media-insights-on-public-percepti
+    title: 'Social media insights on public perception and sentiment during and after
+      disasters: The European floods in 2021 as a case study'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/920/1/Transactions%20in%20GIS%20-%202023%20-%20Li.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023-09-18'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-normalized-closeness-centrality-of-urban
+    title: 'Normalized closeness centrality of urban networks: impact of the location
+      of the catchment area and evaluation based on an idealized network'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/921/1/s41109-023-00585-0.pdf
+    source: repo_hcu
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-09-06'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-where-to-harvest-solar-energy-in-iran-a-
+    title: Where to harvest solar energy in Iran? A GIS analysis for supporting the
+      siting of Photovoltaic (PV) parks and Concentrating Solar Power (CSP) plants
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/924/2/2023-10-16_rezagholi-reza_masterarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-10-16'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-statistical-inference-on-quantiles-of-tw
+    title: Statistical inference on quantiles of two independent populations under uncertainty
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/925/1/s00500-023-09202-9.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-entwicklung-einer-virtual-reality-applik
+    title: Entwicklung einer Virtual Reality-Applikation für das Puppenmuseum Falkenstein
+      in Hamburg-Blankenese zur interaktiven Darstellung der Bauphasen
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/926/2/2024-01-26_skripnikova-elena_masterarbeit.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: de
+    published_at: '2024-01-16'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-a-global-assessment-of-actors-and-their-
+    title: A global assessment of actors and their roles in climate change adaptation
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/927/1/s41558-023-01824-z.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-mass-variation-observing-system-by-high-
+    title: Mass variation observing system by high low inter-satellite links (MOBILE)
+      – a new concept for sustained observation of mass transport from space
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/930/1/10.1515_jogs-2019-0006.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2019'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-the-state-of-uberisation-neoliberalism-s
+    title: 'The State of Uberisation: Neoliberalism, Smart Urbanism, and the Regulated
+      Deregulation of Toronto''s Taxi-cum-Ridehail Market'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/931/2/Antipode%20-%202023%20-%20Namberger%20-%20The%20State%20of%20Uberisation%20%20Neoliberalism%20%20Smart%20Urbanism%20%20and%20the%20Regulated%20Deregulation%20of.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-spatialities-of-digital-infrastructures-
+    title: 'Spatialities of digital infrastructures: Eine Glasfaser-Assemblage'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/932/2/2023-12-08_leipert-sophia_masterthesis.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: de
+    published_at: '2023-12-08'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-learning-from-vector-data-enhancing-vect
+    title: 'Learning from vector data: enhancing vector-based shape encoding and shape
+      classification for map generalization purposes'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/934/1/Learning%20from%20vector%20data%20%20enhancing%20vector-based%20shape%20encoding%20and%20shape%20classification%20for%20map%20generalization%20purposes.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-stadtplanung-urbane-initiativen-und-gesu
+    title: Stadtplanung, urbane Initiativen und Gesundheit
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/935/1/a-2169-0785.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: de
+    published_at: '2023-11-16'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-the-creative-potentials-of-modelling-mod
+    title: 'The Creative Potentials of Modelling: Models, Model-use, and the Activity
+      of Modelling as Methods in Structural Design'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/936/1/2023-12-15_ruge-johanna_dissertation.pdf
+    source: repo_hcu
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-12-15'
+    document_type: thesis
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-transformative-research-in-digital-twins
+    title: 'Transformative Research in Digital Twins for Integrated Urban Development:
+      Two Real-World Experiments on Unpaid Care Workers Mobility'
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/937/1/Transformative-Research-in-Digital-Twins-for-Integrated-Urban-Development.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2023'
+    document_type: journal-article
+    license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
+      the full text is openly downloadable, no reuse licence is given
+    rights_verified_at: '2026-11-29'
+  - id: rep-hcu-hamburg-cities-for-citizens-public-value-spheres
+    title: Cities for citizens! Public value spheres for understanding conflicts in
+      urban planning
+    url: https://repos.hcu-hamburg.de/bitstream/hcu/939/1/herzog-et-al-2023-cities-for-citizens-public-value-spheres-for-understanding-conflicts-in-urban-planning.pdf
+    source: repo_hcu
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024'
+    document_type: journal-article
     license_evidence: repOS - HafenCity Universität Hamburg OAI record states no rights;
       the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'

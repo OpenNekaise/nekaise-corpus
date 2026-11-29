@@ -194041,25 +194041,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-28'
-  - id: oas-10-1007-s12273-017-0347-2-895a5ab9
-    title: Simulation-based analysis of the use of PCM-wallboards to reduce cooling
-      energy demand and peak-loads in low-rise residential heavyweight buildings in
-    url: https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download
-    source: openalex_sim
-    license: cc-by-nc-sa
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2017-01-16'
-    document_type: article
-    persistent_id: https://doi.org/10.1007/s12273-017-0347-2
-    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
-      unpaywall.license=cc-by-nc-sa [copy https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-28'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
   - id: arx-can-we-trust-unreliable-voxels-exploring-3d-se
     title: Can we Trust Unreliable Voxels? Exploring 3D Semantic Occupancy Prediction
       under Label Noise
@@ -195708,6 +195689,40 @@ sources:
     persistent_id: doi:10.48550/arxiv.2512.06813
     license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
     license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2512.06813 (v3, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-generalizing-hvac-control-with-domain-randomiz
+    title: Generalizing HVAC Control With Domain Randomized Reinforcement Learning
+    url: https://arxiv.org/pdf/2609.05822v1
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-09-05'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.05822
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.05822 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+    origin_ids: doi:10.1145/3765611.3815359
+  - id: arx-dualpathocc-dual-resolution-bev-encoder-for-3d
+    title: 'DualPathOcc: Dual-Resolution BEV Encoder for 3D Occupancy Prediction'
+    url: https://arxiv.org/pdf/2609.06370v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-09-06'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.06370
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.06370 (v1, the current
       version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
