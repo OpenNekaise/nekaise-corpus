@@ -196986,3 +196986,141 @@ sources:
     rights_verified_at: '2026-11-29T15:11:29Z'
     origin_ids: openalex:W2462528600
     resolution: 'sim1: openalex location'
+  - id: arx-embedded-bi-temporal-building-damage-assessmen
+    title: Embedded Bi-Temporal Building Damage Assessment for On-Board Data Reduction
+    url: https://arxiv.org/pdf/2609.37013v2
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-29'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.37013
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.37013 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-crowdocc-monocular-semantic-scene-completion-f
+    title: 'CrowdOcc: Monocular Semantic Scene Completion for Quadruped Robots in Crowded
+      Indoor Environments'
+    url: https://arxiv.org/pdf/2610.03031v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.03031
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.03031 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-smart-sensing-for-safer-bridges-from-sensor-si
+    title: 'Smart Sensing for Safer Bridges: From Sensor Signals to AI-Driven Anomaly
+      Detection'
+    url: https://arxiv.org/pdf/2610.03082v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-10-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.03082
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.03082 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-the-effects-of-air-conditioning-and-road-traff
+    title: The Effects of Air-Conditioning and Road-Traffic Noise on Perceived, Cognitive,
+      and EEG Responses in a University Classroom
+    url: https://arxiv.org/pdf/2610.03210v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2026-10-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.03210
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.03210 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-cornav-construction-aware-reasoning-for-robot-
+    title: 'CORNAV: Construction-Aware Reasoning for Robot Navigation on Active Worksites'
+    url: https://arxiv.org/pdf/2610.03622v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-10-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.03622
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.03622 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-m-2-occ-resilient-3d-semantic-occupancy-predic
+    title: '$M^2$-Occ: Resilient 3D Semantic Occupancy Prediction for Autonomous Driving
+      with Incomplete Camera Inputs'
+    url: https://arxiv.org/pdf/2603.09737v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-03-10'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2603.09737
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2603.09737 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-seeing-the-city-or-recognizing-the-place-what-
+    title: Seeing the City or Recognizing the Place? What Street-View Imagery Adds Beyond
+      Existing Urban Data in VLM-Based Urban Sensing
+    url: https://arxiv.org/pdf/2610.00031v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-09-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.00031
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.00031 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-slope-stability-for-mathbf-z-p-towers-of-curve
+    title: Slope Stability for ${\mathbf Z}_p$-Towers of Curves
+    url: https://arxiv.org/pdf/2610.05652v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-05'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.05652
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.05652 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
