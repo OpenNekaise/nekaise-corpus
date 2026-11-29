@@ -197177,3 +197177,107 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-29'
+  - id: oas-10-1016-j-solener-2006-03-009-9c17a8cf
+    title: Empirical validation of models to compute solar irradiance on inclined surfaces
+      for building energy simulation
+    url: https://strathprints.strath.ac.uk/5008/1/Strachan_PA_et_al_Pure_Empirical_validation_of_models_to_compute_solar_irradiance_on_inclined_surfaces_for_building_energy_simulation_2007.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2006-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.solener.2006.03.009
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/5008/1/Strachan_PA_et_al_Pure_Empirical_validation_of_models_to_compute_solar_irradiance_on_inclined_surfaces_for_building_energy_simulation_2007.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-11-29'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.solener.2006.03.009 openalex:W2077114403
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-comparative-review-of-hybrid-forecasting-model
+    title: Comparative review of hybrid forecasting models for short-term prediction
+      of building thermal load
+    url: https://arxiv.org/pdf/2610.06881v2
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-19'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.06881
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.06881 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-bridge-vibrations-as-persistent-seismic-source
+    title: Bridge Vibrations as Persistent Seismic Sources for Time-lapse Imaging of
+      River Corridors with Distributed Acoustic Sensing
+    url: https://arxiv.org/pdf/2610.09289v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-10-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.09289
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.09289 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-an-unscented-universal-filter-for-joint-input-
+    title: 'An unscented universal filter for joint input-state-parameter estimation
+      of a partially measured system: an application to drive-by structural health '
+    url: https://arxiv.org/pdf/2610.09468v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-10-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.09468
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.09468 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-exponential-stability-of-the-linear-semigroup-
+    title: Exponential Stability of the Linear Semigroup and the Global Attractor for
+      a Coupled Suspension Bridge System with Past History
+    url: https://arxiv.org/pdf/2610.11027v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-10-08'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.11027
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.11027 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-low-cost-sensor-calibration-for-indoor-air-qua
+    title: 'Low-Cost Sensor Calibration for Indoor Air Quality Monitoring: A Dataset,
+      Evaluation Scenarios, and a Lightweight Model'
+    url: https://arxiv.org/pdf/2610.11236v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-10-08'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.11236
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.11236 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
