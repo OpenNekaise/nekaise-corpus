@@ -10056,3 +10056,475 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-29"}'
     rights_verified_at: '2026-11-29T09:08:00Z'
+  - id: epm-pmc9539080-filter-evaluation-and-selection-for-heating
+    title: Filter evaluation and selection for heating, ventilation, and air conditioning
+      systems during and beyond the COVID-19 pandemic
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9539080/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1111/ina.13099
+    license_evidence: 'discovery: Europe PMC search record PMC9539080 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-11-29'
+  - id: epm-pmc9614828-assessing-alternatives-to-hepa-air-purificat
+    title: Assessing alternatives to HEPA air purification requirements to reduce viral
+      pathogen transmission in healthcare HVAC systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9614828/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-05-16'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC9614828 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-11-29'
+  - id: epm-pmc9516965-efficacy-of-hepa-air-cleaner-on-improving-in
+    title: Efficacy of HEPA Air Cleaner on Improving Indoor Particulate Matter 2.5 Concentration
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9516965/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-09-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph191811517
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=74c54221e005786a28b3e3129e83e92dda57c7f535d8639918a73418bf434436;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9516965 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:49:30Z'
+  - id: epm-pmc9535281-optimization-of-a-rotary-desiccant-wheel-for
+    title: Optimization of a rotary desiccant wheel for enthalpy recovery of air-conditioning
+      in a humid hospitality environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9535281/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-09-27'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2022.e10796
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=50819ff04ca3a30efe067a4b8b0d9de25092be9c3dfaa1d03a85d2c8a1a3658f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9535281 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:50:06Z'
+  - id: epm-pmc9542193-influencing-factors-and-mechanism-of-high-sp
+    title: 'Influencing factors and mechanism of high-speed railway passenger overall
+      comfort: Insights from source functional brain network and subjective report'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9542193/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-09-23'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2022.993172
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=ac557bbbdd0f82cf40860ee8a199be191cba3938007b3d358a8f2eff9c34034d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9542193 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:51:20Z'
+  - id: epm-pmc9542158-interindividual-variability-of-human-thermor
+    title: 'Interindividual variability of human thermoregulation: Toward personalized
+      ergonomics of the indoor thermal environment'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9542158/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-06-23'
+    document_type: journal-article
+    persistent_id: doi:10.1002/oby.23454
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2a15f59af5ca2ef7c9a028bf58b8bf209715042ef692914eddb5b4b77096b926;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9542158 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:51:08Z'
+  - id: epm-pmc9605058-thermal-energy-storage-tes-prototype-based-o
+    title: Thermal Energy Storage (TES) Prototype Based on Geopolymer Concrete for High-Temperature
+      Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9605058/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-10-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15207086
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3bf7938a0c469a39d76e2673ea15c4bcd8c15c8b8209ea2924c1f59bd1bbf104;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9605058 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:51:35Z'
+  - id: epm-pmc9610599-the-effect-of-fin-shape-on-the-heat-transfer
+    title: The Effect of Fin Shape on the Heat Transfer and the Solution Time of a Microchannel
+      Evaporator in a CO2 Air Conditioning System-A Numerical Investiga
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9610599/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-09-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/mi13101648
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d40df945470c7c58dcd37bbdda3113a189207211c570d36523fa3d1c9148431e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9610599 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:51:52Z'
+  - id: epm-pmc9612300-study-on-the-ventilation-method-to-maintain
+    title: Study on the Ventilation Method to Maintain the PM10 Concentration in a Subway
+      Cabin below 35 μg/m3
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9612300/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-09-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/toxics10100560
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d8758513736468983e4341ac3044173981bc7879b05b4043ffa75fbc6313adca;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9612300 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:51:53Z'
+  - id: epm-pmc9659082-stratum-ventilation-enabling-simultaneous-en
+    title: 'Stratum Ventilation: Enabling Simultaneous Energy Conservation and Air Purification
+      in Subway Cars'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9659082/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph192114521
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a8bd74d31d265853e3fa9a1411dadc7d9c32052e19171fc973fda51c0162bf99;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9659082 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:53:03Z'
+  - id: epm-pmc9666666-storing-high-temperature-solar-thermal-energ
+    title: Storing high temperature solar thermal energy in shallow depth artificial
+      reservoir for space heating
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9666666/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-15'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-022-24003-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=bc4067f76e287b4e37f4053847fe6a8f4a7e839d0a36a5d3887ad36d9e3aa85a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9666666 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:53:22Z'
+  - id: epm-pmc9671633-a-novel-disinfected-trombe-wall-for-space-he
+    title: 'A novel disinfected Trombe wall for space heating and virus inactivation:
+      Concept and performance investigation'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9671633/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2021-03-21'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.apenergy.2021.116789
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a1d67e011768ab9744846582731e0294842589328aa1bfc1b7e29454d6fb461b;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9671633 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:53:37Z'
+  - id: epm-pmc9694317-the-trade-off-between-airborne-pandemic-cont
+    title: The Trade-Off between Airborne Pandemic Control and Energy Consumption Using
+      Air Ventilation Solutions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9694317/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22228594
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=dff13a3100cb8ec38010d4a5aca178b0cd7344d85141025d25339aa39fbcdb25;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9694317 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:53:54Z'
+  - id: epm-pmc9737103-sulfonated-recycled-peek-as-matrix-of-water
+    title: 'Sulfonated-Recycled-PEEK as Matrix of Water Vapor Adsorbent SAPO-34 Based
+      Composite Coatings for Adsorption Heat Pumps: Mechanical and Thermochemical '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9737103/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15238439
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=037c020c5023e67c6aed4d377e4d566b0bf306a1beff25699a64a5c4dee526dd;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9737103 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:54:14Z'
+  - id: epm-pmc9740645-a-proactive-attack-detection-for-heating-ven
+    title: A Proactive Attack Detection for Heating, Ventilation, and Air Conditioning
+      (HVAC) System Using Explainable Extreme Gradient Boosting Model (XGBoost)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9740645/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22239235
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b830c4def511573fa9a706aa9de10195b4aefce0e7b52bc2ecca0a915c2d04c8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9740645 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:54:36Z'
+  - id: epm-pmc9740977-impact-of-climate-change-on-indoor-air-quali
+    title: 'Impact of Climate Change on Indoor Air Quality: A Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9740977/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph192315616
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=18ef25565cdd0acbdf990e6ffeb1b0fe5148fd79593f8372c7f5b4179a5da773;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9740977 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:54:54Z'
+  - id: epm-pmc9758606-impact-on-airborne-virus-behavior-by-an-elec
+    title: Impact on airborne virus behavior by an electric heat pump (EHP) operation
+      in a restaurant during winter season
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9758606/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2021-05-10'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2021.107951
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=71230c58b9beee5fe256308548ea297c14a2863ee737821c2bcf7d512d1a1f75;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9758606 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:55:10Z'
+  - id: epm-pmc9760490-air-source-heat-pump-heating-based-water-vap
+    title: Air-source heat pump heating based water vapor compression for localized
+      steam sterilization applications during the COVID-19 pandemic
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9760490/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2021-04-16'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.rser.2021.111026
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=be3041f65c25305f85b82d745031f54c115d2a75b9fb94ab3047e6fabe06ed87;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9760490 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:55:25Z'
+  - id: epm-pmc9784068-experimental-performance-of-a-membrane-desor
+    title: Experimental Performance of a Membrane Desorber with a H2O/LiCl Mixture for
+      Absorption Chiller Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9784068/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-11-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/membranes12121184
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=be97171d9d5acbf2ce9ef38302cfd093c56d5883e0533f3308504db66ed6d9e9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9784068 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:55:43Z'
+  - id: epm-pmc9784553-reducing-virus-transmission-from-heating-ven
+    title: Reducing Virus Transmission from Heating, Ventilation, and Air Conditioning
+      Systems of Urban Subways
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9784553/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-12-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/toxics10120796
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d5057200919a6e40c03a8eb24b8d8031e4c3f25b698580a9418bf6ce809d5a6a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9784553 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:56:00Z'
+  - id: epm-pmc9767798-impact-of-covid-19-on-energy-consumption-in
+    title: Impact of COVID-19 on energy consumption in a residential complex in Hyderabad,
+      India
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9767798/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-01-01'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=55f40bd1a899a7b01d1dc3279dca68a9dc99cc6bb3f5db4d2a9f437cc0555bb5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9767798 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:55:34Z'
+  - id: epm-pmc9823491-a-scalable-heat-pump-film-with-zero-energy-c
+    title: A Scalable Heat Pump Film with Zero Energy Consumption
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9823491/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2022-12-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15010159
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=b4304583eaa0b8b2f5d7c4ee4687c48a6becf5c48b2a8cde5132e8852d4a6be7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9823491 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:56:18Z'
+  - id: epm-pmc9825401-an-integrated-framework-of-ground-source-hea
+    title: An integrated framework of ground source heat pump utilisation for high-performance
+      buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9825401/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2023-01-07'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-27704-2
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a9019b160f904baf2adc52865bbb8fff178d78d61fd6f381ceb1ddf69b7fa4ba;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9825401 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:56:28Z'
+  - id: epm-pmc9809989-experimental-investigation-of-the-dehumidifi
+    title: Experimental investigation of the dehumidification and decarburization performance
+      of metal-organic frameworks in solid adsorption air conditioning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9809989/fullTextXML
+    source: europepmc
+    license: cc-by-nc
+    topic: equipment_systems
+    format: jats
+    language: en
+    published_at: '2023-01-03'
+    document_type: journal-article
+    persistent_id: doi:10.1039/d2ra07209b
+    license_url: https://creativecommons.org/licenses/by-nc/3.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by-nc/3.0/; payload sha256=aad695251acc834a61fb9eba6542e14afed07e45b76740fe80e449595d9d82c8;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC9809989 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-11-29T09:56:15Z'
