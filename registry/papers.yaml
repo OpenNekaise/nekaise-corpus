@@ -195959,3 +195959,58 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-29'
+  - id: oas-10-1016-j-applthermaleng-2018-08-095-b01417f8
+    title: A dynamic building and aquifer co-simulation method for thermal imbalance
+      investigation
+    url: https://backend.orbit.dtu.dk/ws/files/152738333/1_s2.0_S1359431118309980_main.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-08-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.applthermaleng.2018.08.095
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://backend.orbit.dtu.dk/ws/files/152738333/1_s2.0_S1359431118309980_main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-29'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.applthermaleng.2018.08.095 openalex:W2888979453
+    resolution: 'sim1: openalex location'
+  - id: arx-multimodal-cultural-heritage-architectural-sty
+    title: Multimodal Cultural Heritage Architectural Style Classification for Residential
+      Buildings in the UAE Based on CLIP Embeddings and SVM
+    url: https://arxiv.org/pdf/2609.17181v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-09-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.17181
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.17181 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+    origin_ids: doi:10.1109/sita67914.2025.11273491
+  - id: arx-exploring-2d-backbone-effects-for-indoor-seman
+    title: Exploring 2D backbone effects for indoor semantic occupancy prediction
+    url: https://arxiv.org/pdf/2609.17257v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-09-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2609.17257
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2609.17257 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
