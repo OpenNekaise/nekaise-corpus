@@ -200060,3 +200060,22 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-30'
+  - id: oas-10-5281-zenodo-3689396-46ea1e21
+    title: DEVELOPMENT AND CALIBRATION OF REDUCED-ORDER BUILDING ENERGY MODELS BY COUPLING
+      WITH HIGH-ORDER SIMULATIONS
+    url: https://zenodo.org/records/3689397/files/1.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-02-27'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.3689396
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/3689397/files/1.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5281/zenodo.3689396 openalex:W4287864000
+    resolution: 'sim1: openalex location'
