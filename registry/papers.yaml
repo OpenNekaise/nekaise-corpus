@@ -195904,25 +195904,6 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-29'
-  - id: oas-10-1007-s12273-017-0347-2-895a5ab9
-    title: Simulation-based analysis of the use of PCM-wallboards to reduce cooling
-      energy demand and peak-loads in low-rise residential heavyweight buildings in
-    url: https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download
-    source: openalex_sim
-    license: cc-by-nc-sa
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2017-01-16'
-    document_type: article
-    persistent_id: https://doi.org/10.1007/s12273-017-0347-2
-    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
-      unpaywall.license=cc-by-nc-sa [copy https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-11-29'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
-    resolution: 'sim1: openalex+unpaywall location'
   - id: oas-10-1080-19401493-2016-1166265-6930876f
     title: Development of an England-wide indoor overheating and air pollution model
       using artificial neural networks
@@ -197878,4 +197859,72 @@ sources:
       version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-well-posedness-and-stability-of-thermoelastic-
+    title: 'Well-posedness and Stability of Thermoelastic Suspension Bridges with Cattaneo
+      Heat Conduction: The Role of Viscoelastic Memory'
+    url: https://arxiv.org/pdf/2606.12786v2
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-06-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.12786
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.12786 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-crab-cuboid-based-representation-for-as-built-
+    title: 'CRAB: Cuboid-based Representation for As-built BIM from Point Clouds'
+    url: https://arxiv.org/pdf/2610.29257v1
+    source: arxiv
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-10-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.29257
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.29257 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-29'
+  - id: arx-fm-occ-feature-diverse-upsampling-and-memory-a
+    title: 'FM-Occ: Feature-Diverse Upsampling and Memory-Aware Decoding for 3D Occupancy
+      Prediction'
+    url: https://arxiv.org/pdf/2610.29388v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-10-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.29388
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.29388 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-29'
+  - id: arx-phase-transitions-in-collective-damage-of-civi
+    title: Phase Transitions in Collective Damage of Civil Structures under Natural
+      Hazards
+    url: https://arxiv.org/pdf/2602.16195v4
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-02-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2602.16195
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2602.16195 (v4, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-11-29'
