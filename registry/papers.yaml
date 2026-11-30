@@ -200134,3 +200134,122 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.1016/j.enpol.2019.111016 openalex:W2978951364
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-bond-performance-of-fly-ash-based-geopolymer-m
+    title: Bond performance of fly ash-based geopolymer mortar in simulated concrete
+      sewer substrate
+    url: https://publikationen.bibliothek.kit.edu/1000174076/154602721
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2024-08-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2024.137927
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000174076/154602721; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2024.137927 openalex:W4401858671
+    resolution: 'legacy: openalex location'
+  - id: ope-a-digital-workflow-for-assessing-lifespan-carb
+    title: A digital workflow for assessing lifespan, carbonation, and embodied carbon
+      of reusing concrete in buildings
+    url: https://kth.diva-portal.org/smash/get/diva2:1896861/FULLTEXT01
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2024-08-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2024.110536
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://kth.diva-portal.org/smash/get/diva2:1896861/FULLTEXT01; version
+      submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jobe.2024.110536 openalex:W4401824071
+    resolution: 'legacy: openalex location'
+  - id: ope-gaussian-mixture-model-based-classification-of
+    title: Gaussian Mixture Model-Based Classification of Corrosion Severity in Concrete
+      Structures Using Ultrasonic Imaging
+    url: https://researchonline.ljmu.ac.uk/id/eprint/19552/1/Gaussian%20Mixture%20Model-Based%20Classification%20of%20Corrosion%20Severity%20in%20Concrete%20Structures%20Using%20Ultrasonic%20Imaging.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-03-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10921-023-00939-9
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://researchonline.ljmu.ac.uk/id/eprint/19552/1/Gaussian%20Mixture%20Model-Based%20Classification%20of%20Corrosion%20Severity%20in%20Concrete%20Structures%20Using%20Ultrasonic%20Imaging.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s10921-023-00939-9 openalex:W4360831345
+    resolution: 'legacy: openalex location'
+  - id: ope-impact-of-cracks-on-distribution-of-chloride-i
+    title: Impact of cracks on distribution of chloride-induced reinforcement corrosion
+    url: https://research.chalmers.se/publication/534048/file/534048_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2022-12-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1617/s11527-022-02085-6
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://research.chalmers.se/publication/534048/file/534048_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1617/s11527-022-02085-6 openalex:W4313316658
+    resolution: 'legacy: openalex location'
+  - id: ope-influence-of-superabsorbent-polymers-on-the-ch
+    title: Influence of superabsorbent polymers on the chloride ingress of mortar measured
+      by chloride diffusion and a quasi-steady-state migration test
+    url: https://biblio.ugent.be/publication/01HYJP3Y27Q683ZHG7XW60XJEY/file/01HYJPMXFQ0NF6J3EKFM990KVN.pdf
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2024-04-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cemconcomp.2024.105563
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/01HYJP3Y27Q683ZHG7XW60XJEY/file/01HYJPMXFQ0NF6J3EKFM990KVN.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/01HYJP3Y27Q683ZHG7XW60XJEY/01HYJPMXFQ0NF6J3EKFM990KVN;
+      payload sha256=5ade8542cc85541261f89ce5d04213dc3f655e02b2cb17d556c810c2cc1c4394;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://biblio.ugent.be/publication/01HYJP3Y27Q683ZHG7XW60XJEY/file/01HYJPMXFQ0NF6J3EKFM990KVN.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-11-30",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-11-30T22:28:58Z'
+    origin_ids: doi:10.1016/j.cemconcomp.2024.105563 openalex:W4395659493
+    resolution: 'legacy: openalex location'
+  - id: ope-einflu-des-feuchtigkeitsgehaltes-auf-das-karbo
+    title: Einfluß des Feuchtigkeitsgehaltes auf das Karbonatisieren zementgebundener
+      Werkstoffe / The Role of Moisture in the Carbonation of Cementitioiis Mater
+    url: https://infoscience.epfl.ch/bitstreams/5bce47d1-61e6-4551-ad52-e8ca364cbbf6/download
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: de
+    published_at: '1996-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1515/rbm-1996-5083
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/5bce47d1-61e6-4551-ad52-e8ca364cbbf6/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/80/27/64/80276478365111474499250845614251117246?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22rbm-1996-5083.pdf%22%3B+filename*%3DUTF-8%27%27rbm-1996-5083.pdf&Expires=1796077858&Signature=H26QzDvGnLwDW4Ryp-G2xNHYbm19uT07ao3lqYCoqgNNTheeY6O3Ad6hRTI2qq26fkPOdeO-nddGCpPQR7ydX4aDvihE7eT~EyuB6RDPz5ldtQNsznww-rwm3BIG77UiafDIY3EnrhfQ-1b5Q97tbrCFd1BkQCIKwOCxpYPYyq2dO2UMaF9~WywzasivqG2MGKuRcmCI7ikuZFb8R9nGmhWnTun4snKa6v8~nIgeuBwLRZXFDi6i5JiUmO8nchVs00qVImro5yrKvYePSZ693~b441P-WrQzcenuy0EsNh1OQacyESq5f0-X9cyGBqgg23VKCxALurqs7pICazPOeA__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=1a8caaf65d354b5678855d5b63947f2bf1f8f607395ed905c62947a6b16c0e18;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://infoscience.epfl.ch/bitstreams/5bce47d1-61e6-4551-ad52-e8ca364cbbf6/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-11-30",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-30T22:28:58Z'
+    origin_ids: doi:10.1515/rbm-1996-5083 openalex:W2318532806
+    resolution: 'legacy: openalex location'
