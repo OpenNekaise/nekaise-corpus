@@ -199678,3 +199678,106 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-30'
+  - id: oas-10-1080-14733315-2011-11683954-da689e67
+    title: Natural Personalised Ventilation - A Novel Approach
+    url: https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2011-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14733315.2011.11683954
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
+    resolution: 'sim1: openalex+unpaywall location; resolution retry'
+  - id: oas-10-1184-r1-6720239-6265dbb8
+    title: Integrated Building Heating, Cooling and Ventilation Control
+    url: http://repository.cmu.edu/dissertations/4
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: dissertation
+    persistent_id: https://doi.org/10.1184/r1/6720239
+    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-from-point-clouds-to-engineering-models-benchm
+    title: 'From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction
+      in the Built Environment'
+    url: https://arxiv.org/pdf/2611.28197v1
+    source: arxiv
+    license: cc-by-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-20'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.28197
+    license_url: http://creativecommons.org/licenses/by-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.28197 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-sa/4.0/
+      -> cc-by-sa (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-pointnext-adapter-improved-model-for-bim-compo
+    title: PointNeXt Adapter Improved Model for BIM Component Defect Association under
+      Construction Images and Design Model Attributes
+    url: https://arxiv.org/pdf/2611.28820v1
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-11-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.28820
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.28820 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-civilcadbench-benchmarking-multimodal-llms-for
+    title: 'CivilCADBench: Benchmarking Multimodal LLMs for Understanding, Reconstructing,
+      and Designing Civil Engineering Drawing Sets'
+    url: https://arxiv.org/pdf/2611.28853v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.28853
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.28853 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-projecting-beauty-transferring-image-aesthetic
+    title: 'Projecting Beauty: Transferring Image Aesthetic Analysis onto 3D Heritage
+      and Urban Scenes'
+    url: https://arxiv.org/pdf/2611.29071v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-11-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.29071
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.29071 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
