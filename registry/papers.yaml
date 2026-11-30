@@ -198592,3 +198592,217 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-30'
+  - id: oas-10-1080-19401493-2024-2449375-292a87e0
+    title: Comprehensive framework for dynamic energy assessment of building systems
+      using IFC graphs and Modelica
+    url: https://zenodo.org/records/23882699/files/Iliadis%20et%20al.%202025_Comprehensive%20framework%20for%20dynamic%20energy%20assessment%20of%20building%20systems%20using%20IFC%20graphs%20and%20Modelica.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-02-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/19401493.2024.2449375
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23882699/files/Iliadis%20et%20al.%202025_Comprehensive%20framework%20for%20dynamic%20energy%20assessment%20of%20building%20systems%20using%20IFC%20graphs%20and%20Modelica.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/19401493.2024.2449375 openalex:W4407749289
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-buildenv-2025-112929-413cb2bc
+    title: Leveraging online housing data for large-scale building energy modeling
+    url: https://pure.ulster.ac.uk/ws/files/220412315/Manuscript-0225_1_.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-03-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2025.112929
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://pure.ulster.ac.uk/ws/files/220412315/Manuscript-0225_1_.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-11-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.buildenv.2025.112929 openalex:W4408955169
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-3389-fenrg-2025-1688348-c13d52fb
+    title: 'From tweets to energy trends (TwEn2): social sensing–informed urban building
+      energy modeling'
+    url: https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1688348/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-12-10'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fenrg.2025.1688348
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1688348/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fenrg.2025.1688348 openalex:W4417187103
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-egyai-2025-100479-5bfb4eca
+    title: Municipal heat planning within The World Avatar
+    url: https://www.repository.cam.ac.uk/bitstreams/f7dc03e8-9e83-4371-9f14-0b79d12e42ab/download
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-02-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.egyai.2025.100479
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.repository.cam.ac.uk/bitstreams/f7dc03e8-9e83-4371-9f14-0b79d12e42ab/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.egyai.2025.100479 openalex:W4407587569
+    resolution: 'sim1: openalex location'
+  - id: arx-where-generated-floor-plans-stop-calibrated-sa
+    title: 'Where Generated Floor Plans Stop: Calibrated Sample-Level Checks Against
+      a Built Baseline'
+    url: https://arxiv.org/pdf/2611.00063v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.00063
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.00063 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-efficient-counting-of-2-x-4-lego-brick-buildin
+    title: Efficient counting of 2 x 4 LEGO brick buildings
+    url: https://arxiv.org/pdf/2611.06986v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-04'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.06986
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.06986 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-building-age-estimation-based-on-widely-availa
+    title: Building age estimation based on widely available multi-source geospatial
+      data
+    url: https://arxiv.org/pdf/2610.16320v2
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.16320
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.16320 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-online-optimization-for-controlling-hvac-syste
+    title: Online Optimization for Controlling HVAC Systems
+    url: https://arxiv.org/pdf/2611.07777v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-11-05'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.07777
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.07777 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-estimating-distribution-grid-upgrade-costs-bas
+    title: Estimating Distribution Grid Upgrade Costs based on County-level Building
+      Electrification Projections
+    url: https://arxiv.org/pdf/2611.08347v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-05'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.08347
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.08347 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-towards-label-efficient-geospatial-foundation-
+    title: Towards Label-Efficient Geospatial Foundation Model Adaptation via Positive-Unlabeled
+      Learning for Building Damage Mapping
+    url: https://arxiv.org/pdf/2611.08561v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-11-05'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.08561
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.08561 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-from-geometry-to-function-a-multi-task-lidar-b
+    title: 'From Geometry to Function: A Multi-Task LiDAR Benchmark Dataset for Semantic
+      and Functional Parsing of Urban Facades'
+    url: https://arxiv.org/pdf/2611.08645v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-11-05'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.08645
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.08645 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-when-to-trust-the-bim-identifiability-aware-li
+    title: 'When to Trust the BIM: Identifiability-Aware LiDAR-Inertial--BIM Fusion
+      under As-Built Deviations'
+    url: https://arxiv.org/pdf/2611.09045v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-11-06'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.09045
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.09045 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'

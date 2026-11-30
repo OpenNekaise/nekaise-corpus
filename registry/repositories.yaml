@@ -317122,19 +317122,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-identification-of-respiratory-mechanics-
-    title: Identification of Respiratory Mechanics during Mechanical Ventilation
-    url: https://lup.lub.lu.se/student-papers/record/8848455/file/8859537.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: equipment_systems
-    format: pdf
-    language: en
-    published_at: '1999'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-modelling-of-two-phase-flows-with-modeli
     title: Modelling of Two-Phase Flows with Modelica
     url: https://lup.lub.lu.se/student-papers/record/8848488/file/8859545.pdf
@@ -317277,20 +317264,6 @@ sources:
     format: pdf
     language: sv
     published_at: '1977'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-identifiering-av-parametrar-i-tillst-nds
-    title: Identifiering av parametrar i tillståndsmodeller. En icke-rekursiv metod
-      som bygger på variationskalkyl.
-    url: https://lup.lub.lu.se/student-papers/record/8850733/file/8860079.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '1970'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
@@ -321874,19 +321847,6 @@ sources:
     title: ISO 9000 i fastighetsförvaltande bolag – en introduktion till standarden
       och en studie av tre certifierade fastighetsföretag
     url: https://lup.lub.lu.se/student-papers/record/9137437/file/9138105.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2000'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-hyror-p-lokaler-en-studie-av-hyress-ttni
-    title: Hyror på lokaler - En studie av hyressättningen på äldre utbildningslokaler
-    url: https://lup.lub.lu.se/student-papers/record/9137455/file/9138116.pdf
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
@@ -349830,4 +349790,914 @@ sources:
       i la seva utilització ha de respectar els drets de la persona autora. Pot ser
       utilitzada per a consulta o estudi personal, així com en activitats o materials
       d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-3d-fem-meso-level-analysis-of-sulphate-a
+    title: '3D FEM meso-level analysis of sulphate attack in concrete: new results and
+      developments using parallel HP computing'
+    url: https://www.tdx.cat/bitstream/10803/693307/1/TCB1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2024-06-07'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-422070
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-optimizing-two-echelon-city-logistics-wi
+    title: 'Optimizing two-echelon city logistics with autonomous vehicles: an integrated
+      assessment framework for sustainable last-mile deliveries'
+    url: https://www.tdx.cat/bitstream/10803/696616/1/TCL1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024-11-04'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-454074
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc/4.0/; http://creativecommons.'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-an-integrated-framework-for-trajectory-o
+    title: An integrated framework for trajectory optimisation, prediction and parameter
+      estimation for advanced aircraft separation concepts
+    url: https://www.tdx.cat/bitstream/10803/668090/1/TSVG-G1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-11-25'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-173620
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-espais-comuns-als-edificis-col-lectius-d
+    title: Espais comuns als edificis col·lectius d’habitatge social
+    url: https://www.tdx.cat/bitstream/10803/383029/1/TJAC1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: ca
+    published_at: '2016-01-19'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-96116
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-light-and-taste-third-plane-side-view-co
+    title: 'Light and taste : third plane side‐view combined with complex fenestration
+      system atmospheres under midday clear sky at restaurants'
+    url: https://www.tdx.cat/bitstream/10803/404022/1/TUUO1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-12-22'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-105817
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-un-viaje-en-el-tiempo-an-lisis-e-interpr
+    title: 'Un viaje en el tiempo : análisis e interpretación del proceso didáctico,
+      proyectual y constructivo del Museo Nacional de Antropología de la Ciudad de '
+    url: https://www.tdx.cat/bitstream/10803/385436/1/TPTS1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: es
+    published_at: '2016-01-19'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-96200
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-modelling-fragmentation-in-rockfalls
+    title: Modelling fragmentation in rockfalls
+    url: https://www.tdx.cat/bitstream/10803/671188/1/TGMC1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2020-11-04'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-342623
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc/4.0/; http://creativecommons.'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-obtenci-n-y-caracterizaci-n-de-nuevos-ce
+    title: Obtención y caracterización de nuevos cementos óseos de fosfatos de calcio
+      en el sistema CaHPO4--- -Ca3 (PO4)2
+    url: https://www.tdx.cat/bitstream/10803/6056/1/01_ferndandezAguado_portadaIndex.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: es
+    published_at: '1996-12-18'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-93370
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-m-todo-para-la-evaluaci-n-de-riesgos-lab
+    title: Método para la evaluación de riesgos laborales en obras de construcción de
+      grandes viaductos
+    url: https://www.tdx.cat/bitstream/10803/96991/1/TJCV1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: es
+    published_at: '2012-10-19'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-94704
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-robust-indoor-positioning-in-wlan-networ
+    title: Robust indoor positioning in WLAN networks
+    url: https://www.tdx.cat/bitstream/10803/405889/2/TJMCA1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-03-24'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-107945
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-experimental-and-numerical-analysis-of-t
+    title: Experimental and numerical analysis of the unsaturated soil shrinkage and
+      swelling behaviour under different compaction conditions
+    url: https://www.tdx.cat/bitstream/10803/690023/1/TAN1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-06-20'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-402165
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-sa/4.0/; http://creativecommons.'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-monitorizaci-n-de-estructuras-de-hormig-
+    title: Monitorización de estructuras de hormigón mediante sensores de fibra óptica
+      distribuida
+    url: https://www.tdx.cat/bitstream/10803/458246/1/TGRG1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: es
+    published_at: '2017-07-03'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-112412
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-strategies-for-improving-import-yard-per
+    title: Strategies for improving import yard performance at container marine terminals
+    url: https://www.tdx.cat/bitstream/10803/277420/1/TEMA1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2014-07-22'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-95403
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-la-diagnosi-arquitect-nica-de-l-espai-p-
+    title: 'La diagnosi arquitectònica de l''espai públic a través de la percepció dels
+      infants. Cas d''estudi: Cerdanyola del Vallès (Barcelona)'
+    url: https://www.tdx.cat/bitstream/10803/462144/1/TSMR1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: ca
+    published_at: '2018-02-07'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-115039
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-modeling-present-and-future-freeway-mana
+    title: 'Modeling present and future freeway management strategies : variable speed
+      limits, lane-changing and platooning of connected autonomous vehicles'
+    url: https://www.tdx.cat/bitstream/10803/668562/1/TMSS1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-10-29'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-177810
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-identification-of-material-properties-an
+    title: 'Identification of material properties and phase distribution of heterogeneous
+      materials through data-driven computational methods : towards an enhance'
+    url: https://www.tdx.cat/bitstream/10803/674553/1/TGV-A1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-06-03'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-369088
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-contribution-to-the-system-architecture-
+    title: Contribution to the system architecture design for electromagnetic nano-network
+      communications
+    url: https://www.tdx.cat/bitstream/10803/687335/1/TAGMI1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2022-10-10'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-379463
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-la-dispersi-n-concepto-sintaxis-y-narrat
+    title: La dispersión. Concepto, sintaxis y narrativa en la arquitectura de finales
+      del siglo XX
+    url: https://www.tdx.cat/bitstream/10803/6085/1/01Amp01de63.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: es
+    published_at: '2004-10-18'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-93398
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-optimizaci-n-de-mallas-estructurales-de-
+    title: Optimización de mallas estructurales de acero envolventes de edificios en
+      altura. Análisis de las direcciones principales identificadas por sus líneas
+    url: https://www.tdx.cat/bitstream/10803/146178/2/TRSL2de8.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: es
+    published_at: '2014-06-30'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-95358
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-el-espacio-a-partir-del-plano-el-neoplas
+    title: 'El espacio a partir del plano: el neoplasticismo en la arquitectura contemporánea'
+    url: https://www.tdx.cat/bitstream/10803/673616/1/TMTDB1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: es
+    published_at: '2022-02-07'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-363411
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-tres-ciudades-alineades-cajamarca-la-paz
+    title: 'Tres ciudades alineades : Cajamarca, La Paz y Asunción, tres desafíos de
+      cultura primigenia para abordar la regeneración de sus centros'
+    url: https://www.tdx.cat/bitstream/10803/462175/1/TERiV1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: es
+    published_at: '2018-02-23'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-115047
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-understanding-and-mitigating-the-post-in
+    title: Understanding and mitigating the post-injection seismicity induced by fluid
+      injection in enhanced geothermal systems
+    url: https://www.tdx.cat/bitstream/10803/690452/1/TAB1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-01-31'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-405949
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-application-of-dynamic-vibration-absorbe
+    title: Application of dynamic vibration absorbers on double-deck circular railway
+      tunnels to mitigate railway-induced ground-borne vibration
+    url: https://www.tdx.cat/bitstream/10803/667305/1/TBN1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-07-19'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-166966
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-stabilized-finite-element-approximation-
+    title: Stabilized finite element approximation of the incompressible MHD equations
+    url: https://www.tdx.cat/bitstream/10803/6873/1/TNHS1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2010-07-12'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-94184
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-shear-design-of-reinforced-high-strength
+    title: Shear design of reinforced high-strength concrete beams
+    url: https://www.tdx.cat/bitstream/10803/6155/1/01CONTENTS_CHAPTER1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2003-03-07'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-93467
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-coupled-heat-and-water-flow-dynamics-in-
+    title: 'Coupled heat and water flow dynamics in dry soils : application to a multilayer
+      waste cover'
+    url: https://www.tdx.cat/bitstream/10803/299535/1/TMGE1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2015-05-27'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-95710
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-geothermal-potential-assessment-in-catal
+    title: 'Geothermal potential assessment in Catalonia, Spain: innovative AI-powered
+      3D mapping using advanced hybrid multitask and semi-supervised learning fra'
+    url: https://www.tdx.cat/bitstream/10803/697653/1/TSPML1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-21'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-463473
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-multiphysics-simulation-in-buildings
+    title: Multiphysics simulation in buildings
+    url: https://www.tdx.cat/bitstream/10803/461882/1/TOS1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2017-12-22'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-114628
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-simulation-tools-for-biomechanical-appli
+    title: Simulation tools for biomechanical applications with PGD-based reduced order
+      models
+    url: https://www.tdx.cat/bitstream/10803/481988/1/TXZ1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2018-03-12'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-116305
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-a-la-recerca-de-la-civitas-contempor-nia
+    title: 'A la recerca de la civitas contemporània : cap a una cultura urbana de l''espai
+      públic : l''experiència de Barcelona (1979-2003)'
+    url: https://www.tdx.cat/bitstream/10803/6954/1/01Mmc01de01.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: ca
+    published_at: '2004-09-10'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-94271
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-el-espacio-urbano-moderno-el-conjunto-te
+    title: 'El espacio urbano moderno: el conjunto Tequendama-Bavaria. Bogotá, 1950-1982'
+    url: https://www.tdx.cat/bitstream/10803/81121/1/TMPF1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: es
+    published_at: '2012-02-29'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-94583
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-modeling-of-emerging-organic-contaminant
+    title: Modeling of emerging organic contaminants during artificial aquifer recharge,
+      transport, degradation and risk associated
+    url: https://www.tdx.cat/bitstream/10803/691986/1/TACG1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-07-13'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-413350
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-analysis-of-seismic-pounding-of-moderate
+    title: Analysis of seismic pounding of moderate-height RC buildings with aligned
+      slabs
+    url: https://www.tdx.cat/bitstream/10803/461637/1/TAKh1de.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2017-11-23'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-114617
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-computational-strategies-for-time-accura
+    title: Computational strategies for time-accurate simulation of part-scale LPBF
+    url: https://www.tdx.cat/bitstream/10803/696822/1/TMS1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-23'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-456221
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc/4.0/; http://creativecommons.'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-luis-garc-a-pardo-1953-1963-el-proyecto-
+    title: 'Luis García Pardo (1953-1963) : el proyecto como revelación'
+    url: https://www.tdx.cat/bitstream/10803/384715/1/TDLdH1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: es
+    published_at: '2016-01-12'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-96164
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc/3.0/es/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-clasificaci-n-estructural-de-la-madera-d
+    title: Clasificación estructural de la madera de "Pinus radiata" D. Don procedente
+      de Cataluña mediante métodos no destructivos y su aplicabilidad en la diag
+    url: https://www.tdx.cat/bitstream/10803/96423/1/TJLM1de3.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: es
+    published_at: '2012-07-09'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-94670
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-arquitectura-moderna-de-quito-1954-1960
+    title: Arquitectura moderna de Quito, 1954-1960
+    url: https://www.tdx.cat/bitstream/10803/669288/1/TSM1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: es
+    published_at: '2020-07-10'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-328184
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-the-northern-current-and-its-interaction
+    title: The Northern Current and its interaction with the Blanes submarine canyon
+      (NW Mediterranean Sea)
+    url: https://www.tdx.cat/bitstream/10803/285207/1/TMAAS1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2014-12-11'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-95593
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-hip-tesis-sobre-una-l-nia-nuclis-urbans-
+    title: 'Hipòtesis sobre una línia : nuclis urbans i estacions a les línies interiors
+      catalanes'
+    url: https://www.tdx.cat/bitstream/10803/692453/1/TJSF1de5.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: ca
+    published_at: '2024-09-16'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-417215
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-piv-applications-in-vortex-rings-and-osc
+    title: PIV applications in vortex rings and oscillatory boundary layers
+    url: https://www.tdx.cat/bitstream/10803/116447/1/TAMC1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2013-05-13'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-94860
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-los-edificios-residenciales-urbanos-de-j
+    title: 'Los edificios residenciales urbanos de José Antonio Coderch, 1964-1969:
+      las plantas bajas como construcción de espacio público'
+    url: https://www.tdx.cat/bitstream/10803/694969/1/TIMM1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: es
+    published_at: '2025-07-08'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-439441
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by/4.0/; http://creativecommons.org'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-software-development-for-the-optimizatio
+    title: Software development for the optimization of the influence of wind flows
+      within energy applications and sustainable town planning
+    url: https://www.tdx.cat/bitstream/10803/673361/1/TNG1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-12-14'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-361630
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-seismic-performance-and-loss-assessment-
+    title: Seismic performance and loss assessment of Peruvian RC wall buildings designed
+      under current codes
+    url: https://www.tdx.cat/bitstream/10803/696257/4/TGJFLC1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2025-11-05'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-449708
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by/4.0/; http://creativecommons.org'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-housing-sector-in-saudi-arabia-preferenc
+    title: 'Housing sector in Saudi Arabia : preferences and aspirations of Saudi citizens
+      in the main regions'
+    url: https://www.tdx.cat/bitstream/10803/620678/1/THHMA1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2018-07-12'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-121019
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-experimental-study-and-numerical-modelli
+    title: Experimental study and numerical modelling of soil-roots hydro-mechanical
+      interactions
+    url: https://www.tdx.cat/bitstream/10803/671105/1/TAF1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-12-09'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-341613
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-desenvolupament-de-t-cniques-de-mesura-d
+    title: Desenvolupament de tècniques de mesura d'impedància elèctrica aplicada a
+      la caracterització de sòls
+    url: https://www.tdx.cat/bitstream/10803/6331/1/01Jtd01de01.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: ca
+    published_at: '1996-11-25'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-93643
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-experiments-de-flux-i-sedimentaci-de-lli
+    title: Experiments de flux i sedimentació de llim fi
+    url: https://www.tdx.cat/bitstream/10803/406349/1/TSCM1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: ca
+    published_at: '2017-05-18'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-108495
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-subirana-la-conexi-n-alemana-del-g-a-t-c
+    title: 'Subirana : la conexión alemana del G.A.T.C.P.A.C.'
+    url: https://www.tdx.cat/bitstream/10803/382841/1/TJHE1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: es
+    published_at: '2016-01-21'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-96115
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc/3.0/es/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-evaluaci-n-del-riesgo-s-smico-en-edifici
+    title: 'Evaluación del riesgo sísmico en edificios mediante análisis estático no
+      lineal: Aplicación a diversos escenarios sísmicos de Barcelona'
+    url: https://www.tdx.cat/bitstream/10803/6247/1/01RMG01de12.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: es
+    published_at: '2006-09-28'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-93559
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-contributions-to-the-determination-of-th
+    title: Contributions to the determination of thermal behaviour of façades using
+      quantitative internal IRT (Infrared Thermography)
+    url: https://www.tdx.cat/bitstream/10803/665319/1/TBTH1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-01-24'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-128186
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-modelling-the-relationships-of-medium-an
+    title: Modelling the relationships of medium and long-term variations of the anchovy
+      and sardine catches in the Catalan Sea (NW Mediterranean) with the envir
+    url: https://www.tdx.cat/bitstream/10803/461540/1/TFRQ1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2017-10-24'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-114013
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-avances-para-estudios-del-riesgo-s-smico
+    title: 'Avances para estudios del riesgo sísmico a escala regional y local: aplicación
+      a América Central y a la Bahía de Cádiz (Sur de España)'
+    url: https://www.tdx.cat/bitstream/10803/6273/1/TVSD1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: es
+    published_at: '2010-10-15'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-93585
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-fachadas-ligeras-un-proceso-hacia-el-l-m
+    title: 'Fachadas ligeras : un proceso hacia el límite : diseño y construcción de
+      fachadas ligeras : del concepto arquitectónico y el detalle técnico a la obra'
+    url: https://www.tdx.cat/bitstream/10803/665246/1/TXFP1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: es
+    published_at: '2017-07-11'
+    document_type: thesis
+    persistent_id: doi:10.5821/dissertation-2117-128183
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
     rights_verified_at: '2026-11-30'
