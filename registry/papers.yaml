@@ -200079,3 +200079,58 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.5281/zenodo.3689396 openalex:W4287864000
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-tust-2018-03-019-49308374
+    title: Optimizing the thermal performance of building envelopes for energy saving
+      in underground office buildings in various climates of China
+    url: https://centaur.reading.ac.uk/76214/1/Revised%20manuscript-TUST.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-03-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.tust.2018.03.019
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://centaur.reading.ac.uk/76214/1/Revised%20manuscript-TUST.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-11-30'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.tust.2018.03.019 openalex:W2794951996
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbuild-2019-06-054-29c08ab1
+    title: A hybrid modelling method for improving estimates of the average energy-saving
+      potential of a building stock
+    url: https://vbn.aau.dk/ws/files/331879386/A_hybrid_model_for_heat_consumption_forecasting_2019_05_10_2nd_submission_EnB_.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-06-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2019.06.054
+    license_evidence: no licence statement for this copy [copy https://vbn.aau.dk/ws/files/331879386/A_hybrid_model_for_heat_consumption_forecasting_2019_05_10_2nd_submission_EnB_.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2019.06.054 openalex:W2955701583
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enpol-2019-111016-f7615132
+    title: Validation of the climatic zoning defined by ASHRAE standard 169-2013
+    url: https://strathprints.strath.ac.uk/70102/1/Walsh_etal_EP_2019_Validation_of_the_climatic_zoning_defined_by_ASHRAE_standard_169_2013.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-10-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enpol.2019.111016
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://strathprints.strath.ac.uk/70102/1/Walsh_etal_EP_2019_Validation_of_the_climatic_zoning_defined_by_ASHRAE_standard_169_2013.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-11-30'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.enpol.2019.111016 openalex:W2978951364
+    resolution: 'sim1: openalex+unpaywall location'
