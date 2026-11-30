@@ -198243,3 +198243,94 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-30'
+  - id: oas-w1535793564
+    title: Energy Performance Analysis of Prototype Electrochromic Windows
+    url: https://digital.library.unt.edu/ark:/67531/metadc687770/m2/1/high_res_d/495755.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1996-12-01'
+    document_type: article
+    persistent_id: https://openalex.org/W1535793564
+    license_evidence: no licence statement for this copy [copy https://digital.library.unt.edu/ark:/67531/metadc687770/m2/1/high_res_d/495755.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: openalex:W1535793564
+    resolution: 'sim1: openalex location'
+  - id: oas-w2901888034
+    title: Modeling of Rooftop Packaged Air Conditioning Equipment
+    url: https://minds.wisc.edu/bitstreams/d5b89529-970a-4ce7-9dc8-41321db33eb7/download
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1999-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2901888034
+    license_evidence: no licence statement for this copy [copy https://minds.wisc.edu/bitstreams/d5b89529-970a-4ce7-9dc8-41321db33eb7/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2901888034
+    resolution: 'sim1: openalex location'
+  - id: oas-w2563498023
+    title: A TRNSYS Model of a Hybrid Lighting System
+    url: https://minds.wisc.edu/bitstreams/ad0e2659-59b1-4571-83bc-eb7f3bfbdf86/download
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2003-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2563498023
+    license_evidence: no licence statement for this copy [copy https://minds.wisc.edu/bitstreams/ad0e2659-59b1-4571-83bc-eb7f3bfbdf86/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2563498023
+    resolution: 'sim1: openalex location'
+  - id: arx-hilti-trimble-oxford-dataset-360-visual-inerti
+    title: 'Hilti-Trimble-Oxford Dataset: 360 Visual-Inertial Benchmark with Floor Plan
+      Priors for SLAM and Localization'
+    url: https://arxiv.org/pdf/2607.06464v2
+    source: arxiv
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2607.06464
+    license_url: http://creativecommons.org/licenses/by-nc-sa/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2607.06464 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
+      -> cc-by-nc-sa (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
+    origin_ids: doi:10.1109/lra.2026.3747660
+  - id: oas-w2346848163
+    title: Design and Evaluation of Energy-Efficient Modular Classroom Structures, Phase
+      II
+    url: https://scholarsbank.uoregon.edu/xmlui/bitstream/1794/24465/1/gzbrown_chi_design_and_evaluation.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1997-12-31'
+    document_type: article
+    persistent_id: https://openalex.org/W2346848163
+    license_evidence: 'redirect: rights of requested copy https://scholarsbank.uoregon.edu/xmlui/bitstream/1794/24465/1/gzbrown_chi_design_and_evaluation.pdf
+      do not transfer to https://scholarsbank.uoregon.edu/server/api/core/bitstreams/a19942a4-5a07-46a9-9b60-91997f26ef66/content;
+      payload sha256=93338298ea862da2dcc708abdcf2f08a17c0ab124f649bd1f1ebc6646d73ef1d;
+      original evidence: {"license": "cc-by-nc-nd", "license_evidence": "openalex.license=cc-by-nc-nd;
+      openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd [copy https://scholarsbank.uoregon.edu/xmlui/bitstream/1794/24465/1/gzbrown_chi_design_and_evaluation.pdf;
+      version submittedVersion; rights restricted]", "rights_verified_at": "2026-11-30",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-11-30T03:01:19Z'
+    origin_ids: openalex:W2346848163
+    resolution: 'sim1: openalex location'
