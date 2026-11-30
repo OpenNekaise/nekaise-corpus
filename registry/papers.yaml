@@ -198893,3 +198893,162 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-11-30'
+  - id: oas-10-3389-fenvs-2026-1976329-05cb6a32
+    title: WRF assessment of local climate zone dependent cooling effects of cool and
+      green roofs during a Riyadh heatwave
+    url: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1976329/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-19'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fenvs.2026.1976329
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1976329/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fenvs.2026.1976329 openalex:W7236783842
+    resolution: 'sim1: openalex location'
+  - id: arx-from-sketch-to-design-a-cross-scale-workflow-f
+    title: 'From Sketch to Design: A Cross-scale Workflow for Procedural Generative
+      Urban Design'
+    url: https://arxiv.org/pdf/2611.11561v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-11-08'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.11561
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.11561 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+    origin_ids: doi:10.52842/conf.caadria.2024.1.343
+  - id: arx-from-sound-to-occupancy-privacy-aware-audio-se
+    title: 'From Sound to Occupancy: Privacy-Aware Audio Sensing for Buildings'
+    url: https://arxiv.org/pdf/2611.11564v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-11-08'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.11564
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.11564 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-replication-of-thermal-comfort-cohort-models-n
+    title: 'Replication of Thermal Comfort Cohort Models: No Support for Improved Thermal
+      Preference Prediction'
+    url: https://arxiv.org/pdf/2611.12178v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-09'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.12178
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.12178 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-physics-informed-sinusoidal-representation-net
+    title: Physics-Informed Sinusoidal Representation Networks for Damage Identification
+      in Ultrasonic Guided Wave Structural Health Monitoring
+    url: https://arxiv.org/pdf/2611.12299v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-11-09'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.12299
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.12299 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-sensor-placement-for-real-life-water-distribut
+    title: Sensor placement for real-life water distribution networks, ensuring observability
+      under uncertainties
+    url: https://arxiv.org/pdf/2611.12414v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-11-09'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.12414
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.12414 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-generative-learning-on-manifolds-for-probabili
+    title: Generative Learning on Manifolds for Probabilistic Seismic Performance Assessment
+      and Structural Identifiability
+    url: https://arxiv.org/pdf/2611.12908v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-10-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.12908
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.12908 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-anthropogenic-heat-in-urban-climate-systems-fo
+    title: 'Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback'
+    url: https://arxiv.org/pdf/2608.17782v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-08-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.17782
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.17782 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-buildgraph-a-synthetic-multi-archetype-buildin
+    title: 'BuildGraph: A Synthetic Multi-Archetype Building Knowledge Graph Dataset'
+    url: https://arxiv.org/pdf/2610.00038v2
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.00038
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.00038 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
