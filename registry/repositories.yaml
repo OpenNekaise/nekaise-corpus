@@ -316452,19 +316452,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-omdimensionering-av-lunds-fj-rrv-rmen-t
-    title: Omdimensionering av Lunds fjärrvärmenät
-    url: https://lup.lub.lu.se/student-papers/record/8034451/file/8034459.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: sv
-    published_at: '2015'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-robust-production-planning-for-district-
     title: Robust Production Planning for District Heating Networks
     url: https://lup.lub.lu.se/student-papers/record/8052816/file/8052821.pdf
@@ -316931,33 +316918,6 @@ sources:
     format: pdf
     language: en
     published_at: '2000'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-object-oriented-modeling-of-an-hvac-syst
-    title: Object-Oriented Modeling of an HVAC System
-    url: https://lup.lub.lu.se/student-papers/record/8848592/file/8859570.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: equipment_systems
-    format: pdf
-    language: en
-    published_at: '1998'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-object-oriented-structuring-of-heating-v
-    title: Object-Oriented Structuring of Heating, Ventilation, and Air-Conditioning
-      Systems
-    url: https://lup.lub.lu.se/student-papers/record/8848998/file/8859672.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: equipment_systems
-    format: pdf
-    language: en
-    published_at: '1993'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
@@ -327227,32 +327187,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-optimering-av-sulfatinneh-llet-hos-bland
-    title: Optimering av sulfatinnehållet hos blandcement
-    url: https://lup.lub.lu.se/student-papers/record/8900433/file/8900440.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: materials
-    format: pdf
-    language: sv
-    published_at: '2017'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-olika-utrymningsv-gars-p-verkan-p-person
-    title: Olika utrymningsvägars påverkan på personflöde och riskbild
-    url: https://lup.lub.lu.se/student-papers/record/8900493/file/8900494.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2017'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-rensk-tselr-tten-en-s-rskild-r-tt-till-f
     title: Renskötselrätten – En särskild rätt till fastighet
     url: https://lup.lub.lu.se/student-papers/record/8900676/file/8900678.pdf
@@ -329248,20 +329182,6 @@ sources:
   - id: rep-lund-student-p-byggemenskaper-i-tidiga-skeden
     title: Byggemenskaper i tidiga skeden
     url: https://lup.lub.lu.se/student-papers/record/9013022/file/9013030.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2020'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-optimering-av-k-llsortering-i-renovering
-    title: Optimering av källsortering i renoveringsprojekt- En fallstudie av renoveringsprojekt
-      hos NCC
-    url: https://lup.lub.lu.se/student-papers/record/9013024/file/9013043.pdf
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
@@ -353453,4 +353373,92 @@ sources:
       OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
       l''acceptació de les condicions d''ús establertes per la següent llicència Creative
       Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-la-arquitectura-de-las-centrales-nuclear
+    title: La arquitectura de las centrales nucleares de primera generación en España
+      (1963-1972)
+    url: https://www.tdx.cat/bitstream/10803/675416/1/TESI%20vol%201_Carlos%20Gonzalvo%20Salas.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: es
+    published_at: '2022-06-28'
+    document_type: thesis
+    persistent_id: hdl:10803/675416
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-agricultural-wastewater-treatment-by-tra
+    title: Agricultural wastewater treatment by Trametes versicolor immobilized on wood
+      in a rotating drum bioreactor
+    url: https://www.tdx.cat/bitstream/10803/688107/1/ebf1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2022-11-25'
+    document_type: thesis
+    persistent_id: hdl:10803/688107
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-sa/4.0/; http://creativecommons.'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-integrating-sustainable-development-goal
+    title: 'Integrating Sustainable Development Goals with Historic Urban Landscape
+      for Historic City Preservation: The Case of Tripoli, Lebanon'
+    url: https://www.tdx.cat/bitstream/10803/692214/1/Tesi_Hania_ElFawal.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2024-07-05'
+    document_type: thesis
+    persistent_id: hdl:10803/692214
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-sustainable-fuel-production-a-multicrite
+    title: 'Sustainable Fuel Production: A Multicriteria Analysis of Biomass and Sewage
+      Sludge Conversion Processes'
+    url: https://www.tdx.cat/bitstream/10803/692680/1/TESI%20CONFIDENCIAL%20Mostafa%20Zarandi%20.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-11-11'
+    document_type: thesis
+    persistent_id: hdl:10803/692680
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-study-on-the-gaseous-emissions-during-th
+    title: Study on the gaseous emissions during the biological treatment of sewage
+      sludge. Characterization of VOCs and odour emissions
+    url: https://www.tdx.cat/bitstream/10803/670147/1/dga1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2020-01-31'
+    document_type: thesis
+    persistent_id: hdl:10803/670147
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
     rights_verified_at: '2026-11-30'
