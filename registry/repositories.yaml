@@ -315958,19 +315958,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-numerical-analysis-of-vibrations-due-to-
-    title: Numerical analysis of vibrations due to impact pile driving
-    url: https://lup.lub.lu.se/student-papers/record/8888028/file/8888030.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: materials
-    format: pdf
-    language: en
-    published_at: '2016'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-acoustic-design-of-swimming-halls
     title: Acoustic Design of Swimming Halls
     url: https://lup.lub.lu.se/student-papers/record/8888064/file/8888065.pdf
@@ -316948,19 +316935,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-modelling-of-two-phase-flows-with-modeli
-    title: Modelling of Two-Phase Flows with Modelica
-    url: https://lup.lub.lu.se/student-papers/record/8848488/file/8859545.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: en
-    published_at: '1999'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-object-oriented-modeling-of-an-hvac-syst
     title: Object-Oriented Modeling of an HVAC System
     url: https://lup.lub.lu.se/student-papers/record/8848592/file/8859570.pdf
@@ -317563,19 +317537,6 @@ sources:
   - id: rep-lund-student-p-visualisering-av-stadsmodeller-p-webben
     title: Visualisering av stadsmodeller på webben
     url: https://lup.lub.lu.se/student-papers/record/9011205/file/9011210.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2020'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-modernisering-av-geoteknisk-hejarsonderi
-    title: Modernisering av geoteknisk hejarsondering
-    url: https://lup.lub.lu.se/student-papers/record/9012022/file/9012026.pdf
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
@@ -321553,33 +321514,6 @@ sources:
     source: repo_lund_sp
     license: unverified
     topic: urban
-    format: pdf
-    language: sv
-    published_at: '2003'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-nyt-nkande-i-tillverkningsf-retag-en-stu
-    title: Nytänkande i tillverkningsföretag - En studie av strategier, fastighetsportföljer
-      och trender
-    url: https://lup.lub.lu.se/student-papers/record/9137527/file/9138144.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2003'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-netmap-en-applikation-f-r-att-skapa-kart
-    title: NetMAP en applikation för att skapa karttjänster
-    url: https://lup.lub.lu.se/student-papers/record/9137536/file/9138148.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
     format: pdf
     language: sv
     published_at: '2003'
@@ -331578,19 +331512,6 @@ sources:
     topic: building_energy
     format: pdf
     language: en
-    published_at: '2019'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-nyproducerade-bost-ders-samband-med-pris
-    title: Nyproducerade bostäders samband med prisutvecklingen på den befintliga marknaden
-    url: https://lup.lub.lu.se/student-papers/record/8974447/file/8974448.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
     published_at: '2019'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
@@ -353447,4 +353368,89 @@ sources:
       OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
       l''acceptació de les condicions d''ús establertes per la següent llicència Creative
       Commons: http://creativecommons.org/licenses/by-sa/4.0/; http://creativecommons.'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-serviceability-behaviour-of-fibre-reinfo
+    title: Serviceability behaviour of fibre reinforced polymer reinforced concrete
+      beams
+    url: https://www.tdx.cat/bitstream/10803/7772/7/tcbp.pdf
+    source: repo_tdx
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2011-02-11'
+    document_type: thesis
+    persistent_id: hdl:10803/7772
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-analysis-of-the-fracture-properties-of-a
+    title: Analysis of the fracture properties of additively manufactured carbon fiber
+      reinforced thermoplastic composites
+    url: https://www.tdx.cat/bitstream/10803/693350/1/tjsb_20241128.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-11-28'
+    document_type: thesis
+    persistent_id: hdl:10803/693350
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-a-new-socio-ecological-integrated-analys
+    title: 'A new Socio-ecological Integrated Analysis for Agricultural Land Use Planning
+      in Metropolitan Areas: Applications for Tropical (Cali, Colombia) and Me'
+    url: https://www.tdx.cat/bitstream/10803/675095/1/mjlra1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-03-31'
+    document_type: thesis
+    persistent_id: hdl:10803/675095
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-on-building-end-to-end-driving-models-th
+    title: On building end-to-end driving models through imitation learning
+    url: https://www.tdx.cat/bitstream/10803/667238/1/feco1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-05-21'
+    document_type: thesis
+    persistent_id: hdl:10803/667238
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-11-30'
+  - id: rep-tdx-environmental-optimization-of-the-public
+    title: Environmental optimization of the public space of cities Action on urban
+      pavements and elements to support sustainable mobility
+    url: https://www.tdx.cat/bitstream/10803/283543/1/jmfm1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2014-07-18'
+    document_type: thesis
+    persistent_id: hdl:10803/283543
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
     rights_verified_at: '2026-11-30'
