@@ -199121,3 +199121,143 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by-nc-sa/4.0/
       -> cc-by-nc-sa (NC/ND Creative Commons licence)'
     rights_verified_at: '2026-11-30'
+  - id: ope-continuous-maintenance-and-the-future-foundati
+    title: Continuous maintenance and the future – Foundations and technological challenges
+    url: https://openaccess.city.ac.uk/id/eprint/22203/1/1-s2.0-S0007850616301986-main.pdf
+    source: openalex
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2016-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cirp.2016.06.006
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://openaccess.city.ac.uk/id/eprint/22203/1/1-s2.0-S0007850616301986-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cirp.2016.06.006 openalex:W2463378445
+    resolution: 'legacy: openalex location'
+  - id: ope-a-review-of-tourism-and-climate-change-mitigat
+    title: 'A review of tourism and climate change mitigation: The scales, scopes, stakeholders
+      and strategies of carbon management'
+    url: https://lnu.diva-portal.org/smash/get/diva2:1744041/FULLTEXT01
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2022-11-10'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.tourman.2022.104681
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lnu.diva-portal.org/smash/get/diva2:1744041/FULLTEXT01; version
+      submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.tourman.2022.104681 openalex:W4308886935
+    resolution: 'legacy: openalex location'
+  - id: ope-waste-effectiveness-of-the-construction-indust
+    title: 'Waste effectiveness of the construction industry: Understanding the impediments
+      and requisites for improvements'
+    url: https://eprints.leedsbeckett.ac.uk/id/eprint/3221/1/Ajayi%20et%20al%202015.pdf
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2015-08-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.resconrec.2015.06.001
+    license_evidence: no licence statement for this copy [copy https://eprints.leedsbeckett.ac.uk/id/eprint/3221/1/Ajayi%20et%20al%202015.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.resconrec.2015.06.001 openalex:W1175199023
+    resolution: 'legacy: openalex location'
+  - id: arx-cgocc-learning-cross-gaussian-dependencies-for
+    title: 'CGOcc: Learning Cross-Gaussian Dependencies for 3D Semantic Occupancy Prediction'
+    url: https://arxiv.org/pdf/2611.15692v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-11-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.15692
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.15692 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-a-comprehensive-evaluation-framework-for-conve
+    title: A Comprehensive Evaluation Framework for Conversational Home Energy Management
+      Systems
+    url: https://arxiv.org/pdf/2610.00073v2
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-04'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.00073
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.00073 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-a-spatial-analysis-of-proximity-to-the-built-e
+    title: A Spatial Analysis of Proximity to the Built Environment and Wildfire Ignition
+      Cause in the United States
+    url: https://arxiv.org/pdf/2611.17523v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.17523
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.17523 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-dysense-dynamic-spatiotemporal-energy-synthesi
+    title: 'DySENSE: Dynamic Spatiotemporal ENergy Synthesis and Emulation with Satellite
+      Imagery'
+    url: https://arxiv.org/pdf/2611.17878v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.17878
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.17878 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-generalized-hydraulic-neural-operators-turboch
+    title: Generalized hydraulic neural operators turbocharging sewer digital twins
+    url: https://arxiv.org/pdf/2611.18081v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-11-13'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.18081
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.18081 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
