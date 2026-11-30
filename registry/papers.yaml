@@ -197962,3 +197962,197 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
       -> cc-by-nc-nd (NC/ND Creative Commons licence)'
     rights_verified_at: '2026-11-30'
+  - id: ope-characterisation-of-a-novel-sustainable-wood-g
+    title: Characterisation of a novel sustainable wood-geopolymer masonry units
+    url: https://researchonline.federation.edu.au/vital/access/services/Download/vital:19829/SOURCE1
+    source: openalex
+    license: cc-by-nc-nd
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2024-09-12'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.dibe.2024.100540
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://researchonline.federation.edu.au/vital/access/services/Download/vital:19829/SOURCE1;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.dibe.2024.100540 openalex:W4402489291
+    resolution: 'legacy: openalex location'
+  - id: ope-defects-in-concrete-in-building-construction
+    title: Defects in Concrete in Building Construction
+    url: https://zenodo.org/record/7193395/files/Defects%20in%20Concrete%20in%20Building%20Construction%20-Formatted%20Paper.pdf
+    source: openalex
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2022-10-13'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.7193394
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/7193395/files/Defects%20in%20Concrete%20in%20Building%20Construction%20-Formatted%20Paper.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-11-30'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.7193394 openalex:W4306145992
+    resolution: 'legacy: openalex location'
+  - id: ope-simulation-of-the-effect-of-deck-cracking-due-
+    title: Simulation of the effect of deck cracking due to creep and shrinkage in single
+      span precast/prestressed concrete bridges
+    url: https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ucin1416233864&disposition=inline
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2014-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2227362126
+    license_evidence: no licence statement for this copy [copy https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ucin1416233864&disposition=inline;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-11-30'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2227362126
+    resolution: 'legacy: openalex location'
+  - id: arx-scenebloom-agentic-indoor-environment-generati
+    title: 'SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse
+      Layouts for Embodied Learning'
+    url: https://arxiv.org/pdf/2610.32978v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.32978
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.32978 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-a-segformer-based-model-for-spatial-daylight-f
+    title: A SegFormer-based model for spatial Daylight Factor prediction with comprehensive
+      obstruction encoding and regulatory validation
+    url: https://arxiv.org/pdf/2610.33737v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-10-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.33737
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.33737 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-explainable-geoai-for-urban-wildfire-structure
+    title: 'Explainable GeoAI for urban wildfire structure loss: vegetation and built
+      environment in the 2025 Palisades Fire'
+    url: https://arxiv.org/pdf/2608.22293v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-08-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2608.22293
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2608.22293 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+    origin_ids: doi:10.3389/frsus.2026.1975724
+  - id: arx-cut-a-wall-see-a-wall-identity-substitution-in
+    title: 'Cut a Wall, See a Wall: Identity Substitution in Occluded Point-Cloud Perception
+      for Construction Robots'
+    url: https://arxiv.org/pdf/2610.34040v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-10-25'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.34040
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.34040 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-learning-interaction-aware-path-corrections-fr
+    title: 'Learning Interaction-Aware Path Corrections from Unlabeled Trajectories:
+      A LiDAR-Based Sim-to-Real GNN Framework for Construction Robots'
+    url: https://arxiv.org/pdf/2610.34060v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-10-25'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.34060
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.34060 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-11-30'
+  - id: arx-legoocc-towards-consistent-open-vocabulary-3d-
+    title: 'LegoOcc++: Towards Consistent Open-Vocabulary 3D Occupancy Prediction'
+    url: https://arxiv.org/pdf/2610.34093v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-10-25'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.34093
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.34093 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-11-30'
+  - id: arx-differentiable-fem-versus-pinn-for-pavement-la
+    title: 'Differentiable FEM versus PINN for pavement layer inverse analysis: enforcing
+      physics as hard or soft constraints'
+    url: https://arxiv.org/pdf/2606.03210v2
+    source: arxiv
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-06-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2606.03210
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2606.03210 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
+    origin_ids: doi:10.1016/j.cacaie.2026.100251
+  - id: arx-compound-environmental-operating-stress-and-cy
+    title: 'Compound Environmental Operating Stress and Cyber-Induced Pump Disruption
+      in Water Distribution Networks: Matched Hydraulic Impacts, Service Continuit'
+    url: https://arxiv.org/pdf/2610.34670v1
+    source: arxiv
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-10-26'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2610.34670
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2610.34670 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-11-30'
