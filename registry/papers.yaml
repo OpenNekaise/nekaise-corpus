@@ -200443,3 +200443,63 @@ sources:
     rights_verified_at: '2026-12-01T03:11:17Z'
     origin_ids: doi:10.3390/su15031873 openalex:W4317423531
     resolution: 'legacy: openalex location'
+  - id: ope-engineering-characterization-and-environmental
+    title: Engineering characterization and environmental analysis of natural rubber
+      latex modified asphalt mixture
+    url: https://publications.aston.ac.uk/id/eprint/45543/1/Accepted_manuscript_Engineering_characterization_and_environmental_analysis_of_natural_latex_modified_asphalt_mixture.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-08-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2023.132970
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://publications.aston.ac.uk/id/eprint/45543/1/Accepted_manuscript_Engineering_characterization_and_environmental_analysis_of_natural_latex_modified_asphalt_mixture.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2023.132970 openalex:W4386006657
+    resolution: 'legacy: openalex location'
+  - id: ope-machine-learning-techniques-to-estimate-the-de
+    title: Machine learning techniques to estimate the degree of binder activity of
+      reclaimed asphalt pavement
+    url: https://publications.aston.ac.uk/id/eprint/43788/1/Botella2022_Article_MachineLearningTechniquesToEst.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2022-04-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1617/s11527-022-01933-9
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publications.aston.ac.uk/id/eprint/43788/1/Botella2022_Article_MachineLearningTechniquesToEst.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1617/s11527-022-01933-9 openalex:W4224032805
+    resolution: 'legacy: openalex location'
+  - id: ope-sustainable-usage-of-demolished-concrete-waste
+    title: Sustainable usage of demolished concrete waste as a sub-base material in
+      road pavement
+    url: https://www.frontiersin.org/articles/10.3389/frsus.2023.1060878/pdf
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-01-26'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/frsus.2023.1060878
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/frsus.2023.1060878/pdf
+      do not transfer to https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2023.1060878/pdf;
+      payload sha256=2d4b656706c57397873b0774b9f8ea8669b42b68a5ce2ff57f34e519528755f4;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/frsus.2023.1060878/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-01",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-01T03:56:05Z'
+    origin_ids: doi:10.3389/frsus.2023.1060878 openalex:W4318067009
+    resolution: 'legacy: openalex location'
