@@ -200976,3 +200976,40 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.apenergy.2018.02.156 openalex:W2792270834
     resolution: 'sim1: openalex location'
+  - id: ope-carbon-footprint-of-telemedicine-solutions-une
+    title: Carbon Footprint of Telemedicine Solutions - Unexplored Opportunity for Reducing
+      Carbon Emissions in the Health Sector
+    url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0105040&type=printable
+    source: openalex
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2014-09-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1371/journal.pone.0105040
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0105040&type=printable;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1371/journal.pone.0105040 openalex:W1979447023
+    resolution: 'legacy: openalex location'
+  - id: ope-a-generalizable-and-accessible-approach-to-mac
+    title: A Generalizable and Accessible Approach to Machine Learning with Global Satellite
+      Imagery
+    url: https://arxiv.org/pdf/2010.08168
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2020-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.2139/ssrn.3727121
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2010.08168;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.2139/ssrn.3727121 openalex:W3092690394
+    resolution: 'legacy: openalex location'
