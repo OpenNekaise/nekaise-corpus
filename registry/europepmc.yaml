@@ -22141,21 +22141,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-30"}'
     rights_verified_at: '2026-11-30T09:29:29Z'
-  - id: epm-pmc8626032-indoor-air-quality-including-respiratory-vir
-    title: Indoor Air Quality including Respiratory Viruses
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8626032/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-10-21'
-    document_type: journal-article
-    persistent_id: doi:10.3390/toxics9110274
-    license_evidence: 'discovery: Europe PMC search record PMC8626032 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
   - id: epm-pmc8839432-human-activity-and-motion-pattern-recognitio
     title: 'Human Activity and Motion Pattern Recognition within Indoor Environment
       Using Convolutional Neural Networks Clustering and Naive Bayes Classification '
@@ -25328,254 +25313,6 @@ sources:
       Europe PMC search record PMC7116918 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-11-30"}'
     rights_verified_at: '2026-11-30T19:17:50Z'
-  - id: epm-pmc8599141-airflow-deflectors-of-external-windowsto-ind
-    title: 'Airflow deflectors of external windowsto induce ventilation: Towards COVID-19
-      prevention and control'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8599141/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-18'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scs.2021.103548
-    license_evidence: 'discovery: Europe PMC search record PMC8599141 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8579709-archabm-an-agent-based-simulator-of-human-in
-    title: 'ArchABM: An agent-based simulator of human interaction with the built environment.
-      CO2 and viral load analysis for indoor air quality'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8579709/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-10'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2021.108495
-    license_evidence: 'discovery: Europe PMC search record PMC8579709 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8577804-study-on-the-impact-of-parallel-jet-spacing
-    title: Study on the impact of parallel jet spacing on the performance of multi-jet
-      stratum ventilation
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8577804/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-09'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.apenergy.2021.118135
-    license_evidence: 'discovery: Europe PMC search record PMC8577804 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8583336-spatial-variations-of-indoor-air-chemicals-i
-    title: Spatial Variations of Indoor Air Chemicals in an Apartment Unit and Personal
-      Exposure of Residents
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8583336/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph182111511
-    license_evidence: 'discovery: Europe PMC search record PMC8583336 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8576445-characterization-of-indoor-arenas-through-an
-    title: Characterization of indoor arenas through an anonymous survey
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8576445/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-10-09'
-    document_type: journal-article
-    persistent_id: doi:10.1093/tas/txab198
-    license_evidence: 'discovery: Europe PMC search record PMC8576445 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8588250-monitoring-and-assessment-of-indoor-environm
-    title: Monitoring and Assessment of Indoor Environmental Conditions after the Implementation
-      of COVID-19-Based Ventilation Strategies in an Educational Build
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8588250/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-10-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21217223
-    license_evidence: 'discovery: Europe PMC search record PMC8588250 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8620772-improving-the-indoor-air-quality-in-nursery
-    title: Improving the Indoor Air Quality in Nursery Buildings in United Arab Emirates
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8620772/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph182212091
-    license_evidence: 'discovery: Europe PMC search record PMC8620772 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8624555-indoor-air-quality-prior-to-and-following-sc
-    title: Indoor Air Quality Prior to and Following School Building Renovation in a
-      Mid-Atlantic School District
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8624555/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph182212149
-    license_evidence: 'discovery: Europe PMC search record PMC8624555 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8657112-research-on-best-solution-for-improving-indo
-    title: Research on Best Solution for Improving Indoor Air Quality and Reducing Energy
-      Consumption in a High-Risk Radon Dwelling from Romania
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8657112/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph182312482
-    license_evidence: 'discovery: Europe PMC search record PMC8657112 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8695129-ventilation-conditions-and-their-influence-o
-    title: Ventilation conditions and their influence on thermal comfort in examination
-      classrooms in times of COVID-19. A case study in a Spanish area with Medi
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8695129/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-12-23'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.ijheh.2021.113910
-    license_evidence: 'discovery: Europe PMC search record PMC8695129 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8701000-exoskeletons-and-exosuits-could-benefit-from
-    title: Exoskeletons and Exosuits Could Benefit from Mode-Switching Body Interfaces
-      That Loosen/Tighten to Improve Thermal Comfort
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8701000/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-12-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph182413115
-    license_evidence: 'discovery: Europe PMC search record PMC8701000 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8707019-fast-and-environment-friendly-gc-ms-method-f
-    title: Fast and Environment-Friendly GC-MS Method for Eleven Organophosphorus Flame
-      Retardants in Indoor Air, Dust, and Skin Wipes
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8707019/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-12-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/toxics9120350
-    license_evidence: 'discovery: Europe PMC search record PMC8707019 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8748225-an-improved-numerical-model-for-epidemic-tra
-    title: An improved numerical model for epidemic transmission and infection risks
-      assessment in indoor environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8748225/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-01-11'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.jaerosci.2021.105943
-    license_evidence: 'discovery: Europe PMC search record PMC8748225 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8751072-negative-ion-purifier-effects-on-indoor-part
-    title: Negative Ion Purifier Effects on Indoor Particulate Dosage to Small Airways
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8751072/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-12-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph19010264
-    license_evidence: 'discovery: Europe PMC search record PMC8751072 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8749676-haptic-feedback-to-assist-blind-people-in-in
-    title: Haptic Feedback to Assist Blind People in Indoor Environment Using Vibration
-      Patterns
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8749676/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-01-04'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s22010361
-    license_evidence: 'discovery: Europe PMC search record PMC8749676 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8746795-a-study-on-the-temperature-profile-of-bifurc
-    title: A study on the temperature profile of bifurcation tunnel fire under natural
-      ventilation
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8746795/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-01-10'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0262546
-    license_evidence: 'discovery: Europe PMC search record PMC8746795 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
   - id: epm-pmc8776238-the-association-between-exposure-to-resident
     title: The Association between Exposure to Residential Indoor Volatile Organic Compounds
       and Measures of Central Arterial Stiffness in Healthy Middle-Aged Me
@@ -29506,22 +29243,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T00:13:58Z'
-  - id: epm-pmc8770406-assessment-of-bio-contaminants-during-covid
-    title: Assessment of bio-contaminants during COVID-19 outbreak from the indoor environment
-      of Hail city, Kingdom of Saudi Arabia
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8770406/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2020-01-01'
-    document_type: journal-article
-    persistent_id: doi:10.6026/97320630017541
-    license_evidence: 'discovery: Europe PMC search record PMC8770406 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc8880710-comprehensive-health-risk-assessment-of-micr
     title: Comprehensive health risk assessment of microbial indoor air quality in microenvironments
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8880710/fullTextXML
@@ -30236,65 +29957,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1016/j.jclepro.2022.131726
     license_evidence: 'discovery: Europe PMC search record PMC9006753 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc8769563-respiratory-pandemic-and-indoor-aeraulics-of
-    title: Respiratory pandemic and indoor aeraulics of classrooms
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8769563/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-01-19'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2022.108756
-    license_evidence: 'discovery: Europe PMC search record PMC8769563 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc8755452-study-on-residential-environment-and-workers
-    title: Study on residential environment and workers' personality traits on productivity
-      while working from home
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8755452/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-01-13'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2022.108787
-    license_evidence: 'discovery: Europe PMC search record PMC8755452 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc8719922-profiling-office-workers-based-on-their-self
-    title: Profiling office workers based on their self-reported preferences of indoor
-      environmental quality and psychosocial comfort at their workplace during C
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8719922/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-01-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2021.108742
-    license_evidence: 'discovery: Europe PMC search record PMC8719922 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc8577817-influence-of-ambient-conditions-on-evaporati
-    title: Influence of ambient conditions on evaporation and transport of respiratory
-      droplets in indoor environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8577817/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-11-09'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC8577817 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-01'
   - id: epm-pmc9779557-effects-of-radiant-floor-heating-integrated
@@ -32679,22 +32341,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T04:47:55Z'
-  - id: epm-pmc7615513-remote-sensing-of-indoor-thermal-environment
-    title: Remote sensing of indoor thermal environment from outside the building through
-      window opening gap by using infrared camera
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7615513/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2023-05-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.enbuild.2023.112975
-    license_evidence: 'discovery: Europe PMC search record PMC7615513 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc12064036-a-study-on-the-spatial-form-of-traditional-v
     title: 'A Study on the spatial form of traditional villages in jiangnan region of
       china from the perspective of human thermal comfort: A case study of nanjing'
@@ -36619,22 +36265,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T14:34:13Z'
-  - id: epm-pmc4507602-estimation-of-prestress-force-distribution-i
-    title: Estimation of Prestress Force Distribution in the Multi-Strand System of
-      Prestressed Concrete Structures
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4507602/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2015-06-15'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s150614079
-    license_evidence: 'discovery: Europe PMC search record PMC4507602 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc13481836-effectiveness-of-enhanced-filtration-interve
     title: Effectiveness of enhanced filtration interventions for improving indoor air
       quality in child-serving facilities
@@ -38872,6 +38502,387 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15207178
     license_evidence: 'discovery: Europe PMC search record PMC9610073 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9611331-prediction-of-corrosion-induced-longitudinal
+    title: Prediction of Corrosion-Induced Longitudinal Cracking Time of Concrete Cover
+      Surface of Reinforced Concrete Structures under Load
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9611331/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15207395
+    license_evidence: 'discovery: Europe PMC search record PMC9611331 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9611893-basalt-fibers-reinforced-concrete-strength-a
+    title: 'Basalt Fibers Reinforced Concrete: Strength and Failure Modes'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9611893/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15207350
+    license_evidence: 'discovery: Europe PMC search record PMC9611893 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9612343-research-on-the-behavior-of-stiffening-walls
+    title: Research on the Behavior of Stiffening Walls in Single-Storey Buildings Made
+      of Autoclaved Aerated Concrete (AAC) Masonry Units
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9612343/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15207404
+    license_evidence: 'discovery: Europe PMC search record PMC9612343 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9637624-seismic-collapse-risk-of-rc-timber-hybrid-bu
+    title: Seismic collapse risk of RC-timber hybrid building with different energy
+      dissipation connections considering NBCC 2020 hazard
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9637624/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-06'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s43065-022-00061-6
+    license_evidence: 'discovery: Europe PMC search record PMC9637624 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9653984-prediction-of-structural-behavior-of-continu
+    title: Prediction of Structural Behavior of Continuous Reinforced Concrete Beams
+      with Hybrid CFRP-Steel Bars
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9653984/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15217542
+    license_evidence: 'discovery: Europe PMC search record PMC9653984 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9654583-embedded-sensors-for-structural-health-monit
+    title: 'Embedded Sensors for Structural Health Monitoring: Methodologies and Applications
+      Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9654583/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22218320
+    license_evidence: 'discovery: Europe PMC search record PMC9654583 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9655486-effects-of-fiber-and-surface-treatment-on-ai
+    title: Effects of Fiber and Surface Treatment on Airport Pavement Concrete against
+      Freeze-Thawing and Salt Freezing
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9655486/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15217528
+    license_evidence: 'discovery: Europe PMC search record PMC9655486 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9656631-experimental-study-on-seismic-performance-of
+    title: Experimental Study on Seismic Performance of Precast Columns Repaired with
+      CFRP Fabrics
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9656631/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15217443
+    license_evidence: 'discovery: Europe PMC search record PMC9656631 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9657066-dynamic-compression-mechanical-properties-of
+    title: Dynamic Compression Mechanical Properties of Polyoxymethylene-Fiber-Reinforced
+      Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9657066/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15217784
+    license_evidence: 'discovery: Europe PMC search record PMC9657066 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9657925-efficacy-and-damage-diagnosis-of-reinforced
+    title: Efficacy and Damage Diagnosis of Reinforced Concrete Columns and Joints Strengthened
+      with FRP Ropes Using Piezoelectric Transducers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9657925/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22218294
+    license_evidence: 'discovery: Europe PMC search record PMC9657925 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9658251-finite-element-modelling-of-corrosion-damage
+    title: Finite Element Modelling of Corrosion-Damaged RC Beams Strengthened Using
+      the UHPC Layers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9658251/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15217606
+    license_evidence: 'discovery: Europe PMC search record PMC9658251 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9684428-deep-neural-network-based-structural-health
+    title: Deep neural network-based structural health monitoring technique for real-time
+      crack detection and localization using strain gauge sensors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9684428/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-23'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-022-24269-4
+    license_evidence: 'discovery: Europe PMC search record PMC9684428 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9692800-evaluating-the-influence-of-elevated-tempera
+    title: Evaluating the Influence of Elevated Temperature on Compressive Strength
+      of Date-Palm-Fiber-Reinforced Concrete Using Response Surface Methodology
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9692800/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15228129
+    license_evidence: 'discovery: Europe PMC search record PMC9692800 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9695130-finite-element-model-updating-of-rc-bridge-s
+    title: 'Finite Element Model Updating of RC Bridge Structure with Static Load Testing:
+      A Case Study of Vietnamese ThiThac Bridge in Coastal and Marine Environ'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9695130/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22228884
+    license_evidence: 'discovery: Europe PMC search record PMC9695130 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9695209-fiber-bragg-grating-sensors-for-reinforcing
+    title: Fiber Bragg Grating Sensors for Reinforcing Bar Slippage Detection and Bond-Slip
+      Gradient Characterization
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9695209/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22228866
+    license_evidence: 'discovery: Europe PMC search record PMC9695209 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9696508-the-smart-nervous-system-for-cracked-concret
+    title: 'The Smart Nervous System for Cracked Concrete Structures: Theory, Design,
+      Research, and Field Proof of Monolithic DFOS-Based Sensors'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9696508/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22228713
+    license_evidence: 'discovery: Europe PMC search record PMC9696508 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9697015-the-typical-damage-form-and-mechanism-of-a-r
+    title: The Typical Damage Form and Mechanism of a Railway Prestressed Concrete Sleeper
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9697015/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15228074
+    license_evidence: 'discovery: Europe PMC search record PMC9697015 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9697860-design-of-performance-based-concrete-using-s
+    title: Design of Performance-Based Concrete Using Sand Reclaimed from Construction
+      and Demolition Waste-Comparative Study of Czechia and India
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9697860/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15227873
+    license_evidence: 'discovery: Europe PMC search record PMC9697860 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9698580-application-of-edge-computing-in-structural
+    title: Application of Edge Computing in Structural Health Monitoring of Simply Supported
+      PCI Girder Bridges
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9698580/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22228711
+    license_evidence: 'discovery: Europe PMC search record PMC9698580 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9699293-wireless-temperature-relative-humidity-and-o
+    title: Wireless Temperature, Relative Humidity and Occupancy Monitoring System for
+      Investigating Overheating in Buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9699293/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22228638
+    license_evidence: 'discovery: Europe PMC search record PMC9699293 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9705786-on-the-application-of-population-based-struc
+    title: On the application of population-based structural health monitoring in aerospace
+      engineering
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9705786/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-15'
+    document_type: journal-article
+    persistent_id: doi:10.3389/frobt.2022.840058
+    license_evidence: 'discovery: Europe PMC search record PMC9705786 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9732121-structural-performance-of-plastic-block-maso
+    title: Structural performance of plastic block masonry unit
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9732121/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2022.e11112
+    license_evidence: 'discovery: Europe PMC search record PMC9732121 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9735869-use-of-municipal-solid-waste-incineration-fl
+    title: Use of Municipal Solid Waste Incineration Fly Ash in Geopolymer Masonry Mortar
+      Manufacturing
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9735869/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-12-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15238689
+    license_evidence: 'discovery: Europe PMC search record PMC9735869 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9736307-strength-frost-resistance-and-resistance-to
+    title: Strength, Frost Resistance, and Resistance to Acid Attacks on Fiber-Reinforced
+      Concrete for Industrial Floors and Road Pavements with Steel and Polypr
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9736307/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-11-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15238339
+    license_evidence: 'discovery: Europe PMC search record PMC9736307 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-01'
