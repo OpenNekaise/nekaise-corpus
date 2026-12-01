@@ -200503,3 +200503,59 @@ sources:
     rights_verified_at: '2026-12-01T03:56:05Z'
     origin_ids: doi:10.3389/frsus.2023.1060878 openalex:W4318067009
     resolution: 'legacy: openalex location'
+  - id: ope-behaviour-of-different-types-of-fibre-reinforc
+    title: Behaviour of different types of fibre reinforced concrete without admixture
+    url: https://pure.coventry.ac.uk/ws/files/11017833/Saidani_et_al_manuscript_final_accepted_version.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2016-02-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2016.01.041
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://pure.coventry.ac.uk/ws/files/11017833/Saidani_et_al_manuscript_final_accepted_version.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.engstruct.2016.01.041 openalex:W2274634827
+    resolution: 'legacy: openalex location'
+  - id: ope-thermal-cycling-effects-on-the-durability-of-a
+    title: Thermal cycling effects on the durability of a pultruded GFRP material for
+      off-shore civil engineering structures
+    url: https://purehost.bath.ac.uk/ws/files/145218420/1_s2.0_S0263822316306274_main.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2016-06-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.compstruct.2016.05.085
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://purehost.bath.ac.uk/ws/files/145218420/1_s2.0_S0263822316306274_main.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.compstruct.2016.05.085 openalex:W2416418414
+    resolution: 'legacy: openalex location'
+  - id: ope-fatigue-design-criteria-for-strengthening-meta
+    title: Fatigue design criteria for strengthening metallic beams with bonded CFRP
+      plates
+    url: https://researchmgt.monash.edu/ws/files/390173451/3562459_oa.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2015-08-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2015.07.048
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://researchmgt.monash.edu/ws/files/390173451/3562459_oa.pdf; version
+      publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.engstruct.2015.07.048 openalex:W1414294152
+    resolution: 'legacy: openalex location'
