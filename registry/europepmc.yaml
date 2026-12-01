@@ -34114,86 +34114,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T07:01:31Z'
-  - id: epm-pmc12064696-indoor-environmental-quality-assessment-of-n
-    title: Indoor environmental quality assessment of naturally-ventilated school classrooms
-      within a dense arid urban setting of Cairo, Egypt
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12064696/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2025-05-09'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-98602-y
-    license_evidence: 'discovery: Europe PMC search record PMC12064696 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc11744389-indoor-environment-and-health-effects-protoc
-    title: 'Indoor Environment and Health Effects: Protocol of an Exploratory Panel
-      Study among Young Adults in China (China IEHE Study)'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11744389/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2024-07-11'
-    document_type: journal-article
-    persistent_id: doi:10.1021/envhealth.4c00051
-    license_evidence: 'discovery: Europe PMC search record PMC11744389 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc12689818-micro-scale-city-wide-analysis-of-outdoor-th
-    title: 'Micro-scale, city-wide analysis of outdoor thermal comfort during heatwaves
-      in high latitude cities: influence of building geometry and vegetation'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12689818/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2025-09-22'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s00484-025-03030-2
-    license_evidence: 'discovery: Europe PMC search record PMC12689818 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc12694796-an-integrated-risk-assessment-model-for-indo
-    title: An integrated risk assessment model for indoor air quality impacts on museum
-      exhibits and human health using microclimatic indices and AgNPs treatment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12694796/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2025-12-10'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0336594
-    license_evidence: 'discovery: Europe PMC search record PMC12694796 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc12701073-courtyard-design-for-energy-efficiency-and-t
-    title: 'Courtyard design for energy efficiency and thermal comfort: machine learning
-      insights across hot and warm climates'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12701073/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2025-12-11'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-32297-z
-    license_evidence: 'discovery: Europe PMC search record PMC12701073 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc12657039-a-novel-thermal-comfort-model-for-older-adul
     title: A novel thermal comfort model for older adults - development and validation
       of the COMFA-OA model
@@ -34223,22 +34143,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/s25247567
     license_evidence: 'discovery: Europe PMC search record PMC12737076 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc12734227-indoor-airborne-vocs-from-water-based-coatin
-    title: 'Indoor Airborne VOCs from Water-Based Coatings: Transfer Dynamics and Health
-      Implications'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12734227/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2025-12-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/jox15060197
-    license_evidence: 'discovery: Europe PMC search record PMC12734227 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-01'
@@ -34826,22 +34730,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC13013707 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc11998926-impact-of-wildfire-smoke-pm2-5-on-indoor-air
-    title: Impact of Wildfire Smoke PM2.5 on Indoor Air Quality of Public Buildings
-      on a University Campus
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11998926/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2025-03-26'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsestair.4c00342
-    license_evidence: 'discovery: Europe PMC search record PMC11998926 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
     rights_verified_at: '2026-12-01'
   - id: epm-pmc13029552-room-temperature-air-only-catalytic-oxidatio
     title: 'Room-Temperature Air-Only Catalytic Oxidation of Indoor Volatile Organic
@@ -35477,3 +35365,149 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T09:13:05Z'
+  - id: epm-pmc12064696-indoor-environmental-quality-assessment-of-n
+    title: Indoor environmental quality assessment of naturally-ventilated school classrooms
+      within a dense arid urban setting of Cairo, Egypt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12064696/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2025-05-09'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-98602-y
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=876144211659775623c0b913a604dd3669e74d7cd4658d133489609a63c21640;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12064696 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:51:29Z'
+  - id: epm-pmc11744389-indoor-environment-and-health-effects-protoc
+    title: 'Indoor Environment and Health Effects: Protocol of an Exploratory Panel
+      Study among Young Adults in China (China IEHE Study)'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11744389/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2024-07-11'
+    document_type: journal-article
+    persistent_id: doi:10.1021/envhealth.4c00051
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Permits non-commercial access
+      and re-use, provided that author attribution and integrity are maintained; but
+      does not permit creation of adaptations or other derivative works (https://creativecommons.;
+      payload sha256=f962bcf8581d8631c831186be0c421286f77707efe0074b298c1afebf99a2915;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11744389 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:50:25Z'
+  - id: epm-pmc12689818-micro-scale-city-wide-analysis-of-outdoor-th
+    title: 'Micro-scale, city-wide analysis of outdoor thermal comfort during heatwaves
+      in high latitude cities: influence of building geometry and vegetation'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12689818/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2025-09-22'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s00484-025-03030-2
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1d34b43707e25681ee756be767661cee6f35d710ce07e4c27ce584b19c21d1c8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12689818 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:52:38Z'
+  - id: epm-pmc12694796-an-integrated-risk-assessment-model-for-indo
+    title: An integrated risk assessment model for indoor air quality impacts on museum
+      exhibits and human health using microclimatic indices and AgNPs treatment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12694796/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2025-12-10'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0336594
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e7a2fda91397d825e84867574685a75fd392b4b3f7ad9d4bdf00788d78687c73;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12694796 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:52:51Z'
+  - id: epm-pmc12701073-courtyard-design-for-energy-efficiency-and-t
+    title: 'Courtyard design for energy efficiency and thermal comfort: machine learning
+      insights across hot and warm climates'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12701073/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2025-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-32297-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=4c2df828ec9a724b035ca463335498d28e73b92130b8c2d84706f0203ea6e08f;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12701073 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:53:11Z'
+  - id: epm-pmc12734227-indoor-airborne-vocs-from-water-based-coatin
+    title: 'Indoor Airborne VOCs from Water-Based Coatings: Transfer Dynamics and Health
+      Implications'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12734227/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2025-12-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/jox15060197
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f72e85716f8b098631670a08c9af3fbbca0e4e81e4904ef938ef0fbe3d7c5200;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12734227 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:53:37Z'
+  - id: epm-pmc11998926-impact-of-wildfire-smoke-pm2-5-on-indoor-air
+    title: Impact of Wildfire Smoke PM2.5 on Indoor Air Quality of Public Buildings
+      on a University Campus
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11998926/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2025-03-26'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsestair.4c00342
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Permits non-commercial access
+      and re-use, provided that author attribution and integrity are maintained; but
+      does not permit creation of adaptations or other derivative works (https://creativecommons.;
+      payload sha256=c86cd0f0098dc17613e260c9969c457cd4b6531518b17a06b1abd0c4a6cdecf5;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11998926 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T09:50:57Z'
