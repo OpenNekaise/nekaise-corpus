@@ -14306,20 +14306,6 @@ sources:
     license_evidence: OSTI Technical Report full text; the OSTI record states no rights
       and OSTI distinguishes public access from public domain (osti.gov/disclaim)
     rights_verified_at: '2026-12-01'
-  - id: osa-2020-leadership-agenda-for-existing-commercial-and-m
-    title: 2020 Leadership Agenda for Existing Commercial and Multifamily Buildings
-    url: https://www.osti.gov/servlets/purl/1332063
-    source: osti_aec
-    license: unverified
-    topic: standards_protocols
-    format: pdf
-    language: en
-    published_at: '2016-01-21'
-    document_type: technical-report
-    persistent_id: doi:10.2172/1332063
-    license_evidence: OSTI Technical Report full text; the OSTI record states no rights
-      and OSTI distinguishes public access from public domain (osti.gov/disclaim)
-    rights_verified_at: '2026-12-01'
   - id: osa-seismic-risks-to-buildings-in-the-san-francisco-bay-
     title: Seismic risks to buildings in the San Francisco Bay Area predicted by broadband
       physics-based M7.0 Hayward Fault rupture simulations
@@ -15025,4 +15011,66 @@ sources:
     persistent_id: doi:10.2172/1217875
     license_evidence: OSTI Technical Report full text; the OSTI record states no rights
       and OSTI distinguishes public access from public domain (osti.gov/disclaim)
+    rights_verified_at: '2026-12-01'
+  - id: osa-electrothermally-driven-reconfiguration-of-microrobo
+    title: Electrothermally Driven Reconfiguration of Microrobotic Beam Structures for
+      the ChipSail System
+    url: https://www.osti.gov/servlets/purl/1989628
+    source: osti_aec
+    license: publisher-oa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-04-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/mi14040831
+    license_evidence: 'OSTI DOE PAGES accepted manuscript of a journal article (Micromachines):
+      free to read under the DOE Public Access Plan; publisher copyright, no reuse licence'
+    rights_verified_at: '2026-12-01'
+  - id: osa-mainstream-nitrogen-removal-from-low-temperature-and
+    title: Mainstream nitrogen removal from low temperature and low ammonium strength
+      municipal wastewater using hydrogel-encapsulated comammox and anammox
+    url: https://www.osti.gov/servlets/purl/2421576
+    source: osti_aec
+    license: publisher-oa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-07-04'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.watres.2023.120303
+    license_evidence: 'OSTI DOE PAGES accepted manuscript of a journal article (Water
+      Research): free to read under the DOE Public Access Plan; publisher copyright,
+      no reuse licence'
+    rights_verified_at: '2026-12-01'
+  - id: osa-final-technical-report-for-centria-s-energypeak-buil
+    title: Final Technical Report for CENTRIA's EnergyPeak Building Integrated Photovoltaics
+      ( BIPV ) for Standing Seam Metal Roofing Project (DE-FG36-08GO88131)
+    url: https://www.osti.gov/servlets/purl/1361041
+    source: osti_aec
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2010-07-31'
+    document_type: technical-report
+    persistent_id: doi:10.2172/1361041
+    license_evidence: OSTI Technical Report full text; the OSTI record states no rights
+      and OSTI distinguishes public access from public domain (osti.gov/disclaim)
+    rights_verified_at: '2026-12-01'
+  - id: osa-building-intermixed-donor-acceptor-architectures-for
+    title: Building intermixed donor–acceptor architectures for water-processable organic
+      photovoltaics
+    url: https://www.osti.gov/servlets/purl/1603507
+    source: osti_aec
+    license: publisher-oa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-02-19'
+    document_type: journal-article
+    persistent_id: doi:10.1039/c8cp07137c
+    license_evidence: 'OSTI DOE PAGES accepted manuscript of a journal article (Physical
+      Chemistry Chemical Physics. PCCP): free to read under the DOE Public Access Plan;
+      publisher copyright, no reuse licence'
     rights_verified_at: '2026-12-01'
