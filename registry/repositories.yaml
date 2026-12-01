@@ -308626,20 +308626,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-studie-om-en-f-rb-ttrad-taluppfattning-i
-    title: Studie om en förbättrad taluppfattning i klassrum med avseende på barn med
-      cochleaimplantat
-    url: https://lup.lub.lu.se/student-papers/record/8958421/file/8962943.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2018'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-relationship-between-shear-wave-velocity
     title: Relationship between Shear-Wave Velocity and Consolidation Parameters of
       Peat
@@ -317109,19 +317095,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-taluppfattbarhet-f-r-utrymningslarm
-    title: Taluppfattbarhet för utrymningslarm
-    url: https://lup.lub.lu.se/student-papers/record/9001462/file/9001527.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2020'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-kommunikation-mellan-brukare-och-bygg-pr
     title: Kommunikation mellan brukare och (bygg)projektorganisationen i tidig planering
     url: https://lup.lub.lu.se/student-papers/record/9001477/file/9001480.pdf
@@ -321162,19 +321135,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-sveriges-hyresfastigheter
-    title: Sveriges hyresfastigheter
-    url: https://lup.lub.lu.se/student-papers/record/9137405/file/9138420.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '1999'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-tv-ngsf-rv-rv-av-fast-egendom-en-j-mf-re
     title: Tvångsförvärv av fast egendom - en jämförelse mellan olika förfaranden
     url: https://lup.lub.lu.se/student-papers/record/9137416/file/9138423.pdf
@@ -321198,19 +321158,6 @@ sources:
     format: pdf
     language: sv
     published_at: '2000'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-swepol-link-tillst-ndsprocesserna
-    title: SWEPOL LINK - tillståndsprocesserna
-    url: https://lup.lub.lu.se/student-papers/record/9137484/file/9138125.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2002'
     document_type: thesis
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
@@ -321576,19 +321523,6 @@ sources:
     source: repo_lund_sp
     license: unverified
     topic: urban
-    format: pdf
-    language: sv
-    published_at: '2006'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-svenska-reits-behov-och-f-ruts-ttningar-
-    title: Svenska REITs - Behov och förutsättningar för ett införande
-    url: https://lup.lub.lu.se/student-papers/record/9137661/file/9138200.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
     format: pdf
     language: sv
     published_at: '2006'
@@ -353515,3 +353449,160 @@ sources:
       persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
       en'
     rights_verified_at: '2026-11-30'
+  - id: rep-tdx-architecturally-integrated-smart-solar-c
+    title: Architecturally Integrated Smart Solar Concentrators for Zero-Energy Buildings
+    url: https://www.tdx.cat/bitstream/10803/695021/4/Tsmb1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-06-26'
+    document_type: thesis
+    persistent_id: hdl:10803/695021
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-computational-analogies-of-biological-sy
+    title: Computational analogies of biological systems applied for novel construction
+      processes
+    url: https://www.tdx.cat/bitstream/10803/668432/1/Tesis%20Effimia%20Giannopoulou.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-12-13'
+    document_type: thesis
+    persistent_id: hdl:10803/668432
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-integration-of-polygeneration-systems-in
+    title: Integration of polygeneration systems in low-temperature district heating
+      and cooling networks
+    url: https://www.tdx.cat/bitstream/10803/687280/1/TESI%20Jimmy%20Barco%20Burgos.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2022-11-09'
+    document_type: thesis
+    persistent_id: hdl:10803/687280
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-photo-fenton-and-slow-sand-filtration-co
+    title: Photo-Fenton and Slow Sand Filtration coupling for hydroponics water reuse
+    url: https://www.tdx.cat/bitstream/10803/128571/1/MMMR_1de4.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2013-10-11'
+    document_type: thesis
+    persistent_id: hdl:10803/128571
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-computer-science-applied-to-architecture
+    title: 'Computer Science Applied to Architecture: Multidimensional Architecture
+      of Information: E xpanding Systems of Representation and Computational Signifi'
+    url: https://www.tdx.cat/bitstream/10803/675513/1/Tesis%20Pablo%20Lorenzo-Eiroa.pdf
+    source: repo_tdx
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2022-06-27'
+    document_type: thesis
+    persistent_id: hdl:10803/675513
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-design-construction-and-characterization
+    title: Design, Construction and Characterization of Holographic Optical Elements
+      for Building-Integrated Concentrating Photovoltaics
+    url: https://www.tdx.cat/bitstream/10803/669230/3/Tjms1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-03-29'
+    document_type: thesis
+    persistent_id: hdl:10803/669230
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-structural-analysis-and-segmentation-of-
+    title: Structural analysis and segmentation of music signals
+    url: https://www.tdx.cat/bitstream/10803/7544/1/tbso.pdf
+    source: repo_tdx
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2007-02-21'
+    document_type: thesis
+    persistent_id: hdl:10803/7544
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-assessment-of-wastewater-phytotechnologi
+    title: Assessment of wastewater phytotechnologies for the attenuation of emerging
+      organic contaminants and development of innovative analytical methods for t
+    url: https://www.tdx.cat/bitstream/10803/403494/4/tagr1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2016-09-23'
+    document_type: thesis
+    persistent_id: hdl:10803/403494
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-study-of-total-ammoniacal-nitrogen-recov
+    title: 'Study of total ammoniacal nitrogen recovery from wastewater using membrane-based
+      processes: forward osmosis, reverse osmosis and nanofiltration'
+    url: https://www.tdx.cat/bitstream/10803/696136/1/SS_PhD-THESIS.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2025-11-21'
+    document_type: thesis
+    persistent_id: hdl:10803/696136
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/4.0/; http://creativecommo'
+    rights_verified_at: '2026-12-01'
