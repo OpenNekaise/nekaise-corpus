@@ -320055,20 +320055,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-totalentreprenader-ur-konsultens-synvink
-    title: Totalentreprenader ur konsultens synvinkel inom järnvägsbranschen - Hur fungerar
-      arbetet i en totalentreprenad i praktiken?
-    url: https://lup.lub.lu.se/student-papers/record/9131694/file/9131699.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: infrastructure
-    format: pdf
-    language: sv
-    published_at: '2023'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-the-effect-of-furniture-on-room-acoustic
     title: The effect of furniture on room acoustic parameters and its dependence on
       the sound absorbing properties of the ceiling
@@ -321306,19 +321292,6 @@ sources:
     license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
       states no rights; the full text is openly downloadable, no reuse licence is given
     rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-the-land-administration-system-and-the-c
-    title: The land administration system and the credit market in Zambia
-    url: https://lup.lub.lu.se/student-papers/record/9137580/file/9138166.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2004'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
   - id: rep-lund-student-p-allm-nna-omr-den-vid-nyexploatering-f-r-
     title: Allmänna områden vid nyexploatering för bostäder - juridiska lösningar, kostnad
       och nytta
@@ -321337,19 +321310,6 @@ sources:
     title: Utveckling av geografiska webbapplikationer i mjuka förvaltningar - en fallstudie
       i Malmö stad
     url: https://lup.lub.lu.se/student-papers/record/9137593/file/9138173.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2005'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-tillbeh-r-p-industrifastighet
-    title: Tillbehör på industrifastighet
-    url: https://lup.lub.lu.se/student-papers/record/9137596/file/9138174.pdf
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
@@ -323044,19 +323004,6 @@ sources:
     source: repo_lund_sp
     license: unverified
     topic: structures_civil
-    format: pdf
-    language: sv
-    published_at: '2013'
-    document_type: thesis
-    license_evidence: Lund University Publications - Student Papers (LUP-SP) OAI record
-      states no rights; the full text is openly downloadable, no reuse licence is given
-    rights_verified_at: '2026-11-29'
-  - id: rep-lund-student-p-the-subdivision-and-amalgamation-procedu
-    title: The Subdivision and Amalgamation Procedure in Sri Lanka
-    url: https://lup.lub.lu.se/student-papers/record/9138017/file/9138344.pdf
-    source: repo_lund_sp
-    license: unverified
-    topic: construction
     format: pdf
     language: sv
     published_at: '2013'
@@ -353644,4 +353591,90 @@ sources:
       i la seva utilització ha de respectar els drets de la persona autora. Pot ser
       utilitzada per a consulta o estudi personal, així com en activitats o materials
       d'''
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-taking-advantage-of-autotrophic-nitrogen
+    title: 'Taking advantage of autotrophic nitrogen removal: potassium and phosphorus
+      recovery from municipal wastewater'
+    url: https://www.tdx.cat/bitstream/10803/667585/2/tsj_20190429.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2019-04-29'
+    document_type: thesis
+    persistent_id: hdl:10803/667585
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. L''accés als continguts d''aquesta tesi doctoral
+      i la seva utilització ha de respectar els drets de la persona autora. Pot ser
+      utilitzada per a consulta o estudi personal, així com en activitats o materials
+      d'''
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-unconscious-architecture
+    title: Unconscious Architecture
+    url: https://www.tdx.cat/bitstream/10803/698392/1/Tesi_Oleg%20Kvashuk.pdf
+    source: repo_tdx
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-07-28'
+    document_type: thesis
+    persistent_id: hdl:10803/698392
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: https://creativecommons.org/licenses/by-nc-nd/4.0/; https://creativecom'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-a-contribution-to-resource-recovery-from
+    title: A contribution to resource recovery from wastewater. Anaerobic processes
+      for organic matter and nitrogen treatment
+    url: https://www.tdx.cat/bitstream/10803/346348/1/NBO_PhD_THESIS.pdf
+    source: repo_tdx
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2015-10-16'
+    document_type: thesis
+    persistent_id: hdl:10803/346348
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-nd/3.0/es/; http://creativeco'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-sustainable-industrialized-house-buildin
+    title: Sustainable industrialized house-building design customization under costs
+      and environmental criteria
+    url: https://www.tdx.cat/bitstream/10803/689928/2/Tamf1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-10-07'
+    document_type: thesis
+    persistent_id: hdl:10803/689928
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: ADVERTIMENT. Tots els drets reservats. L''accés als continguts
+      d''aquesta tesi doctoral i la seva utilització ha de respectar els drets de la
+      persona autora. Pot ser utilitzada per a consulta o estudi personal, així com
+      en'
+    rights_verified_at: '2026-12-01'
+  - id: rep-tdx-thermal-energy-storage-in-buildings-thro
+    title: Thermal energy storage in buildings through phase change materials (PCM)
+      incorporation for heating and cooling purposes
+    url: https://www.tdx.cat/bitstream/10803/398840/5/Tlnf1de1.pdf
+    source: repo_tdx
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2016-10-07'
+    document_type: thesis
+    persistent_id: hdl:10803/398840
+    license_evidence: 'TDX - Tesis Doctorals en Xarxa (Catalan and Spanish universities)
+      OAI record rights: L''accés als continguts d''aquesta tesi queda condicionat a
+      l''acceptació de les condicions d''ús establertes per la següent llicència Creative
+      Commons: http://creativecommons.org/licenses/by-nc-sa/4.0/; http://creativecommo'
     rights_verified_at: '2026-12-01'
