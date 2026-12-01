@@ -200583,3 +200583,98 @@ sources:
     rights_verified_at: '2026-12-01T08:25:12Z'
     origin_ids: doi:10.1016/j.ejcon.2025.101323 openalex:W4412710352
     resolution: 'sim1: openalex location'
+  - id: ope-inference-and-dynamic-decision-making-for-dete
+    title: Inference and dynamic decision-making for deteriorating systems with probabilistic
+      dependencies through Bayesian networks and deep reinforcement learn
+    url: https://arxiv.org/pdf/2209.01092
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-02-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ress.2023.109144
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2209.01092;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.ress.2023.109144 openalex:W4320035247
+    resolution: 'legacy: openalex location'
+  - id: ope-a-bayesian-methodology-for-localising-acoustic
+    title: A Bayesian methodology for localising acoustic emission sources in complex
+      structures
+    url: https://arxiv.org/pdf/2012.11058
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2021-07-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ymssp.2021.108143
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://arxiv.org/pdf/2012.11058; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.ymssp.2021.108143 openalex:W3116186676
+    resolution: 'legacy: openalex location'
+  - id: ope-crack-monitoring-in-historical-masonry-with-di
+    title: Crack monitoring in historical masonry with distributed strain and acoustic
+      emission sensing techniques
+    url: https://lirias.kuleuven.be/retrieve/19c67fda-b45f-4186-ae5d-8a2d1d201cc9
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2018-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2018.01.103
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/19c67fda-b45f-4186-ae5d-8a2d1d201cc9;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2018.01.103 openalex:W2792894689
+    resolution: 'legacy: openalex location'
+  - id: ope-3d-zero-thickness-coupled-interface-finite-ele
+    title: '3D zero-thickness coupled interface finite element: Formulation and application'
+    url: https://discovery.dundee.ac.uk/ws/files/18460608/HM_interface_preprint.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2015-05-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.compgeo.2015.04.016
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://discovery.dundee.ac.uk/ws/files/18460608/HM_interface_preprint.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.compgeo.2015.04.016 openalex:W318227804
+    resolution: 'legacy: openalex location'
+  - id: ope-utilization-of-sodium-carbonate-activator-in-s
+    title: Utilization of sodium carbonate activator in strain-hardening ultra-high-performance
+      geopolymer concrete (SH-UHPGC)
+    url: https://www.frontiersin.org/articles/10.3389/fmats.2023.1142237/pdf
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-02-06'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fmats.2023.1142237
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fmats.2023.1142237/pdf
+      do not transfer to https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2023.1142237/pdf;
+      payload sha256=d8a1fde8a7994ff4658cc083fca096d6a51f23e5d6ce9996b9bb41f11fe11c75;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fmats.2023.1142237/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-01",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-01T09:03:06Z'
+    origin_ids: doi:10.3389/fmats.2023.1142237 openalex:W4319321228
+    resolution: 'legacy: openalex location'
