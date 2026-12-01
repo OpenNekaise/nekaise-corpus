@@ -22141,22 +22141,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-30"}'
     rights_verified_at: '2026-11-30T09:29:29Z'
-  - id: epm-pmc8472386-practical-impact-of-the-covid-19-pandemic-on
-    title: Practical Impact of the COVID-19 Pandemic on Indoor Air Quality and Thermal
-      Comfort in Kindergartens. A Case Study of Slovenia
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8472386/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-09-15'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph18189712
-    license_evidence: 'discovery: Europe PMC search record PMC8472386 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
   - id: epm-pmc8626032-indoor-air-quality-including-respiratory-vir
     title: Indoor Air Quality including Respiratory Viruses
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8626032/fullTextXML
@@ -25344,69 +25328,6 @@ sources:
       Europe PMC search record PMC7116918 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-11-30"}'
     rights_verified_at: '2026-11-30T19:17:50Z'
-  - id: epm-pmc8473455-early-warning-systems-for-covid-19-infection
-    title: Early Warning Systems for COVID-19 Infections Based on Low-Cost Indoor Air-Quality
-      Sensors and LPWANs
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8473455/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-09-15'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21186183
-    license_evidence: 'discovery: Europe PMC search record PMC8473455 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8473345-analysis-of-impact-of-natural-ventilation-st
-    title: Analysis of Impact of Natural Ventilation Strategies in Ventilation Rates
-      and Indoor Environmental Acoustics Using Sensor Measurement Data in Educatio
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8473345/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-09-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21186122
-    license_evidence: 'discovery: Europe PMC search record PMC8473345 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8526980-development-of-an-indoor-air-purification-sy
-    title: Development of an indoor air purification system to improve ventilation and
-      air quality
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8526980/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-10-11'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2021.e08153
-    license_evidence: 'discovery: Europe PMC search record PMC8526980 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-11-30'
-  - id: epm-pmc8511897-a-new-method-for-air-exchange-efficiency-ass
-    title: A new method for air exchange efficiency assessment including natural and
-      mixed mode ventilation
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8511897/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-10-13'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.enbuild.2021.111553
-    license_evidence: 'discovery: Europe PMC search record PMC8511897 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-11-30'
   - id: epm-pmc8495576-designing-an-indoor-air-quality-monitoring-a
     title: 'Designing an Indoor Air Quality Monitoring App for Asthma Management in
       Children: User-Centered Design Approach'
@@ -29118,21 +29039,6 @@ sources:
       licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-01'
-  - id: epm-pmc8547012-indoor-dust-as-a-matrix-for-surveillance-of
-    title: Indoor Dust as a Matrix for Surveillance of COVID-19
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8547012/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-04-13'
-    document_type: journal-article
-    persistent_id: doi:10.1128/msystems.01350-20
-    license_evidence: 'discovery: Europe PMC search record PMC8547012 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc9871550-review-of-an-intelligent-indoor-environment
     title: Review of an intelligent indoor environment monitoring and management system
       for COVID-19 risk mitigation
@@ -29676,22 +29582,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ijerph19041993
     license_evidence: 'discovery: Europe PMC search record PMC8871745 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc8541956-investigation-on-air-quality-of-specific-ind
-    title: Investigation on air quality of specific indoor environments-spa salons located
-      in Gdynia, Poland
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8541956/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2020-07-13'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s11356-020-09860-4
-    license_evidence: 'discovery: Europe PMC search record PMC8541956 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-01'
@@ -30439,21 +30329,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC8577817 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-01'
-  - id: epm-pmc8479514-effective-ventilation-and-air-disinfection-s
-    title: Effective ventilation and air disinfection system for reducing coronavirus
-      disease 2019 (COVID-19) infection risk in office buildings
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8479514/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2021-09-29'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scs.2021.103408
-    license_evidence: 'discovery: Europe PMC search record PMC8479514 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc9779557-effects-of-radiant-floor-heating-integrated
     title: Effects of Radiant Floor Heating Integrated with Natural Ventilation on Flow
       and Dispersion in a Newly Decorated Residence
@@ -30945,3 +30820,602 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T01:42:24Z'
+  - id: epm-pmc9676161-research-on-the-influence-of-indoor-thermal
+    title: Research on the influence of indoor thermal environment and activity levels
+      on thermal comfort in protective clothing
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9676161/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-11-21'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.enbuild.2022.112681
+    license_evidence: 'discovery: Europe PMC search record PMC9676161 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9858683-using-sensor-data-to-identify-factors-affect
+    title: Using Sensor Data to Identify Factors Affecting Internal Air Quality within
+      279 Lower Income Households in Cornwall, South West of England
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9858683/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-01-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph20021075
+    license_evidence: 'discovery: Europe PMC search record PMC9858683 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9876365-is-indoor-environment-a-risk-factor-of-build
+    title: Is indoor environment a risk factor of building-related symptoms?
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9876365/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-01-25'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0279757
+    license_evidence: 'discovery: Europe PMC search record PMC9876365 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9827916-a-multi-layered-strategy-for-covid-19-infect
+    title: 'A multi-layered strategy for COVID-19 infection prophylaxis in schools:
+      A review of the evidence for masks, distancing, and ventilation'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9827916/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-10-01'
+    document_type: journal-article
+    persistent_id: doi:10.1111/ina.13142
+    license_evidence: 'discovery: Europe PMC search record PMC9827916 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc8891144-a-real-time-web-tool-for-monitoring-and-miti
+    title: A real-time web tool for monitoring and mitigating indoor airborne COVID-19
+      transmission risks at city scale
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8891144/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-03-03'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.scs.2022.103810
+    license_evidence: 'discovery: Europe PMC search record PMC8891144 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc8881809-the-role-of-outdoor-and-indoor-air-quality-i
+    title: 'The role of outdoor and indoor air quality in the spread of SARS-CoV-2:
+      Overview and recommendations by the research group on COVID-19 and particulate'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8881809/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-02-26'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.envres.2022.113038
+    license_evidence: 'discovery: Europe PMC search record PMC8881809 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9595429-assessment-of-indoor-air-quality-and-risk-of
+    title: Assessment of indoor air quality and risk of COVID-19 infection in Spanish
+      secondary school and university classrooms
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9595429/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-10-23'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2022.109717
+    license_evidence: 'discovery: Europe PMC search record PMC9595429 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9994408-evaluation-of-indoor-environmental-quality-p
+    title: Evaluation of indoor environmental quality, personal cumulative exposure
+      dose, and aerosol transmission risk levels inside urban buses in Dalian, Chin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9994408/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-03-08'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-023-26037-x
+    license_evidence: 'discovery: Europe PMC search record PMC9994408 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc9171598-a-mobile-app-for-children-with-asthma-to-mon
+    title: 'A Mobile App for Children With Asthma to Monitor Indoor Air Quality (AirBuddy):
+      Development and Usability Study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9171598/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-05-23'
+    document_type: journal-article
+    persistent_id: doi:10.2196/37118
+    license_evidence: 'discovery: Europe PMC search record PMC9171598 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-01'
+  - id: epm-pmc8472386-practical-impact-of-the-covid-19-pandemic-on
+    title: Practical Impact of the COVID-19 Pandemic on Indoor Air Quality and Thermal
+      Comfort in Kindergartens. A Case Study of Slovenia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8472386/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-09-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18189712
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=782bd2815c1d8cf35b2d8323c7f91f9f2b29f6de55550169f10444986e194f05;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8472386 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-30"}'
+    rights_verified_at: '2026-12-01T02:31:40Z'
+  - id: epm-pmc8473455-early-warning-systems-for-covid-19-infection
+    title: Early Warning Systems for COVID-19 Infections Based on Low-Cost Indoor Air-Quality
+      Sensors and LPWANs
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8473455/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-09-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21186183
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d592f6921a5bf2c48e718963d267559a3d208bbc477cd6d947c5996cf4e81523;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8473455 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-30"}'
+    rights_verified_at: '2026-12-01T02:31:59Z'
+  - id: epm-pmc8473345-analysis-of-impact-of-natural-ventilation-st
+    title: Analysis of Impact of Natural Ventilation Strategies in Ventilation Rates
+      and Indoor Environmental Acoustics Using Sensor Measurement Data in Educatio
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8473345/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-09-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21186122
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d2da77aa50de314fbadf41de657a6ad1417023e7cfa800b8ae185f23b7de293f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8473345 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-30"}'
+    rights_verified_at: '2026-12-01T02:31:52Z'
+  - id: epm-pmc8526980-development-of-an-indoor-air-purification-sy
+    title: Development of an indoor air purification system to improve ventilation and
+      air quality
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8526980/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-10-11'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2021.e08153
+    license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=8a001a65f15caa167ad8ec7550491613f9f424f113e2045ee4360820f2310f95;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC8526980 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-30"}'
+    rights_verified_at: '2026-12-01T02:33:38Z'
+  - id: epm-pmc8511897-a-new-method-for-air-exchange-efficiency-ass
+    title: A new method for air exchange efficiency assessment including natural and
+      mixed mode ventilation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8511897/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-10-13'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.enbuild.2021.111553
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c67d41fcb1f0432081061e1d5fbc0acbdb22323a6c33786ea2b549921e9e85b0;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8511897 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-11-30"}'
+    rights_verified_at: '2026-12-01T02:33:28Z'
+  - id: epm-pmc8547012-indoor-dust-as-a-matrix-for-surveillance-of
+    title: Indoor Dust as a Matrix for Surveillance of COVID-19
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8547012/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-04-13'
+    document_type: journal-article
+    persistent_id: doi:10.1128/msystems.01350-20
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b004354fecd7d047ccfaf73e352abdc73594afd1dd8729d355ea3e616e77e1ea;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8547012 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:34:00Z'
+  - id: epm-pmc8541956-investigation-on-air-quality-of-specific-ind
+    title: Investigation on air quality of specific indoor environments-spa salons located
+      in Gdynia, Poland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8541956/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2020-07-13'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-020-09860-4
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f23301609e88f108d4e53b042cc0ed3a428c138aa63a0278f5f0e5b5db4775f0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8541956 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:33:48Z'
+  - id: epm-pmc8479514-effective-ventilation-and-air-disinfection-s
+    title: Effective ventilation and air disinfection system for reducing coronavirus
+      disease 2019 (COVID-19) infection risk in office buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8479514/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-09-29'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.scs.2021.103408
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6a2879d88ad8037b2cc7adcb154685d837029cbef528bf61963c82598c562fe0;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8479514 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:32:16Z'
+  - id: epm-pmc6267369-characteristics-of-indoor-pm2-5-concentratio
+    title: Characteristics of Indoor PM2.5 Concentration in Gers Using Coal Stoves in
+      Ulaanbaatar, Mongolia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6267369/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2018-11-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15112524
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d1744c0948393ac9977973d1e231e76829a882f447f292136556e3fa21723eda;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6267369 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:30:42Z'
+  - id: epm-pmc10391871-enrichment-of-human-nasopharyngeal-bacteriom
+    title: 'Enrichment of human nasopharyngeal bacteriome with bacteria from dust after
+      short-term exposure to indoor environment: a pilot study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10391871/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-07-31'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12866-023-02951-5
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=001f1afe3dc24df03d583aae44da3e9ded79c6ebd66e61479cb5c16eb33d22fb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10391871 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:28:39Z'
+  - id: epm-pmc11393384-assessment-of-indoor-air-quality-in-public-p
+    title: Assessment of indoor air quality in public preschool and its impact on respiratory
+      function in Jeddah City, Saudi Arabia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11393384/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2024-09-01'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-sa: This is an open-access article
+      distributed under the terms of the Creative Commons Attribution-Noncommercial-Share
+      Alike 3.0 Unported, which permits unrestricted use, distribution, and reproduction
+      in; payload sha256=75063498c588ce0c36c6712cdf972352a3245e1478f06b7ea0f896337494746c;
+      discovery evidence: {"license": "cc-by-nc-sa", "license_evidence": "discovery:
+      Europe PMC search record PMC11393384 (open-access subset), licence field ''cc
+      by-nc-sa''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:29:06Z'
+  - id: epm-pmc10166626-does-the-presence-of-asbestos-containing-mat
+    title: Does the Presence of Asbestos-Containing Materials in Buildings Post-construction
+      and Before Demolition Have an Impact on the Exposure to Occupants in
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10166626/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-04-08'
+    document_type: journal-article
+    persistent_id: doi:10.7759/cureus.37305
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=25f73ccfdf79e4bd517faac794897b6cf771ce53dd54699da132998bfc9b5f8a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10166626 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:27:41Z'
+  - id: epm-pmc10149636-crosscutting-of-the-pollutants-and-building
+    title: 'Crosscutting of the pollutants and building ventilation systems: a literature
+      review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10149636/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-05-01'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-023-27148-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a422fef302de1b5c80574c5865b51ccf87665428390add49993f44fa058b510a;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC10149636 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:27:28Z'
+  - id: epm-pmc7979638-why-cleaning-the-invisible-in-restaurants-is
+    title: 'Why cleaning the invisible in restaurants is important during COVID-19:
+      A case study of indoor air quality of an open-kitchen restaurant'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7979638/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2021-01-14'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.ijhm.2020.102854
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a92a9a6ee686a0016c962761cbdcd046a1a1faf28b83f5be6e8efc9c230f4234;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7979638 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:31:35Z'
+  - id: epm-pmc10264749-effects-of-winter-indoor-environment-on-the
+    title: 'Effects of winter indoor environment on the skin: Unveiling skin condition
+      changes in Korea'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10264749/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-06-01'
+    document_type: journal-article
+    persistent_id: doi:10.1111/srt.13397
+    license_evidence: 'payload: no verifiable licence: a rendered component (<table-wrap>)
+      carries its own copyright statement and no licence: John Wiley & Sons, Ltd.; payload
+      sha256=ef409df3c21ac984fc342c17d88b339041af4af330730612de91675bdc9e9315; discovery
+      evidence: {"license": "cc-by", "license_evidence": "discovery: Europe PMC search
+      record PMC10264749 (open-access subset), licence field ''cc by''; the loader verifies
+      the fetched article''s own <license> statement", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:28:04Z'
+  - id: epm-pmc10256317-investigation-the-relationship-between-cause
+    title: 'Investigation the relationship between causes of death and thermal comfort
+      conditions: the sample of Amasya Province'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10256317/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-06-09'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s00484-023-02503-6
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fe9327fa578d099f9c7c823b069583417c8a3f1d965cd54c40214dbc8d2b16c9;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC10256317 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:28:03Z'
+  - id: epm-pmc7766572-an-unobstructive-sensing-method-for-indoor-a
+    title: An Unobstructive Sensing Method for Indoor Air Quality Optimization and Metabolic
+      Assessment within Vehicles
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7766572/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2020-12-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20247202
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c548147c968a861f511e396e5ac72b5d3e9fcc6b63b537ec38e26ab911d7b9fc;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7766572 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:31:13Z'
+  - id: epm-pmc10447999-impact-of-indoor-air-quality-and-breathing-o
+    title: 'Impact of Indoor Air Quality and Breathing on Back and Neck Pain: A Systematic
+      Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447999/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2023-08-22'
+    document_type: journal-article
+    persistent_id: doi:10.7759/cureus.43945
+    license_url: https://creativecommons.org/licenses/by/3.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/3.0/; payload sha256=74cebe1a7b6e0209e70f347e22bb24ab5eaf413e1a8d34d8085b420bf50933ee;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10447999 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:28:45Z'
+  - id: epm-pmc11438364-variable-and-dynamic-associations-between-ho
+    title: Variable and dynamic associations between hot weather, thermal comfort, and
+      individuals' emotional states during summertime
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11438364/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2024-09-27'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s40359-024-02005-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6baccfcb0c101286046bed962b13b397d27e753b8c6f2d29c3f8c11731022e3d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11438364 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:29:47Z'
+  - id: epm-pmc7431329-trajectories-of-large-respiratory-droplets-i
+    title: 'Trajectories of large respiratory droplets in indoor environment: A simplified
+      approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7431329/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2020-08-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2020.107196
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9c97dfec6f95e714f6dbf287d877894b0b082b013d9aefe1d549d3e00552620d;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7431329 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:31:08Z'
+  - id: epm-pmc2855181-formaldehyde-in-the-indoor-environment
+    title: Formaldehyde in the indoor environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2855181/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2010-04-01'
+    document_type: journal-article
+    persistent_id: doi:10.1021/cr800399g
+    license_evidence: 'payload: no verifiable licence: the machine-readable licence
+      values are not one canonical Creative Commons licence and version: http://pubs.acs.org;
+      payload sha256=a559ba0331befde5456b98ceec2d2ad4c88c675119bac29d99803c9253f24370;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC2855181 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:30:08Z'
+  - id: epm-pmc11459059-mitigating-aerosol-induced-respiratory-infec
+    title: 'Mitigating aerosol-induced respiratory infections in home quarantine: The
+      role of door dynamics and ventilation in residential design'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11459059/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2024-09-16'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2024.e37967
+    license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=2db729898c727dc7dfbde4d5e7f84ed504a93f2a3a908a72008417c001bf7a44;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11459059 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:29:54Z'
+  - id: epm-pmc5318801-indoor-air-quality-and-asthma-has-unrecogniz
+    title: 'Indoor Air Quality and Asthma: Has Unrecognized Exposure to Acrolein Confounded
+      Results of Previous Studies?'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5318801/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2017-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1177/1559325817691159
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc: This article is distributed under
+      the terms of the Creative Commons Attribution-NonCommercial 3.0 License (http://www.creativecommons.org/licenses/by-nc/3.0/)
+      which permits non-commercial use, reprodu; payload sha256=a37205289cf6d37b01ac4e32aa2f1bebb313a50d890dce0d85830f6d81e34362;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC5318801 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T02:30:23Z'
