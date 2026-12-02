@@ -201324,3 +201324,151 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.jth.2018.04.007 openalex:W2802072272
     resolution: 'legacy: openalex location'
+  - id: ope-integrated-risk-assessment-due-to-slope-instab
+    title: Integrated risk assessment due to slope instabilities in the roadway network
+      of Gipuzkoa, Basque Country
+    url: https://nhess.copernicus.org/articles/19/399/2019/nhess-19-399-2019.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2019-02-28'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/nhess-19-399-2019
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://nhess.copernicus.org/articles/19/399/2019/nhess-19-399-2019.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/nhess-19-399-2019 openalex:W2893868126
+    resolution: 'legacy: openalex location'
+  - id: ope-overview-of-concrete-recycling-legislation-and
+    title: Overview of Concrete Recycling Legislation and Practice in the United States
+    url: https://cris.brighton.ac.uk/ws/files/4958484/AnEmpiricalStudyofUSConcreteRecyling_Final_R2_Sept_8.pdf
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2019-02-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1061/(asce)co.1943-7862.0001630
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://cris.brighton.ac.uk/ws/files/4958484/AnEmpiricalStudyofUSConcreteRecyling_Final_R2_Sept_8.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1061/(asce)co.1943-7862.0001630 openalex:W2913263234
+    resolution: 'legacy: openalex location'
+  - id: ope-scan-to-graph-automatic-generation-and-represe
+    title: 'Scan-to-graph: Automatic generation and representation of highway geometric
+      digital twins from point cloud data'
+    url: https://api.repository.cam.ac.uk/server/api/core/bitstreams/a9d56c51-519d-4414-a317-32eaf3d9a9a6/content
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-08-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.autcon.2024.105654
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://api.repository.cam.ac.uk/server/api/core/bitstreams/a9d56c51-519d-4414-a317-32eaf3d9a9a6/content;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.autcon.2024.105654 openalex:W4401246477
+    resolution: 'legacy: openalex location'
+  - id: ope-a-critical-review-of-road-network-material-sto
+    title: 'A critical review of road network material stocks and flows: Current progress
+      and what we can learn from it'
+    url: https://www.repository.cam.ac.uk/bitstreams/a4fd9bd5-092b-43cd-bfbf-ca362cc5d538/download
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-04-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.resconrec.2024.107584
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.repository.cam.ac.uk/bitstreams/a4fd9bd5-092b-43cd-bfbf-ca362cc5d538/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.resconrec.2024.107584 openalex:W4394018830
+    resolution: 'legacy: openalex location'
+  - id: ope-epistemic-and-aleatoric-uncertainty-quantifica
+    title: Epistemic and aleatoric uncertainty quantification for crack detection using
+      a Bayesian Boundary Aware Convolutional Network
+    url: https://arxiv.org/pdf/2302.06827
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2023-08-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ress.2023.109547
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2302.06827; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.ress.2023.109547 openalex:W4385988720
+    resolution: 'legacy: openalex location'
+  - id: ope-model-assisted-clustering-for-automated-operat
+    title: Model-assisted clustering for automated operational modal analysis of partially
+      continuous multi-span bridges
+    url: https://lirias.kuleuven.be/retrieve/e190e332-63dc-48b9-bafb-bc6a728bd20a
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2023-07-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ymssp.2023.110587
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://lirias.kuleuven.be/retrieve/e190e332-63dc-48b9-bafb-bc6a728bd20a;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.ymssp.2023.110587 openalex:W4384997568
+    resolution: 'legacy: openalex location'
+  - id: ope-assessing-transportation-vulnerability-to-tsun
+    title: 'Assessing transportation vulnerability to tsunamis: utilising post-event
+      field data from the 2011 Tōhoku tsunami, Japan, and the 2015 Illapel tsunami,'
+    url: https://nhess.copernicus.org/articles/20/451/2020/nhess-20-451-2020.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2020-02-19'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/nhess-20-451-2020
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://nhess.copernicus.org/articles/20/451/2020/nhess-20-451-2020.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/nhess-20-451-2020 openalex:W2980346440
+    resolution: 'legacy: openalex location'
+  - id: ope-a-time-efficiency-study-of-medium-duty-trucks-
+    title: A Time-Efficiency Study of Medium-Duty Trucks Delivering in Urban Environments
+    url: https://research.chalmers.se/publication/516799/file/516799_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2020-01-06'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su12010425
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/516799/file/516799_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su12010425 openalex:W2997319350
+    resolution: 'legacy: openalex location'

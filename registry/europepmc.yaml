@@ -45719,22 +45719,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-02"}'
     rights_verified_at: '2026-12-02T05:32:24Z'
-  - id: epm-pmc6039000-seismic-collapse-assessment-of-bridge-piers
-    title: Seismic collapse assessment of bridge piers constructed with steel fibers
-      reinforced concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6039000/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2018-07-10'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0200072
-    license_evidence: 'discovery: Europe PMC search record PMC6039000 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-02'
   - id: epm-pmc5456868-fiberglass-grids-as-sustainable-reinforcemen
     title: Fiberglass Grids as Sustainable Reinforcement of Historic Masonry
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456868/fullTextXML
@@ -46860,22 +46844,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-02'
-  - id: epm-pmc6414946-ebr-strengthening-technique-for-concrete-lon
-    title: EBR Strengthening Technique for Concrete, Long-Term Behaviour and Historical
-      Survey
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6414946/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2018-01-17'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym10010077
-    license_evidence: 'discovery: Europe PMC search record PMC6414946 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-02'
   - id: epm-pmc6417385-performance-of-single-skin-masonry-walls-sub
     title: Performance of single skin masonry walls subjected to hydraulic loading
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6417385/fullTextXML
@@ -46920,22 +46888,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma12040637
     license_evidence: 'discovery: Europe PMC search record PMC6416611 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-02'
-  - id: epm-pmc6385005-validation-of-selected-non-destructive-metho
-    title: Validation of Selected Non-Destructive Methods for Determining the Compressive
-      Strength of Masonry Units Made of Autoclaved Aerated Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6385005/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2019-01-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma12030389
-    license_evidence: 'discovery: Europe PMC search record PMC6385005 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-02'
@@ -47127,22 +47079,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym8090323
     license_evidence: 'discovery: Europe PMC search record PMC6432285 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-02'
-  - id: epm-pmc6427332-use-of-non-linear-ultrasonic-techniques-to-d
-    title: Use of Non-Linear Ultrasonic Techniques to Detect Cracks Due to Steel Corrosion
-      in Reinforced Concrete Structures
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6427332/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2019-03-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma12050813
-    license_evidence: 'discovery: Europe PMC search record PMC6427332 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-02'
@@ -48368,3 +48304,444 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-02"}'
     rights_verified_at: '2026-12-02T10:17:39Z'
+  - id: epm-pmc6631466-chloride-induced-reinforcement-corrosion-in
+    title: Chloride Induced Reinforcement Corrosion in Mortars Containing Coal Bottom
+      Ash and Coal Fly Ash
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6631466/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12121933
+    license_evidence: 'discovery: Europe PMC search record PMC6631466 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6630492-analysis-of-a-large-database-of-concrete-cor
+    title: Analysis of a Large Database of Concrete Core Tests with Emphasis on Within-Structure
+      Variability
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6630492/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12121985
+    license_evidence: 'discovery: Europe PMC search record PMC6630492 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6631758-phase-change-material-used-for-masonry-joint
+    title: Phase Change Material Used for Masonry Joints to Reduce the Thermal Bridge
+      Effect
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6631758/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12121895
+    license_evidence: 'discovery: Europe PMC search record PMC6631758 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6631202-a-statistical-damage-constitutive-model-base
+    title: A Statistical Damage Constitutive Model Based on the Weibull Distribution
+      for Alkali-Resistant Glass Fiber Reinforced Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6631202/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12121908
+    license_evidence: 'discovery: Europe PMC search record PMC6631202 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6695661-gfrp-bars-anchorage-resistance-in-a-gfrp-rei
+    title: GFRP Bars Anchorage Resistance in a GFRP-Reinforced Concrete Bridge Barrier
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6695661/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152485
+    license_evidence: 'discovery: Europe PMC search record PMC6695661 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6660453-the-matlab-code-of-the-method-based-on-the-f
+    title: The Matlab code of the method based on the Full Range Factor for assessing
+      the safety of masonry arches
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6660453/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-04'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.mex.2019.05.033
+    license_evidence: 'discovery: Europe PMC search record PMC6660453 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6650802-evaluation-of-engineering-properties-of-calc
+    title: Evaluation of Engineering Properties of Calcium Sulfoaluminate Cement-based
+      Concretes Reinforced with Different Types of Fibers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650802/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-07-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12132151
+    license_evidence: 'discovery: Europe PMC search record PMC6650802 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6651543-debonding-detection-and-monitoring-for-cfrp
+    title: Debonding Detection and Monitoring for CFRP Reinforced Concrete Beams Using
+      Pizeoceramic Sensors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6651543/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-07-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12132150
+    license_evidence: 'discovery: Europe PMC search record PMC6651543 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6651404-investigating-the-effects-of-fiber-reinforce
+    title: Investigating the Effects of Fiber Reinforced Concrete on the Performance
+      of End-Zone of Pre-Stressed Beams
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6651404/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12132093
+    license_evidence: 'discovery: Europe PMC search record PMC6651404 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6651343-structural-health-monitoring-of-underground
+    title: Structural Health Monitoring of Underground Structures in Reclamation Area
+      Using Fiber Bragg Grating Sensors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6651343/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19132849
+    license_evidence: 'discovery: Europe PMC search record PMC6651343 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6651134-metastable-austenitic-steel-structure-and-me
+    title: Metastable Austenitic Steel Structure and Mechanical Properties Evolution
+      in the Process of Cold Radial Forging
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6651134/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-06-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12132058
+    license_evidence: 'discovery: Europe PMC search record PMC6651134 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6678909-structural-health-monitoring-with-sensor-dat
+    title: Structural Health Monitoring with Sensor Data and Cosine Similarity for Multi-Damages
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6678909/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-07-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19143047
+    license_evidence: 'discovery: Europe PMC search record PMC6678909 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6695623-assessment-of-standards-and-codes-dedicated
+    title: Assessment of Standards and Codes Dedicated to CFRP Confinement of RC Columns
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6695623/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-07-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152390
+    license_evidence: 'discovery: Europe PMC search record PMC6695623 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6696064-effects-of-transverse-crack-on-chloride-ions
+    title: Effects of Transverse Crack on Chloride Ions Diffusion and Steel Bars Corrosion
+      Behavior in Concrete under Electric Acceleration
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6696064/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152481
+    license_evidence: 'discovery: Europe PMC search record PMC6696064 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6696470-influence-of-pore-networking-and-electric-cu
+    title: Influence of Pore Networking and Electric Current Density on the Crack Pattern
+      in Reinforced Concrete Test Due to Pressure Rust Layer at Early Ages of
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6696470/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152477
+    license_evidence: 'discovery: Europe PMC search record PMC6696470 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6696420-mechanical-properties-of-high-performance-st
+    title: Mechanical Properties of High-Performance Steel-Fibre-Reinforced Concrete
+      and Its Application in Underground Mine Engineering
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6696420/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152470
+    license_evidence: 'discovery: Europe PMC search record PMC6696420 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6695784-probabilistic-analysis-for-strain-hardening
+    title: Probabilistic Analysis for Strain-Hardening Behavior of High-Performance
+      Fiber-Reinforced Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6695784/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-07-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152399
+    license_evidence: 'discovery: Europe PMC search record PMC6695784 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6696174-repair-of-block-masonry-panels-with-cfrp-she
+    title: Repair of Block Masonry Panels with CFRP Sheets
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6696174/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-07-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12152363
+    license_evidence: 'discovery: Europe PMC search record PMC6696174 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6720284-stretching-method-based-operational-modal-an
+    title: Stretching Method-Based Operational Modal Analysis of An Old Masonry Lighthouse
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6720284/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19163599
+    license_evidence: 'discovery: Europe PMC search record PMC6720284 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6719909-research-on-the-influence-of-bed-joint-reinf
+    title: Research on the Influence of Bed Joint Reinforcement on Strength and Deformability
+      of Masonry Shear Walls
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6719909/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12162543
+    license_evidence: 'discovery: Europe PMC search record PMC6719909 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6720984-deep-learning-for-detecting-building-defects
+    title: Deep Learning for Detecting Building Defects Using Convolutional Neural Networks
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6720984/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19163556
+    license_evidence: 'discovery: Europe PMC search record PMC6720984 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6720517-load-independent-characterization-of-plate-f
+    title: Load-Independent Characterization of Plate Foundation Support Using High-Resolution
+      Distributed Fiber-Optic Sensing
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6720517/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19163518
+    license_evidence: 'discovery: Europe PMC search record PMC6720517 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6720650-examining-the-distribution-of-strength-acros
+    title: Examining the Distribution of Strength across the Thickness of Reinforced
+      Concrete Elements Subject to Sulphate Corrosion Using the Ultrasonic Method
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6720650/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12162519
+    license_evidence: 'discovery: Europe PMC search record PMC6720650 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6749224-an-emi-based-clustering-for-structural-healt
+    title: An EMI-Based Clustering for Structural Health Monitoring of NSM FRP Strengthening
+      Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6749224/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-08-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19173775
+    license_evidence: 'discovery: Europe PMC search record PMC6749224 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-02'
+  - id: epm-pmc6039000-seismic-collapse-assessment-of-bridge-piers
+    title: Seismic collapse assessment of bridge piers constructed with steel fibers
+      reinforced concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6039000/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2018-07-10'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0200072
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by/4.0/; payload sha256=dddb3741c5d0a048d12774bd047ff8aed66719c3adec9e8b12344fc8fffe45f3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6039000 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-02"}'
+    rights_verified_at: '2026-12-02T10:54:57Z'
+  - id: epm-pmc6414946-ebr-strengthening-technique-for-concrete-lon
+    title: EBR Strengthening Technique for Concrete, Long-Term Behaviour and Historical
+      Survey
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6414946/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2018-01-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym10010077
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a068afbe827e66525d8813af3b04e918bc0464194086210d4d29d2cb7c31c486;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6414946 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-02"}'
+    rights_verified_at: '2026-12-02T10:58:30Z'
+  - id: epm-pmc6427332-use-of-non-linear-ultrasonic-techniques-to-d
+    title: Use of Non-Linear Ultrasonic Techniques to Detect Cracks Due to Steel Corrosion
+      in Reinforced Concrete Structures
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6427332/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-03-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12050813
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=58660d6208b19cd018e1b39d8a10f15b71b42173d788f5312b06e20067409722;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6427332 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-02"}'
+    rights_verified_at: '2026-12-02T10:56:36Z'
