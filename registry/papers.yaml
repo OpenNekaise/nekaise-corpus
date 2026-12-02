@@ -200697,41 +200697,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.3390/en14082078 openalex:W3146087403
     resolution: 'sim1: openalex location'
-  - id: oas-10-1080-14733315-2011-11683954-da689e67
-    title: Natural Personalised Ventilation - A Novel Approach
-    url: https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2011-12-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1080/14733315.2011.11683954
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
-    resolution: 'sim1: openalex+unpaywall location; resolution retry'
-  - id: oas-10-1184-r1-6720239-6265dbb8
-    title: Integrated Building Heating, Cooling and Ventilation Control
-    url: http://repository.cmu.edu/dissertations/4
-    source: openalex_sim
-    license: unverified
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2010-01-01'
-    document_type: dissertation
-    persistent_id: https://doi.org/10.1184/r1/6720239
-    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
-    resolution: 'sim1: openalex location; resolution retry'
   - id: ope-large-language-models-powered-system-safety-as
     title: 'Large language models powered system safety assessment: applying STPA and
       FRAM'
