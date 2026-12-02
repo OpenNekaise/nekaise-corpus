@@ -201175,3 +201175,40 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
       -> cc-by-nc-nd (NC/ND Creative Commons licence)'
     rights_verified_at: '2026-12-02'
+  - id: oas-10-3389-fenef-2025-1539689-f2a42fbf
+    title: Assessing the utility of live data streams across existing and planned university
+      buildings
+    url: https://www.frontiersin.org/journals/energy-efficiency/articles/10.3389/fenef.2025.1539689/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-02-24'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fenef.2025.1539689
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/energy-efficiency/articles/10.3389/fenef.2025.1539689/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fenef.2025.1539689 openalex:W4407895742
+    resolution: 'sim1: openalex location'
+  - id: oas-10-48550-arxiv-2509-02903-c60b54fb
+    title: 'UrbanTwin: Building High-Fidelity Digital Twins for Sim2Real LiDAR Perception
+      and Evaluation'
+    url: https://arxiv.org/pdf/2509.02903
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-09-03'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2509.02903
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://arxiv.org/pdf/2509.02903; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2509.02903 openalex:W4415272110
+    resolution: 'sim1: openalex location'
