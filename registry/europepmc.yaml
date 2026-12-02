@@ -41815,3 +41815,495 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T23:03:26Z'
+  - id: epm-pmc10674673-iterative-based-impact-force-identification
+    title: Iterative-Based Impact Force Identification on a Bridge Concrete Deck
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10674673/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23229257
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=228ec7fc2d68e0b42f83d3f67bb746d32ed9ea5e94a24998375887f65a932b4b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10674673 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:38:16Z'
+  - id: epm-pmc10694327-numerical-simulation-on-seismic-pounding-dam
+    title: Numerical simulation on seismic pounding damage in a simply-supported steel
+      bridge
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10694327/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-15'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2023.e22297
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=842bf6273b4b06280ee23d6501882ea1598976a2abfbcdf9007ca634426d5d32;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10694327 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:38:29Z'
+  - id: epm-pmc10703195-determination-of-dielectric-properties-of-pl
+    title: Determination of dielectric properties of plaster blocks for sealing masonry
+      using non-destructive frequency scanning methods
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10703195/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-07'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0295188
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d59714f11f55f80271bef4d354fbc6e66cbff93c8c3923e83a4630c2e2c2b7bf;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10703195 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:38:41Z'
+  - id: epm-pmc10706858-influence-of-corrosion-on-the-bond-slip-beha
+    title: Influence of Corrosion on the Bond-Slip Behaviour between Corroded Bars and
+      Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10706858/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16237366
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3b082e31255674fec234dfe906bfa8c89e115eb9947518fb76770d5c5523d893;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10706858 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:38:53Z'
+  - id: epm-pmc10707076-recent-advances-in-the-use-of-green-corrosio
+    title: Recent Advances in the Use of Green Corrosion Inhibitors to Prevent Chloride-Induced
+      Corrosion in Reinforced Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10707076/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16237462
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3717aa5b05a944f860fd5b534ec583ae04f304b134bc162c4778fb273a3d6193;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10707076 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:39:20Z'
+  - id: epm-pmc10707048-multisensory-spatial-analysis-and-ndt-active
+    title: Multisensory Spatial Analysis and NDT Active Magnetic Method for Quick Area
+      Testing of Reinforced Concrete Structures
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10707048/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16237296
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=adbee8e8d9b70e35af0dced11cd75d3035b565938a05e964a2fc195b93987b75;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10707048 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:39:12Z'
+  - id: epm-pmc10707149-investigation-on-seismic-behavior-of-a-novel
+    title: Investigation on Seismic Behavior of a Novel Precast Shear Wall System with
+      Different Infill Wall Constructions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10707149/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16237343
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=04c1f40a088a84c0a12d29de4be22faf23a6e792de20ae7c9681520f7602e1b7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10707149 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:39:35Z'
+  - id: epm-pmc10707168-seawater-corrosion-resistance-of-duplex-stai
+    title: Seawater Corrosion Resistance of Duplex Stainless Steel and the Axial Compressive
+      Stiffness of Its Reinforced Concrete Columns
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10707168/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16237249
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=2f84a21d3a5cb2b77ac24a06fa1592fa87fb3396532529b546113e3287f2195d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10707168 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:39:43Z'
+  - id: epm-pmc10708809-the-challenges-and-advantages-of-distributed
+    title: The Challenges and Advantages of Distributed Fiber Optic Strain Monitoring
+      in and on the Cementitious Matrix of Concrete Beams
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10708809/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23239477
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=5001205bd535d0310595a7739970bba27f8eecd1e4a1596c4617089512b7d4c4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10708809 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:40:05Z'
+  - id: epm-pmc10708885-correlation-analysis-of-large-span-cable-sta
+    title: Correlation Analysis of Large-Span Cable-Stayed Bridge Structural Frequencies
+      with Environmental Factors Based on Support Vector Regression
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10708885/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23239442
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=9de8f2eca2bec831b817e0714b678e538a4882801f430796ff252d9e1d2fa29c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10708885 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:40:20Z'
+  - id: epm-pmc10725884-4d-evolutions-of-cracks-voids-and-corrosion
+    title: 4D evolutions of cracks, voids, and corrosion products in reinforced concrete
+      materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10725884/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-17'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-48058-9
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=0c95ce57b681f13eca23d4d1734585106eab17a115fe5228ff5195108acda20f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10725884 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:40:39Z'
+  - id: epm-pmc10733379-a-study-on-waste-pcb-fibres-reinforced-concr
+    title: A study on waste PCB fibres reinforced concrete with and without silica fume
+      made from electronic waste
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10733379/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-20'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-50312-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=84f66c16e5b9922990c47c79e98713d405c422f80e9f883fa41c9a01bacfd075;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10733379 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:40:54Z'
+  - id: epm-pmc10744444-comparative-analysis-of-reinforced-concrete
+    title: 'Comparative Analysis of Reinforced Concrete Beam Behaviour: Conventional
+      Model vs. Artificial Neural Network Predictions'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10744444/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16247642
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0fd1cfd50fc550b8a439de8f35fc27063bbad1c540e999f2715d81d26c617ff6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10744444 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:41:11Z'
+  - id: epm-pmc10744804-experimental-study-of-reinforced-concrete-t
+    title: Experimental Study of Reinforced Concrete T-Beam Retrofitted with Ultra-High-Performance
+      Concrete under Cyclic and Ultimate Flexural Loading
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10744804/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16247595
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=523b36f4cc18e8590684262f0ad3aa395c70bf53783336de76f6e165bad9ea2b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10744804 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:41:31Z'
+  - id: epm-pmc10748254-strain-measurement-with-optic-fibers-for-str
+    title: 'Strain Measurement with Optic Fibers for Structural Health Monitoring of
+      Woven Composites: Comparison with Strain Gauges and Digital Image Correlation'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10748254/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23249794
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0a984c4e589a44d2250e80d626bfc41036fce9cf44227d5b68bb57066a8db12e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10748254 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:41:43Z'
+  - id: epm-pmc10748348-a-two-dimensional-eight-node-quadrilateral-i
+    title: A Two-Dimensional Eight-Node Quadrilateral Inverse Element for Shape Sensing
+      and Structural Health Monitoring
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10748348/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23249809
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9e3626dbdaf75b325bb66e9838faba516b3d436c135f0b90b1689a7d2d6bceaa;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10748348 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:42:02Z'
+  - id: epm-pmc10758834-intelligent-prediction-modeling-for-flexural
+    title: Intelligent prediction modeling for flexural capacity of FRP-strengthened
+      reinforced concrete beams using machine learning algorithms
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10758834/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-07'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2023.e23375
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=28718aa8748e85747684606b38ae83895acb1c14316b77230e70ea2475dae2f2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10758834 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:42:11Z'
+  - id: epm-pmc10764755-maintenance-of-crack-with-infilling-polymer
+    title: Maintenance of crack with infilling polymer modified mortar for shear deficient
+      of reinforced concrete beam
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10764755/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-01-03'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-50519-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6f9221f671642bf2e88509d36386dec88ceab63a3da6a174b4d2ac1ebff58fb4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10764755 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:42:41Z'
+  - id: epm-pmc10774260-experimental-study-on-direct-tensile-fatigue
+    title: Experimental study on direct tensile fatigue performance of basalt fiber
+      reinforced concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10774260/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-01-08'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-024-51403-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9f6ac29ed7922ed8d55ddb71f52931bea1811320f9d912634dfb59fbb8a601db;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10774260 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:42:42Z'
+  - id: epm-pmc10779817-research-on-nonlinear-behavior-of-local-high
+    title: Research on Nonlinear Behavior of Local High-Performance Concrete Beam-Column
+      Connections
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10779817/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17010107
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c7d242d2f7bfc0fb37ab97b10d9f1661cdcf322890bf2ff5dc78b4d48688b69f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10779817 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:43:03Z'
+  - id: epm-pmc10779882-variation-of-corrosion-rate-vcorr-during-the
+    title: Variation of Corrosion Rate, Vcorr, during the Carbonation-Induced Corrosion
+      Propagation Period in Reinforced Concrete Elements
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10779882/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17010101
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=213bbb262f5600472e54245871526ab79bd7b7f6afe6a2773518e199cc242c1b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10779882 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:43:17Z'
+  - id: epm-pmc10780193-impact-of-stone-powder-content-on-corrosion
+    title: Impact of Stone Powder Content on Corrosion Resistance in Reinforced Concrete
+      under Stray Current and Chloride Interactions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10780193/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17010196
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4b29da0d6f59659ce2d3ed872bcf8d34a54b8cbebbe403350cefde3393dcdbc4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10780193 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:43:30Z'
+  - id: epm-pmc10781336-gps-based-network-synchronization-of-wireles
+    title: GPS-Based Network Synchronization of Wireless Sensors for Extracting Propagation
+      of Disturbance on Structural Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10781336/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-12-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s24010199
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a2adf4945d8cf2a89df23c6aeac1f5ef46ab1b56cdf4fcfcf80fdf0b412e4f28;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10781336 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:43:36Z'
+  - id: epm-pmc10781400-an-ensemble-approach-for-robust-automated-cr
+    title: An Ensemble Approach for Robust Automated Crack Detection and Segmentation
+      in Concrete Structures
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10781400/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s24010257
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=abf5b46095f24e4081278a54efe623daa6a0dfb9df25b86d387323b329851dfe;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10781400 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-01T23:43:55Z'
