@@ -201212,3 +201212,57 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.2509.02903 openalex:W4415272110
     resolution: 'sim1: openalex location'
+  - id: oas-10-48550-arxiv-2611-36169-33e2f617
+    title: Building Conversational Digital Twins of Natural Ecosystems with Reactive
+      Artificial Intelligence
+    url: https://arxiv.org/pdf/2611.36169
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-26'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2611.36169
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://arxiv.org/pdf/2611.36169; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2611.36169 openalex:W7241611658
+    resolution: 'sim1: openalex location'
+  - id: oas-10-48550-arxiv-2611-28053-8078b4b9
+    title: 5G NR Sensing of Robotic Arm Motion in Indoor Factory Environments
+    url: https://arxiv.org/pdf/2611.28053
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-04'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2611.28053
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2611.28053; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2611.28053 openalex:W7239369647
+    resolution: 'sim1: openalex location'
+  - id: oas-10-3389-fbuil-2026-1969739-984681c6
+    title: 'A scenario-based digital twin framework for assessing urban exposure to
+      sea level rise: a case study in Abu Dhabi, United Arab Emirates'
+    url: https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1969739/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-30'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2026.1969739
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1969739/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fbuil.2026.1969739 openalex:W7224762013
+    resolution: 'sim1: openalex location'
