@@ -22501,3 +22501,17 @@ sources:
     license_evidence: ToS bans storage/reproduction — declared prohibition disregarded
       by operator decision 2026-08-30 (local training use, no redistribution)
     rights_verified_at: '2026-08-30'
+  - id: vnd-sensirion-sensirion-datasheet-slg-en
+    title: 'Sensirion: Sensirion Datasheet SLG EN 11/2026 • PDF • 588.7 KB (6AF5723D
+      — Sensirion Datasheet SLG EN)'
+    url: https://sensirion.com/media/documents/69EBDF62/6AF5723D/Sensirion_Datasheet_SLG_EN.pdf
+    source: vendor_sensirion
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://sensirion.com/legal-notice
+    license_evidence: no website terms-of-use page found (legal notice links privacy/cookies
+      and T&C of sale only); copyright status of datasheets unstated
+    rights_verified_at: '2026-08-28'

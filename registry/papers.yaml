@@ -201269,3 +201269,58 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.aei.2024.103036 openalex:W4405401863
     resolution: 'sim1: openalex location'
+  - id: ope-implications-of-automated-vehicles-for-physica
+    title: 'Implications of automated vehicles for physical road environment: A comprehensive
+      review'
+    url: https://eprints.whiterose.ac.uk/210009/1/1-s2.0-S1366554522003660-main.pdf
+    source: openalex
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2022-12-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.tre.2022.102989
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.whiterose.ac.uk/210009/1/1-s2.0-S1366554522003660-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.tre.2022.102989 openalex:W4311621769
+    resolution: 'legacy: openalex location'
+  - id: ope-construction-industry-4-0-and-sustainability-a
+    title: 'Construction Industry 4.0 and Sustainability: An Enabling Framework'
+    url: https://ore.exeter.ac.uk/repository/bitstream/10871/126992/1/FINAL%20VERSION.pdf
+    source: openalex
+    license: unverified
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2021-10-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/tem.2021.3110427
+    license_evidence: no licence statement for this copy [copy https://ore.exeter.ac.uk/repository/bitstream/10871/126992/1/FINAL%20VERSION.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/tem.2021.3110427 openalex:W3199359719
+    resolution: 'legacy: openalex location'
+  - id: ope-built-environment-associates-of-active-school-
+    title: 'Built environment associates of active school travel in New Zealand children
+      and youth: A systematic meta-analysis using individual participant data'
+    url: https://www.repository.cam.ac.uk/bitstreams/610a753b-082d-4237-b001-96e07e5d5b5d/download
+    source: openalex
+    license: cc-by-nc-nd
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2018-05-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jth.2018.04.007
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://www.repository.cam.ac.uk/bitstreams/610a753b-082d-4237-b001-96e07e5d5b5d/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jth.2018.04.007 openalex:W2802072272
+    resolution: 'legacy: openalex location'
