@@ -22454,20 +22454,6 @@ sources:
     license_evidence: protected material may not be copied, reproduced, published, distributed
       ... without the express written consent of its owner (no automated-access clause)
     rights_verified_at: '2026-08-28'
-  - id: vnd-specifiedby-reynaers-concept-system-59-brochures-system-guarantee
-    title: 'SpecifiedBy (UK manufacturer documents): Reynaers_Concept-System-59_Brochures_System-Guarantee.pdf'
-    url: https://www.specifiedby.com/reynaers-aluminium/concept-system-59/Reynaers_Concept-System-59_Brochures_System-Guarantee.pdf
-    source: vendor_specifiedby
-    license: open
-    topic: construction
-    format: pdf
-    language: en
-    document_type: product-literature
-    license_url: https://www.specifiedby.com/terms
-    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
-      prohibition disregarded by operator decision 2026-08-30 (local training use, no
-      redistribution); PDFs 200 without challenge
-    rights_verified_at: '2026-08-30'
   - id: vnd-lindab-atervinningsinstruktion
     title: 'Lindab: Återvinningsinstruktion (01 — atervinningsinstruktion)'
     url: https://www.lindab.com/globalassets/commerce/wp-content/uploads/2026/01/atervinningsinstruktion.pdf
@@ -22508,3 +22494,45 @@ sources:
     license_evidence: no website terms-of-use page found (legal notice links privacy/cookies
       and T&C of sale only); copyright status of datasheets unstated
     rights_verified_at: '2026-08-28'
+  - id: vnd-specifiedby-reynaers-concept-patio-130-brochures-aluminium-building-solutions
+    title: 'SpecifiedBy (UK manufacturer documents): Reynaers_Concept-Patio-130_Brochures_Aluminium-Building-Solutions.pdf'
+    url: https://www.specifiedby.com/reynaers-aluminium/concept-patio-130/Reynaers_Concept-Patio-130_Brochures_Aluminium-Building-Solutions.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-reynaers-concept-patio-130-brochures-guide-to-breeam
+    title: 'SpecifiedBy (UK manufacturer documents): Reynaers_Concept-Patio-130_Brochures_Guide-to-BREEAM.pdf'
+    url: https://www.specifiedby.com/reynaers-aluminium/concept-patio-130/Reynaers_Concept-Patio-130_Brochures_Guide-to-BREEAM.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-reynaers-concept-patio-130-case-studies-reference-book
+    title: 'SpecifiedBy (UK manufacturer documents): Reynaers_Concept-Patio-130_Case-Studies_Reference-Book.pdf'
+    url: https://www.specifiedby.com/reynaers-aluminium/concept-patio-130/Reynaers_Concept-Patio-130_Case-Studies_Reference-Book.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
