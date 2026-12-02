@@ -200812,24 +200812,6 @@ sources:
     rights_verified_at: '2026-12-01T17:06:09Z'
     origin_ids: doi:10.1007/s11069-019-03828-5 openalex:W2995460410
     resolution: 'legacy: openalex location'
-  - id: ope-evaluating-urban-forms-for-comparison-studies-
-    title: Evaluating Urban Forms for Comparison Studies in the Massing Design Stage
-    url: https://dspace.mit.edu/bitstream/1721.1/115225/1/sustainability-09-00987.pdf
-    source: openalex
-    license: cc-by
-    topic: architecture
-    format: pdf
-    language: en
-    published_at: '2017-06-08'
-    document_type: article
-    persistent_id: https://doi.org/10.3390/su9060987
-    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
-      [copy https://dspace.mit.edu/bitstream/1721.1/115225/1/sustainability-09-00987.pdf;
-      version submittedVersion; rights accepted]
-    rights_verified_at: '2026-12-01'
-    selected_version: submittedVersion
-    origin_ids: doi:10.3390/su9060987 openalex:W2622974464
-    resolution: 'legacy: openalex location'
   - id: ope-case-study-investigation-of-overheating-in-low
     title: 'Case study investigation of overheating in low-energy homes: insights from
       a post-occupancy evaluation in England'
@@ -201230,4 +201212,42 @@ sources:
     rights_verified_at: '2026-12-02'
     selected_version: publishedVersion
     origin_ids: doi:10.3389/fbuil.2026.1969739 openalex:W7224762013
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-apenergy-2024-123274-7763a3ac
+    title: Real-time monitoring and optimization of a large-scale heat pump prone to
+      fouling - towards a digital twin framework
+    url: https://backend.orbit.dtu.dk/ws/files/359174623/1-s2.0-S0306261924006573-main.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-04-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2024.123274
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://backend.orbit.dtu.dk/ws/files/359174623/1-s2.0-S0306261924006573-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2024.123274 openalex:W4395475585
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-apenergy-2024-124259-c5fffad7
+    title: 'Operation optimization in large-scale heat pump systems: A scheduling framework
+      integrating digital twin modelling, demand forecasting, and MILP'
+    url: https://backend.orbit.dtu.dk/ws/files/376833916/1-s2.0-S0306261924016428-main.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-08-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2024.124259
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://backend.orbit.dtu.dk/ws/files/376833916/1-s2.0-S0306261924016428-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2024.124259 openalex:W4401837777
     resolution: 'sim1: openalex location'
