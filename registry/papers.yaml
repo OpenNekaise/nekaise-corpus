@@ -201105,3 +201105,73 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.3390/su17083476 openalex:W4409438174
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-jobe-2026-116044-cd11389e
+    title: Towards individualised precast concrete construction-applying concepts of
+      industry 4.0 to industrialised building components
+    url: https://publikationen.bibliothek.kit.edu/1000198274/193571499
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-05-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2026.116044
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000198274/193571499; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.jobe.2026.116044 openalex:W7160256184
+    resolution: 'sim1: openalex location'
+  - id: arx-rock-bridge-failure-criteria
+    title: Rock-bridge failure criteria
+    url: https://arxiv.org/pdf/2611.38392v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-11-28'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.38392
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.38392 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-02'
+  - id: arx-smartintent-a-serverless-edge-intelligence-arc
+    title: 'SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs
+      for Building Automation'
+    url: https://arxiv.org/pdf/2611.38743v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-11-28'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.38743
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.38743 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-02'
+  - id: arx-optimization-of-material-selection-for-modular
+    title: Optimization of Material Selection for Modular Buildings
+    url: https://arxiv.org/pdf/2611.39895v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-11-29'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2611.39895
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2611.39895 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-12-02'
