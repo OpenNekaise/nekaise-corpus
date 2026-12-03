@@ -201959,3 +201959,22 @@ sources:
     rights_verified_at: '2026-12-03T06:57:43Z'
     origin_ids: doi:10.3389/fenvs.2022.785129 openalex:W4226229122
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-apenergy-2023-120710-887dfed1
+    title: Αn integrated life cycle assessment and life cycle costing approach towards
+      sustainable building renovation via a dynamic online tool
+    url: https://zenodo.org/records/23880359/files/Apostolopoulos%20et%20al.%202023_%D0%90n%20integrated%20life%20cycle%20assessment%20and%20life%20cycle%20costing%20approach.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2023.120710
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23880359/files/Apostolopoulos%20et%20al.%202023_%D0%90n%20integrated%20life%20cycle%20assessment%20and%20life%20cycle%20costing%20approach.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2023.120710 openalex:W4320168464
+    resolution: 'sim1: openalex location'
