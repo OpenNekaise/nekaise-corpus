@@ -201764,3 +201764,82 @@ sources:
     rights_verified_at: '2026-12-03T02:41:59Z'
     origin_ids: doi:10.1016/j.fuel.2026.139389 openalex:W7149576521
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-assessing-the-cooling-effect-of-blue-green-spa
+    title: 'Assessing the Cooling Effect of Blue-Green Spaces: Implications for Urban
+      Heat Island Mitigation'
+    url: https://vuir.vu.edu.au/46923/1/water-15-02983-v2.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2023-08-18'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/w15162983
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://vuir.vu.edu.au/46923/1/water-15-02983-v2.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/w15162983 openalex:W4386007978
+    resolution: 'legacy: openalex location'
+  - id: ope-the-preview-global-risk-data-platform-a-geopor
+    title: 'The PREVIEW Global Risk Data Platform: a geoportal to serve and share global
+      data on risk to natural hazards'
+    url: https://nhess.copernicus.org/articles/11/53/2011/nhess-11-53-2011.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2011-01-05'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/nhess-11-53-2011
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://nhess.copernicus.org/articles/11/53/2011/nhess-11-53-2011.pdf; version
+      publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/nhess-11-53-2011 openalex:W1983311940
+    resolution: 'legacy: openalex location'
+  - id: ope-supporting-urban-adaptation-to-climate-change-
+    title: 'Supporting urban adaptation to climate change: What role can resilience
+      measurement tools play?'
+    url: https://researchonline.lse.ac.uk/id/eprint/113367/3/Accepted_manuscript_Mehryar_Surminski.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2021-12-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.uclim.2021.101047
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://researchonline.lse.ac.uk/id/eprint/113367/3/Accepted_manuscript_Mehryar_Surminski.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.uclim.2021.101047 openalex:W3184054168
+    resolution: 'legacy: openalex location'
+  - id: ope-the-costs-of-maritime-supply-chain-disruptions
+    title: 'The costs of maritime supply chain disruptions: The case of the Suez Canal
+      blockage by the ‘Ever Given’ megaship'
+    url: https://biblio.ugent.be/publication/01JNDNPNG96R6D7FVB20KKWZM3/file/01JNDNXQCDYY6EMFSH7SY492DQ.pdf
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-11-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ijpe.2024.109464
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/01JNDNPNG96R6D7FVB20KKWZM3/file/01JNDNXQCDYY6EMFSH7SY492DQ.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/01JNDNPNG96R6D7FVB20KKWZM3/01JNDNXQCDYY6EMFSH7SY492DQ;
+      payload sha256=0e3c1ff2a9cbb7ea2ab03a0640290407062047afca9d8321f694d8d09cd4ee24;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://biblio.ugent.be/publication/01JNDNPNG96R6D7FVB20KKWZM3/file/01JNDNXQCDYY6EMFSH7SY492DQ.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-12-03",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-03T03:25:04Z'
+    origin_ids: doi:10.1016/j.ijpe.2024.109464 openalex:W4404029373
+    resolution: 'legacy: openalex location'
