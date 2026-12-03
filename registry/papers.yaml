@@ -202182,3 +202182,62 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.mlwa.2025.100622 openalex:W4406615479
     resolution: 'legacy: openalex location'
+  - id: oas-10-13028-e9xc-n827-a4bde1bf
+    title: 'Addressing Gaps to Promote Co-learning and Bidirectional Capacity Building
+      in Community Engaged Research: Challenges and Untapped Opportunities'
+    url: https://escholarship.umassmed.edu/cgi/viewcontent.cgi?article=1067&context=chr_symposium
+    source: openalex_sim
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.13028/e9xc-n827
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa
+      [copy https://escholarship.umassmed.edu/cgi/viewcontent.cgi?article=1067&context=chr_symposium;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.13028/e9xc-n827 openalex:W2345938113
+    resolution: 'sim1: openalex location'
+  - id: oas-w2577324473
+    title: Analysis of Bremsstrahlung from RO Concentrated Water Storage Tank in Fukushima
+      Daiichi Nuclear Power Station
+    url: https://tohtech.repo.nii.ac.jp/record/32/files/14046187_02%E6%A2%85%E7%94%B0.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2015-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2577324473
+    license_evidence: no licence statement for this copy [copy https://tohtech.repo.nii.ac.jp/record/32/files/14046187_02%E6%A2%85%E7%94%B0.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2577324473
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5075-epfl-cisbat2015-705-710-f779fb5b
+    title: 'Evaluation and optimization of renewable energy in the “Quartier Nord”:
+      objective zero-power'
+    url: https://infoscience.epfl.ch/bitstreams/57ffea75-5e38-4b91-9597-2c751cf89690/download
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2015-10-30'
+    document_type: article
+    persistent_id: https://doi.org/10.5075/epfl-cisbat2015-705-710
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/57ffea75-5e38-4b91-9597-2c751cf89690/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/12/95/15/129515234065405270492353070326346532093?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%227_MAUREE.pdf%22%3B+filename*%3DUTF-8%27%277_MAUREE.pdf&Expires=1796338520&Signature=Hhkdvv~8OdM-RJDQAWMxOYByLW3aMXNrVRiNi-KO6LxXOJ9WLzgDZsC-JaZRG7VyjrVULMc9gMzQKkNkh5weR9ODerQ8TupK7z-gZ-1RVlhvRqzcdVn0AVxr2FVmPsE79Q~Vd8uq1SUTfSjbbNNSaouTU2c1ZdrF2mClgKqJXgWXmpugK~Kbhv6VysXPhtSqfTv8GBq0T14uC5~-pLGfq2S7CFKj5WMJBCZFIHJvByjxhfYUyNlLK5sPSCy8uEDLnk6jWw8VjqVwCLy~uuyVt384~1THDscWwyzPJyx5Lt2dw7vMPlWq~ZayBbfHzjHLMM8Y-8sXMefiE0jb~zx19g__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=64f7e3437503661ced026d12ea83cbb4d34d3e4d99cbc8ccb01a7bf7a2b94442;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://infoscience.epfl.ch/bitstreams/57ffea75-5e38-4b91-9597-2c751cf89690/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-03",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-03T22:53:20Z'
+    origin_ids: doi:10.5075/epfl-cisbat2015-705-710 openalex:W2100331763
+    resolution: 'sim1: openalex location'
