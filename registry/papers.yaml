@@ -202032,3 +202032,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-18067863-63688aa1
+    title: 'Adaptive Structural–Energy Co-Optimization at Urban Block Scale in Humid
+      Subtropical Contexts: A Case Study of Nara'
+    url: https://zenodo.org/records/18067864/files/Adaptive%20Structural%E2%80%93Energy%20Co-Optimization%20at%20Urban%20Block%20Scale%20in%20Humid%20Subtropical%20Contexts%20A%20Case%20Study%20of%20Nara.pdf
+    source: openalex_sim
+    license: cc-by-nc
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-02-10'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.18067863
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc
+      [copy https://zenodo.org/records/18067864/files/Adaptive%20Structural%E2%80%93Energy%20Co-Optimization%20at%20Urban%20Block%20Scale%20in%20Humid%20Subtropical%20Contexts%20A%20Case%20Study%20of%20Nara.pdf;
+      version unstated; rights restricted]
+    rights_verified_at: '2026-12-03'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.18067863 openalex:W7117418021
+    resolution: 'sim1: openalex location'
