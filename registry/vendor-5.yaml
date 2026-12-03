@@ -22475,20 +22475,6 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-reynaers-concept-system-38-sl-window-technical-pds
-    title: 'SpecifiedBy (UK manufacturer documents): Reynaers_Concept-System-38-SL-Window_Technical_PDS.pdf'
-    url: https://www.specifiedby.com/reynaers-aluminium/concept-system-38-sl-window/Reynaers_Concept-System-38-SL-Window_Technical_PDS.pdf
-    source: vendor_specifiedby
-    license: open
-    topic: architecture
-    format: pdf
-    language: en
-    document_type: product-literature
-    license_url: https://www.specifiedby.com/terms
-    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
-      prohibition disregarded by operator decision 2026-08-30 (local training use, no
-      redistribution); PDFs 200 without challenge
-    rights_verified_at: '2026-08-30'
   - id: vnd-lindab-duct-filter
     title: 'Lindab: Byggvarudeklaration standardprodukt (duct filter)'
     url: https://www.lindab.com/globalassets/commerce/lindabwebproductsdoc/assets/production/nzjmymrjzmmtntzhns00otcylwflmtctytziowiwmjm0n2i4/5249751125503910896/duct_filter.pdf
@@ -22515,3 +22501,17 @@ sources:
     license_evidence: no website terms-of-use page found (legal notice links privacy/cookies
       and T&C of sale only); copyright status of datasheets unstated
     rights_verified_at: '2026-08-28'
+  - id: vnd-specifiedby-reynaers-concept-system-68-door-technical-pds
+    title: 'SpecifiedBy (UK manufacturer documents): Reynaers_Concept-System-68-Door_Technical_PDS.pdf'
+    url: https://www.specifiedby.com/reynaers-aluminium/concept-system-68-door/Reynaers_Concept-System-68-Door_Technical_PDS.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: architecture
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
