@@ -202051,3 +202051,61 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.18067863 openalex:W7117418021
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-envpol-2016-09-024-6abf0645
+    title: The influence of street layouts and viaduct settings on daily carbon monoxide
+      exposure and intake fraction in idealized urban canyons
+    url: https://centaur.reading.ac.uk/66739/1/1%20Manuscripts%20Hang_Vincent%20EP_Aug%205th%20July%20clean%20version.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-09-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.envpol.2016.09.024
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://centaur.reading.ac.uk/66739/1/1%20Manuscripts%20Hang_Vincent%20EP_Aug%205th%20July%20clean%20version.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-03'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.envpol.2016.09.024 openalex:W2519348060
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1007-s12053-019-09801-2-d9dfc3bd
+    title: Investigating the potential impact of energy-efficient measures for retrofitting
+      existing UK hotels to reach the nearly zero energy building (nZEB) st
+    url: https://repository.uwl.ac.uk/id/eprint/6100/1/Bahadori-Jahromi_JoEM_2019_Investigating_the_potential_impact_of_energy_efficient_measures_for_retrofitting_existing_UK_hotels_to_reach_the_nearly-zero_energy_building_%28nZEB%29_standard.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-06-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12053-019-09801-2
+    license_evidence: no licence statement for this copy [copy https://repository.uwl.ac.uk/id/eprint/6100/1/Bahadori-Jahromi_JoEM_2019_Investigating_the_potential_impact_of_energy_efficient_measures_for_retrofitting_existing_UK_hotels_to_reach_the_nearly-zero_energy_building_%28nZEB%29_standard.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s12053-019-09801-2 openalex:W2947369854
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1080-09613218-2018-1468158-b40110fc
+    title: 'Natural ventilation in cities: the implications of fluid mechanics'
+    url: https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12139042330002346/13140675670002346
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-06-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/09613218.2018.1468158
+    license_evidence: 'redirect: rights of requested copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12139042330002346/13140675670002346
+      do not transfer to https://eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1796328380407/BRI%20_revised_preprint.pdf?AccessRightAllowDownload=true&Expires=1796328500&Signature=b0vCzPyyv1Uoz2RmOhwhI~UifHSq~O3-lrUICDUIguAl76g3-JZyeWM1VflpwWO5MShehiAq9pcwINNW7x9Kb-HlKWuiDpF8oMg-JTnmCmDBBUnMth6R8TEXSp3pY7pxBfNGhRaiG1be3ihBgsuADwgi6pQieYA0iOBgroXe13TueI7etd~ngj2QU9DOFcKXMdYC3WpDoVw~FkB6RMEwPqnW9xe89mKg~5fQJ6BPJoo2PZp0k1ilqcZpYmHUUkszGJXLSagBrqxKUpfm6I4LwfCP-d1XQjY7DH3J3cXiv8FPWg32vrckfzzrppUyknnKFVoIEPMHAP845rXmmrq03w__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=0cc7cd03f52c8639d91004c445c38a5b343b540d7cb9bb1e246772ecc08bbc67;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12139042330002346/13140675670002346;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-03",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-03T20:06:21Z'
+    origin_ids: doi:10.1080/09613218.2018.1468158 openalex:W2810136974
+    resolution: 'sim1: openalex+unpaywall location'
