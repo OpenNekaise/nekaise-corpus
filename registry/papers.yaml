@@ -202109,3 +202109,76 @@ sources:
     rights_verified_at: '2026-12-03T20:06:21Z'
     origin_ids: doi:10.1080/09613218.2018.1468158 openalex:W2810136974
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-concentrated-radiative-cooling
+    title: Concentrated radiative cooling
+    url: https://arxiv.org/pdf/2010.02426
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-01-22'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2021.118368
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2010.02426;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2021.118368 openalex:W4206933254
+    resolution: 'legacy: openalex location'
+  - id: ope-a-connected-and-autonomous-vehicle-reference-a
+    title: A Connected and Autonomous Vehicle Reference Architecture for Attack Surface
+      Analysis
+    url: https://wrap.warwick.ac.uk/id/eprint/129799/7/WRAP-connected-autonomous-vehicle-reference-attack-analysis-Bradbury-2019.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2019-11-25'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/app9235101
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://wrap.warwick.ac.uk/id/eprint/129799/7/WRAP-connected-autonomous-vehicle-reference-attack-analysis-Bradbury-2019.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/app9235101 openalex:W2990247619
+    resolution: 'legacy: openalex location'
+  - id: ope-near-field-pollutant-dispersion-in-an-actual-u
+    title: 'Near-field pollutant dispersion in an actual urban area: Analysis of the
+      mass transport mechanism by high-resolution Large Eddy Simulations'
+    url: https://pure.tue.nl/ws/files/7991643/691146259010629.pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2015-03-07'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.compfluid.2015.02.018
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.tue.nl/ws/files/7991643/691146259010629.pdf; version publishedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.compfluid.2015.02.018 openalex:W2000913290
+    resolution: 'legacy: openalex location'
+  - id: ope-safety-analysis-in-the-era-of-large-language-m
+    title: 'Safety analysis in the era of large language models: A case study of STPA
+      using ChatGPT'
+    url: https://arxiv.org/pdf/2304.01246
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-01-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.mlwa.2025.100622
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2304.01246; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.mlwa.2025.100622 openalex:W4406615479
+    resolution: 'legacy: openalex location'
