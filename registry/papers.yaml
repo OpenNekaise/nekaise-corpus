@@ -201997,3 +201997,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.jobe.2022.104985 openalex:W4285808056
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-applthermaleng-2023-120203-ef307f0b
+    title: 'Pre-design of collective residential solar districts with seasonal thermal
+      energy storage: Importance of level of detail'
+    url: https://lirias.kuleuven.be/retrieve/8391f16d-5e21-4741-a170-f47ce573beab
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-02-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.applthermaleng.2023.120203
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa;
+      unpaywall.license=other-oa [copy https://lirias.kuleuven.be/retrieve/8391f16d-5e21-4741-a170-f47ce573beab;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.applthermaleng.2023.120203 openalex:W4321439034
+    resolution: 'sim1: openalex+unpaywall location'
