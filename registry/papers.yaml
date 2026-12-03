@@ -201843,3 +201843,58 @@ sources:
     rights_verified_at: '2026-12-03T03:25:04Z'
     origin_ids: doi:10.1016/j.ijpe.2024.109464 openalex:W4404029373
     resolution: 'legacy: openalex location'
+  - id: oas-10-5281-zenodo-23045339-3fd1b6f3
+    title: Béton Roman Augmenté et Architecture Décentralisée
+    url: https://zenodo.org/records/23045340/files/beton_romain_augmente.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: fr
+    published_at: '2026-09-29'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.23045339
+    license_evidence: no licence statement for this copy [copy https://zenodo.org/records/23045340/files/beton_romain_augmente.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.23045339 openalex:W7214755949
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-22730385-f7ce5612
+    title: 'Structural Vulnerability in Hierarchical Networks: A Dependency-, Redundancy-,
+      and Level-Aware Framework and Its Empirical Limits'
+    url: https://zenodo.org/records/22730386/files/Structural%20Vulnerability%20in%20Hierarchical%20Networks%20Preprint.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-13'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.22730385
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/22730386/files/Structural%20Vulnerability%20in%20Hierarchical%20Networks%20Preprint.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.22730385 openalex:W7212383228
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-22679582-927134a7
+    title: Causal Yield Mapping and Evaluation - A Graph-Based Methodology for Process-Driven
+      Project Steering in BIM
+    url: https://zenodo.org/records/22679583/files/Kraft_2026_Causal_Yield_Mapping_and_Evaluation_Preprint.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-09-09'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.22679582
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/22679583/files/Kraft_2026_Causal_Yield_Mapping_and_Evaluation_Preprint.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-03'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.22679582 openalex:W7212048689
+    resolution: 'sim1: openalex location'
