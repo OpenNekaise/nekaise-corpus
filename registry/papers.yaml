@@ -201669,25 +201669,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.2611.19036 openalex:W7235492568
     resolution: 'sim1: openalex location'
-  - id: oas-10-1007-s42452-025-07440-0-640798ad
-    title: 'Towards optimal energy efficiency: analysing generalized and tailored retrofitting
-      decisions'
-    url: https://dspace.mit.edu/bitstream/1721.1/162771/1/42452_2025_Article_7440.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2025-07-12'
-    document_type: article
-    persistent_id: https://doi.org/10.1007/s42452-025-07440-0
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://dspace.mit.edu/bitstream/1721.1/162771/1/42452_2025_Article_7440.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-03'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1007/s42452-025-07440-0 openalex:W4412362107
-    resolution: 'sim1: openalex+unpaywall location'
   - id: oas-10-5281-zenodo-22288861-a0e3fbae
     title: 'The Illusion of the Cartesian Container: Topological Collapse in R³ and
       a New Simulation Paradigm Based on the Metric Co-construction of Reality'
