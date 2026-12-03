@@ -201978,3 +201978,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.apenergy.2023.120710 openalex:W4320168464
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-jobe-2022-104985-a02e3d9b
+    title: Monitoring and analytics to measure heat resilience of buildings and support
+      retrofitting by passive cooling
+    url: https://ora.ox.ac.uk/objects/uuid:ec57a6af-bd17-4150-b91f-c877acf518db/files/sjh343t57h
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-07-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2022.104985
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://ora.ox.ac.uk/objects/uuid:ec57a6af-bd17-4150-b91f-c877acf518db/files/sjh343t57h;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-03'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.jobe.2022.104985 openalex:W4285808056
+    resolution: 'sim1: openalex+unpaywall location'
