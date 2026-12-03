@@ -201723,3 +201723,44 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1007/s42452-025-07440-0 openalex:W4412362107
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-5281-zenodo-22288861-a0e3fbae
+    title: 'The Illusion of the Cartesian Container: Topological Collapse in R³ and
+      a New Simulation Paradigm Based on the Metric Co-construction of Reality'
+    url: https://zenodo.org/records/22288862/files/Ruiz_Illusion_Cartesian_Container.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-27'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.22288861
+    license_evidence: no licence statement for this copy [copy https://zenodo.org/records/22288862/files/Ruiz_Illusion_Cartesian_Container.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.22288861 openalex:W7208731478
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-fuel-2026-139389-60529afe
+    title: Decentralised CO2 capture − methanol synthesis integrated with air conditioning
+      system for green building infrastructure
+    url: https://researchportal.scu.edu.au/view/delivery/61SCU_INST/12148133230002368/13147742140002368
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.fuel.2026.139389
+    license_evidence: 'redirect: rights of requested copy https://researchportal.scu.edu.au/view/delivery/61SCU_INST/12148133230002368/13147742140002368
+      do not transfer to https://ap-st01.ext.exlibrisgroup.com/61SCU_INST/upload/1796265716493/1-s2.0-S0016236126011439-main.pdf?AccessRightAllowDownload=true&Expires=1796265837&Signature=VaIoPl1PFmRzrUytyWF3vrA8lrMs3KvWD~Y-Pnws2jd2IxxmJUZLGcwBzfUpFbsAvvIwSkJUYsMeFT6uCJtxR7LUdpp9ssWS9umzPBBWYiXrbWxNN6VWHEKPRxMghIQwtvbbWww4YI8x6857UytwK~4pJg6mLzF1FLo7qrHvwiWN5NkdknIudM~vq7bG1YnkuK4kPdxbE24zNnWToc~EgczLQ-4hcYRnc8-vcuIIgZ1TXEzHi4GEIwF6s2AKlb6oPp-sgzwM93R2JI5QBfwY7rjeihmICsX9bi1NqsrlmGll-HSwvjx6sfSKPTUSNuyQXpvDkE9~fED8VmrJlJGS8A__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=55b6b62ed4d95b250dbbbb472e10e2f251ed35ea5418a17957638bbb74cbf6bd;
+      original evidence: {"license": "cc-by-nc-nd", "license_evidence": "openalex.license=cc-by-nc-nd;
+      openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd; unpaywall.license=cc-by-nc-nd
+      [copy https://researchportal.scu.edu.au/view/delivery/61SCU_INST/12148133230002368/13147742140002368;
+      version submittedVersion; rights restricted]", "rights_verified_at": "2026-12-03",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-03T02:41:59Z'
+    origin_ids: doi:10.1016/j.fuel.2026.139389 openalex:W7149576521
+    resolution: 'sim1: openalex+unpaywall location'
