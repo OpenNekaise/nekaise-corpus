@@ -203040,3 +203040,57 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.18436561 openalex:W7126238450
     resolution: 'ai1: openalex location'
+  - id: ope-state-of-wildfires-2023-2024
+    title: State of Wildfires 2023–2024
+    url: https://pure-oai.bham.ac.uk/ws/files/329412615/JonesMW2024State.pdf
+    source: openalex
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2024-08-14'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/essd-16-3601-2024
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://pure-oai.bham.ac.uk/ws/files/329412615/JonesMW2024State.pdf; version
+      publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/essd-16-3601-2024 openalex:W4401529444
+    resolution: 'legacy: openalex location'
+  - id: ope-earth-s-critical-zone-and-hydropedology-concep
+    title: 'Earth''s Critical Zone and hydropedology: concepts, characteristics, and
+      advances'
+    url: https://hess.copernicus.org/articles/14/25/2010/hess-14-25-2010.pdf
+    source: openalex
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2010-01-08'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/hess-14-25-2010
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://hess.copernicus.org/articles/14/25/2010/hess-14-25-2010.pdf; version
+      publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/hess-14-25-2010 openalex:W1992592820
+    resolution: 'legacy: openalex location'
+  - id: ope-governing-ai-safety-through-independent-audits
+    title: Governing AI safety through independent audits
+    url: https://ora.ox.ac.uk/objects/uuid:900c78bf-4fe3-4afc-aaed-5a5fdffecbff/files/stx31qj44c
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2021-07-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s42256-021-00370-7
+    license_evidence: no licence statement for this copy [copy https://ora.ox.ac.uk/objects/uuid:900c78bf-4fe3-4afc-aaed-5a5fdffecbff/files/stx31qj44c;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-12-04'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1038/s42256-021-00370-7 openalex:W3184097711
+    resolution: 'legacy: openalex location'
