@@ -202241,3 +202241,20 @@ sources:
     rights_verified_at: '2026-12-03T22:53:20Z'
     origin_ids: doi:10.5075/epfl-cisbat2015-705-710 openalex:W2100331763
     resolution: 'sim1: openalex location'
+  - id: oas-10-1007-s10546-011-9628-y-58c08071
+    title: Scalar Transport over Forested Hills
+    url: https://eprints.whiterose.ac.uk/id/eprint/76544/13/canopy_tracer_hill_with_coversheet.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2011-06-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10546-011-9628-y
+    license_evidence: no licence statement for this copy [copy https://eprints.whiterose.ac.uk/id/eprint/76544/13/canopy_tracer_hill_with_coversheet.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-12-03'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1007/s10546-011-9628-y openalex:W2023135718
+    resolution: 'sim1: openalex+unpaywall location'
