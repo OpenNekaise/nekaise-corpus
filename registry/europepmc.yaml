@@ -61229,22 +61229,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-03'
-  - id: epm-pmc3753767-damage-source-identification-of-reinforced-c
-    title: Damage source identification of reinforced concrete structure using acoustic
-      emission technique
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3753767/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2013-08-13'
-    document_type: journal-article
-    persistent_id: doi:10.1155/2013/870585
-    license_evidence: 'discovery: Europe PMC search record PMC3753767 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
   - id: epm-pmc3760098-crack-propagation-analysis-using-acoustic-em
     title: Crack propagation analysis using acoustic emission sensors for structural
       health monitoring systems
@@ -74888,52 +74872,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-04'
-  - id: epm-pmc3599882-improving-occupational-health-care-for-const
-    title: 'Improving occupational health care for construction workers: a process evaluation'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3599882/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2013-03-11'
-    document_type: journal-article
-    persistent_id: doi:10.1186/1471-2458-13-218
-    license_evidence: 'discovery: Europe PMC search record PMC3599882 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-04'
-  - id: epm-pmc3617510-socio-economic-status-of-workers-of-building
-    title: Socio-economic status of workers of building construction industry
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3617510/fullTextXML
-    source: europepmc
-    license: cc-by-nc-sa
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2012-05-01'
-    document_type: journal-article
-    persistent_id: doi:10.4103/0019-5278.107072
-    license_evidence: 'discovery: Europe PMC search record PMC3617510 (open-access subset),
-      licence field ''cc by-nc-sa''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-04'
-  - id: epm-pmc3758259-building-development-and-roads-implications
-    title: 'Building development and roads: implications for the distribution of stone
-      curlews across the Brecks'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3758259/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2013-08-30'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0072984
-    license_evidence: 'discovery: Europe PMC search record PMC3758259 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-04'
   - id: epm-pmc3889079-effect-of-occupational-health-and-safety-man
     title: 'Effect of Occupational Health and Safety Management System on Work-Related
       Accident Rate and Differences of Occupational Health and Safety Management '
@@ -77199,3 +77137,404 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-04"}'
     rights_verified_at: '2026-12-04T11:01:07Z'
+  - id: epm-pmc6201560-validation-of-the-schieman-and-young-measure
+    title: Validation of the Schieman and Young measurement scales for work contact,
+      work-family conflict, working conditions, psychological distress and sleep p
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6201560/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-24'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-018-6100-7
+    license_evidence: 'discovery: Europe PMC search record PMC6201560 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6210397-job-satisfaction-and-perceived-health-in-spa
+    title: Job Satisfaction and Perceived Health in Spanish Construction Workers during
+      the Economic Crisis
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6210397/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15102188
+    license_evidence: 'discovery: Europe PMC search record PMC6210397 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6210575-identification-of-safety-related-opinion-lea
+    title: 'Identification of Safety-Related Opinion Leaders among Construction Workers:
+      Evidence from Scaffolders of Metro Construction in Wuhan, China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6210575/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15102176
+    license_evidence: 'discovery: Europe PMC search record PMC6210575 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6210513-the-risk-taking-propensity-of-construction-w
+    title: The Risk-Taking Propensity of Construction Workers-An Application of Quasi-Expert
+      Interview
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6210513/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15102250
+    license_evidence: 'discovery: Europe PMC search record PMC6210513 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6244881-environmental-considerations-in-the-swedish
+    title: 'Environmental considerations in the Swedish building and construction industry:
+      the role of costs, institutional setting, and information'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6244881/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-01-23'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10901-017-9588-8
+    license_evidence: 'discovery: Europe PMC search record PMC6244881 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6339066-fostering-safety-communication-among-constru
+    title: 'Fostering Safety Communication among Construction Workers: Role of Safety
+      Climate and Crew-Level Cohesion'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6339066/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-12-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16010071
+    license_evidence: 'discovery: Europe PMC search record PMC6339066 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6266749-development-of-construction-workers-job-stre
+    title: 'Development of Construction Workers Job Stress Scale to Study and the Relationship
+      between Job Stress and Safety Behavior: An Empirical Study in Beiji'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6266749/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15112409
+    license_evidence: 'discovery: Europe PMC search record PMC6266749 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6258752-improvement-of-inspection-system-for-reducti
+    title: Improvement of inspection system for reduction of small-scale construction
+      site accident in Korea
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6258752/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-06-23'
+    document_type: journal-article
+    persistent_id: doi:10.2486/indhealth.2018-0033
+    license_evidence: 'discovery: Europe PMC search record PMC6258752 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6290117-quantitative-and-qualitative-analysis-of-con
+    title: Quantitative and qualitative analysis of construction and demolition waste
+      in Yazd city, Iran
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6290117/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2018.10.141
+    license_evidence: 'discovery: Europe PMC search record PMC6290117 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6267299-pars-using-augmented-360-degree-panoramas-of
+    title: 'PARS: Using Augmented 360-Degree Panoramas of Reality for Construction Safety
+      Training'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6267299/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-11-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15112452
+    license_evidence: 'discovery: Europe PMC search record PMC6267299 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6266467-managerial-areas-of-construction-and-demolit
+    title: 'Managerial Areas of Construction and Demolition Waste: A Scientometric Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6266467/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-10-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15112350
+    license_evidence: 'discovery: Europe PMC search record PMC6266467 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6364875-combining-subsidence-theory-and-slope-stabil
+    title: Combining subsidence theory and slope stability analysis method for building
+      damage assessment in mountainous mining subsidence regions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6364875/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-02-06'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0210021
+    license_evidence: 'discovery: Europe PMC search record PMC6364875 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6650957-the-new-path-to-improve-construction-safety
+    title: 'The New Path to Improve Construction Safety Performance in China: An Evolutionary
+      Game Theoretic Approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650957/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-07-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16132443
+    license_evidence: 'discovery: Europe PMC search record PMC6650957 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6412663-robust-construction-safety-system-rcss-for-c
+    title: Robust Construction Safety System (RCSS) for Collision Accidents Prevention
+      on Construction Sites
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6412663/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-02-22'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19040932
+    license_evidence: 'discovery: Europe PMC search record PMC6412663 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6414872-durability-issues-and-challenges-for-materia
+    title: Durability Issues and Challenges for Material Advancements in FRP Employed
+      in the Construction Industry
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6414872/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-02-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym10030247
+    license_evidence: 'discovery: Europe PMC search record PMC6414872 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6407909-probabilistic-analysis-of-a-concrete-column
+    title: Probabilistic analysis of a concrete column in an aggressive soil environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6407909/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-03-07'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0212902
+    license_evidence: 'discovery: Europe PMC search record PMC6407909 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6420921-exploring-barriers-and-challenges-in-protect
+    title: 'Exploring barriers and challenges in protecting residential fire-related
+      injuries: a qualitative study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6420921/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.5249/jivr.v11i1.1059
+    license_evidence: 'discovery: Europe PMC search record PMC6420921 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6420922-preventive-measures-for-fire-related-injurie
+    title: 'Preventive measures for fire-related injuries and their risk factors in
+      residential buildings: a systematic review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6420922/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.5249/jivr.v11i1.1057
+    license_evidence: 'discovery: Europe PMC search record PMC6420922 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6467371-towards-a-low-co2-emission-building-material
+    title: 'Towards a low CO2 emission building material employing bacterial metabolism
+      (1/2): The bacterial system and prototype production'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6467371/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-04-16'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0212990
+    license_evidence: 'discovery: Europe PMC search record PMC6467371 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6518380-construction-worker-risk-taking-behavior-mod
+    title: Construction Worker Risk-Taking Behavior Model with Individual and Organizational
+      Factors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6518380/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-04-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16081335
+    license_evidence: 'discovery: Europe PMC search record PMC6518380 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6517905-development-of-scales-to-measure-and-analyse
+    title: 'Development of Scales to Measure and Analyse the Relationship of Safety
+      Consciousness and Safety Citizenship Behaviour of Construction Workers: An Emp'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6517905/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-04-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16081411
+    license_evidence: 'discovery: Europe PMC search record PMC6517905 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6513796-environmental-performance-of-ordinary-and-ne
+    title: Environmental performance of ordinary and new generation concrete structures-a
+      comparative analysis
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6513796/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2018-12-14'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-018-3804-2
+    license_evidence: 'discovery: Europe PMC search record PMC6513796 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6527521-assessment-of-heat-stress-exposure-among-con
+    title: Assessment of Heat Stress Exposure among Construction Workers in the Hot
+      Desert Climate of Saudi Arabia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6527521/fullTextXML
+    source: europepmc
+    license: cc-by-nc
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-05-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/annweh/wxz033
+    license_evidence: 'discovery: Europe PMC search record PMC6527521 (open-access subset),
+      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc6539188-developing-a-case-based-reasoning-model-for
+    title: Developing A Case-Based Reasoning Model for Safety Accident Pre-Control and
+      Decision Making in the Construction Industry
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539188/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2019-04-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16091511
+    license_evidence: 'discovery: Europe PMC search record PMC6539188 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-04'
+  - id: epm-pmc3617510-socio-economic-status-of-workers-of-building
+    title: Socio-economic status of workers of building construction industry
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3617510/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2012-05-01'
+    document_type: journal-article
+    persistent_id: doi:10.4103/0019-5278.107072
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1f811e2b03357edeee6afd4d65d3002f1c4333faceafcc3f4e3745f37ff6906f;
+      discovery evidence: {"license": "cc-by-nc-sa", "license_evidence": "discovery:
+      Europe PMC search record PMC3617510 (open-access subset), licence field ''cc by-nc-sa'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-04"}'
+    rights_verified_at: '2026-12-04T11:42:38Z'
