@@ -202258,3 +202258,89 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.1007/s10546-011-9628-y openalex:W2023135718
     resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-spatial-precedent-as-generative-resource-a-ret
+    title: 'Spatial Precedent as Generative Resource: A Retrieval and Adaptation Framework
+      for Residential Floor Plan Design'
+    url: https://arxiv.org/pdf/2612.00528v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-30'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.00528
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.00528 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-04'
+  - id: arx-probabilistic-identification-of-full-scale-pos
+    title: Probabilistic Identification of Full-Scale Post-Tensioned Concrete Beams
+      from Laboratory and Outdoor Load Tests
+    url: https://arxiv.org/pdf/2612.01331v1
+    source: arxiv
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-12-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.01331
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.01331 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-04'
+  - id: arx-verification-of-synthesized-attenuation-method
+    title: Verification of Synthesized Attenuation Method in Indoor Environments
+    url: https://arxiv.org/pdf/2612.01394v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.01394
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.01394 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-04'
+    origin_ids: doi:10.23919/eucap68105.2026.11612597
+  - id: arx-housebench-would-you-live-in-a-generated-floor
+    title: 'HouseBench: Would You Live in a Generated Floor Plan?'
+    url: https://arxiv.org/pdf/2612.01873v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.01873
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.01873 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-04'
+  - id: arx-auris-indoor-sound-source-localization-by-lear
+    title: 'Auris: Indoor Sound Source Localization by Learning What the Floor Plan
+      Leaves Out'
+    url: https://arxiv.org/pdf/2612.02041v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-01'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.02041
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.02041 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-04'
