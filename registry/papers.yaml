@@ -202147,25 +202147,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.mlwa.2025.100622 openalex:W4406615479
     resolution: 'legacy: openalex location'
-  - id: oas-10-13028-e9xc-n827-a4bde1bf
-    title: 'Addressing Gaps to Promote Co-learning and Bidirectional Capacity Building
-      in Community Engaged Research: Challenges and Untapped Opportunities'
-    url: https://escholarship.umassmed.edu/cgi/viewcontent.cgi?article=1067&context=chr_symposium
-    source: openalex_sim
-    license: cc-by-nc-sa
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2016-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.13028/e9xc-n827
-    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa
-      [copy https://escholarship.umassmed.edu/cgi/viewcontent.cgi?article=1067&context=chr_symposium;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-03'
-    selected_version: submittedVersion
-    origin_ids: doi:10.13028/e9xc-n827 openalex:W2345938113
-    resolution: 'sim1: openalex location'
   - id: oas-w2577324473
     title: Analysis of Bremsstrahlung from RO Concentrated Water Storage Tank in Fukushima
       Daiichi Nuclear Power Station
