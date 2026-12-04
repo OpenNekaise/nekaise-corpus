@@ -202672,3 +202672,59 @@ sources:
     rights_verified_at: '2026-12-04T03:09:36Z'
     origin_ids: doi:10.54216/jisiot.110207 openalex:W4391178777
     resolution: 'legacy: openalex location'
+  - id: oas-10-5281-zenodo-21185475-8ea68e15
+    title: 'Seven Sessions, One Caught Flaw: Running a Mathematics Program Under a Provenance
+      Discipline When the Operator Cannot Check the Math'
+    url: https://zenodo.org/records/21185476/files/CASE_STUDY_v1.0.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-04'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.21185475
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/21185476/files/CASE_STUDY_v1.0.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21185475 openalex:W7167355977
+    resolution: 'ai1: openalex location'
+  - id: oas-10-5281-zenodo-24150266-37074dc0
+    title: 'SAFE-LOOP: Detecting Silent Sensor Faults in LLM Control Agents with a Contract
+      Gate'
+    url: https://zenodo.org/records/24150267/files/safeloop-kandukuri-2026-preprint.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-13'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.24150266
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24150267/files/safeloop-kandukuri-2026-preprint.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.24150266 openalex:W7226024847
+    resolution: 'ai1: openalex location'
+  - id: oas-10-5281-zenodo-24463757-7f3bf4e2
+    title: The Agentic Compressor
+    url: https://zenodo.org/records/24463758/files/WP0129-stamped.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-23'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.24463757
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24463758/files/WP0129-stamped.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.24463757 openalex:W7238822329
+    resolution: 'ai1: openalex location'
