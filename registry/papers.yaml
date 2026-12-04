@@ -202710,3 +202710,74 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.knosys.2025.114922 openalex:W4417093383
     resolution: 'legacy: openalex location'
+  - id: ope-fusion-of-dual-spatial-information-for-hypersp
+    title: Fusion of Dual Spatial Information for Hyperspectral Image Classification
+    url: https://arxiv.org/pdf/2010.12337
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2020-11-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/tgrs.2020.3031928
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2010.12337;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-04'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/tgrs.2020.3031928 openalex:W3093896170
+    resolution: 'legacy: openalex location'
+  - id: ope-deep-learning-for-financial-time-series-predic
+    title: 'Deep Learning for Financial Time Series Prediction: A State-of-the-Art Review
+      of Standalone and Hybrid Models'
+    url: https://opus.lib.uts.edu.au/bitstream/10453/179034/2/TSP_CMES_31388.pdf
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.32604/cmes.2023.031388
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://opus.lib.uts.edu.au/bitstream/10453/179034/2/TSP_CMES_31388.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-04'
+    selected_version: submittedVersion
+    origin_ids: doi:10.32604/cmes.2023.031388 openalex:W4390426820
+    resolution: 'legacy: openalex location'
+  - id: ope-in-place-hot-mix-asphalt-density-estimation-us
+    title: In-Place Hot-Mix Asphalt Density Estimation Using Ground-Penetrating Radar
+    url: https://www.ideals.illinois.edu/items/45800/bitstreams/135512/data.pdf
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.3141/2152-03
+    license_evidence: no licence statement for this copy [copy https://www.ideals.illinois.edu/items/45800/bitstreams/135512/data.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-04'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3141/2152-03 openalex:W2099672931
+    resolution: 'legacy: openalex location'
+  - id: ope-internet-of-things-enabled-food-and-plant-sens
+    title: Internet of Things‐Enabled Food and Plant Sensors to Empower Sustainability
+    url: https://vtechworks.lib.vt.edu/bitstreams/1dbef787-84bc-4f47-aba4-f797b361bd95/download
+    source: openalex
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2023-10-10'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/aisy.202300321
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://vtechworks.lib.vt.edu/bitstreams/1dbef787-84bc-4f47-aba4-f797b361bd95/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1002/aisy.202300321 openalex:W4387574470
+    resolution: 'legacy: openalex location'
