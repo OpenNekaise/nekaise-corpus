@@ -202835,3 +202835,39 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.24158828 openalex:W7225863423
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-23196697-78f07bee
+    title: El subsuelo como aislante natural para mejorar el confort térmico y reducir
+      el consumo energético
+    url: https://zenodo.org/records/23196698/files/NE03_30_El%20subsuelo%20como%20aislante%20natural%20para%20mejorar%20el.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: es
+    published_at: '2026-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.23196697
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23196698/files/NE03_30_El%20subsuelo%20como%20aislante%20natural%20para%20mejorar%20el.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-04'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.23196697 openalex:W7220728312
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-23924731-7ae7fc63
+    title: Indoor heatwave risk in Bangladeshi buildings and Rohingya shelters to 2050
+    url: https://zenodo.org/records/23924732/files/Heatwaves_BD_Manuscript.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-03'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.23924731
+    license_evidence: no licence statement for this copy [copy https://zenodo.org/records/23924732/files/Heatwaves_BD_Manuscript.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-04'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.23924731 openalex:W7225191460
+    resolution: 'sim1: openalex location; resolution retry'
