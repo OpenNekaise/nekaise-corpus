@@ -203663,3 +203663,37 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.5047/gseku.j.2011.006 openalex:W4250619728
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-w3142373005
+    title: 隙間風量計算法としてのクラック法の歴史(ASHVE1924-1931)
+    url: https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI20000288&elmid=Body&fname=p13-21yamazakihitoshi.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2008-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3142373005
+    license_evidence: no licence statement for this copy [copy https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI20000288&elmid=Body&fname=p13-21yamazakihitoshi.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W3142373005
+    resolution: 'sim1: openalex location'
+  - id: oas-w7116591879
+    title: Observation of Earthquake Source
+    url: https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/a3494aba-b04b-4ec1-a4d7-1a63c24b8364/content
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2007-04-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7116591879
+    license_evidence: no licence statement for this copy [copy https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/a3494aba-b04b-4ec1-a4d7-1a63c24b8364/content;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7116591879
+    resolution: 'sim1: openalex location'
