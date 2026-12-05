@@ -203298,3 +203298,71 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1088/1748-0221/18/05/p05028 openalex:W4377820036
     resolution: 'legacy: openalex location'
+  - id: oas-10-34551-0002000172-690b7158
+    title: '滞在場所選択による暖冷房負荷削減効果の試算 : 住宅温熱環境と居住者の滞在場所に関する事例研究 その3'
+    url: https://saga-u.repo.nii.ac.jp/record/2000172/files/sawashima_202401.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.34551/0002000172
+    license_evidence: no licence statement for this copy [copy https://saga-u.repo.nii.ac.jp/record/2000172/files/sawashima_202401.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.34551/0002000172 openalex:W7207541308
+    resolution: 'sim1: openalex location'
+  - id: oas-w7139642780
+    title: 欧州諸国における建築作品の主題にかかわる環境シミュレーションの類型に関する研究
+    url: https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php?koara_id=2022000010-20220219
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7139642780
+    license_evidence: no licence statement for this copy [copy https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php?koara_id=2022000010-20220219;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7139642780
+    resolution: 'sim1: openalex location'
+  - id: oas-w7145977953
+    title: 地域政策に向けたパッシブデザインにおける東北地域のポテンシャルの可視化
+    url: https://hirosaki.repo.nii.ac.jp/record/6362/files/RegionalStudies_17_3.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2021-03-24'
+    document_type: article
+    persistent_id: https://openalex.org/W7145977953
+    license_evidence: no licence statement for this copy [copy https://hirosaki.repo.nii.ac.jp/record/6362/files/RegionalStudies_17_3.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: openalex:W7145977953
+    resolution: 'sim1: openalex location'
+  - id: oas-w7139312624
+    title: 建築空間に関するデジタル・テクノロジーを用いた複数分野の技術統合システムの研究
+    url: https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php?koara_id=2021000003-20210220
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7139312624
+    license_evidence: no licence statement for this copy [copy https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php?koara_id=2021000003-20210220;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7139312624
+    resolution: 'sim1: openalex location'
