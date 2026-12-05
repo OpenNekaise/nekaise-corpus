@@ -203765,3 +203765,91 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-11501-3164744-30add98e
+    title: Inelastic random earthquake response and reliability of ductile frames mixed
+      with brittle elements
+    url: https://tsukuba.repo.nii.ac.jp/record/8740/files/A2117.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1999-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.11501/3164744
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://tsukuba.repo.nii.ac.jp/record/8740/files/A2117.pdf; version submittedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.11501/3164744 openalex:W2257915832
+    resolution: 'sim1: openalex location'
+  - id: oas-w2526503340
+    title: 'Study on Resident''s Preferences Towards the Land Readjustment Works by
+      Visual Simulation Procedures : Case Study : The Kobe City''s Westerm Urban Fring'
+    url: https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/87ede3ad-b243-4fa0-8718-ff04e5f2c435/content
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1996-12-06'
+    document_type: article
+    persistent_id: https://openalex.org/W2526503340
+    license_evidence: no licence statement for this copy [copy https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/87ede3ad-b243-4fa0-8718-ff04e5f2c435/content;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2526503340
+    resolution: 'sim1: openalex location'
+  - id: oas-w7145823971
+    title: '特集6 : 東京首都圏のエコシティ化シミュレーションに関する研究'
+    url: https://repository.dl.itc.u-tokyo.ac.jp/record/18536/files/sk047006007.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1995-06-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7145823971
+    license_evidence: no licence statement for this copy [copy https://repository.dl.itc.u-tokyo.ac.jp/record/18536/files/sk047006007.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7145823971
+    resolution: 'sim1: openalex location'
+  - id: oas-w340484074
+    title: '特集13 : 研究速報 : 自動車室内の空調気流に関する数値シミュレーション'
+    url: https://repository.dl.itc.u-tokyo.ac.jp/record/19197/files/sk043001015.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1991-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W340484074
+    license_evidence: no licence statement for this copy [copy https://repository.dl.itc.u-tokyo.ac.jp/record/19197/files/sk043001015.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: openalex:W340484074
+    resolution: 'sim1: openalex location'
+  - id: oas-w87525971
+    title: '壁内中空層の自然換気による日射熱排除効果 : 第5報-層内熱伝達率およびそれを使用した動的数値解析'
+    url: https://repo.lib.tut.ac.jp/record/1200/files/k0385275X-0041-61.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1989-10-25'
+    document_type: article
+    persistent_id: https://openalex.org/W87525971
+    license_evidence: no licence statement for this copy [copy https://repo.lib.tut.ac.jp/record/1200/files/k0385275X-0041-61.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: openalex:W87525971
+    resolution: 'sim1: openalex location'
