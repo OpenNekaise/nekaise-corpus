@@ -203131,3 +203131,97 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.geothermics.2022.102565 openalex:W4296196915
     resolution: 'legacy: openalex location'
+  - id: ope-modelling-uncertainty-in-district-energy-simul
+    title: Modelling uncertainty in district energy simulations by stochastic residential
+      occupant behaviour
+    url: https://lirias.kuleuven.be/retrieve/aaffb01a-27f4-4aa1-9f1b-85a9b48a898a
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2015-09-10'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/19401493.2015.1070203
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/aaffb01a-27f4-4aa1-9f1b-85a9b48a898a;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1080/19401493.2015.1070203 openalex:W2229141378
+    resolution: 'legacy: openalex location'
+  - id: ope-life-cycle-assessment-and-costing-of-fuels-and
+    title: Life-Cycle Assessment and Costing of Fuels and Propulsion Systems in Future
+      Fossil-Free Shipping
+    url: https://research.chalmers.se/publication/531997/file/531997_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2022-08-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1021/acs.est.2c03016
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/531997/file/531997_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1021/acs.est.2c03016 openalex:W4293168841
+    resolution: 'legacy: openalex location'
+  - id: ope-influence-of-membrane-thickness-and-process-co
+    title: Influence of membrane thickness and process conditions on direct contact
+      membrane distillation at different salinities
+    url: https://lirias.kuleuven.be/retrieve/69a5f57b-94a3-463f-9713-e5e7098c5cfa
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2015-07-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.memsci.2015.07.037
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/69a5f57b-94a3-463f-9713-e5e7098c5cfa;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.memsci.2015.07.037 openalex:W985071856
+    resolution: 'legacy: openalex location'
+  - id: ope-intercomparison-of-four-different-in-situ-tech
+    title: Intercomparison of four different in-situ techniques for ambient formaldehyde
+      measurements in urban air
+    url: https://acp.copernicus.org/articles/5/2881/2005/acp-5-2881-2005.pdf
+    source: openalex
+    license: cc-by-nc-sa
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2005-11-02'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/acp-5-2881-2005
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa
+      [copy https://acp.copernicus.org/articles/5/2881/2005/acp-5-2881-2005.pdf; version
+      publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/acp-5-2881-2005 openalex:W2105970143
+    resolution: 'legacy: openalex location'
+  - id: ope-understanding-water-energy-food-and-ecosystem-
+    title: Understanding water-energy-food and ecosystem interactions using the nexus
+      simulation tool NexSym
+    url: https://ora.ox.ac.uk/objects/uuid:0460562e-4057-4db5-b589-2d8677a39c4f/files/m27543baba75967e74bd90f1cd0c29d06
+    source: openalex
+    license: cc-by-nc-nd
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2017-09-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2017.09.022
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://ora.ox.ac.uk/objects/uuid:0460562e-4057-4db5-b589-2d8677a39c4f/files/m27543baba75967e74bd90f1cd0c29d06;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-05'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.apenergy.2017.09.022 openalex:W2756394993
+    resolution: 'legacy: openalex location'
