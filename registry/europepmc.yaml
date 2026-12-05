@@ -86334,3 +86334,480 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-05T01:51:12Z'
+  - id: epm-pmc12700383-precise-energy-modeling-and-green-retrofitti
+    title: Precise energy modeling and green retrofitting optimization of existing buildings
+      based on BIM and deep learning approaches
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12700383/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-12'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0337469
+    license_evidence: 'discovery: Europe PMC search record PMC12700383 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-05'
+  - id: epm-pmc12753661-socio-demographic-and-occupational-factors-i
+    title: Socio-demographic and occupational factors influencing expatriate construction
+      workers' musculoskeletal pain
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12753661/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-11-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-30549-6
+    license_evidence: 'discovery: Europe PMC search record PMC12753661 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-05'
+  - id: epm-pmc12698026-circular-economy-transition-barriers-in-the
+    title: Circular economy transition barriers in the construction and demolition sector
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12698026/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0338631
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=41c5078c080037afe38da71d4ef1b1bc65fead2a738d9488ff76c3b4d3bab0c9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12698026 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:27:32Z'
+  - id: epm-pmc12694353-daf-yolo-detection-of-unsafe-behaviors-on-co
+    title: 'DAF-YOLO: Detection of Unsafe Behaviors on Construction Sites'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12694353/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-11-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25237216
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=5623a4e997622ab743ced051bf6663e08277f6439d5fe41ae6859f510045b096;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12694353 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:27:26Z'
+  - id: epm-pmc12708815-development-of-an-automated-transformer-base
+    title: Development of an automated transformer-based text analysis framework for
+      monitoring fire door defects in buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12708815/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-16'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-27648-9
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=563885026415b298a171c46f2066c9d75e81c11d89d2a75f988e9836324f3c8a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12708815 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:29:17Z'
+  - id: epm-pmc12708720-passive-determination-of-anisotropic-compres
+    title: Passive determination of anisotropic compressive strength of 3D printed concrete
+      using multiple neural networks enhanced with explainable machine lear
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12708720/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-12'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-11068-w
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=08ddc19f38d6f8ac80de737fc4215466cd4206c9d3b07f1fd5e36a8b75eb7045;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12708720 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:28:50Z'
+  - id: epm-pmc12654114-recycled-aggregate-concrete-effect-of-supple
+    title: 'Recycled Aggregate Concrete: Effect of Supplementary Cementitious Materials
+      and Potential for Supporting Sustainable Construction'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12654114/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-11-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18225183
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=2c11c2e9ae4f7a7ca58506eef5574429a9c70c499f1685185c858f01fcc23d1d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12654114 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:27:08Z'
+  - id: epm-pmc12705359-human-centered-assessment-of-robotics-and-ex
+    title: Human-centered assessment of robotics and exoskeletons in construction industry
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12705359/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-02'
+    document_type: journal-article
+    persistent_id: doi:10.3389/frobt.2025.1645150
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d0409c3dd2c102fbae66bd27850145558e54559c06e350f921949f0692dd6d97;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12705359 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:28:33Z'
+  - id: epm-pmc12725705-parameter-sensitivity-analysis-and-structura
+    title: Parameter sensitivity analysis and structural optimization of PLC construction
+      method pile cofferdam based on RSM
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12725705/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-23'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0339267
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0f5b41474085bca6dedcabf0a782d3128e59b94a71ab3a1106603a771b0e8de0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12725705 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:29:19Z'
+  - id: epm-pmc12737048-machine-learning-based-fatigue-trend-analysi
+    title: Machine-Learning-Based Fatigue Trend Analysis on IMU Wearable Sensor Data
+      from Construction Site Workers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12737048/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25247455
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d562cabdafa8a5a9baf67d8e4351cbf124216f5134cfc2683b3020ef9ebcfd9d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12737048 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:29:52Z'
+  - id: epm-pmc12788284-a-bim-guided-virtual-to-real-framework-for-c
+    title: A BIM-Guided Virtual-to-Real Framework for Component-Level Semantic Segmentation
+      of Construction Site Point Clouds
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12788284/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s26010308
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=92a5b67963bc962ef5ec29b0f7957b587e18799188b643d675d3f822e1968c8f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12788284 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:31:29Z'
+  - id: epm-pmc12786647-anisotropic-mechanical-properties-of-3d-prin
+    title: Anisotropic Mechanical Properties of 3D Printed Low-Carbon Concrete and Connection
+      Strategies for Large-Scale Reusable Formwork in Digital Constructio
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12786647/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19010145
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=465a1e6801691ca1fee378f7c0d0744bbea5934ce07a66444be8ce7665e01e2d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12786647 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:31:06Z'
+  - id: epm-pmc12783845-a-sensor-fused-bim-based-ntelligent-control
+    title: A sensor-fused BIM-based ıntelligent control system for energy-efficient
+      ındoor environmental regulation using deep actor-critic reinforcement learnin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12783845/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-26'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-30460-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ceec89bfea3e75092922b50112d852e7f2172a094264574d745877dcc7d941bd;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12783845 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:30:50Z'
+  - id: epm-pmc12796221-the-role-of-digital-technologies-in-enhancin
+    title: The role of digital technologies in enhancing construction project management
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12796221/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-31955-6
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f02225e46309e63454bb9b96fa3bac9bf1602c540f8761c9d462aebce636e789;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12796221 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:31:54Z'
+  - id: epm-pmc12804891-real-time-construction-safety-monitoring-usi
+    title: Real-time construction safety monitoring using a drone based deep hybrid
+      attention model
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12804891/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-21'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-31392-5
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e72329de2ab40b19d11ce60d0aa49e09118cb4d2b580419569607689a86f94d3;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12804891 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:32:22Z'
+  - id: epm-pmc12827964-integration-of-ar-and-deep-learning-based-im
+    title: Integration of AR and deep learning-based image classification using CNN
+      for construction project monitoring
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12827964/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-21'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-30149-4
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b73d00bf4dc7eea66b9a6b20ef7e3e47e4f518d1e7a3a316160497ebbfbeb6d6;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12827964 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:33:03Z'
+  - id: epm-pmc12835086-climate-change-health-risks-and-workplace-pr
+    title: Climate change health risks and workplace protective strategies for construction
+      workers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12835086/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-20'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-33471-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=e59634b196376f49fd7a93ffcede850589d312b2784eebead0171a9a6b084605;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12835086 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:33:15Z'
+  - id: epm-pmc12851489-lhat-yolo-study-on-intelligent-monitoring-al
+    title: 'LHAT-YOLO: Study on intelligent monitoring algorithm for helmets at construction
+      sites'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12851489/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-28'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0339993
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0dda57161cc208388cd9168c9f3c2a82fbdf12921cf32e8feabcfafe26d46e35;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12851489 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:33:26Z'
+  - id: epm-pmc12855922-life-cycle-sustainability-assessment-of-eco
+    title: Life cycle sustainability assessment of eco-friendly self-consolidating concretes
+      using expert insights from the construction industry
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12855922/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2025-12-29'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-34276-w
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=37cd4b51540f83f1cf824611e2bb30ad76008660b8ced5231e99263a772d7af8;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12855922 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:33:45Z'
+  - id: epm-pmc12867970-machine-learning-applications-for-predicting
+    title: Machine learning applications for predicting safety incidents in construction
+      industry
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12867970/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-10'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-34763-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e5b9e6a29f2a7a79bf50ec4712295b83aed72e7a974539f6b9d91a5e146c4b1c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12867970 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:34:07Z'
+  - id: epm-pmc12888678-health-seeking-behaviours-among-construction
+    title: 'Health seeking behaviours among construction workers: a systematic review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12888678/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-12'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-025-26173-8
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=db7fff7f9957fae13d7eaaed050595f560af494dbdf4487dab55fd43ac428b29;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12888678 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:34:34Z'
+  - id: epm-pmc12899100-physiological-assessment-of-mental-stress-in
+    title: 'Physiological Assessment of Mental Stress in Construction Workers Under
+      High-Risk Working Conditions: ECG-Based Field Measurements on Inexperienced Sc'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12899100/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-02-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s26030949
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3d39ebdef4951e5991ba5cdb99f6cf96612a068bb0d25dbc384126d18b036e0d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12899100 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:34:39Z'
+  - id: epm-pmc12916392-factors-influencing-recycled-materials-using
+    title: 'Factors influencing recycled materials using in the construction industry
+      in China: an application of the extended theory of planned behavior'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12916392/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-02-05'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2025.1669511
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0e2ee0236ff0bb7e44d817d2c0234fb360661aafed863b562e27e5d2e3f81158;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12916392 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:35:06Z'
+  - id: epm-pmc12921036-a-comprehensive-framework-for-evaluating-bri
+    title: A comprehensive framework for evaluating bridge project rework through earned
+      value management (EVM) and building information modeling (BIM)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12921036/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-02-14'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-27546-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e8c97e764324262ea6aa65ba35a6301672f100b43648de1833d007955c8ef02c;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12921036 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T02:35:34Z'
