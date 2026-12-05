@@ -203225,23 +203225,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W763928691
     resolution: 'legacy: openalex location'
-  - id: ope-secondary-loop-chilled-water-in-super-high-ris
-    title: Secondary loop chilled water in super high-rise
-    url: https://ro.uow.edu.au/cgi/viewcontent.cgi?article=8345&context=engpapers
-    source: openalex
-    license: unverified
-    topic: equipment_systems
-    format: pdf
-    language: en
-    published_at: '2008-05-01'
-    document_type: article
-    persistent_id: https://openalex.org/W200318435
-    license_evidence: no licence statement for this copy [copy https://ro.uow.edu.au/cgi/viewcontent.cgi?article=8345&context=engpapers;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-05'
-    selected_version: submittedVersion
-    origin_ids: openalex:W200318435
-    resolution: 'legacy: openalex location'
   - id: ope-optimization-of-solar-farm-design-for-energy-e
     title: 'Optimization of solar farm design for energy efficiency in university campuses
       using machine learning: A case study'
@@ -203853,3 +203836,136 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W87525971
     resolution: 'sim1: openalex location'
+  - id: ope-the-relationship-between-indoor-and-outdoor-te
+    title: The relationship between indoor and outdoor temperature in warm and cool
+      seasons in houses in Brisbane, Australia
+    url: https://eprints.qut.edu.au/127450/8/ASUMADU-SAKYI_The%2520relationship%2520between..._EaB%2520R1.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-03-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2019.03.010
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.qut.edu.au/127450/8/ASUMADU-SAKYI_The%2520relationship%2520between..._EaB%2520R1.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2019.03.010 openalex:W2922217980
+    resolution: 'legacy: openalex location'
+  - id: ope-applying-internal-insulation-in-post-war-prefa
+    title: 'Applying internal insulation in post-war prefab housing: Understanding and
+      mitigating the hygrothermal risks'
+    url: https://pure.tue.nl/ws/files/106521618/1_s2.0_S0360132318305092_main.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-08-27'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2018.08.035
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://pure.tue.nl/ws/files/106521618/1_s2.0_S0360132318305092_main.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.buildenv.2018.08.035 openalex:W2889480446
+    resolution: 'legacy: openalex location'
+  - id: ope-performance-evaluation-of-a-multi-functional-p
+    title: Performance evaluation of a multi-functional personalized environmental control
+      system (PECS) prototype
+    url: https://backend.orbit.dtu.dk/ws/files/351365303/1-s2.0-S0360132324001021-main.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2024.111260
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://backend.orbit.dtu.dk/ws/files/351365303/1-s2.0-S0360132324001021-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.buildenv.2024.111260 openalex:W4391427391
+    resolution: 'legacy: openalex location'
+  - id: ope-renovation-process-challenges-and-barriers-add
+    title: 'Renovation process challenges and barriers: addressing the communication
+      and coordination bottlenecks in the zero-energy building renovation workflow '
+    url: https://zenodo.org/records/8139092/files/Renovation%20process%20challenges%20and%20barriers%20addressing%20the%20communication%20and%20coordination%20bottlenecks%20in%20the%20zero%20energy%20building%20renovation%20workflow.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-05-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/00038628.2023.2214520
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/8139092/files/Renovation%20process%20challenges%20and%20barriers%20addressing%20the%20communication%20and%20coordination%20bottlenecks%20in%20the%20zero%20energy%20building%20renovation%20workflow.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/00038628.2023.2214520 openalex:W4377820878
+    resolution: 'legacy: openalex location'
+  - id: ope-thermal-comfort-analysis-of-earth-sheltered-bu
+    title: 'Thermal comfort analysis of earth-sheltered buildings: The case of meymand
+      village, Iran'
+    url: https://eprints.qut.edu.au/230805/8/1_s2.0_S2095263522000474_main.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.foar.2022.04.008
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.qut.edu.au/230805/8/1_s2.0_S2095263522000474_main.pdf; version
+      submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.foar.2022.04.008 openalex:W4280551607
+    resolution: 'legacy: openalex location'
+  - id: ope-using-digitized-public-accessible-building-dat
+    title: Using digitized public accessible building data to assess the renovation
+      potential of existing building stock in a sustainable urban perspective
+    url: https://backend.orbit.dtu.dk/ws/files/256802292/1_s2.0_S2210670721005795_main.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-09-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2021.103303
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://backend.orbit.dtu.dk/ws/files/256802292/1_s2.0_S2210670721005795_main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2021.103303 openalex:W3197347591
+    resolution: 'legacy: openalex location'
+  - id: ope-deep-energy-efficiency-renovation-of-germany-s
+    title: 'Deep energy efficiency renovation of Germany’s residential buildings: is
+      this as economically viable as Germany’s policymakers and popular promoters o'
+    url: https://www.repository.cam.ac.uk/bitstreams/0b2d6fd7-cafd-4f8f-9e4c-1a0e5de5b9a3/download
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-05-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12053-024-10227-8
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.repository.cam.ac.uk/bitstreams/0b2d6fd7-cafd-4f8f-9e4c-1a0e5de5b9a3/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-05'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s12053-024-10227-8 openalex:W4396774608
+    resolution: 'legacy: openalex location'
