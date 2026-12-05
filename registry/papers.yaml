@@ -203628,3 +203628,38 @@ sources:
     rights_verified_at: '2026-12-05T16:37:40Z'
     origin_ids: doi:10.1177/14771535261482079 openalex:W7214783316
     resolution: 'legacy: openalex location'
+  - id: oas-w594415050
+    title: Implementation and evaluation of thermal simulator for houses
+    url: https://dspace.jaist.ac.jp/dspace/bitstream/10119/11584/1/18784.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2012-04-05'
+    document_type: article
+    persistent_id: https://openalex.org/W594415050
+    license_evidence: no licence statement for this copy [copy https://dspace.jaist.ac.jp/dspace/bitstream/10119/11584/1/18784.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: openalex:W594415050
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5047-gseku-j-2011-006-7cf3b4f3
+    title: 航空機の客室内空調の熱流体シミュレーション
+    url: https://da.lib.kobe-u.ac.jp/da/kernel/81003763/81003763.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2012-01-30'
+    document_type: article
+    persistent_id: https://doi.org/10.5047/gseku.j.2011.006
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa;
+      unpaywall.license=other-oa [copy https://da.lib.kobe-u.ac.jp/da/kernel/81003763/81003763.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-05'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5047/gseku.j.2011.006 openalex:W4250619728
+    resolution: 'sim1: openalex+unpaywall location'
