@@ -86779,38 +86779,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-05"}'
     rights_verified_at: '2026-12-05T02:35:34Z'
-  - id: epm-pmc13306987-fresh-state-characteristics-of-geopolymer-mo
-    title: 'Fresh-State Characteristics of Geopolymer Mortars for 3D Printing: Mix Design,
-      Rheology and Early-Age Performance'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13306987/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2026-06-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18121479
-    license_evidence: 'discovery: Europe PMC search record PMC13306987 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-05'
-  - id: epm-pmc13328572-bim-integrated-carbon-footprint-assessment-f
-    title: BIM-integrated carbon footprint assessment for sustainable buildings using
-      real-time monitoring and optimization
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13328572/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2026-05-04'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-47914-8
-    license_evidence: 'discovery: Europe PMC search record PMC13328572 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-05'
   - id: epm-pmc12700383-precise-energy-modeling-and-green-retrofitti
     title: Precise energy modeling and green retrofitting optimization of existing buildings
       based on BIM and deep learning approaches
@@ -87303,3 +87271,530 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-05T03:16:36Z'
+  - id: epm-pmc13600753-perceptions-of-occupational-safety-and-healt
+    title: 'Perceptions of occupational safety and health among foreign construction
+      workers in South Korea: a comparative analysis with Japan'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13600753/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-12'
+    document_type: journal-article
+    persistent_id: doi:10.2486/indhealth.2025-0126
+    license_evidence: 'discovery: Europe PMC search record PMC13600753 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-05'
+  - id: epm-pmc13650437-heat-exposure-and-fall-accidents-in-construc
+    title: 'Heat Exposure and Fall Accidents in Construction: Informing Occupational
+      Safety and Health Policy in Korea'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13650437/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-04-21'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.shaw.2026.04.004
+    license_evidence: 'discovery: Europe PMC search record PMC13650437 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-05'
+  - id: epm-pmc13306987-fresh-state-characteristics-of-geopolymer-mo
+    title: 'Fresh-State Characteristics of Geopolymer Mortars for 3D Printing: Mix Design,
+      Rheology and Early-Age Performance'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13306987/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-06-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18121479
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=700ba138831643e8a44964f4d242432020d57bd7914648972b9eee5b1736303c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13306987 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:51:26Z'
+  - id: epm-pmc13328572-bim-integrated-carbon-footprint-assessment-f
+    title: BIM-integrated carbon footprint assessment for sustainable buildings using
+      real-time monitoring and optimization
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13328572/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-05-04'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-47914-8
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=3555a3e0536ae4fca84f349dad57e92b34889740c1abad28aa9ec33e8f20938a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13328572 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:51:46Z'
+  - id: epm-pmc13340765-risk-and-contract-management-practices-and-c
+    title: 'Risk and contract management practices, and construction projects performance:
+      A test of moderation by managerial skills'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13340765/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-07-07'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0352974
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=86071171c87fdcde7d7a889ec7cdd6a1b47e62b254f635f0cf0f1a4594867524;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13340765 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:52:07Z'
+  - id: epm-pmc13362607-multi-parameter-evaluation-of-steel-fibre-re
+    title: Multi-Parameter Evaluation of Steel Fibre-Reinforced Cementitious Materials
+      for Extrusion-Based 3D Concrete Printing
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13362607/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-07-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19132921
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=10159f84f7c28a5ece8f9e4875d8219750d9b758cfe35ef3d6f114778d7c3d9f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13362607 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:52:29Z'
+  - id: epm-pmc13374882-helikite-aerial-sensing-system-an-innovative
+    title: 'Helikite aerial sensing system: An innovative approach for monitoring construction
+      sites'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13374882/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-07-16'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0352261
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=4b6fe97addc19bf92896296f9ce2b49077e5ddf745af9f507108af30e80dfc50;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13374882 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:53:03Z'
+  - id: epm-pmc13374535-assessing-awareness-protective-eyewear-utili
+    title: Assessing Awareness, Protective Eyewear Utilization, and Associated Factors
+      Among Construction Workers in Nagpur, Maharashtra
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13374535/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-06-21'
+    document_type: journal-article
+    persistent_id: doi:10.7759/cureus.111254
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: This is an open access article distributed
+      under the terms of the Creative Commons Attribution License CC-BY 4.0., which
+      permits unrestricted use, distribution, and reproduction in any medium, provide;
+      payload sha256=bc3c9da250d6f05fee23aa2ac01e3a87526632c30ec29c484c9721bb128f883a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13374535 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:52:44Z'
+  - id: epm-pmc13381582-occupational-heat-risk-perceptions-and-behav
+    title: Occupational heat risk perceptions and behavioral adaptation strategies among
+      construction and welding workers in Bangladesh
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381582/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-05-19'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-53118-x
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fa395d6783d8bd6256404fb4f45c0750fd4031c90bb38da4c541383cd4ff40e3;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13381582 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:53:24Z'
+  - id: epm-pmc13412387-prominence-of-work-versus-other-stressors-am
+    title: Prominence of work versus other stressors among construction industry workers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13412387/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-05-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/occmed/kqag040
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=593d9d7d2293e1dee65c411402d3b16860e70bba88f85ea2a4289235d889861b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13412387 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:54:06Z'
+  - id: epm-pmc13408006-speaking-up-under-constraints-a-configuratio
+    title: 'Speaking up under constraints: a configurational JD-R explanation of safety
+      voice among young construction workers'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13408006/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-07-14'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.1886471
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0184c71ed2a30924bc334946ce25f84e002e49d989035218228d89deaa63c381;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13408006 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:53:47Z'
+  - id: epm-pmc13424639-biologically-inspired-optimization-of-constr
+    title: Biologically inspired optimization of construction sector eco industrial
+      park networks using food web metrics
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13424639/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-05-24'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-54667-x
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b3d235b806fa3adb5ce3ea4735799eb77711fa772bdc37bc1ccbe370eb00a059;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13424639 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:54:33Z'
+  - id: epm-pmc13434399-knowledge-driven-automated-prefabricated-bri
+    title: Knowledge-driven automated prefabricated bridge modeling from natural language
+      using LLM and RAG
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13434399/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-05-25'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-53765-0
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=b3903377a39ab423b0962fa3cc4f5711a3f265a21a99d26602dab7b1ca8fc373;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13434399 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:54:47Z'
+  - id: epm-pmc13434620-project-delivery-methods-regulation-and-perf
+    title: Project delivery methods regulation and performance of construction projects
+      in Uganda
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13434620/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-05-25'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-53758-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2d5a218e5ae0d9bbabb54d7101afb3080de33371f0b0b28265cb4a30135ef06c;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13434620 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:54:57Z'
+  - id: epm-pmc13439557-an-implemented-ai-driven-digital-twin-archit
+    title: An implemented AI-driven digital twin architecture for proactive pavement
+      maintenance in Finland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13439557/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-04-18'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-46719-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=46e2d5d15b2f69762c86d4dde05150a555f3419d6f712366d6a9909f44eb53fd;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13439557 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:55:05Z'
+  - id: epm-pmc13467685-optimised-machine-learning-and-statistical-m
+    title: Optimised Machine Learning and Statistical Modelling for Predicting the Design
+      Strengths of Hardened 3D Printed Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13467685/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-08-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19153358
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c9928e5fb26a3f2ff89ba87fcd8a5f6d4b8a80eb79da5bbd4525fac1635f118f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13467685 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:55:20Z'
+  - id: epm-pmc13468407-hardened-performance-of-3d-printed-geopolyme
+    title: 'Hardened Performance of 3D-Printed Geopolymer Mortars: A Review of Mechanical
+      Properties, Durability, Sustainability, and Practical Implementation'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13468407/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-07-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18151843
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0c3854064cefe1acde1fbca01dfb90726b935bc510d92230697ff9587c43cb55;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13468407 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:55:39Z'
+  - id: epm-pmc13470154-6d-building-information-modelling-bim-for-de
+    title: 6D Building information modelling (BIM) for demolition waste management of
+      semi-submersible wind turbines
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13470154/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-06-02'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-52117-2
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=497f410a8e84b399611694c53a929ae731ed23ac792037a40536fd5476f93f55;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13470154 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:55:55Z'
+  - id: epm-pmc13478316-benefits-of-building-information-modeling-bi
+    title: Benefits of building information modeling (BIM) for construction projects
+      success in Pakistan
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13478316/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-06-05'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-56599-y
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fffef8c8e14579a6a305667b250fb7e6cabd787e6dbd1b92544916c2515cd422;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13478316 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:56:04Z'
+  - id: epm-pmc13483942-green-credit-risk-assessment-and-prediction
+    title: 'Green credit risk assessment and prediction in China''s construction industry:
+      based on the optuna-catboost model'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13483942/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-06-05'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-56704-1
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=f9eeb4dc577b6db5eeff673f01388d80e233890eeda3dd5a35420759eed31b09;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13483942 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:56:24Z'
+  - id: epm-pmc13530351-circular-concrete-reuse-as-a-higher-value-pr
+    title: 'Circular concrete reuse as a higher-value process to achieving decarbonization
+      in the construction sector: A systematic review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13530351/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-04-27'
+    document_type: journal-article
+    persistent_id: doi:10.1177/0734242x261437544
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f63358d1a46f94ca4d61194f9986213b598f95d0d17086f371708f537f90cb33;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC13530351 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:56:40Z'
+  - id: epm-pmc13540742-heat-related-symptom-profiles-among-construc
+    title: 'Heat-related symptom profiles among construction workers: a latent class
+      analysis of behavioral and workplace factors'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13540742/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/joccuh/uiag047
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=dee3c975707231cfb8962dbe141fd87a02207e1d6bb3677b783253ad63eeafc6;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC13540742 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:57:03Z'
+  - id: epm-pmc13572392-assessment-of-construction-waste-aggregates
+    title: Assessment of construction waste aggregates as a road raw material using
+      response surface methods
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13572392/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-06-22'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-58796-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=66878c49b278a74f377bdee612d33b85996cec84aca2474be86b182d3b02b5b6;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13572392 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:57:25Z'
+  - id: epm-pmc13575152-optimizing-construction-risk-management-thro
+    title: Optimizing construction risk management through BIM integration and strategic
+      planning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13575152/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-07-31'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-64364-4
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a4b81e905ad6e88dd2e0cc331ca8b74a5300956746b37800239ae8b1a236fbe6;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13575152 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:57:46Z'
+  - id: epm-pmc13600509-psychophysical-estimates-guidelines-for-maxi
+    title: Psychophysical estimates guidelines for maximal acceptable loads during unilateral
+      overhead work while wearing an exoskeleton in construction workers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13600509/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-09-23'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0357036
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9c76bdb97dd02eeffb4f92c070f0ad0073a2a24cca7506dc8455fc7ace8f7c67;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13600509 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:58:30Z'
+  - id: epm-pmc13600416-heat-mitigation-effects-of-protective-sheets
+    title: Heat-mitigation effects of protective sheets in the construction industry
+      for the prevention of heat stress disorders
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13600416/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/joccuh/uiag048
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: This is an Open Access article
+      distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs
+      licence (https://creativecommons.org/licenses/by-nc-nd/4.0/), which permits non-co;
+      payload sha256=67855a237bd9cdecc27b1f2b8624c69ff7a66d165104c5f1af1d7c76fa1de862;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13600416 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-05T03:58:18Z'
