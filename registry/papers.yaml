@@ -204089,3 +204089,60 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1038/s43247-025-03127-x openalex:W7119541039
     resolution: 'legacy: openalex location'
+  - id: oas-10-3390-en19225602-8082b727
+    title: 'GeoDENs: A Dynamic Simulation Framework for Sizing and Techno-Economic and
+      Environmental Assessment of 5GDHC Networks Based on Shallow Geothermal Ener'
+    url: https://zenodo.org/records/24581369/files/energies-19-05602-v2.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-19'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en19225602
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24581369/files/energies-19-05602-v2.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-12-06'
+    selected_version: unstated
+    origin_ids: doi:10.3390/en19225602 openalex:W7223565710
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-24320908-336193e4
+    title: 'A documentation-based model of a laboratory district-heating network on
+      the open IMOS- SWIL data set: Modelica model, Kalman filters and forecasting v'
+    url: https://zenodo.org/records/24320909/files/article_en.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-17'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.24320908
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24320909/files/article_en.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-06'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.24320908 openalex:W7235272530
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-23676169-b00ecfad
+    title: 'From equipment documentation to a validated physics-based model of an industrial
+      pump unit: Modelica modelling, calibration and monitoring functions e'
+    url: https://zenodo.org/records/23676170/files/article_modelica_v1_en.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-26'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.23676169
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23676170/files/article_modelica_v1_en.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-12-06'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.23676169 openalex:W7223964309
+    resolution: 'sim1: openalex location'

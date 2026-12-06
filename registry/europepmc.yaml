@@ -103616,3 +103616,494 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-06"}'
     rights_verified_at: '2026-12-06T03:42:34Z'
+  - id: epm-pmc10179144-enhanced-induction-heating-and-self-healing
+    title: Enhanced Induction Heating and Self-Healing Properties of Steel Slag Powder
+      Based Asphalt and Asphalt Mixture under Microwave Irradiation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10179144/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-04-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16093312
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=68502d2ad65f822465989068eba4e62e27d37000dce33ef28bf72af00d95bb04;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10179144 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:20:55Z'
+  - id: epm-pmc10223958-effects-of-bitumen-thickness-on-the-aging-be
+    title: Effects of Bitumen Thickness on the Aging Behavior of High-Content Polymer-Modified
+      Asphalt Mixture
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10223958/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15102325
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ffa3b7835462cd566fd82066469578561c8dd0e3771608bc1ebee9a63895de3e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10223958 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:22:04Z'
+  - id: epm-pmc10254236-study-effects-of-gradation-and-material-ther
+    title: Study Effects of Gradation and Material Thermal Property of Chip Seal Aggregates
+      in Roller Concrete Pavement Crack Healing by Image Processing and RMS
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10254236/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16114118
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=cd36b07373b16f089c3deb43635e8dfaa246f5eb9ac1c0041e53b69bd4406aa0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10254236 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:23:20Z'
+  - id: epm-pmc10239615-macrophyte-communities-as-bioindicator-of-st
+    title: 'Macrophyte communities as bioindicator of stormwater pollution in rivers:
+      a quantitative analysis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10239615/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-06-01'
+    document_type: journal-article
+    persistent_id: doi:10.7717/peerj.15248
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: This is an open access article distributed
+      under the terms of the Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/),
+      which permits unrestricted use, distribution, rep; payload sha256=cebc83cb8ebb4601d7e6079202f1ef8451e716ad63609a1b271e9ac61c3e054a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10239615 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:22:54Z'
+  - id: epm-pmc10213686-spatiotemporal-dissemination-of-esbl-produci
+    title: 'Spatiotemporal dissemination of ESBL-producing Enterobacterales in municipal
+      sewer systems: a prospective, longitudinal study in the city of Basel, Sw'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10213686/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-12'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fmicb.2023.1174336
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=6190745b1e606dc9a901616dd23b1c49625cd8dc9a9a1dfe06868853c196ce2e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10213686 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:21:20Z'
+  - id: epm-pmc10222740-study-on-the-low-temperature-pre-desulfuriza
+    title: Study on the Low-Temperature Pre-Desulfurization of Crumb Rubber-Modified
+      Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10222740/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15102273
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=511b14982a62fdbb258ccc13f40aad5a69517e27c361e05b35221146ef04ad87;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10222740 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:21:49Z'
+  - id: epm-pmc10222364-study-on-rheological-and-mechanical-properti
+    title: Study on Rheological and Mechanical Properties of Rock-Compound-Additive-Modified
+      Asphalt and Its Mixture
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10222364/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16103771
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c61edddc602bc1085bc3373daf57a25bad553a3146482db84eaa3ecc33d613e1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10222364 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:21:45Z'
+  - id: epm-pmc10224550-improved-3d-pavement-texture-reconstruction
+    title: Improved 3D Pavement Texture Reconstruction Method Based on Interference
+      Fringe via Optimizing the Post-Processing Method
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10224550/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23104660
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=5062d521309fa40d854f685cd2d67ac3ef102393fae4b3b8a2b0f1712b180ee1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10224550 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:22:27Z'
+  - id: epm-pmc10255567-durability-of-polymer-modified-asphalt-mixtu
+    title: Durability of Polymer-Modified Asphalt Mixture with Wasted Tire Powder and
+      Epoxy Resin under Tropical Climate Curing Conditions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10255567/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15112504
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c73f0d1f6e2c664d0384cf42cdc2967f16355ec4b7ed8aa99dde064557363e7e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10255567 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:23:41Z'
+  - id: epm-pmc10254357-tss-removal-efficiency-and-permeability-degr
+    title: TSS Removal Efficiency and Permeability Degradation of Sand Filters in Permeable
+      Pavement
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10254357/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16113999
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=db62f5f3d26b556fb27cd3e566282451b1f83578119326c84afef5110fc30a1c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10254357 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:23:40Z'
+  - id: epm-pmc10282970-beyond-covid-19-designing-inclusive-public-h
+    title: 'Beyond COVID-19: Designing Inclusive Public Health Surveillance by Including
+      Wastewater Monitoring'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10282970/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-06-15'
+    document_type: journal-article
+    persistent_id: doi:10.1089/heq.2022.0055
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: This Open Access article is distributed
+      under the terms of the Creative Commons License [CC-BY] (http://creativecommons.org/licenses/by/4.0),
+      which permits unrestricted use, distribution, and reproduc; payload sha256=1d887b23d1e25236da8927b4f097fe641110df77396dd952591b927b06f8bf24;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10282970 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:23:51Z'
+  - id: epm-pmc10290655-study-on-the-influences-of-the-fractal-dimen
+    title: Study on the influences of the fractal dimension of the root system and slope
+      degree on the slope stability
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10290655/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-06-24'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-37561-8
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b112a6155adb475f785dad2902506a9ce81281fd754303222d0ed028af534b36;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10290655 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:24:01Z'
+  - id: epm-pmc10299930-occurrence-and-concentrations-of-organic-mic
+    title: 'Occurrence and concentrations of organic micropollutants (OMPs) in highway
+      stormwater: a comparative field study in Sweden'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10299930/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-05-31'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-023-27623-9
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=3a41ede6d8854f37c750c5024539288affb27171238ef095c016d531186cba0b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10299930 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:24:40Z'
+  - id: epm-pmc10303201-research-on-the-health-assessment-method-of
+    title: Research on the Health Assessment Method of the Safety Retaining Wall in
+      a Dump Based on UAV Point-Cloud Data
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10303201/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-06-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23125686
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=dc6a4103e4c8541a7e2033216fa8379d4d3f540782585fc6ef2ac8f42a80dd06;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10303201 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:24:51Z'
+  - id: epm-pmc10346374-a-probabilistic-digital-twin-for-leak-locali
+    title: A Probabilistic Digital Twin for Leak Localization in Water Distribution
+      Networks Using Generative Deep Learning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10346374/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-07-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23136179
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=378b9054fca5aaddad41e152c5464858ed179d6510c9d45330fe93bc2d417215;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10346374 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:25:20Z'
+  - id: epm-pmc10346250-longitudinal-degradation-of-pavement-marking
+    title: Longitudinal Degradation of Pavement Marking Detectability for Mobile LiDAR
+      Sensing Technology in Real-World Use
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10346250/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-06-22'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23135815
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=99debfe32d87c2dcc41fd318f29d20f054572a6ee77ff1cddfef9b2fbc9d3381;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10346250 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:25:04Z'
+  - id: epm-pmc10456814-study-on-the-evolution-behavior-of-humidity
+    title: Study on the Evolution Behavior of Humidity Fields in Cement Concrete Pavements
+      of a Coastal Airport During Early Stages in Humid and Hot Areas
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10456814/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-08-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16165643
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=eec1b124601f182cefb94dd069c88ebf28332867315d1ca913581bd9f22ba9d9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10456814 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:26:31Z'
+  - id: epm-pmc10432527-a-comparative-study-of-workability-classes-u
+    title: A comparative study of workability classes using seven case studies of engineering-geological
+      investigations of sewer systems in Northern Moravia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10432527/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-08-16'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-40461-6
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=56bbdfed7b1ec7093a4845a297334e13708e4e04179f506030abcc2d3a3b9b96;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10432527 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:25:43Z'
+  - id: epm-pmc10488679-interlocking-evaluation-of-mesoscopic-skelet
+    title: Interlocking Evaluation of Mesoscopic Skeleton with the Compaction Degree
+      of Hot-Mix Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10488679/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-08-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16175879
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=356fa9e57c6d954369693440613140b4ac2e791aa7ac114b30b9133f7e6e243e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10488679 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:26:51Z'
+  - id: epm-pmc10456502-modification-and-enhancing-contribution-of-f
+    title: 'Modification and Enhancing Contribution of Fiber to Asphalt Binders and
+      Their Corresponding Mixtures: A Study of Viscoelastic Properties'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10456502/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-08-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16165727
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d06d85e366be481ff46b47c296afd43485a6e0b4cb363be8ae4cc70e7ca69ab3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10456502 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:26:03Z'
+  - id: epm-pmc10536094-geotechnical-deformation-distributed-measuri
+    title: Geotechnical Deformation Distributed Measuring Technology Research Based
+      on Parallel Spiral Sensing Line
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10536094/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-09-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23187847
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8fd0864769a0053c3b5ce7464004035c8c374fa916693cd4194e64225c097a21;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10536094 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:27:13Z'
+  - id: epm-pmc10575435-freeze-thaw-damage-mechanism-analysis-of-sbs
+    title: Freeze-Thaw Damage Mechanism Analysis of SBS Asphalt Mixture Containing Basalt
+      Fiber and Lignocellulosic Fiber Based on Microscopic Void Characteristi
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10575435/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-09-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15193887
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=35956b070a042710445873757f87017a5d97902477ce16413821a5b019fc2bb6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10575435 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:27:59Z'
+  - id: epm-pmc10560678-numerical-simulation-and-diagnosis-geotechni
+    title: Numerical simulation and diagnosis geotechnical parameters of historical
+      buildings in Najran City, Kingdom of Saudi Arabia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10560678/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-10-08'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-43959-1
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=507e74cb33489dabc837819a679121c1ec50abd1e5d7a4025cbe75261391168e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10560678 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:27:43Z'
+  - id: epm-pmc10608515-the-multi-objective-optimization-design-and
+    title: The Multi-Objective Optimization Design and Hydrothermal Performance Evaluation
+      of Anhydrous Calcium Sulfate Whisker and Polyester Fiber Compound Modi
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10608515/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2023-10-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16206662
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c6b6a267c6af31407ef5d7400b033cb7d906de6095ceeb485e39fd1e49ff8650;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10608515 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T04:28:17Z'
