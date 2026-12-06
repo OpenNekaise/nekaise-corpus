@@ -204282,24 +204282,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.18462/iir.icr.2019.1203 openalex:W2996847609
     resolution: 'sim1: openalex location'
-  - id: oas-w2580439663
-    title: Modeling of a Novel Low-Exergy System for Office Buildings with Modelica
-    url: https://vbn.aau.dk/files/233778812/paper_144.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2016-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2580439663
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://vbn.aau.dk/files/233778812/paper_144.pdf; version publishedVersion;
-      rights unknown]
-    rights_verified_at: '2026-12-06'
-    selected_version: publishedVersion
-    origin_ids: openalex:W2580439663
-    resolution: 'sim1: openalex location'
   - id: ope-greenhouse-gas-payback-time-of-different-hvac-
     title: Greenhouse Gas Payback Time of Different HVAC Systems in the Renovation of
       Nordic District-Heated Multifamily Buildings Considering Future Energy Prod
