@@ -22823,9 +22823,23 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-clicknetherfield-inca-6d-specifications-glass
-    title: 'SpecifiedBy (UK manufacturer documents): ClickNetherfield_Inca-6D_Specifications_Glass.pdf'
-    url: https://www.specifiedby.com/clicknetherfield/inca-6d-displays-fittings/ClickNetherfield_Inca-6D_Specifications_Glass.pdf
+  - id: vnd-specifiedby-xtratherm-thinr-trbgm-technical-dop-ireland
+    title: 'SpecifiedBy (UK manufacturer documents): Xtratherm_ThinR-TRBGM_Technical_DoP-Ireland.pdf'
+    url: https://www.specifiedby.com/unilin-insulation/thin-r-tapered-roof-trbgm/Xtratherm_ThinR-TRBGM_Technical_DoP-Ireland.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-xtratherm-thinr-tralu-technical-dop-uk
+    title: 'SpecifiedBy (UK manufacturer documents): Xtratherm_ThinR-TRALU_Technical_DoP-UK.pdf'
+    url: https://www.specifiedby.com/unilin-insulation/thin-r-tapered-roof-tralu/Xtratherm_ThinR-TRALU_Technical_DoP-UK.pdf
     source: vendor_specifiedby
     license: open
     topic: materials
