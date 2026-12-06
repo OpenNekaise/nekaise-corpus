@@ -109709,38 +109709,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-06'
-  - id: epm-pmc11818465-assessing-the-effectiveness-of-dowel-bars-in
-    title: Assessing the Effectiveness of Dowel Bars in Jointed Plain Concrete Pavements
-      Using Finite Element Modelling
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11818465/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2025-01-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma18030588
-    license_evidence: 'discovery: Europe PMC search record PMC11818465 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-06'
-  - id: epm-pmc11857293-study-on-the-micro-surfacing-properties-of-s
-    title: Study on the Micro-Surfacing Properties of SBR Modified Asphalt Emulsion
-      with Reclaimed Asphalt Pavement
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11857293/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2025-02-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma18040802
-    license_evidence: 'discovery: Europe PMC search record PMC11857293 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc12156422-rutting-behavior-of-dual-layer-asphalt-pavem
     title: Rutting Behavior of Dual-Layer Asphalt Pavements Subjected to Variable Temperature
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12156422/fullTextXML
@@ -110357,3 +110325,527 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-06"}'
     rights_verified_at: '2026-12-06T14:11:40Z'
+  - id: epm-pmc12186913-unified-solution-of-non-limit-active-and-pas
+    title: Unified solution of non-limit active and passive earth pressure of retaining
+      wall considering soil arching effect
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12186913/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-06-24'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0326147
+    license_evidence: 'discovery: Europe PMC search record PMC12186913 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-06'
+  - id: epm-pmc12299683-the-improvement-of-road-performance-of-foam
+    title: The Improvement of Road Performance of Foam Asphalt Cold Recycled Mixture
+      Based on Interface Modification
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12299683/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-07-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym17141927
+    license_evidence: 'discovery: Europe PMC search record PMC12299683 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-06'
+  - id: epm-pmc11818465-assessing-the-effectiveness-of-dowel-bars-in
+    title: Assessing the Effectiveness of Dowel Bars in Jointed Plain Concrete Pavements
+      Using Finite Element Modelling
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11818465/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-01-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18030588
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c46d593d56b44e1ab32fcfd378fdecd26ef436849c9d85eb66f25c23adcc5abe;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11818465 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:00:52Z'
+  - id: epm-pmc11857293-study-on-the-micro-surfacing-properties-of-s
+    title: Study on the Micro-Surfacing Properties of SBR Modified Asphalt Emulsion
+      with Reclaimed Asphalt Pavement
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11857293/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-02-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18040802
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=5d05c85862da6917e45a450ac1054eae7016c7afd1a2ad3986bf58a094f147f1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11857293 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:01:36Z'
+  - id: epm-pmc11934160-behaviour-change-interventions-to-promote-ho
+    title: 'Behaviour change interventions to promote household connectivity to sewer:
+      a scoping review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11934160/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-03-21'
+    document_type: journal-article
+    persistent_id: doi:10.1080/16549716.2025.2476335
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=559dce5500919155f4e698ab814b07a4bb5fa4b022a88898ef44a5a7735bcadb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11934160 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:04:12Z'
+  - id: epm-pmc12028453-study-on-non-destructive-testing-method-of-e
+    title: Study on Non-Destructive Testing Method of Existing Asphalt Pavement Based
+      on the Principle of Geostatistics
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12028453/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-04-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18081848
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0ff7dc08509017ebf14fdc92cbb855ad51796a845a8d1a126b05cb5e6d9b0085;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12028453 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:04:21Z'
+  - id: epm-pmc12097708-enhanced-yolov8-based-pavement-crack-detecti
+    title: 'Enhanced YOLOv8-based pavement crack detection: A high-precision approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12097708/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-05-22'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0324512
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      of a rendered component (<sub-article>) is not a reviewed publisher text for cc-by:
+      This is an open access article distributed under the terms of the Creative Commons
+      Attribution License (https://creativecommons.org/licenses/by/4.0/) , which permits
+      unrestricted use, distribution, an; payload sha256=6e3e0ccc675710ed9b2c6c8e57f5578d1458161397041adaed9b13313fed766b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12097708 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:06:20Z'
+  - id: epm-pmc12155573-study-on-the-temperature-dependence-of-the-m
+    title: Study on the Temperature-Dependence of the Modulus of LSAM-50 Pavement Materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12155573/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-06-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18112606
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=86720e62bb2d63d4482d89de123565e6bc9e0694a45f8f315c7e31b1931f2961;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12155573 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:07:35Z'
+  - id: epm-pmc12134279-evolutionary-impact-of-weak-structural-plane
+    title: Evolutionary impact of weak structural planes on overloaded anchored slope
+      stability
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134279/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-06-03'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-04019-y
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d1802104302412bf96d8cac5e7736beada9c985d628fce074f5d1230d1cbf877;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12134279 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:07:23Z'
+  - id: epm-pmc12115158-an-interpretable-method-for-asphalt-pavement
+    title: An Interpretable Method for Asphalt Pavement Skid Resistance Performance
+      Evaluation Under Sand-Accumulated Conditions Based on Multi-Scale Fractals
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12115158/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-05-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25102986
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=71a4f8d851c70d76bcf8075d18bba9c2d716023d2fa03662ca34f34e171c55ef;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12115158 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:06:57Z'
+  - id: epm-pmc12037813-study-on-the-mutual-interference-and-propaga
+    title: Study on the mutual interference and propagation characteristics of three-dimensional
+      vibration during shield tunnel construction in hard rock strata
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12037813/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-04-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-99106-5
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2d7ec6a41325bd43b072af24dada12a9049807ccbaadd594139d2eb7dca76549;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12037813 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:05:14Z'
+  - id: epm-pmc11151736-watershed-analysis-of-urban-stormwater-conta
+    title: Watershed analysis of urban stormwater contaminant 6PPD-Quinone hotspots
+      and stream concentrations using a process-based ecohydrological model
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11151736/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2024-03-01'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fenvs.2024.1364673
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=bc50333b53ad367264fd94cdd142e9d6428ff589e4df2853e236f1f72367a2f3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11151736 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T14:59:43Z'
+  - id: epm-pmc12114819-road-performance-and-multi-objective-optimiz
+    title: Road Performance and Multi-Objective Optimization Study of rWTB-Salt-Retaining
+      Asphalt Mixture
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12114819/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-05-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym17101304
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=5d88e9ea7b3df222386e3b09e1ec0f2c69e6c5fa21c49619a2cd02aab5a28d5b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12114819 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:06:40Z'
+  - id: epm-pmc11870351-investigating-the-coupling-effects-of-rainfa
+    title: Investigating the coupling effects of rainfall intensity and slope inclination
+      on soil-rock mixture slope stability and failure modes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11870351/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-02-28'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0314752
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2b6c93f17fe6a718892c01e6c41208a1e518a21228018ccfd0144a393314503b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11870351 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:02:01Z'
+  - id: epm-pmc11871022-study-on-risk-assessment-of-tunnel-construct
+    title: Study on risk assessment of tunnel construction across mined-out region based
+      on combined weight-two-dimensional cloud model
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11871022/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-02-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-90837-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=df8e5610775d6d94786efb9f0bbf76bddbecc375f4d215ecc485750a9012308b;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11871022 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:02:24Z'
+  - id: epm-pmc11902715-viscoelasticity-of-ppa-sbs-sbr-composite-mod
+    title: Viscoelasticity of PPA/SBS/SBR Composite Modified Asphalt and Asphalt Mixtures
+      Under Pressure Aging Conditions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11902715/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-03-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym17050698
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6c0af15c61ea2d3141ea5470c0354129119abad9414d94a98293a50a11ab09d1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11902715 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:03:11Z'
+  - id: epm-pmc11906751-enhanced-probabilistic-prediction-of-pavemen
+    title: Enhanced probabilistic prediction of pavement deterioration using Bayesian
+      neural networks and cuckoo search optimization
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11906751/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-03-13'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-92469-9
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8313c69229f64c57e30b87f41a11f740e4aa6d4ba6b3e1925db5b094f5ca257d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11906751 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:03:42Z'
+  - id: epm-pmc11828407-photogrammetric-approach-to-detect-road-pave
+    title: Photogrammetric approach to detect road pavement friction
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11828407/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-02-14'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0318188
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      of a rendered component (<sub-article>) is not a reviewed publisher text for cc-by:
+      This is an open access article distributed under the terms of the Creative Commons
+      Attribution License (https://creativecommons.org/licenses/by/4.0/) , which permits
+      unrestricted use, distribution, an; payload sha256=9cc49c48fa16d81980804d9cd7828503b7582986baef71b3b6f801c011e1b4d8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11828407 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:01:12Z'
+  - id: epm-pmc12073797-mechanical-strength-of-waste-materials-a-con
+    title: 'Mechanical Strength of Waste Materials: A Cone Penetration Testing-Based
+      Geotechnical Assessment for the Reclamation of Landfills'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12073797/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-05-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18092130
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=45ed6bc0ae5510ea3fcbf92b873d36311af0cc4d2821688b030342c420efd433;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12073797 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:05:37Z'
+  - id: epm-pmc12092642-study-on-calculation-of-nonlimit-passive-ear
+    title: Study on calculation of nonlimit passive earth pressure of unsaturated soil
+      behind retaining wall
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092642/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-05-20'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-01565-3
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9f8c16f02b9424f3c2e8445a03085e1f33bd0681e43816e351c222d8bef8d9c1;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12092642 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:06:03Z'
+  - id: epm-pmc12117029-life-cycle-assessment-and-sensitivity-analys
+    title: Life cycle assessment and sensitivity analysis of carbon emissions in full
+      depth reclamation with portland cement and conventional pavement repair
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12117029/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-05-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-03635-y
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=38d184638dac43402ef843135f27aed45386b453845799a1e03223fca4abea0b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12117029 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:07:12Z'
+  - id: epm-pmc11642088-development-and-road-performance-verificatio
+    title: Development and Road Performance Verification of Aggregate Gradation for
+      Large Stone Asphalt Mixture
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11642088/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2024-11-22'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17235712
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c4dbcfc278f2744ab33b370f2f25e03b02d6739cac8af3cd0a98ecf03b30cadb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11642088 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:00:00Z'
+  - id: epm-pmc11680864-study-on-numerical-simulation-of-groundwater
+    title: Study on numerical simulation of groundwater flow field and slope stability
+      in multi-aquifer open pit mine
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11680864/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2024-12-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-024-82234-9
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=3f1abf8f83dfd175528da9714e2bfb4a7b8122d52dd051a59bc0de6b7ddeb6a2;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11680864 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:00:24Z'
+  - id: epm-pmc11743951-pavement-policies-unraveling-the-norwegian-b
+    title: 'Pavement policies: unraveling the Norwegian ban on skateboarding'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11743951/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-01-06'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fspor.2024.1488825
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=423fc478c64de036e087e9e65f2bcad23a1d2011538c9c5713f6a2302ce4a5fc;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11743951 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:00:42Z'
+  - id: epm-pmc11872502-highrpd-a-high-altitude-drone-dataset-of-roa
+    title: 'HighRPD: A high-altitude drone dataset of road pavement distress'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11872502/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-02-07'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2025.111377
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=24487e75e32bce8ae6fa3d18fac5dbb221b76e94077e2d327957eb5278af831e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11872502 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:02:39Z'
+  - id: epm-pmc12031071-industrial-internet-of-things-for-a-wireless
+    title: Industrial Internet of Things for a Wirelessly Controlled Water Distribution
+      Network
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12031071/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-04-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25082348
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e782f95dcb19e67c095174d6179d28b8a426552302a790d35516c8cd06e18a85;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12031071 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T15:04:48Z'
