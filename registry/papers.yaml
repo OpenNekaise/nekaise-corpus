@@ -203969,3 +203969,37 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1007/s12053-024-10227-8 openalex:W4396774608
     resolution: 'legacy: openalex location'
+  - id: arx-dual-layer-bayesian-inverse-inference-of-geote
+    title: 'Dual-Layer Bayesian Inverse Inference of Geotechnical Properties during
+      Microtunneling: A Latent Variable Modeling Approach'
+    url: https://arxiv.org/pdf/2612.04610v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-12-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.04610
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.04610 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-06'
+  - id: arx-agentic-system-identification-for-buildings-tw
+    title: 'Agentic System Identification for Buildings: Two Approaches'
+    url: https://arxiv.org/pdf/2612.04629v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-02'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.04629
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.04629 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-06'
