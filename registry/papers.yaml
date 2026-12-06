@@ -204337,3 +204337,92 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.23774184 openalex:W7224957212
     resolution: 'sim1: openalex location'
+  - id: ope-dynamic-optimization-for-minimal-hvac-demand-w
+    title: Dynamic optimization for minimal HVAC demand with latent heat storage, heat
+      recovery, natural ventilation, and solar shadings
+    url: https://repository.tudelft.nl/file/File_00e829f6-ce30-453c-9b4d-f78bf094557c
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-12-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enconman.2022.116573
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_00e829f6-ce30-453c-9b4d-f78bf094557c;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enconman.2022.116573 openalex:W4313200973
+    resolution: 'legacy: openalex location'
+  - id: ope-improving-energy-efficiency-of-existing-reside
+    title: Improving energy efficiency of existing residential buildings using effective
+      thermal retrofit of building envelope
+    url: https://opus.lib.uts.edu.au/bitstream/10453/127307/4/Improving%20Energy%20Efficiency%20of%20Existing%20Residential%20Buildings%20Using%20Effective%20Thermal%20Retrofit%20of%20Building%20Envelope.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-08-22'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/1420326x18794010
+    license_evidence: no licence statement for this copy [copy https://opus.lib.uts.edu.au/bitstream/10453/127307/4/Improving%20Energy%20Efficiency%20of%20Existing%20Residential%20Buildings%20Using%20Effective%20Thermal%20Retrofit%20of%20Building%20Envelope.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/1420326x18794010 openalex:W2888118090
+    resolution: 'legacy: openalex location'
+  - id: ope-measuring-discomfort-from-glare-recommendation
+    title: 'Measuring Discomfort from Glare: Recommendations for Good Practice'
+    url: https://eprints.whiterose.ac.uk/165602/3/fotios%20kent%202020%20measuring%20discomfort%20AUTHORS%20FINAL%20VERSION.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-09-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/15502724.2020.1803082
+    license_evidence: no licence statement for this copy [copy https://eprints.whiterose.ac.uk/165602/3/fotios%20kent%202020%20measuring%20discomfort%20AUTHORS%20FINAL%20VERSION.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/15502724.2020.1803082 openalex:W3084249267
+    resolution: 'legacy: openalex location'
+  - id: ope-transforming-built-environments-towards-carbon
+    title: 'Transforming Built Environments: Towards Carbon Neutral and Blue-Green Cities'
+    url: https://researchmgt.monash.edu/ws/files/331632538/321984968_oa.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-06-10'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su12114745
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://researchmgt.monash.edu/ws/files/331632538/321984968_oa.pdf; version
+      publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3390/su12114745 openalex:W3034901003
+    resolution: 'legacy: openalex location'
+  - id: ope-determinants-of-energy-flexibility-in-resident
+    title: Determinants of energy flexibility in residential hot water systems
+    url: https://lirias.kuleuven.be/retrieve/7b4e4db5-97da-43ad-b893-fff751921c68
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-02-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2019.02.016
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/7b4e4db5-97da-43ad-b893-fff751921c68;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2019.02.016 openalex:W2915962888
+    resolution: 'legacy: openalex location'
