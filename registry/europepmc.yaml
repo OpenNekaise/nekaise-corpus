@@ -110849,22 +110849,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-06"}'
     rights_verified_at: '2026-12-06T15:04:48Z'
-  - id: epm-pmc11989731-fatigue-cracking-characteristics-of-ultra-la
-    title: Fatigue Cracking Characteristics of Ultra-Large Particle Size Asphalt Mixture
-      Under Temperature and Loading Using Digital Image Correlation Techniques
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11989731/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2025-03-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma18071475
-    license_evidence: 'discovery: Europe PMC search record PMC11989731 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc12429820-research-of-fog-seal-performance-with-sand-m
     title: Research of Fog Seal Performance with Sand Materials for Airport Asphalt
       Pavements
@@ -111070,38 +111054,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC12222861 (open-access
       subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
       own <license> statement'
-    rights_verified_at: '2026-12-06'
-  - id: epm-pmc11644997-improving-sewer-damage-inspection-developmen
-    title: 'Improving Sewer Damage Inspection: Development of a Deep Learning Integration
-      Concept for a Multi-Sensor System'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11644997/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2024-12-05'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s24237786
-    license_evidence: 'discovery: Europe PMC search record PMC11644997 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-06'
-  - id: epm-pmc11734954-numerical-testing-method-and-mechanical-prop
-    title: Numerical testing method and mechanical property evaluation of large particle
-      size asphalt mixture
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11734954/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2025-01-15'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0316191
-    license_evidence: 'discovery: Europe PMC search record PMC11734954 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-06'
   - id: epm-pmc11833103-development-of-an-adaptive-meshing-upper-bou
     title: Development of an adaptive meshing upper bound limit analysis method for
@@ -111401,22 +111353,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-06'
-  - id: epm-pmc11858845-detection-of-flexible-pavement-surface-crack
-    title: Detection of Flexible Pavement Surface Cracks in Coastal Regions Using Deep
-      Learning and 2D/3D Images
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11858845/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2025-02-13'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s25041145
-    license_evidence: 'discovery: Europe PMC search record PMC11858845 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc12251318-research-on-the-pavement-performance-of-slag
     title: Research on the Pavement Performance of Slag/Fly Ash-Based Geopolymer-Stabilized
       Soil
@@ -111495,22 +111431,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC12197676 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
-    rights_verified_at: '2026-12-06'
-  - id: epm-pmc11882964-a-safety-risk-assessment-method-for-tbm-tunn
-    title: A safety risk assessment method for TBM tunnel construction based on attribute
-      interval identification theory
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11882964/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2025-03-05'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-92375-0
-    license_evidence: 'discovery: Europe PMC search record PMC11882964 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
     rights_verified_at: '2026-12-06'
   - id: epm-pmc12608543-long-term-water-stability-analysis-of-graphe
     title: Long-Term Water Stability Analysis of Graphene-Composite-Modified Permeable
@@ -112360,3 +112280,104 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-06'
+  - id: epm-pmc11989731-fatigue-cracking-characteristics-of-ultra-la
+    title: Fatigue Cracking Characteristics of Ultra-Large Particle Size Asphalt Mixture
+      Under Temperature and Loading Using Digital Image Correlation Techniques
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11989731/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-03-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18071475
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f7f73af7bbdc3c3017430d579e387830b70e3ae92430eef29924a2053a3b3014;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11989731 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T18:15:36Z'
+  - id: epm-pmc11644997-improving-sewer-damage-inspection-developmen
+    title: 'Improving Sewer Damage Inspection: Development of a Deep Learning Integration
+      Concept for a Multi-Sensor System'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11644997/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2024-12-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s24237786
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b6682abec1257ba104e1ee40f9eb8a6351bd4c25c4211bf45002febaa219fd21;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11644997 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T18:09:44Z'
+  - id: epm-pmc11734954-numerical-testing-method-and-mechanical-prop
+    title: Numerical testing method and mechanical property evaluation of large particle
+      size asphalt mixture
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11734954/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-01-15'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0316191
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4c43ccff1f8bd20f776b1fc2aa6aa38938fb0bf0827999df94a240b8d1060131;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11734954 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T18:11:29Z'
+  - id: epm-pmc11858845-detection-of-flexible-pavement-surface-crack
+    title: Detection of Flexible Pavement Surface Cracks in Coastal Regions Using Deep
+      Learning and 2D/3D Images
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11858845/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-02-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25041145
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=ebfba16fb37b88dc7135499223409cf531e80a50bd9a2a506e67a918c899133b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11858845 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-06T18:13:17Z'
+  - id: epm-pmc11882964-a-safety-risk-assessment-method-for-tbm-tunn
+    title: A safety risk assessment method for TBM tunnel construction based on attribute
+      interval identification theory
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11882964/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2025-03-05'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-92375-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0a7d8bc766530faf652010b97e881430e8a95377ee42d50348b4c2cf4debf3ad;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11882964 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-06"}'
+    rights_verified_at: '2026-12-06T18:13:44Z'
