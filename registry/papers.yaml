@@ -204146,3 +204146,81 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.23676169 openalex:W7223964309
     resolution: 'sim1: openalex location'
+  - id: ope-the-carbon-footprint-of-fast-fashion-consumpti
+    title: The carbon footprint of fast fashion consumption and mitigation strategies-a
+      case study of jeans
+    url: https://discovery.ucl.ac.uk/id/eprint/10190661/1/Guan_Revised%20manuscript%20-%20clean%20version.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-03-07'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scitotenv.2024.171508
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/id/eprint/10190661/1/Guan_Revised%20manuscript%20-%20clean%20version.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scitotenv.2024.171508 openalex:W4392554800
+    resolution: 'legacy: openalex location'
+  - id: ope-constructing-a-smart-framework-for-supplying-t
+    title: Constructing a smart framework for supplying the biogas energy in green buildings
+      using an integration of response surface methodology, artificial int
+    url: https://repository.uwl.ac.uk/id/eprint/8304/1/SHAHSA~1.PDF
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-10-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enconman.2021.114794
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://repository.uwl.ac.uk/id/eprint/8304/1/SHAHSA~1.PDF; version submittedVersion;
+      rights restricted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enconman.2021.114794 openalex:W3202080220
+    resolution: 'legacy: openalex location'
+  - id: ope-from-twitter-to-traffic-predictor-next-day-mor
+    title: 'From Twitter to traffic predictor: Next-day morning traffic prediction using
+      social media data'
+    url: https://arxiv.org/pdf/2009.13794
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-01-12'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.trc.2020.102938
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2009.13794;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.trc.2020.102938 openalex:W3089575620
+    resolution: 'legacy: openalex location'
+  - id: ope-adaptive-long-term-traffic-state-estimation-wi
+    title: Adaptive long-term traffic state estimation with evolving spiking neural
+      networks
+    url: https://ebiltegia.mondragon.edu/xmlui/bitstream/20.500.11984/14561/1/2019%20-%20pre_print%20Adaptive%20Long%20Term.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-02-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.trc.2019.02.011
+    license_evidence: 'redirect: rights of requested copy https://ebiltegia.mondragon.edu/xmlui/bitstream/20.500.11984/14561/1/2019%20-%20pre_print%20Adaptive%20Long%20Term.pdf
+      do not transfer to https://ebiltegia.mondragon.edu/xmlui/bitstream/handle/20.500.11984/14561/2019
+      - pre_print Adaptive Long Term.pdf;jsessionid=B02475A7F6ECA48ADAAACF8E729AE4ED?sequence=1;
+      payload sha256=ededbba509318ffa5aeb4a2bb5ad422136498e4939429f978c64567e061bf554;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://ebiltegia.mondragon.edu/xmlui/bitstream/20.500.11984/14561/1/2019%20-%20pre_print%20Adaptive%20Long%20Term.pdf;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-06",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-06T07:08:19Z'
+    origin_ids: doi:10.1016/j.trc.2019.02.011 openalex:W2915550501
+    resolution: 'legacy: openalex location'
