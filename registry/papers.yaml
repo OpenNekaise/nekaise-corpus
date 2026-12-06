@@ -204036,3 +204036,56 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
       -> cc-by-nc-nd (NC/ND Creative Commons licence)'
     rights_verified_at: '2026-12-06'
+  - id: ope-urban-water-infrastructure-a-critical-review-o
+    title: 'Urban water infrastructure: A critical review on climate change impacts
+      and adaptation strategies'
+    url: https://repository.uwl.ac.uk/id/eprint/12706/1/Ferdowsi%20et%20al%202024.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-09-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.uclim.2024.102132
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.uwl.ac.uk/id/eprint/12706/1/Ferdowsi%20et%20al%202024.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.uclim.2024.102132 openalex:W4402704695
+    resolution: 'legacy: openalex location'
+  - id: ope-electric-vehicle-charging-station-placement-me
+    title: Electric Vehicle Charging Station Placement Method for Urban Areas
+    url: https://arxiv.org/pdf/1808.09660
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-03-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/tsg.2019.2907262
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/1808.09660;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/tsg.2019.2907262 openalex:W2963558364
+    resolution: 'legacy: openalex location'
+  - id: ope-on-the-foundations-of-earth-foundation-models
+    title: On the foundations of Earth foundation models
+    url: https://arxiv.org/pdf/2405.04285
+    source: openalex
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s43247-025-03127-x
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa
+      [copy https://arxiv.org/pdf/2405.04285; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1038/s43247-025-03127-x openalex:W7119541039
+    resolution: 'legacy: openalex location'
