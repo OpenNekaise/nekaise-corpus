@@ -204426,3 +204426,83 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.enbuild.2019.02.016 openalex:W2915962888
     resolution: 'legacy: openalex location'
+  - id: ope-the-material-stock-flow-service-nexus-a-new-ap
+    title: 'The Material Stock–Flow–Service Nexus: A New Approach for Tackling the Decoupling
+      Conundrum'
+    url: https://zenodo.org/records/5145632/files/Sust_2017_Haberl_StockFlowServiceNexus.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-06-26'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su9071049
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/5145632/files/Sust_2017_Haberl_StockFlowServiceNexus.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su9071049 openalex:W2734759445
+    resolution: 'legacy: openalex location'
+  - id: ope-mitigating-traffic-congestion-the-role-of-inte
+    title: 'Mitigating Traffic Congestion: The Role of Intelligent Transportation Systems'
+    url: https://researchonline.lse.ac.uk/id/eprint/102220/1/ITS_2019_ISR_Cheng_Pang_Pavlou.pdf
+    source: openalex
+    license: cc-by-nc
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-05-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1287/isre.2019.0894
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc
+      [copy https://researchonline.lse.ac.uk/id/eprint/102220/1/ITS_2019_ISR_Cheng_Pang_Pavlou.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1287/isre.2019.0894 openalex:W2975214196
+    resolution: 'legacy: openalex location'
+  - id: ope-the-role-of-urbanization-in-the-global-carbon-
+    title: The Role of Urbanization in the Global Carbon Cycle
+    url: https://www.frontiersin.org/articles/10.3389/fevo.2015.00144/pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-01-11'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fevo.2015.00144
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fevo.2015.00144/pdf
+      do not transfer to https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2015.00144/pdf;
+      payload sha256=df84bc1c648ef0afd0c4672ecc3d5775b1aecc3f1f40752438ef3f68677ee7b2;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fevo.2015.00144/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-06",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-06T17:31:37Z'
+    origin_ids: doi:10.3389/fevo.2015.00144 openalex:W2279234388
+    resolution: 'legacy: openalex location'
+  - id: ope-energy-saving-potential-and-repercussions-on-i
+    title: Energy saving potential and repercussions on indoor air quality of demand
+      controlled residential ventilation strategies
+    url: https://biblio.ugent.be/publication/1231833/file/6752358.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2011-02-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2011.01.023
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/1231833/file/6752358.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/1231833/6752358;
+      payload sha256=efcf01790bc5095cec9c58059363d214affe58d5598839bca64603e88be7ecb5;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://biblio.ugent.be/publication/1231833/file/6752358.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-12-06",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-06T17:31:35Z'
+    origin_ids: doi:10.1016/j.buildenv.2011.01.023 openalex:W1969323782
+    resolution: 'legacy: openalex location'
