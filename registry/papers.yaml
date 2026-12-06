@@ -204300,3 +204300,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W2580439663
     resolution: 'sim1: openalex location'
+  - id: ope-greenhouse-gas-payback-time-of-different-hvac-
+    title: Greenhouse Gas Payback Time of Different HVAC Systems in the Renovation of
+      Nordic District-Heated Multifamily Buildings Considering Future Energy Prod
+    url: https://du.diva-portal.org/smash/get/diva2:1836877/FULLTEXT01
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-02-02'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings14020413
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://du.diva-portal.org/smash/get/diva2:1836877/FULLTEXT01; version submittedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings14020413 openalex:W4391542143
+    resolution: 'legacy: openalex location'
