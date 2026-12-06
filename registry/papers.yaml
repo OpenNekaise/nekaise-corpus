@@ -204224,3 +204224,41 @@ sources:
     rights_verified_at: '2026-12-06T07:08:19Z'
     origin_ids: doi:10.1016/j.trc.2019.02.011 openalex:W2915550501
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-apenergy-2020-115126-43a3778c
+    title: Optimizing control of two-stage ammonia heat pump for fast regulation of
+      power uptake
+    url: https://backend.orbit.dtu.dk/ws/files/236210196/Paper_fast_regulating_ammonia_HP_Meesenburg_accepted_version.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-05-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2020.115126
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://backend.orbit.dtu.dk/ws/files/236210196/Paper_fast_regulating_ammonia_HP_Meesenburg_accepted_version.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2020.115126 openalex:W3030971762
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-3390-su16072784-a56ddeeb
+    title: Energy Performance Analysis of the Renovation Process in an Italian Cultural
+      Heritage Building
+    url: https://zenodo.org/records/23882020/files/Ziozas%20et%20al%202024%20Energy%20Performance%20Analysis%20of%20the%20Renovation%20Process%20in%20an%20Italian%20Cultural%20Heritage%20Building.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-03-27'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su16072784
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23882020/files/Ziozas%20et%20al%202024%20Energy%20Performance%20Analysis%20of%20the%20Renovation%20Process%20in%20an%20Italian%20Cultural%20Heritage%20Building.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-06'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su16072784 openalex:W4393235113
+    resolution: 'sim1: openalex location'
