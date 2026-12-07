@@ -204850,3 +204850,59 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.5194/essd-18-8923-2026 openalex:W4416109740
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-19643508-f5a01bec
+    title: Why Autonomous Buildings Need Edge Intelligence Not Dashboards
+    url: https://zenodo.org/records/19683077/files/article.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-04-18'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.19643508
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/19683077/files/article.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.19643508 openalex:W7154832893
+    resolution: 'ai1: openalex location'
+  - id: oas-10-5281-zenodo-18145073-9c03b885
+    title: Assessment of Perceived Effects and Levels of Indoor Air-Quality Among Intensive
+      Care Units' Personnel in Osun State Tertiary Institutions
+    url: https://zenodo.org/records/18145074/files/Assessment%20of%20Perceived%20Effects%20and%20Levels%20of%20Indoor%20Air-Quality%20Among%20Intensive%20Care%20Units,%202(1),%20IJSR.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-01-04'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.18145073
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/18145074/files/Assessment%20of%20Perceived%20Effects%20and%20Levels%20of%20Indoor%20Air-Quality%20Among%20Intensive%20Care%20Units,%202(1),%20IJSR.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.18145073 openalex:W7118163933
+    resolution: 'ai1: openalex location'
+  - id: oas-10-5281-zenodo-23116853-c6bab7f9
+    title: 'Bio-Inspired Metaheuristics for Green Cloud Computing: A Comparative Analysis
+      of Algorithmic Complexity, Thermodynamic Constraints, and Carbon Abateme'
+    url: https://zenodo.org/records/23116854/files/Bio-Inspired%20Metaheuristics%20for%20Green%20Cloud%20Computing.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-01-01'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.23116853
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/23116854/files/Bio-Inspired%20Metaheuristics%20for%20Green%20Cloud%20Computing.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.23116853 openalex:W7218637682
+    resolution: 'ai1: openalex location'
