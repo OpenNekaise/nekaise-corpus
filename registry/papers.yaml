@@ -204829,3 +204829,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.aei.2021.101444 openalex:W3210792379
     resolution: 'legacy: openalex location'
+  - id: oas-w7240889089
+    title: Assessing phase change material integration for energy demand reduction in
+      Scottish residential buildings
+    url: https://strathprints.strath.ac.uk/97947/1/Alassaad-etal-E3SWC-2026-Assessing-Phase-Change-Material-Integration-for-Energy.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-20'
+    document_type: article
+    persistent_id: https://openalex.org/W7240889089
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://strathprints.strath.ac.uk/97947/1/Alassaad-etal-E3SWC-2026-Assessing-Phase-Change-Material-Integration-for-Energy.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: acceptedVersion
+    origin_ids: openalex:W7240889089
+    resolution: 'sim1: openalex location'
