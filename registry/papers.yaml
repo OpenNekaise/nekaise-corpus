@@ -204541,23 +204541,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W1525207772
     resolution: 'sim1: openalex location'
-  - id: oas-10-1184-r1-6720239-6265dbb8
-    title: Integrated Building Heating, Cooling and Ventilation Control
-    url: http://repository.cmu.edu/dissertations/4
-    source: openalex_sim
-    license: unverified
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2010-01-01'
-    document_type: dissertation
-    persistent_id: https://doi.org/10.1184/r1/6720239
-    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-06'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
-    resolution: 'sim1: openalex location; resolution retry'
   - id: ope-formalizing-implementable-constraints-in-the-i
     title: Formalizing Implementable Constraints in the INTERLIS Language for Modelling
       Legal 3D RRR Spaces and 3D Physical Objects
