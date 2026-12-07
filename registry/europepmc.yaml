@@ -124580,54 +124580,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T14:44:32Z'
-  - id: epm-pmc10140948-preparation-and-properties-of-composite-grap
-    title: Preparation and Properties of Composite Graphene/Carbon Fiber Pouring Conductive
-      Asphalt Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10140948/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-13'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym15081864
-    license_evidence: 'discovery: Europe PMC search record PMC10140948 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10141858-accelerated-carbonation-of-vibro-compacted-p
-    title: Accelerated Carbonation of Vibro-Compacted Porous Concrete for Eco-Friendly
-      Precast Elements
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10141858/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16082995
-    license_evidence: 'discovery: Europe PMC search record PMC10141858 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10141992-effect-of-air-velocity-and-initial-condition
-    title: Effect of Air Velocity and Initial Conditioning on the Moisture Buffer Value
-      of Four Different Building Materials
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10141992/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-21'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16083284
-    license_evidence: 'discovery: Europe PMC search record PMC10141992 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc10143740-coupled-effect-of-chloride-corrosion-and-rep
     title: Coupled Effect of Chloride Corrosion and Repeated Uniaxial Compressive Loading
       on Unsaturated Concrete
@@ -124641,38 +124593,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma16082947
     license_evidence: 'discovery: Europe PMC search record PMC10143740 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10145255-influence-of-citric-acid-assisted-impregnati
-    title: Influence of Citric Acid-Assisted Impregnation of Recycled Aggregate on the
-      Properties of the Resultant Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10145255/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16082986
-    license_evidence: 'discovery: Europe PMC search record PMC10145255 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10146226-study-of-the-mechanical-properties-and-micro
-    title: Study of the Mechanical Properties and Microstructure of Alkali-Activated
-      Fly Ash-Slag Composite Cementitious Materials
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10146226/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-15'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym15081903
-    license_evidence: 'discovery: Europe PMC search record PMC10146226 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-07'
@@ -125506,3 +125426,107 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T17:31:24Z'
+  - id: epm-pmc10140948-preparation-and-properties-of-composite-grap
+    title: Preparation and Properties of Composite Graphene/Carbon Fiber Pouring Conductive
+      Asphalt Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10140948/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15081864
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=178c83516cda6bd49fd2d33da41ad7c1ea3b69c28a0b36250cd5b6ac61d8dd68;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10140948 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T18:10:34Z'
+  - id: epm-pmc10141858-accelerated-carbonation-of-vibro-compacted-p
+    title: Accelerated Carbonation of Vibro-Compacted Porous Concrete for Eco-Friendly
+      Precast Elements
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10141858/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16082995
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=05265bf8583cc43768e64d90ff6681091ad067ab80b7a148b209200a32014423;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10141858 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T18:10:47Z'
+  - id: epm-pmc10141992-effect-of-air-velocity-and-initial-condition
+    title: Effect of Air Velocity and Initial Conditioning on the Moisture Buffer Value
+      of Four Different Building Materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10141992/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16083284
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a6a3f2da3404543fea5a0bc43e49c7ab1ce04bac065266f70532012fce11a7bb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10141992 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T18:11:05Z'
+  - id: epm-pmc10145255-influence-of-citric-acid-assisted-impregnati
+    title: Influence of Citric Acid-Assisted Impregnation of Recycled Aggregate on the
+      Properties of the Resultant Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10145255/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16082986
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0585f32ed70e89c403345218a399634ab3b40f5f9f1d942c5061a0f87292798a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10145255 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T18:12:05Z'
+  - id: epm-pmc10146226-study-of-the-mechanical-properties-and-micro
+    title: Study of the Mechanical Properties and Microstructure of Alkali-Activated
+      Fly Ash-Slag Composite Cementitious Materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10146226/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15081903
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e20f6e26fdc7e0c629722b89058c70851b1b53931ce1db04e381c28aaff8fbce;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10146226 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T18:12:32Z'
