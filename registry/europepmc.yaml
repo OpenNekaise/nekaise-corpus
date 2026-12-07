@@ -124255,22 +124255,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-07'
-  - id: epm-pmc10054098-preparation-and-hydration-mechanisms-of-low
-    title: Preparation and Hydration Mechanisms of Low Carbon Ferrochrome Slag-Granulated
-      Blast Furnace Slag Composite Cementitious Materials
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10054098/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-03-16'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16062385
-    license_evidence: 'discovery: Europe PMC search record PMC10054098 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc10095086-effect-of-magnetite-concrete-on-splitting-te
     title: Effect of Magnetite Concrete on Splitting Tensile Strength and Gamma Ray
       Shielding Performance Exposed to Repeated Heating at High Temperature
@@ -124284,22 +124268,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma16072592
     license_evidence: 'discovery: Europe PMC search record PMC10095086 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10096098-the-effect-of-waste-ballast-aggregates-on-me
-    title: The Effect of Waste Ballast Aggregates on Mechanical and Durability Properties
-      of Standard Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10096098/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-03-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16072665
-    license_evidence: 'discovery: Europe PMC search record PMC10096098 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-07'
@@ -124628,37 +124596,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T14:44:32Z'
-  - id: epm-pmc10096366-evaluating-the-effects-of-polyphosphoric-aci
-    title: Evaluating the Effects of Polyphosphoric Acid (PPA) on the Anti-Ultraviolet
-      Aging Properties of SBR-Modified Asphalt
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10096366/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-03-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16072784
-    license_evidence: 'discovery: Europe PMC search record PMC10096366 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10096433-heat-transfer-analysis-of-warm-guss-asphalt
-    title: Heat Transfer Analysis of Warm Guss Asphalt Concrete for Mini-Trench Overlaying
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10096433/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-03-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16072808
-    license_evidence: 'discovery: Europe PMC search record PMC10096433 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc10110394-single-use-personal-protective-equipment-rei
     title: Single Use Personal Protective Equipment Reinforced Asphalt
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10110394/fullTextXML
@@ -125474,3 +125411,82 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T16:03:48Z'
+  - id: epm-pmc10054098-preparation-and-hydration-mechanisms-of-low
+    title: Preparation and Hydration Mechanisms of Low Carbon Ferrochrome Slag-Granulated
+      Blast Furnace Slag Composite Cementitious Materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10054098/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16062385
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e344f0225225ff2b3d872fcc7b4919b1340b6ea4202fc681f3fc3eb52a16a8ca;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10054098 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T16:46:26Z'
+  - id: epm-pmc10096098-the-effect-of-waste-ballast-aggregates-on-me
+    title: The Effect of Waste Ballast Aggregates on Mechanical and Durability Properties
+      of Standard Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10096098/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16072665
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=dc279aee6f7721d3c8101ab2af7f09a7f16bc30797550f9774784d9832dddc3b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10096098 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T16:47:38Z'
+  - id: epm-pmc10096366-evaluating-the-effects-of-polyphosphoric-aci
+    title: Evaluating the Effects of Polyphosphoric Acid (PPA) on the Anti-Ultraviolet
+      Aging Properties of SBR-Modified Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10096366/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16072784
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=87a10ace590e148b66d6c1e31c868d2c5ce56f64dcaa61d376b06231218e8e92;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10096366 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T16:47:56Z'
+  - id: epm-pmc10096433-heat-transfer-analysis-of-warm-guss-asphalt
+    title: Heat Transfer Analysis of Warm Guss Asphalt Concrete for Mini-Trench Overlaying
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10096433/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16072808
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6390e71959f69b5fa24f72ca3411a3b3c55c22a26831e12063217462ec40294b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10096433 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T16:48:26Z'
