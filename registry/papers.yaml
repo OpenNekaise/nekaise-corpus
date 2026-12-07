@@ -204925,3 +204925,101 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.17748990 openalex:W7107946428
     resolution: 'sim1: openalex location'
+  - id: ope-unmanned-aerial-system-imagery-land-data-and-u
+    title: 'Unmanned Aerial System Imagery, Land Data and User Needs: A Socio-Technical
+      Assessment in Rwanda'
+    url: https://lirias.kuleuven.be/retrieve/fb8e25e1-19f0-4eb4-8277-a56712a406d7
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2019-05-01'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/rs11091035
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://lirias.kuleuven.be/retrieve/fb8e25e1-19f0-4eb4-8277-a56712a406d7;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3390/rs11091035 openalex:W2942749051
+    resolution: 'legacy: openalex location'
+  - id: ope-the-future-of-uk-housebuilding
+    title: The future of UK housebuilding
+    url: https://figshare.com/articles/The_future_of_UK_housebuilding/9461291
+    source: openalex
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2279816535
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://figshare.com/articles/The_future_of_UK_housebuilding/9461291; version
+      submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-07'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2279816535
+    resolution: 'legacy: openalex location'
+  - id: ope-smart-glazing-thermal-comfort-improvement-thro
+    title: Smart glazing thermal comfort improvement through near-infrared shielding
+      paraffin incorporated SnO2-Al2O3 composite
+    url: https://ore.exeter.ac.uk/repository/bitstream/10871/131874/1/1-s2.0-S0950061822009990-main.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-03-31'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2022.127319
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ore.exeter.ac.uk/repository/bitstream/10871/131874/1/1-s2.0-S0950061822009990-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2022.127319 openalex:W4226367331
+    resolution: 'legacy: openalex location'
+  - id: ope-bim-based-model-for-sustainable-built-environm
+    title: BIM-based model for sustainable built environment in Saudi Arabia
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2022.950484/pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-11-29'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2022.950484
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2022.950484/pdf
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.950484/pdf;
+      payload sha256=a635a7c6fab23f65ddfdcd14b63aa0d424a3626ec65e7c95b4902e11e51fead2;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2022.950484/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-07",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-07T19:37:31Z'
+    origin_ids: doi:10.3389/fbuil.2022.950484 openalex:W4310361925
+    resolution: 'legacy: openalex location'
+  - id: ope-bioclimatic-design-of-low-cost-rural-dwellings
+    title: Bioclimatic Design of Low-Cost Rural Dwellings
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2022.773108/pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-06-27'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2022.773108
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2022.773108/pdf
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.773108/pdf;
+      payload sha256=d27bfcbef7f1a5b016a3bf7c518c26987ad585b29edf02014d345b45f797836f;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2022.773108/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-07",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-07T19:37:35Z'
+    origin_ids: doi:10.3389/fbuil.2022.773108 openalex:W4283576366
+    resolution: 'legacy: openalex location'
