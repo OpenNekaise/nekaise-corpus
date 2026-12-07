@@ -124255,22 +124255,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-07'
-  - id: epm-pmc10095086-effect-of-magnetite-concrete-on-splitting-te
-    title: Effect of Magnetite Concrete on Splitting Tensile Strength and Gamma Ray
-      Shielding Performance Exposed to Repeated Heating at High Temperature
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10095086/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-03-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16072592
-    license_evidence: 'discovery: Europe PMC search record PMC10095086 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc8877198-the-performance-of-concrete-made-with-second
     title: The Performance of Concrete Made with Secondary Products-Recycled Coarse
       Aggregates, Recycled Cement Mortar, and Fly Ash-Slag Mix
@@ -124596,37 +124580,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T14:44:32Z'
-  - id: epm-pmc10110394-single-use-personal-protective-equipment-rei
-    title: Single Use Personal Protective Equipment Reinforced Asphalt
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10110394/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-18'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.procir.2023.02.019
-    license_evidence: 'discovery: Europe PMC search record PMC10110394 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10133669-atmospheric-deterioration-of-ceramic-buildin
-    title: 'Atmospheric deterioration of ceramic building materials and future trends
-      in the field: a review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10133669/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-03-30'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2023.e15028
-    license_evidence: 'discovery: Europe PMC search record PMC10133669 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc10140948-preparation-and-properties-of-composite-grap
     title: Preparation and Properties of Composite Graphene/Carbon Fiber Pouring Conductive
       Asphalt Concrete
@@ -124672,22 +124625,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma16083284
     license_evidence: 'discovery: Europe PMC search record PMC10141992 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc10142298-combined-effect-of-ceramic-waste-powder-addi
-    title: Combined Effect of Ceramic Waste Powder Additives and PVA on the Structure
-      and Properties of Geopolymer Concrete Used for Finishing Facades of Buildin
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10142298/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-04-20'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16083259
-    license_evidence: 'discovery: Europe PMC search record PMC10142298 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-07'
@@ -125490,3 +125427,82 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T16:48:26Z'
+  - id: epm-pmc10095086-effect-of-magnetite-concrete-on-splitting-te
+    title: Effect of Magnetite Concrete on Splitting Tensile Strength and Gamma Ray
+      Shielding Performance Exposed to Repeated Heating at High Temperature
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10095086/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16072592
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=bb94b3d8df282233f0e5c25ac7a0d56c3e71bb7adf5067d3991d61e7bb869291;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10095086 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T17:28:09Z'
+  - id: epm-pmc10110394-single-use-personal-protective-equipment-rei
+    title: Single Use Personal Protective Equipment Reinforced Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10110394/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.procir.2023.02.019
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=5c10a1665486124bc6d967c17810ba9a97ec79ec7e83a1a1254df1c6916d27d8;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC10110394 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-07"}'
+    rights_verified_at: '2026-12-07T17:28:18Z'
+  - id: epm-pmc10133669-atmospheric-deterioration-of-ceramic-buildin
+    title: 'Atmospheric deterioration of ceramic building materials and future trends
+      in the field: a review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10133669/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-03-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2023.e15028
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b080902e39dd813a424869fdc5bd94d38299922e937668de8c70e2eb8f1e20a2;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC10133669 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-07"}'
+    rights_verified_at: '2026-12-07T17:28:38Z'
+  - id: epm-pmc10142298-combined-effect-of-ceramic-waste-powder-addi
+    title: Combined Effect of Ceramic Waste Powder Additives and PVA on the Structure
+      and Properties of Geopolymer Concrete Used for Finishing Facades of Buildin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10142298/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-04-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16083259
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a79986c6729bfe4fd7b53792138a33c905b11e7c355acd1999129b8369d88108;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10142298 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-07T17:31:24Z'
