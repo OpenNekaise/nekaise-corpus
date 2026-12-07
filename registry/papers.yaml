@@ -204776,3 +204776,56 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.19892996 openalex:W7158162296
     resolution: 'ai1: openalex location'
+  - id: ope-digital-twin-of-an-urban-integrated-hydroponic
+    title: Digital twin of an urban-integrated hydroponic farm
+    url: https://www.repository.cam.ac.uk/bitstreams/ae2f9fcc-e348-4052-859c-fa227412b169/download
+    source: openalex
+    license: cc-by-nc-nd
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2020-12-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1017/dce.2020.21
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://www.repository.cam.ac.uk/bitstreams/ae2f9fcc-e348-4052-859c-fa227412b169/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-07'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1017/dce.2020.21 openalex:W3116373906
+    resolution: 'legacy: openalex location'
+  - id: ope-transforming-the-construction-sector-an-instit
+    title: 'Transforming the construction sector: an institutional complexity perspective'
+    url: https://www.repository.cam.ac.uk/bitstreams/657e37e8-fbe0-4b82-b97f-6ed5abfb15d4/download
+    source: openalex
+    license: unverified
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2021-08-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1108/ci-04-2021-0071
+    license_evidence: no licence statement for this copy [copy https://www.repository.cam.ac.uk/bitstreams/657e37e8-fbe0-4b82-b97f-6ed5abfb15d4/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-07'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1108/ci-04-2021-0071 openalex:W3193666551
+    resolution: 'legacy: openalex location'
+  - id: ope-measuring-the-impact-of-blockchain-and-smart-c
+    title: Measuring the impact of blockchain and smart contracts on construction supply
+      chain visibility
+    url: https://arxiv.org/pdf/2104.07532
+    source: openalex
+    license: unverified
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2021-10-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.aei.2021.101444
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2104.07532;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-07'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.aei.2021.101444 openalex:W3210792379
+    resolution: 'legacy: openalex location'
