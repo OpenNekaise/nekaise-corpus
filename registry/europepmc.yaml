@@ -61025,22 +61025,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-03"}'
     rights_verified_at: '2026-12-03T10:30:19Z'
-  - id: epm-pmc8708468-reinforced-concrete-structure-performance-in
-    title: 'Reinforced Concrete Structure Performance in Marine Structures: Analyzing
-      Durability Indexes to Obtain More Accurate Corrosion Initiation Time Predict'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8708468/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2021-12-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247662
-    license_evidence: 'discovery: Europe PMC search record PMC8708468 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
   - id: epm-pmc8782695-field-reconnaissance-and-structural-assessme
     title: 'Field reconnaissance and structural assessment of the October 30, 2020,
       Samos, Aegean Sea earthquake: an example of severe damage due to the basin eff'
@@ -76834,22 +76818,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-04"}'
     rights_verified_at: '2026-12-04T15:24:49Z'
-  - id: epm-pmc8735663-pricing-and-assembly-rate-decisions-for-a-pr
-    title: Pricing and assembly rate decisions for a prefabricated construction supply
-      chain under subsidy policies
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8735663/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2022-01-06'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0261896
-    license_evidence: 'discovery: Europe PMC search record PMC8735663 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-04'
   - id: epm-pmc8705104-on-site-personal-protective-equipment-signag
     title: 'On-site personal protective equipment signage and use by road construction
       workers in Ghana: a comparative study of foreign- and locally-owned compani'
@@ -76865,37 +76833,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC8705104 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-04'
-  - id: epm-pmc8706229-building-materials-made-of-wood-waste-a-solu
-    title: Building Materials Made of Wood Waste a Solution to Achieve the Sustainable
-      Development Goals
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706229/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2021-12-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247638
-    license_evidence: 'discovery: Europe PMC search record PMC8706229 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-04'
-  - id: epm-pmc8719009-industrial-construction-safety-policies-and
-    title: 'Industrial construction safety policies and practices with cost impacts
-      in a COVID-19 pandemic environment: A Louisiana DOW case study'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8719009/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: construction
-    format: jats
-    language: en
-    published_at: '2021-12-31'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.jlp.2021.104723
-    license_evidence: 'discovery: Europe PMC search record PMC8719009 is in the open-access
-      subset but states no licence'
     rights_verified_at: '2026-12-04'
   - id: epm-pmc8766253-safety-and-health-management-response-to-cov
     title: 'Safety and health management response to COVID-19 in the construction industry:
@@ -98434,21 +98371,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15010369
     license_evidence: 'discovery: Europe PMC search record PMC8746051 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
-  - id: epm-pmc8741952-slope-stability-calculation-method-for-highw
-    title: Slope stability calculation method for highwall mining with open-cut mines
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8741952/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-01-07'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-021-04130-w
-    license_evidence: 'discovery: Europe PMC search record PMC8741952 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-06'
@@ -120959,3 +120881,481 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-06"}'
     rights_verified_at: '2026-12-07T08:29:20Z'
+  - id: epm-pmc9501631-thermal-degradation-characteristics-of-styre
+    title: Thermal Degradation Characteristics of Styrene-Butadiene-Styrene Copolymer
+      Asphalt Binder Filled with an Inorganic Flame-Retarding Agent
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9501631/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14183761
+    license_evidence: 'discovery: Europe PMC search record PMC9501631 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9502883-concrete-made-with-iron-ore-tailings-as-a-fi
+    title: 'Concrete Made with Iron Ore Tailings as a Fine Aggregate: A Step towards
+      Sustainable Concrete'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9502883/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186236
+    license_evidence: 'discovery: Europe PMC search record PMC9502883 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9503019-polymer-foam-concrete-fc500-material-behavio
+    title: Polymer Foam Concrete FC500 Material Behavior and Its Interaction in a Composite
+      Structure with Standard Cement Concrete Using Small Scale Tests
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9503019/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14183786
+    license_evidence: 'discovery: Europe PMC search record PMC9503019 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9503200-dynamic-response-and-service-life-of-tunnel
+    title: Dynamic Response and Service Life of Tunnel Bottom Structure Considering
+      Hydro-Mechanical Coupling Effect under the Condition of Bedrock Softening
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9503200/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186496
+    license_evidence: 'discovery: Europe PMC search record PMC9503200 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9503460-pca-based-hybrid-intelligence-models-for-est
+    title: PCA-Based Hybrid Intelligence Models for Estimating the Ultimate Bearing
+      Capacity of Axially Loaded Concrete-Filled Steel Tubes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9503460/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186477
+    license_evidence: 'discovery: Europe PMC search record PMC9503460 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9503879-upcycling-discarded-shoe-polish-into-high-va
+    title: Upcycling Discarded Shoe Polish into High Value-Added Asphalt Fluxing Agent
+      for Use in Hot Mix Paving Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9503879/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186454
+    license_evidence: 'discovery: Europe PMC search record PMC9503879 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9504006-effect-of-the-moisture-content-of-recycled-a
+    title: Effect of the Moisture Content of Recycled Aggregate on the Mechanical Performance
+      and Durability of Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9504006/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186299
+    license_evidence: 'discovery: Europe PMC search record PMC9504006 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9504286-effect-of-aggregate-size-on-the-axial-compre
+    title: Effect of Aggregate Size on the Axial Compressive Behavior of FRP-Confined
+      Coral Aggregate Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9504286/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14183877
+    license_evidence: 'discovery: Europe PMC search record PMC9504286 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9504410-carbonation-behavior-of-engineered-cementiti
+    title: Carbonation Behavior of Engineered Cementitious Composites under Coupled
+      Sustained Flexural Load and Accelerated Carbonation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9504410/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186192
+    license_evidence: 'discovery: Europe PMC search record PMC9504410 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9504492-mechanical-properties-and-uniaxial-failure-b
+    title: Mechanical Properties and Uniaxial Failure Behavior of Concrete with Different
+      Solid Waste Coarse Aggregates
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9504492/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186259
+    license_evidence: 'discovery: Europe PMC search record PMC9504492 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9505016-the-design-of-concrete-beams-reinforced-with
+    title: The Design of Concrete Beams Reinforced with GFRP Bars Based on Crack Width
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9505016/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15186467
+    license_evidence: 'discovery: Europe PMC search record PMC9505016 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9506132-preparation-of-waste-ldpe-sbs-composite-high
+    title: Preparation of Waste-LDPE/SBS Composite High-Viscosity Modifier and Its Effect
+      on the Rheological Properties and Microstructure of Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9506132/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14183848
+    license_evidence: 'discovery: Europe PMC search record PMC9506132 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9508491-numerical-investigation-of-steel-concrete-co
+    title: Numerical investigation of steel-concrete composite (SCC) beam subjected
+      to combined blast-impact loading
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9508491/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-17'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2022.e10672
+    license_evidence: 'discovery: Europe PMC search record PMC9508491 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9551112-advances-on-concrete-strength-properties-aft
+    title: 'Advances on concrete strength properties after adding polypropylene fibers
+      from health personal protective equipment (PPE) of COVID-19: Implication on'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9551112/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-10-11'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.pce.2022.103260
+    license_evidence: 'discovery: Europe PMC search record PMC9551112 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9540562-volatilization-potential-of-per-and-poly-flu
+    title: Volatilization Potential of Per- and Poly-fluoroalkyl Substances from Airfield
+      Pavements and during Recycling of Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9540562/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-18'
+    document_type: journal-article
+    persistent_id: doi:10.1002/etc.5425
+    license_evidence: 'discovery: Europe PMC search record PMC9540562 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9570517-rheological-behaviour-of-wma-modified-asphal
+    title: Rheological Behaviour of WMA-Modified Asphalt Binders with Crumb Rubber
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9570517/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-10-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14194148
+    license_evidence: 'discovery: Europe PMC search record PMC9570517 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9570812-the-impact-resistance-and-mechanical-propert
+    title: The Impact Resistance and Mechanical Properties of Recycled Aggregate Concrete
+      with Hooked-End and Crimped Steel Fiber
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9570812/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-10-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15197029
+    license_evidence: 'discovery: Europe PMC search record PMC9570812 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9570878-the-fingerprint-identification-of-asphalt-ag
+    title: The Fingerprint Identification of Asphalt Aging Based on 1H-NMR and Chemometrics
+      Analysis
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9570878/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-10-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15196825
+    license_evidence: 'discovery: Europe PMC search record PMC9570878 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9571050-graphene-oxide-modified-epoxy-asphalt-bond-c
+    title: Graphene Oxide-Modified Epoxy Asphalt Bond Coats with Enhanced Bonding Properties
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9571050/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-10-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15196846
+    license_evidence: 'discovery: Europe PMC search record PMC9571050 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9571078-impact-of-corrosion-on-the-bond-strength-bet
+    title: 'Impact of Corrosion on the Bond Strength between Concrete and Rebar: A Systematic
+      Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9571078/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-10-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15197016
+    license_evidence: 'discovery: Europe PMC search record PMC9571078 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9571297-chloride-ion-transport-properties-in-lightwe
+    title: Chloride Ion Transport Properties in Lightweight Ultra-High-Performance Concrete
+      with Different Lightweight Aggregate Particle Sizes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9571297/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15196626
+    license_evidence: 'discovery: Europe PMC search record PMC9571297 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9571313-research-on-the-mechanical-and-physical-prop
+    title: Research on the Mechanical and Physical Properties of Basalt Fiber-Reinforced
+      Pervious Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9571313/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15196527
+    license_evidence: 'discovery: Europe PMC search record PMC9571313 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9571704-hybrid-interfacial-transition-zone-between-w
+    title: Hybrid Interfacial Transition Zone between Wet-On-Wet Casted Concrete-Microstructure
+      and Mechanical Properties
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9571704/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15196511
+    license_evidence: 'discovery: Europe PMC search record PMC9571704 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc9571824-numerical-analysis-on-transverse-splicing-st
+    title: Numerical Analysis on Transverse Splicing Structure for the Widening of a
+      Long Multi-Span Highway Concrete Continuous Box Girder Bridge
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9571824/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-09-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15196805
+    license_evidence: 'discovery: Europe PMC search record PMC9571824 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-07'
+  - id: epm-pmc8708468-reinforced-concrete-structure-performance-in
+    title: 'Reinforced Concrete Structure Performance in Marine Structures: Analyzing
+      Durability Indexes to Obtain More Accurate Corrosion Initiation Time Predict'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8708468/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2021-12-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247662
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=47bda36052d66201b3529cdde883e0bc0dea9c47ae08321fd58d04f3f3719640;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8708468 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-03"}'
+    rights_verified_at: '2026-12-07T09:08:27Z'
+  - id: epm-pmc8735663-pricing-and-assembly-rate-decisions-for-a-pr
+    title: Pricing and assembly rate decisions for a prefabricated construction supply
+      chain under subsidy policies
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8735663/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2022-01-06'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0261896
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2ef25a13c26459a580e5f443db171e65fbd5482d7ebeb56454554ae44ac679d5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8735663 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-04"}'
+    rights_verified_at: '2026-12-07T09:09:33Z'
+  - id: epm-pmc8706229-building-materials-made-of-wood-waste-a-solu
+    title: Building Materials Made of Wood Waste a Solution to Achieve the Sustainable
+      Development Goals
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706229/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2021-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247638
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ac3178f89432bad11e64242223521a16d5a532f58edbe30deca2aacc693f6e81;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8706229 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-04"}'
+    rights_verified_at: '2026-12-07T09:08:12Z'
+  - id: epm-pmc8719009-industrial-construction-safety-policies-and
+    title: 'Industrial construction safety policies and practices with cost impacts
+      in a COVID-19 pandemic environment: A Louisiana DOW case study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8719009/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2021-12-31'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.jlp.2021.104723
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fbad4d65503e11ffd5d666784e9fab5a27acc272e01715da892ef712ffdb986c;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC8719009 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-04"}'
+    rights_verified_at: '2026-12-07T09:09:11Z'
+  - id: epm-pmc8741952-slope-stability-calculation-method-for-highw
+    title: Slope stability calculation method for highwall mining with open-cut mines
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8741952/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-01-07'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-021-04130-w
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6e48da675790b7e1b84fea5f1bd8894a70334bf10afded37135cf1ddbc6548e7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8741952 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-07T09:10:05Z'

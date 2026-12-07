@@ -204848,3 +204848,22 @@ sources:
     selected_version: acceptedVersion
     origin_ids: openalex:W7240889089
     resolution: 'sim1: openalex location'
+  - id: oas-10-5194-essd-18-8923-2026-c119aaae
+    title: Developing a spatially distributed typical meteorological year dataset for
+      solar radiation assessment in Australia
+    url: https://essd.copernicus.org/articles/18/8923/2026/essd-18-8923-2026.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-25'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/essd-18-8923-2026
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://essd.copernicus.org/articles/18/8923/2026/essd-18-8923-2026.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-07'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/essd-18-8923-2026 openalex:W4416109740
+    resolution: 'sim1: openalex location; resolution retry'
