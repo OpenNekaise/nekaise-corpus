@@ -205005,3 +205005,22 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-5281-zenodo-19330420-66360d99
+    title: 'Enhancing Model Accuracy in Cold Energy Storage Systems: A Review of Emerging
+      Services'
+    url: https://zenodo.org/records/19330421/files/JCE-v12-I09-014.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-09-16'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.19330420
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/19330421/files/JCE-v12-I09-014.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-08'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.19330420 openalex:W7143515994
+    resolution: 'sim1: openalex location'
