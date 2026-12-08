@@ -1,8 +1,8 @@
 """Vendor retry state, committed with rotation by the discovery transaction.
 
 The finder exchanges an isolated report with run_round; workspace caches are never the
-authority for deferred pages. Only ConnectTimeout trips the breaker. HTTP/read failures
-retain their existing handling and never acquire a connection backoff.
+authority for deferred pages. ConnectTimeout and certificate verification failures trip the
+breaker. HTTP/read failures and other TLS failures keep their existing handling.
 Invalid sitemap responses have a separate vendor-level hold: retry the whole enumeration
 on a due visit, without caching partial results or treating sitemap URLs as product pages.
 """
@@ -10,10 +10,12 @@ from __future__ import annotations
 
 import copy
 import math
+import ssl
 import time
 from urllib.parse import urlsplit
 
 import requests
+from urllib3.exceptions import MaxRetryError
 
 INPUT_ENV = "NEKAISE_VENDOR_RETRY_INPUT"
 OUTPUT_ENV = "NEKAISE_VENDOR_RETRY_OUTPUT"
@@ -22,10 +24,30 @@ CONNECT_TIMEOUT = 15
 INITIAL_BACKOFF = 3600
 MAX_BACKOFF = 86400
 ATTENTION_AFTER = 7 * 86400
+CERTIFICATE_VERIFICATION = "certificate_verification"
 
 
 class Deferred(RuntimeError):
     pass
+
+
+def _is_certificate_verification_error(exc):
+    # Requests wraps the TLS exception in urllib3 errors. Check exception objects rather
+    # than matching text, which could also come from a different kind of TLS failure.
+    pending = [exc]
+    seen = set()
+    while pending:
+        error = pending.pop()
+        if not isinstance(error, BaseException) or id(error) in seen:
+            continue
+        if isinstance(error, ssl.SSLCertVerificationError):
+            return True
+        seen.add(id(error))
+        pending.extend(error.args)
+        pending.append(error.__cause__)
+        if isinstance(error, MaxRetryError):
+            pending.append(error.reason)
+    return False
 
 
 def validate_enumeration(state):
@@ -67,6 +89,8 @@ def validate_hosts(hosts):
         if not isinstance(host, str) or not host or not isinstance(state, dict):
             raise ValueError("invalid vendor retry host")
         _validate_backoff(state)
+        if "reason" in state and state["reason"] != CERTIFICATE_VERIFICATION:
+            raise ValueError("invalid vendor retry reason")
         pages = state.get("pages")
         if not isinstance(pages, list) or any(
                 not isinstance(p, str) or urlsplit(p).scheme not in ("https", "http")
@@ -83,7 +107,7 @@ class Connections:
         self.streaks = {}
         self.blocked = set()
 
-    def defer(self, host):
+    def defer(self, host, *, certificate_failure=False):
         now = self.clock()
         old = self.hosts.get(host, {})
         failures = old.get("failures", 0) + 1
@@ -93,6 +117,8 @@ class Connections:
             "next_retry_at": now + min(MAX_BACKOFF, INITIAL_BACKOFF * 2 ** min(failures - 1, 10)),
             "pages": old.get("pages", []),
         }
+        if certificate_failure:
+            self.hosts[host]["reason"] = CERTIFICATE_VERIFICATION
         self.blocked.add(host)
 
     def __call__(self, url, *args, **kwargs):
@@ -110,12 +136,16 @@ class Connections:
                 self.defer(host)
                 raise Deferred(f"{host}: connection breaker opened")
             raise
-        except Exception:
+        except Exception as exc:
             self.streaks[host] = 0
+            if isinstance(exc, requests.exceptions.SSLError) and _is_certificate_verification_error(exc):
+                self.defer(host, certificate_failure=True)
+                raise Deferred(f"{host}: certificate verification failed: {exc}") from exc
             raise
         self.streaks[host] = 0
         if old:
             old.update(failures=0, first_failure_at=0, next_retry_at=0)
+            old.pop("reason", None)
         return result
 
     def finish_pages(self, pages, visited, fresh):
@@ -166,5 +196,7 @@ def summaries(report, now=None):
              "next_retry_at": s["next_retry_at"], "failures": s["failures"],
              "reason": ("connection outage needs operator attention; daily retry retained"
                         if now - s["first_failure_at"] >= ATTENTION_AFTER
+                        else "certificate verification backoff"
+                        if s.get("reason") == CERTIFICATE_VERIFICATION
                         else "connection timeout backoff")}
             for host, s in report["hosts"].items() if s["failures"]]

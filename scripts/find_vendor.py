@@ -357,6 +357,9 @@ def enumerate_html_index(cfg: dict, fetcher=fetch, key: str | None = None) -> li
     for page in todo:
         try:
             text = fetcher(page, delay, method, cfg.get("data")).decode("utf-8", errors="replace")
+        except vendor_retry.Deferred:
+            # A partial index cached here would bypass the deferred listing on its next visit.
+            raise
         except Exception as exc:
             if status := terminal_http_status(exc):
                 dead += 1

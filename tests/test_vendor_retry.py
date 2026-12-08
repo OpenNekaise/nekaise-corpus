@@ -1,9 +1,11 @@
 """Connection outages must not lose pages or pin every vendor behind one failed host."""
 import json
+import ssl
 import sys
 
 import pytest
 import requests
+from urllib3.exceptions import MaxRetryError, SSLError
 
 import find_vendor
 import run_round
@@ -101,7 +103,7 @@ def test_breaker_is_host_scoped_and_success_resets_consecutive_failures(tmp_path
 
 
 @pytest.mark.parametrize('exc', [requests.ReadTimeout(), requests.ConnectionError(),
-                                 requests.HTTPError()])
+                                 requests.HTTPError(), requests.exceptions.SSLError('TLS EOF')])
 def test_nonconnect_failures_do_not_trip_or_reclassify(tmp_path, monkeypatch, exc):
     cfg = scanner(tmp_path, monkeypatch)
     def bad(*args):
@@ -184,12 +186,15 @@ def test_aged_backoff_is_visible_and_bounded():
     assert 'operator attention' in summary[0]['reason']
 
 
-def test_finder_round_trip_gives_next_vendor_a_turn(tmp_path, monkeypatch):
+@pytest.mark.parametrize('certificate_failure', [False, True])
+def test_finder_round_trip_gives_next_vendor_a_turn(tmp_path, monkeypatch, certificate_failure):
     cfg = scanner(tmp_path, monkeypatch)
     configs = {'a': cfg, 'b': vendor(name='Bee')}
     monkeypatch.setattr(find_vendor, 'load_vendors', lambda: configs)
     monkeypatch.setattr(find_vendor.dedup, 'open_keys',
                         lambda: find_vendor.dedup.from_sets(set(), set(), set()))
+    clock = [1800000000.0]
+    monkeypatch.setattr(vendor_retry.time, 'time', lambda: clock[0])
     pages = [f'https://a.example/product/{n}' for n in range(20)]
     find_vendor.store_universe('a', pages)
     find_vendor.store_universe('b', ['https://b.example/hvac-manual.pdf'])
@@ -199,25 +204,76 @@ def test_finder_round_trip_gives_next_vendor_a_turn(tmp_path, monkeypatch):
     monkeypatch.setenv(vendor_retry.OUTPUT_ENV, str(retry_output))
     monkeypatch.setenv('NEKAISE_PROPOSAL_FILE', str(proposal))
     calls = []
-    def down(url, *a):
+    def down(url, **kwargs):
         calls.append(url)
+        assert kwargs.get('verify', True) is True
+        if certificate_failure:
+            mismatch = ssl.SSLCertVerificationError(1, 'Hostname mismatch')
+            raise requests.exceptions.SSLError(MaxRetryError(None, url, SSLError(mismatch)))
         raise requests.ConnectTimeout('down')
-    monkeypatch.setattr(find_vendor, 'fetch', down)
-    entry = {'flag': '--cursor', 'next': 0}
-    retry_input.write_text(json.dumps(entry))
-    monkeypatch.setattr(sys, 'argv', ['find_vendor.py', '--cursor', '0', '--append'])
-    find_vendor.main()
-    assert len(calls) == 3
-    entry = vendor_retry.apply_report(entry, json.loads(retry_output.read_text()))
-    assert entry['vendor_retry']['a']['a.example']['pages'] == pages
-    retry_input.write_text(json.dumps(entry))
-    monkeypatch.setattr(sys, 'argv', ['find_vendor.py', '--cursor', '1', '--append'])
-    find_vendor.main()
-    entry = vendor_retry.apply_report(entry, json.loads(retry_output.read_text()))
+    monkeypatch.setattr(find_vendor.requests, 'get', down)
+
+    def visit(entry):
+        proposal.unlink(missing_ok=True)
+        retry_output.unlink(missing_ok=True)
+        retry_input.write_text(json.dumps(entry))
+        monkeypatch.setattr(sys, 'argv', ['find_vendor.py', '--cursor', str(entry['next']), '--append'])
+        find_vendor.main()
+        return vendor_retry.apply_report(entry, json.loads(retry_output.read_text()))
+
+    entry = visit({'flag': '--cursor', 'next': 0})
+    first_attempts = 1 if certificate_failure else 3
+    assert len(calls) == first_attempts
+    hold = entry['vendor_retry']['a']['a.example']
+    assert hold['pages'] == pages
+    assert hold['next_retry_at'] == clock[0] + vendor_retry.INITIAL_BACKOFF
+    if certificate_failure:
+        assert hold['reason'] == 'certificate_verification'
+    entry = visit(entry)
     assert entry['next'] == 2
     assert json.loads(proposal.read_text())[0]['source'] == 'vendor_acme'
     assert json.loads(proposal.read_text())[0]['id'].startswith('vnd-b-')
     assert 'a' in entry['vendor_retry']  # another vendor cannot erase its pending pages
+    entry = visit(entry)  # a is still in backoff
+    assert len(calls) == first_attempts
+    assert entry['vendor_retry']['a']['a.example'] == hold
+    entry = visit(entry)  # b
+    clock[0] = hold['next_retry_at']
+    entry = visit(entry)  # a gets one due probe
+    assert len(calls) == first_attempts + 1 and entry['next'] == 5
+    hold = entry['vendor_retry']['a']['a.example']
+    assert hold['pages'] == pages and hold['failures'] == 2
+    assert hold['next_retry_at'] == clock[0] + 2 * vendor_retry.INITIAL_BACKOFF
+    assert find_vendor.load_state('a', 'visited') == {}
+
+    def up(url, **kwargs):
+        assert kwargs.get('verify', True) is True
+        response = requests.Response()
+        response.status_code = 200
+        response._content = b'<a href="https://a.example/hvac-manual.pdf">HVAC manual</a>'
+        return response
+
+    monkeypatch.setattr(find_vendor.requests, 'get', up)
+    entry = visit(entry)  # b
+    clock[0] = hold['next_retry_at']
+    entry = visit(entry)
+    assert 'vendor_retry' not in entry
+    assert set(find_vendor.load_state('a', 'visited')) == set(pages)
+    assert json.loads(proposal.read_text())[0]['url'] == 'https://a.example/hvac-manual.pdf'
+
+
+def test_certificate_failure_in_listing_defers_without_caching(tmp_path, monkeypatch):
+    scanner(tmp_path, monkeypatch)
+    cfg = vendor(mechanism='html_index', index_urls=['https://a.example/catalogue'])
+
+    def down(*args):
+        raise requests.exceptions.SSLError(ssl.SSLCertVerificationError('Hostname mismatch'))
+
+    retry = vendor_retry.Connections({}, down)
+    with pytest.raises(vendor_retry.Deferred, match='certificate verification failed'):
+        find_vendor.universe_for('a', cfg, fetcher=retry)
+    assert find_vendor.cached_universe('a') is None
+    assert retry.hosts['a.example']['reason'] == 'certificate_verification'
 
 
 @pytest.mark.parametrize('hosts', [[], {'a.example': {}},
