@@ -204944,43 +204944,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.3390/rs11091035 openalex:W2942749051
     resolution: 'legacy: openalex location'
-  - id: ope-the-future-of-uk-housebuilding
-    title: The future of UK housebuilding
-    url: https://figshare.com/articles/The_future_of_UK_housebuilding/9461291
-    source: openalex
-    license: cc-by-nc-nd
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2010-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2279816535
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://figshare.com/articles/The_future_of_UK_housebuilding/9461291; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-07'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2279816535
-    resolution: 'legacy: openalex location'
-  - id: ope-smart-glazing-thermal-comfort-improvement-thro
-    title: Smart glazing thermal comfort improvement through near-infrared shielding
-      paraffin incorporated SnO2-Al2O3 composite
-    url: https://ore.exeter.ac.uk/repository/bitstream/10871/131874/1/1-s2.0-S0950061822009990-main.pdf
-    source: openalex
-    license: cc-by
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2022-03-31'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.conbuildmat.2022.127319
-    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
-      [copy https://ore.exeter.ac.uk/repository/bitstream/10871/131874/1/1-s2.0-S0950061822009990-main.pdf;
-      version submittedVersion; rights accepted]
-    rights_verified_at: '2026-12-07'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.conbuildmat.2022.127319 openalex:W4226367331
-    resolution: 'legacy: openalex location'
   - id: ope-bim-based-model-for-sustainable-built-environm
     title: BIM-based model for sustainable built environment in Saudi Arabia
     url: https://www.frontiersin.org/articles/10.3389/fbuil.2022.950484/pdf
