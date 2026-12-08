@@ -205080,3 +205080,79 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.rse.2020.111791 openalex:W3014089499
     resolution: 'legacy: openalex location'
+  - id: ope-simulating-the-impact-of-global-reservoir-expa
+    title: Simulating the Impact of Global Reservoir Expansion on the Present‐Day Climate
+    url: https://lirias.kuleuven.be/retrieve/f2451eb5-cd43-4671-939b-7ec06ca3e489
+    source: openalex
+    license: cc-by-nc-nd
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2021-08-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1029/2020jd034485
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://lirias.kuleuven.be/retrieve/f2451eb5-cd43-4671-939b-7ec06ca3e489;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-08'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1029/2020jd034485 openalex:W3192102843
+    resolution: 'legacy: openalex location'
+  - id: ope-amine-oxidation-in-co2-capture-processes
+    title: Amine oxidation in CO2 capture processes
+    url: https://repositories.lib.utexas.edu/bitstreams/da4c12f6-20e6-4f1e-91b4-2d421382792d/download
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2008-12-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2253441780
+    license_evidence: no licence statement for this copy [copy https://repositories.lib.utexas.edu/bitstreams/da4c12f6-20e6-4f1e-91b4-2d421382792d/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-08'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2253441780
+    resolution: 'legacy: openalex location'
+  - id: ope-techno-economic-analysis-of-a-5th-generation-d
+    title: 'Techno-economic analysis of a 5th generation district heating system using
+      thermo-hydraulic model: A multi-objective analysis for a case study in heat'
+    url: https://uu.diva-portal.org/smash/get/diva2:1793848/FULLTEXT01
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2023-07-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2023.113347
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://uu.diva-portal.org/smash/get/diva2:1793848/FULLTEXT01; version submittedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-08'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2023.113347 openalex:W4383646359
+    resolution: 'legacy: openalex location'
+  - id: ope-the-influence-of-urban-form-on-the-grid-integr
+    title: The influence of urban form on the grid integration of renewable energy technologies
+      and distributed energy systems
+    url: https://infoscience.epfl.ch/bitstreams/a25b01d6-7e11-4c67-abdb-724e9ab65818/download
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2019-11-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s41598-019-53653-w
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/a25b01d6-7e11-4c67-abdb-724e9ab65818/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/85/56/77/85567721931700602361427397240556830048?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22s41598-019-53653-w.pdf%22%3B+filename*%3DUTF-8%27%27s41598-019-53653-w.pdf&Expires=1796758568&Signature=cGry2yqQYjZwqtLXHVNLHfaRfJK23rcS9ROFJVEOFS8MYcbWqP-W4W2gZ5qSWu6C5wnEgtAJIT88uhdgagInvXia2xMwykoV7PaOyFwp59ppot~i60AAXolMmJBn9Me~WcR8w6USIaJPM1~wEtxYS59vh3VG4GZVKGLlXKZ~xGrR8jRsRytN65Uu1ByTZ1GtkqYACM0zips0ncDAjjzWADXtampfwdMvOJFefkNVQ9mmmJ~Kbb7hFhbhqSmiIXEdcXV1sPUwM7tRwVtElNCEbmOco9HFKfciaGXPH7Hthxx~uJei-ESVmbrdBctAeYzdHcgvjUMVMUhOMHUvd6xm-Q__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=35a0140d4d0855b3c8fec7402915cc9fc833cf7ef8cf05fe7fa53fcb4e11f2d5;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://infoscience.epfl.ch/bitstreams/a25b01d6-7e11-4c67-abdb-724e9ab65818/download;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-08",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-08T19:34:08Z'
+    origin_ids: doi:10.1038/s41598-019-53653-w openalex:W2991627874
+    resolution: 'legacy: openalex location'
