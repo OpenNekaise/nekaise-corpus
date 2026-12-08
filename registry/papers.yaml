@@ -204986,25 +204986,6 @@ sources:
     rights_verified_at: '2026-12-07T19:37:35Z'
     origin_ids: doi:10.3389/fbuil.2022.773108 openalex:W4283576366
     resolution: 'legacy: openalex location'
-  - id: oas-10-1109-access-2023-3262934-07d066b6
-    title: Design of an EnergyPlus Model-Based Smart Controller for Maintaining Thermal
-      Comfortable Environment in Non-Domestic Building
-    url: https://e-space.mmu.ac.uk/632483/1/10086530.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2023-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1109/access.2023.3262934
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://e-space.mmu.ac.uk/632483/1/10086530.pdf;
-      version acceptedVersion; rights restricted]
-    rights_verified_at: '2026-12-08'
-    selected_version: acceptedVersion
-    origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
-    resolution: 'sim1: openalex+unpaywall location'
   - id: oas-10-5281-zenodo-19330420-66360d99
     title: 'Enhancing Model Accuracy in Cold Energy Storage Systems: A Review of Emerging
       Services'
@@ -205024,3 +205005,22 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.19330420 openalex:W7143515994
     resolution: 'sim1: openalex location'
+  - id: oas-10-1007-s12273-017-0347-2-895a5ab9
+    title: Simulation-based analysis of the use of PCM-wallboards to reduce cooling
+      energy demand and peak-loads in low-rise residential heavyweight buildings in
+    url: https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download
+    source: openalex_sim
+    license: cc-by-nc-sa
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-01-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12273-017-0347-2
+    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa;
+      unpaywall.license=cc-by-nc-sa [copy https://dspace.mit.edu/bitstreams/6e1cd1f9-6c6e-4cc1-ae2d-ca1ab1aa26ba/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-08'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
+    resolution: 'sim1: openalex+unpaywall location'
