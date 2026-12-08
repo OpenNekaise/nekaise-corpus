@@ -205024,3 +205024,59 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1007/s12273-017-0347-2 openalex:W2573472155
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-a-smart-campus-digital-twin-for-sustainable-co
+    title: A Smart Campus’ Digital Twin for Sustainable Comfort Monitoring
+    url: https://dau.url.edu/bitstream/20.500.14342/3418/4/sustainability-12-09196.pdf
+    source: openalex
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2020-11-05'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su12219196
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://dau.url.edu/bitstream/20.500.14342/3418/4/sustainability-12-09196.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-08'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3390/su12219196 openalex:W3096818947
+    resolution: 'legacy: openalex location'
+  - id: ope-systems-that-should-have-failed-critical-infra
+    title: 'Systems that Should Have Failed: Critical Infrastructure Protection in an
+      Institutionally Fragmented Environment'
+    url: https://repository.tudelft.nl/file/File_a548f936-76c5-4b5d-81c5-9bd97944c6ee
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2007-02-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1111/j.1468-5973.2007.00501.x
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repository.tudelft.nl/file/File_a548f936-76c5-4b5d-81c5-9bd97944c6ee;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-08'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1111/j.1468-5973.2007.00501.x openalex:W2018190766
+    resolution: 'legacy: openalex location'
+  - id: ope-hyperlocal-mapping-of-urban-air-temperature-us
+    title: Hyperlocal mapping of urban air temperature using remote sensing and crowdsourced
+      weather data
+    url: https://lirias.kuleuven.be/retrieve/06022b47-c5fb-4460-9d20-712c69791ce4
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2020-03-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.rse.2020.111791
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/06022b47-c5fb-4460-9d20-712c69791ce4;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-08'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.rse.2020.111791 openalex:W3014089499
+    resolution: 'legacy: openalex location'

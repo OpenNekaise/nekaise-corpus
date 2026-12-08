@@ -129875,38 +129875,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-08"}'
     rights_verified_at: '2026-12-08T05:40:29Z'
-  - id: epm-pmc11122837-performance-of-sustainable-green-concrete-in
-    title: Performance of Sustainable Green Concrete Incorporating Quarry Dust and Ferronickel
-      Slag as Fine Aggregate
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11122837/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2024-05-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma17102326
-    license_evidence: 'discovery: Europe PMC search record PMC11122837 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-08'
-  - id: epm-pmc11123257-high-performance-materials-improve-the-early
-    title: High-Performance Materials Improve the Early Shrinkage, Early Cracking, Strength,
-      Impermeability, and Microstructure of Manufactured Sand Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123257/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2024-05-20'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma17102465
-    license_evidence: 'discovery: Europe PMC search record PMC11123257 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-08'
   - id: epm-pmc11178916-experimental-and-numerical-study-on-the-shea
     title: Experimental and numerical study on the shear performance of stainless steel-GFRP
       connectors for use in precast concrete sandwich panels
@@ -136073,38 +136041,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-08'
-  - id: epm-pmc11123158-effects-of-a-complex-environment-on-fatigue
-    title: Effects of a Complex Environment on Fatigue and Self-Healing Characterization
-      of Asphalt Composites Containing Rock Asphalt
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123158/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2024-05-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma17102453
-    license_evidence: 'discovery: Europe PMC search record PMC11123158 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-08'
-  - id: epm-pmc11123185-the-use-of-ground-coal-bottom-ash-slag-as-a
-    title: The Use of Ground Coal Bottom Ash/Slag as a Cement Replacement for Sustainable
-      Concrete Infrastructure
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123185/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2024-05-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma17102316
-    license_evidence: 'discovery: Europe PMC search record PMC11123185 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-08'
   - id: epm-pmc11122808-chloride-corrosion-process-of-concrete-with
     title: Chloride Corrosion Process of Concrete with Different Water-Binder Ratios
       under Variable Temperature Drying-Wetting Cycles
@@ -136118,21 +136054,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma17102263
     license_evidence: 'discovery: Europe PMC search record PMC11122808 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-08'
-  - id: epm-pmc11123346-use-of-alkaline-activated-energy-waste-raw-m
-    title: Use of Alkaline-Activated Energy Waste Raw Materials in Geopolymer Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123346/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2024-05-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma17102253
-    license_evidence: 'discovery: Europe PMC search record PMC11123346 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-08'
@@ -137998,3 +137919,484 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-08"}'
     rights_verified_at: '2026-12-08T16:06:23Z'
+  - id: epm-pmc5459125-modeling-of-hydration-compressive-strength-a
+    title: Modeling of Hydration, Compressive Strength, and Carbonation of Portland-Limestone
+      Cement (PLC) Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5459125/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2017-01-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma10020115
+    license_evidence: 'discovery: Europe PMC search record PMC5459125 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5492300-artificial-neural-network-based-early-age-co
+    title: Artificial Neural Network-Based Early-Age Concrete Strength Monitoring Using
+      Dynamic Response Signals
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5492300/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2017-06-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17061319
+    license_evidence: 'discovery: Europe PMC search record PMC5492300 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455898-influence-of-aggregate-coated-with-modified
+    title: Influence of Aggregate Coated with Modified Sulfur on the Properties of Cement
+      Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455898/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2014-06-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma7064739
+    license_evidence: 'discovery: Europe PMC search record PMC5455898 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455924-fundamental-study-on-the-development-of-stru
+    title: Fundamental Study on the Development of Structural Lightweight Concrete by
+      Using Normal Coarse Aggregate and Foaming Agent
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455924/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2014-06-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma7064536
+    license_evidence: 'discovery: Europe PMC search record PMC5455924 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455913-permeation-properties-and-pore-structure-of
+    title: Permeation Properties and Pore Structure of Surface Layer of Fly Ash Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455913/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2014-05-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma7064282
+    license_evidence: 'discovery: Europe PMC search record PMC5455913 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5453240-chemical-mechanical-and-durability-propertie
+    title: Chemical, Mechanical, and Durability Properties of Concrete with Local Mineral
+      Admixtures under Sulfate Environment in Northwest China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5453240/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2014-05-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma7053772
+    license_evidence: 'discovery: Europe PMC search record PMC5453240 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456421-the-effect-of-specimen-size-on-the-results-o
+    title: The Effect of Specimen Size on the Results of Concrete Adiabatic Temperature
+      Rise Test with Commercially Available Equipment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456421/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2014-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma7127861
+    license_evidence: 'discovery: Europe PMC search record PMC5456421 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456145-pre-saturation-technique-of-the-recycled-agg
+    title: 'Pre-Saturation Technique of the Recycled Aggregates: Solution to the Water
+      Absorption Drawback in the Recycled Concrete Manufacture'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456145/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2014-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma7096224
+    license_evidence: 'discovery: Europe PMC search record PMC5456145 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455431-composite-behavior-of-a-novel-insulated-conc
+    title: 'Composite Behavior of a Novel Insulated Concrete Sandwich Wall Panel Reinforced
+      with GFRP Shear Grids: Effects of Insulation Types'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455431/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-03-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma8030899
+    license_evidence: 'discovery: Europe PMC search record PMC5455431 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455269-modeling-and-measurement-of-sustained-loadin
+    title: Modeling and Measurement of Sustained Loading and Temperature-Dependent Deformation
+      of Carbon Fiber-Reinforced Polymer Bonded to Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455269/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-01-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma8020435
+    license_evidence: 'discovery: Europe PMC search record PMC5455269 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456471-increased-durability-of-concrete-made-with-f
+    title: Increased Durability of Concrete Made with Fine Recycled Concrete Aggregates
+      Using Superplasticizers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456471/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-02-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9020098
+    license_evidence: 'discovery: Europe PMC search record PMC5456471 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456509-upscaling-the-use-of-mixed-recycled-aggregat
+    title: Upscaling the Use of Mixed Recycled Aggregates in Non-Structural Low Cement
+      Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456509/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-02-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9020091
+    license_evidence: 'discovery: Europe PMC search record PMC5456509 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456503-uniaxial-compressive-constitutive-relationsh
+    title: Uniaxial Compressive Constitutive Relationship of Concrete Confined by Special-Shaped
+      Steel Tube Coupled with Multiple Cavities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456503/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-01-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9020086
+    license_evidence: 'discovery: Europe PMC search record PMC5456503 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456532-preparation-and-characterization-of-microenc
+    title: Preparation and Characterization of Microencapsulated Phase Change Materials
+      for Use in Building Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456532/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-12-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9010011
+    license_evidence: 'discovery: Europe PMC search record PMC5456532 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456549-sustainable-high-quality-recycling-of-aggreg
+    title: Sustainable High Quality Recycling of Aggregates from Waste-to-Energy, Treated
+      in a Wet Bottom Ash Processing Installation, for Use in Concrete Produc
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456549/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-12-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9010009
+    license_evidence: 'discovery: Europe PMC search record PMC5456549 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5457051-improved-bond-equations-for-fiber-reinforced
+    title: Improved Bond Equations for Fiber-Reinforced Polymer Bars in Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5457051/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-08-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9090737
+    license_evidence: 'discovery: Europe PMC search record PMC5457051 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456870-crack-healing-performance-of-pva-coated-gran
+    title: Crack Healing Performance of PVA-Coated Granules Made of Cement, CSA, and
+      Na₂CO₃ in the Cement Matrix
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456870/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-07-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9070555
+    license_evidence: 'discovery: Europe PMC search record PMC5456870 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455717-seismic-experimental-study-on-new-type-compo
+    title: Seismic Experimental Study on New-Type Composite Exterior Wallboard with
+      Integrated Structural Function and Insulation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455717/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-06-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC5455717 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5448991-time-dependent-behavior-of-reinforced-polyme
+    title: Time-Dependent Behavior of Reinforced Polymer Concrete Columns under Eccentric
+      Axial Loading
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5448991/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2012-11-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC5448991 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5464188-in-fiber-optic-salinity-sensing-a-potential
+    title: 'In-Fiber Optic Salinity Sensing: A Potential Application for Offshore Concrete
+      Structure Protection'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5464188/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2017-05-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17050962
+    license_evidence: 'discovery: Europe PMC search record PMC5464188 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5512901-behaviour-of-passive-fire-protection-k-geopo
+    title: Behaviour of Passive Fire Protection K-Geopolymer under Successive Severe
+      Fire Incidents
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5512901/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-09-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma8095294
+    license_evidence: 'discovery: Europe PMC search record PMC5512901 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5455455-analysis-of-the-optimum-usage-of-slag-for-th
+    title: Analysis of the Optimum Usage of Slag for the Compressive Strength of Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5455455/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2015-03-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma8031213
+    license_evidence: 'discovery: Europe PMC search record PMC5455455 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5509076-fracture-properties-of-polystyrene-aggregate
+    title: Fracture Properties of Polystyrene Aggregate Concrete after Exposure to High
+      Temperatures
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5509076/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-07-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9080630
+    license_evidence: 'discovery: Europe PMC search record PMC5509076 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc5456819-an-investigation-into-the-use-of-manufacture
+    title: An Investigation into the Use of Manufactured Sand as a 100% Replacement
+      for Fine Aggregate in Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456819/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2016-06-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma9060440
+    license_evidence: 'discovery: Europe PMC search record PMC5456819 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-08'
+  - id: epm-pmc11122837-performance-of-sustainable-green-concrete-in
+    title: Performance of Sustainable Green Concrete Incorporating Quarry Dust and Ferronickel
+      Slag as Fine Aggregate
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11122837/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2024-05-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17102326
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9accff2c5f9fd1d6e1648530000d6bbd517699ce6ffeb95bbe54d982d2b9075f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11122837 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-08T16:44:57Z'
+  - id: epm-pmc11123257-high-performance-materials-improve-the-early
+    title: High-Performance Materials Improve the Early Shrinkage, Early Cracking, Strength,
+      Impermeability, and Microstructure of Manufactured Sand Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123257/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2024-05-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17102465
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f0ed7076ebcdfa585271cedaed81601c1f02498dad7de803baa125a2354d5868;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11123257 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-08T16:46:11Z'
+  - id: epm-pmc11123158-effects-of-a-complex-environment-on-fatigue
+    title: Effects of a Complex Environment on Fatigue and Self-Healing Characterization
+      of Asphalt Composites Containing Rock Asphalt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123158/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2024-05-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17102453
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=8f6c544a89b075bed45842da88b69b26fe7c5287b54ae1b23e68c76c1c2f5699;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11123158 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-08T16:45:22Z'
+  - id: epm-pmc11123185-the-use-of-ground-coal-bottom-ash-slag-as-a
+    title: The Use of Ground Coal Bottom Ash/Slag as a Cement Replacement for Sustainable
+      Concrete Infrastructure
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123185/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2024-05-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17102316
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=cf5c6b6ed4011ea57d2dc06601e0f2797e7b045535f73e883aefa35f03b52e6f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11123185 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-08T16:45:47Z'
+  - id: epm-pmc11123346-use-of-alkaline-activated-energy-waste-raw-m
+    title: Use of Alkaline-Activated Energy Waste Raw Materials in Geopolymer Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11123346/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2024-05-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17102253
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=514460c49d9556eae985aa4e30daf7b351187a44b7ace236f9982c1417ab7ebb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11123346 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-08T16:46:35Z'
