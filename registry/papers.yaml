@@ -205373,3 +205373,55 @@ sources:
     selected_version: unstated
     origin_ids: openalex:W3210119493
     resolution: 'sim1: openalex location'
+  - id: oas-w2164382521
+    title: The implementation of a computational fluid dynamics algorithm within the
+      ESP-r system
+    url: http://www.esru.strath.ac.uk/Documents/cfd_implementation.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2000-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2164382521
+    license_evidence: no licence statement for this copy [copy http://www.esru.strath.ac.uk/Documents/cfd_implementation.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-09'
+    selected_version: unstated
+    origin_ids: openalex:W2164382521
+    resolution: 'sim1: openalex location'
+  - id: oas-w154961560
+    title: RECENT EXPERIENCES AND DEVELOPMENTS IN THE TRAINING OF SIMULATIONISTS
+    url: http://www.esru.strath.ac.uk/Documents/training_bs95.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1998-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W154961560
+    license_evidence: no licence statement for this copy [copy http://www.esru.strath.ac.uk/Documents/training_bs95.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-09'
+    selected_version: unstated
+    origin_ids: openalex:W154961560
+    resolution: 'sim1: openalex location'
+  - id: oas-w2271308719
+    title: Design and Installation Manual for Thermal Energy Storage, Second Edition
+    url: https://digital.library.unt.edu/ark:/67531/metadc283640/m2/1/high_res_d/metadc283640.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '1980-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2271308719
+    license_evidence: no licence statement for this copy [copy https://digital.library.unt.edu/ark:/67531/metadc283640/m2/1/high_res_d/metadc283640.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-09'
+    selected_version: unstated
+    origin_ids: openalex:W2271308719
+    resolution: 'sim1: openalex location'
