@@ -138815,22 +138815,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-08"}'
     rights_verified_at: '2026-12-09T00:23:31Z'
-  - id: epm-pmc6475895-plastic-shrinkage-cracking-and-bleeding-of-c
-    title: Plastic shrinkage cracking and bleeding of concrete prepared with alkali
-      activated cement
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6475895/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2019-04-15'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2019.e01514
-    license_evidence: 'discovery: Europe PMC search record PMC6475895 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-09'
   - id: epm-pmc6480070-axial-compression-performance-of-square-thin
     title: Axial Compression Performance of Square Thin Walled Concrete-Filled Steel
       Tube Stub Columns with Reinforcement Stiffener under Constant High-Temperatu
@@ -139296,38 +139280,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
-  - id: epm-pmc6479938-analysis-of-the-thermal-storage-performance
-    title: Analysis of the Thermal Storage Performance of a Radiant Floor Heating System
-      with a PCM
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6479938/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2019-04-05'
-    document_type: journal-article
-    persistent_id: doi:10.3390/molecules24071352
-    license_evidence: 'discovery: Europe PMC search record PMC6479938 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
-  - id: epm-pmc6504098-cognition-difference-between-players-of-diff
-    title: Cognition difference between players of different involvement toward the
-      concrete design features in music games
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6504098/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2019-05-07'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0216276
-    license_evidence: 'discovery: Europe PMC search record PMC6504098 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
   - id: epm-pmc6515512-a-review-of-durability-and-strength-characte
     title: A Review of Durability and Strength Characteristics of Alkali-Activated Slag
       Concrete
@@ -139344,22 +139296,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
-  - id: epm-pmc6515322-uniaxial-compression-behavior-of-cement-mort
-    title: Uniaxial Compression Behavior of Cement Mortar and Its Damage-Constitutive
-      Model Based on Energy Theory
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6515322/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2019-04-22'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma12081309
-    license_evidence: 'discovery: Europe PMC search record PMC6515322 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
   - id: epm-pmc6515352-sulfate-resistance-of-recycled-aggregate-con
     title: Sulfate Resistance of Recycled Aggregate Concrete with GGBS and Fly Ash-Based
       Geopolymer
@@ -139373,22 +139309,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma12081247
     license_evidence: 'discovery: Europe PMC search record PMC6515352 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
-  - id: epm-pmc6514915-evaluation-of-the-potential-of-sasobit-redux
-    title: Evaluation of the Potential of Sasobit REDUX Additive to Lower Warm-Mix Asphalt
-      Production Temperature
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6514915/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2019-04-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma12081285
-    license_evidence: 'discovery: Europe PMC search record PMC6514915 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
@@ -150733,3 +150653,84 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-09T15:49:29Z'
+  - id: epm-pmc6475895-plastic-shrinkage-cracking-and-bleeding-of-c
+    title: Plastic shrinkage cracking and bleeding of concrete prepared with alkali
+      activated cement
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6475895/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2019-04-15'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2019.e01514
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=81125afa134ee13161b5f3ca87c203d935c98f0802a0513819f8d1030e6b4ca6;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC6475895 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-09T16:28:24Z'
+  - id: epm-pmc6479938-analysis-of-the-thermal-storage-performance
+    title: Analysis of the Thermal Storage Performance of a Radiant Floor Heating System
+      with a PCM
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6479938/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2019-04-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/molecules24071352
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d9bcb1aafabd9ff936a1fb54e668f40d2026999539597f6c9768c86642df1350;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6479938 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-09T16:30:18Z'
+  - id: epm-pmc6504098-cognition-difference-between-players-of-diff
+    title: Cognition difference between players of different involvement toward the
+      concrete design features in music games
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6504098/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2019-05-07'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0216276
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f4661393e941f179a53839d8519a4d458a50fba70ded1f574d45c0cdddd02d07;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6504098 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-09T16:31:05Z'
+  - id: epm-pmc6514915-evaluation-of-the-potential-of-sasobit-redux
+    title: Evaluation of the Potential of Sasobit REDUX Additive to Lower Warm-Mix Asphalt
+      Production Temperature
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6514915/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2019-04-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12081285
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=45e794cd462deb7d0a768e0422af55a0851db749a137a6a3fe23863b43077434;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6514915 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-09T16:31:35Z'
