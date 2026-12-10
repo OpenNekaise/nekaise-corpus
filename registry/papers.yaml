@@ -205769,3 +205769,92 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-12-10'
+  - id: oas-10-5281-zenodo-22026641-6080b824
+    title: FEDECOM - D4.2 System modelling library and model predictive controllers
+    url: https://zenodo.org/records/22026642/files/FEDECOM%20-%20D4.2%20System%20modelling%20library%20and%20model%20predictive%20controllers.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-08-20'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.22026641
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/22026642/files/FEDECOM%20-%20D4.2%20System%20modelling%20library%20and%20model%20predictive%20controllers.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.22026641 openalex:W7204162059
+    resolution: 'sim1: openalex location'
+  - id: arx-graph-based-deep-learning-for-compressive-beha
+    title: Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete
+      Columns across Layers
+    url: https://arxiv.org/pdf/2612.11428v1
+    source: arxiv
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2026-12-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.11428
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.11428 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-10'
+    origin_ids: doi:10.1177/13694332261491070
+  - id: arx-non-additive-pressure-load-response-to-edge-sh
+    title: Non-additive pressure-load response to edge shaping and cavity closure on
+      an idealised twin-girder bridge deck
+    url: https://arxiv.org/pdf/2612.11758v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-11-07'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.11758
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.11758 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-10'
+  - id: arx-a-physics-based-world-model-for-geotechnical-c
+    title: A Physics-Based World Model for Geotechnical Consolidation
+    url: https://arxiv.org/pdf/2612.11782v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-11-21'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.11782
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.11782 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-10'
+  - id: arx-xr-and-ai-for-sustainable-building-renovation-
+    title: 'XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make
+      Approach'
+    url: https://arxiv.org/pdf/2612.12850v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-08'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.12850
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.12850 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-10'
