@@ -143872,38 +143872,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-09T14:23:03Z'
-  - id: epm-pmc7475812-2d-digital-image-correlation-and-region-base
-    title: 2D Digital Image Correlation and Region-Based Convolutional Neural Network
-      in Monitoring and Evaluation of Surface Cracks in Concrete Structural Eleme
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7475812/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-08-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13163527
-    license_evidence: 'discovery: Europe PMC search record PMC7475812 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
-  - id: epm-pmc7412365-flexural-performance-of-sisal-fiber-reinforc
-    title: Flexural Performance of Sisal Fiber Reinforced Foamed Concrete under Static
-      and Fatigue Loading
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7412365/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-07-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13143098
-    license_evidence: 'discovery: Europe PMC search record PMC7412365 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
   - id: epm-pmc6416622-experimental-investigations-on-the-propertie
     title: Experimental Investigations on the Properties of Epoxy-Resin-Bonded Cement
       Concrete Containing Sea Sand for Use in Unreinforced Concrete Applications
@@ -144124,22 +144092,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
-  - id: epm-pmc7471328-an-efficient-green-ionic-liquid-for-the-corr
-    title: An efficient green ionic liquid for the corrosion inhibition of reinforcement
-      steel in neutral and alkaline highly saline simulated concrete pore solu
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7471328/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-09-03'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-020-71222-4
-    license_evidence: 'discovery: Europe PMC search record PMC7471328 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
   - id: epm-pmc7475918-experimental-analysis-of-the-function-of-a-w
     title: Experimental Analysis of the Function of a Window with a Phase Change Heat
       Accumulator
@@ -144169,22 +144121,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma13163523
     license_evidence: 'discovery: Europe PMC search record PMC7476055 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
-  - id: epm-pmc7475196-experimental-data-on-the-development-of-post
-    title: Experimental data on the development of "Post-installed Screw Pullout test"
-      for in-situ investigation of concrete strength
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7475196/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-08-22'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.dib.2020.106190
-    license_evidence: 'discovery: Europe PMC search record PMC7475196 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
@@ -159617,3 +159553,86 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T06:46:27Z'
+  - id: epm-pmc7475812-2d-digital-image-correlation-and-region-base
+    title: 2D Digital Image Correlation and Region-Based Convolutional Neural Network
+      in Monitoring and Evaluation of Surface Cracks in Concrete Structural Eleme
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7475812/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2020-08-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma13163527
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=26d462ad1c79f20d5788a0642488c99319ba05eb106a25d0bc590edb73f12f93;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7475812 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-10T07:27:16Z'
+  - id: epm-pmc7412365-flexural-performance-of-sisal-fiber-reinforc
+    title: Flexural Performance of Sisal Fiber Reinforced Foamed Concrete under Static
+      and Fatigue Loading
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7412365/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2020-07-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma13143098
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=28891256d0850038d683e375a90035513a9fbddf037b7874e4bf63c325307b80;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7412365 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-10T07:23:10Z'
+  - id: epm-pmc7471328-an-efficient-green-ionic-liquid-for-the-corr
+    title: An efficient green ionic liquid for the corrosion inhibition of reinforcement
+      steel in neutral and alkaline highly saline simulated concrete pore solu
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7471328/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2020-09-03'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-020-71222-4
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=186d295c6fece4fc70f87f562bf6f7174c3a7646533b77d0d91b0c4dcf42e63c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7471328 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-10T07:25:28Z'
+  - id: epm-pmc7475196-experimental-data-on-the-development-of-post
+    title: Experimental data on the development of "Post-installed Screw Pullout test"
+      for in-situ investigation of concrete strength
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7475196/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2020-08-22'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2020.106190
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ec091d8ccfc96038eda5d132f685dec7425e487e2678d083474bb9dec99ede64;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7475196 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-10T07:26:44Z'
