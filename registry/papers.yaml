@@ -206060,3 +206060,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.jclepro.2025.146153 openalex:W4412451260
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-buildenv-2026-115619-d02a8a11
+    title: A hybrid fuzzy Bayesian network with LLM-assisted knowledge elicitation for
+      fault detection and diagnosis in air handling units
+    url: https://lirias.kuleuven.be/retrieve/73e39e8f-73dd-41c3-b935-c5c9bcad9533
+    source: openalex_ai
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2026-11-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2026.115619
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://lirias.kuleuven.be/retrieve/73e39e8f-73dd-41c3-b935-c5c9bcad9533;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.buildenv.2026.115619 openalex:W7203677454
+    resolution: 'ai1: openalex location'
