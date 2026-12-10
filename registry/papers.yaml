@@ -206329,3 +206329,78 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.22860511 openalex:W7213760744
     resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-21653652-932aa31d
+    title: 'FluxTwin-Core: An Open-Source Web-Based Platform for Scalable Data Center
+      Thermal Management'
+    url: https://zenodo.org/records/21653653/files/Manuscript_FluxTwin-Core.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-28'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.21653652
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://zenodo.org/records/21653653/files/Manuscript_FluxTwin-Core.pdf;
+      version unstated; rights restricted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21653652 openalex:W7171686892
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-21460469-3e1713cc
+    title: Advancements in HVAC Design and Validation for Pharmaceutical Applications
+    url: https://zenodo.org/records/21460470/files/91-Ruthu%20G.%20K..pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-20'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.21460469
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/21460470/files/91-Ruthu%20G.%20K..pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21460469 openalex:W7169763246
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-21218436-155fae8c
+    title: D5.2_AI-Enriched Safety Criteria Catalogue and Digital Twin Framework for
+      Predictive Safety and Maintenance v1
+    url: https://zenodo.org/records/21218437/files/D5.2_AI-Enriched%20Safety%20Criteria%20Catalogue%20and%20Digital%20Twin%20Framework%20for%20Predictive%20Safety%20and%20Maintenance%20v1.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-06'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.21218436
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/21218437/files/D5.2_AI-Enriched%20Safety%20Criteria%20Catalogue%20and%20Digital%20Twin%20Framework%20for%20Predictive%20Safety%20and%20Maintenance%20v1.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21218436 openalex:W7167517703
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-21400343-23763609
+    title: 'The Autonomous Regenerative Settlement: A Human-Governed Multi-Agent Digital-Twin
+      Architecture for Closed-Loop Agriculture, Resource Recovery, Energy '
+    url: https://zenodo.org/records/21400344/files/Autonomous_Regenerative_Settlement_ARENA_Jaryd_Bellas-Menzie.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-07-01'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.21400343
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://zenodo.org/records/21400344/files/Autonomous_Regenerative_Settlement_ARENA_Jaryd_Bellas-Menzie.pdf;
+      version unstated; rights restricted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21400343 openalex:W7222578967
+    resolution: 'sim1: openalex location'
