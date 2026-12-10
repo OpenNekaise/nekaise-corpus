@@ -206234,3 +206234,60 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.17716385 openalex:W7106716125
     resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-24913944-d4b2367a
+    title: 'Data-Driven and Physics-Informed Machine Learning for Buoyant Plumes and
+      Smoke Flows: A Critical Review'
+    url: https://zenodo.org/records/24913945/files/Luo_2026_PIML_Buoyant_Plumes_Smoke_Flows_Preprint.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-07'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.24913944
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24913945/files/Luo_2026_PIML_Buoyant_Plumes_Smoke_Flows_Preprint.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.24913944 openalex:W7247741490
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-24868537-a4269e63
+    title: 'Indian Climate-Responsive and AI-Integrated Architecture: Rethinking Sustainable
+      Urban Design through Digital Twins, Parametric Modelling, and Adaptiv'
+    url: https://zenodo.org/records/24868538/files/Indian%20Climate-Responsive%20and%20AI-Integrated%20Architecture%20Rethinking.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-05'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.24868537
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24868538/files/Indian%20Climate-Responsive%20and%20AI-Integrated%20Architecture%20Rethinking.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.24868537 openalex:W7244833806
+    resolution: 'sim1: openalex location'
+  - id: oas-10-3389-fmtec-2026-1966861-e77bdf47
+    title: An AI-driven digital twin framework for adaptive and inclusive building evacuation
+      planning for persons with disabilities
+    url: https://www.frontiersin.org/journals/manufacturing-technology/articles/10.3389/fmtec.2026.1966861/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-04'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fmtec.2026.1966861
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/manufacturing-technology/articles/10.3389/fmtec.2026.1966861/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-10'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fmtec.2026.1966861 openalex:W7242615656
+    resolution: 'sim1: openalex location'
