@@ -144124,22 +144124,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
-  - id: epm-pmc7467703-asphalt-related-emissions-are-a-major-missin
-    title: Asphalt-related emissions are a major missing nontraditional source of secondary
-      organic aerosol precursors
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7467703/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-09-02'
-    document_type: journal-article
-    persistent_id: doi:10.1126/sciadv.abb9785
-    license_evidence: 'discovery: Europe PMC search record PMC7467703 (open-access subset),
-      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
   - id: epm-pmc7468295-effects-of-two-types-of-activated-carbon-on
     title: Effects of two types of activated carbon on the properties of vegetation
       concrete and Cynodon dactylon growth
@@ -144184,22 +144168,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma13163583
     license_evidence: 'discovery: Europe PMC search record PMC7475932 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-09'
-  - id: epm-pmc7475969-undissolved-ilmenite-mud-from-tio2-productio
-    title: Undissolved Ilmenite Mud from TiO2 Production-Waste or a Valuable Addition
-      to Portland Cement Composites?
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7475969/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-08-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13163555
-    license_evidence: 'discovery: Europe PMC search record PMC7475969 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-09'
@@ -159636,3 +159604,45 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T07:26:44Z'
+  - id: epm-pmc7467703-asphalt-related-emissions-are-a-major-missin
+    title: Asphalt-related emissions are a major missing nontraditional source of secondary
+      organic aerosol precursors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7467703/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2020-09-02'
+    document_type: journal-article
+    persistent_id: doi:10.1126/sciadv.abb9785
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc: This is an open-access article
+      distributed under the terms of the Creative Commons Attribution-NonCommercial
+      license (https://creativecommons.org/licenses/by-nc/4.0/), which permits use,
+      distribution,; payload sha256=047b12ccadea407be54bdbb24b1ab637788b1eea4dcca080123c29383dfcce25;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC7467703 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-10T08:04:41Z'
+  - id: epm-pmc7475969-undissolved-ilmenite-mud-from-tio2-productio
+    title: Undissolved Ilmenite Mud from TiO2 Production-Waste or a Valuable Addition
+      to Portland Cement Composites?
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7475969/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2020-08-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma13163555
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=502912b1a0dbf964a0557f392c628f776632b9b376dd4ce858141316962304b9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7475969 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-09"}'
+    rights_verified_at: '2026-12-10T08:11:06Z'
