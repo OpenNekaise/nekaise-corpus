@@ -206624,3 +206624,98 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.17537831 openalex:W7104059141
     resolution: 'sim1: openalex location'
+  - id: ope-planning-and-development-regulation-amid-rapid
+    title: 'Planning and development regulation amid rapid urban growth: Explaining
+      divergent trajectories in Africa'
+    url: https://researchonline.lse.ac.uk/id/eprint/50372/1/__Libfile_repository_Content_Goodfellow%2C%20T_Goodfellow_Planning_%20development_%20regulation_Goodfellow_Planning_%20development_%20regulation_2013.pdf
+    source: openalex
+    license: unverified
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2013-05-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.geoforum.2013.04.007
+    license_evidence: no licence statement for this copy [copy https://researchonline.lse.ac.uk/id/eprint/50372/1/__Libfile_repository_Content_Goodfellow%2C%20T_Goodfellow_Planning_%20development_%20regulation_Goodfellow_Planning_%20development_%20regulation_2013.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-11'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.geoforum.2013.04.007 openalex:W2123852650
+    resolution: 'legacy: openalex location'
+  - id: ope-technical-protocol-for-evaluating-natural-atte
+    title: Technical protocol for evaluating natural attenuation of chlorinated solvents
+      in ground water
+    url: https://archive.epa.gov/ada/web/pdf/30003ono.pdf
+    source: openalex
+    license: unverified
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '1998-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W1546884430
+    license_evidence: no licence statement for this copy [copy https://archive.epa.gov/ada/web/pdf/30003ono.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-11'
+    selected_version: unstated
+    origin_ids: openalex:W1546884430
+    resolution: 'legacy: openalex location'
+  - id: ope-ecosystem-services-bundles-challenges-and-oppo
+    title: 'Ecosystem services bundles: challenges and opportunities for implementation
+      and further research'
+    url: https://discovery.dundee.ac.uk/ws/files/29415712/Saidi_2018_Environ._Res._Lett._13_113001.pdf
+    source: openalex
+    license: cc-by
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2018-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1088/1748-9326/aae5e0
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://discovery.dundee.ac.uk/ws/files/29415712/Saidi_2018_Environ._Res._Lett._13_113001.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-11'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1088/1748-9326/aae5e0 openalex:W2894693135
+    resolution: 'legacy: openalex location'
+  - id: ope-roadmap-for-a-sustainable-circular-economy-in-
+    title: Roadmap for a sustainable circular economy in lithium-ion and future battery
+      technologies
+    url: https://ora.ox.ac.uk/objects/uuid:4ab73ac2-4bf3-480b-bebf-b685c6ed040c/files/smw22v765d
+    source: openalex
+    license: cc-by
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2023-02-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1088/2515-7655/acaa57
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ora.ox.ac.uk/objects/uuid:4ab73ac2-4bf3-480b-bebf-b685c6ed040c/files/smw22v765d;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-11'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1088/2515-7655/acaa57 openalex:W4311434429
+    resolution: 'legacy: openalex location'
+  - id: ope-ieee-p7001-a-proposed-standard-on-transparency
+    title: 'IEEE P7001: A Proposed Standard on Transparency'
+    url: https://www.frontiersin.org/articles/10.3389/frobt.2021.665729/pdf
+    source: openalex
+    license: unverified
+    topic: standards_protocols
+    format: pdf
+    language: en
+    published_at: '2021-07-26'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/frobt.2021.665729
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/frobt.2021.665729/pdf
+      do not transfer to https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.665729/pdf;
+      payload sha256=a853d7282bdf1eda58d306caf40e2f5f8bc4fe4762eb52a4c516fb16e0a320ec;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/frobt.2021.665729/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-11",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-11T03:06:22Z'
+    origin_ids: doi:10.3389/frobt.2021.665729 openalex:W3186800126
+    resolution: 'legacy: openalex location'
