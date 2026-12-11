@@ -191862,23 +191862,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.2611.10886 openalex:W7225751333
     resolution: 'sim1: openalex location'
-  - id: oas-10-57483-0002000704-9dcb142f
-    title: 地震災害後の住宅再建過程における相談支援の構築状況とその特徴 －令和6年能登半島地震に対応した5組織を対象として－
-    url: https://jwu.repo.nii.ac.jp/record/2000704/files/06%E7%B4%80%E8%A6%8132%E5%8F%B7%20%E9%98%BF%E9%83%A8%E4%B8%80%E5%92%B2%E5%AD%90.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2026-03-20'
-    document_type: article
-    persistent_id: https://doi.org/10.57483/0002000704
-    license_evidence: no licence statement for this copy [copy https://jwu.repo.nii.ac.jp/record/2000704/files/06%E7%B4%80%E8%A6%8132%E5%8F%B7%20%E9%98%BF%E9%83%A8%E4%B8%80%E5%92%B2%E5%AD%90.pdf;
-      version publishedVersion; rights unknown]
-    rights_verified_at: '2026-11-27'
-    selected_version: publishedVersion
-    origin_ids: doi:10.57483/0002000704 openalex:W7207552125
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-10-15099-00004891-ec711b2e
     title: 指物のせい‐日本の民家における一般的傾向と時代的変遷
     url: https://toyama.repo.nii.ac.jp/?action=repository_action_common_download&item_id=4897&item_no=1&attribute_id=18&file_no=1
