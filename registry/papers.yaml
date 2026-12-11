@@ -206775,3 +206775,22 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.30574/gjeta.2023.15.3.0112 openalex:W4382463377
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-aei-2026-105384-21af9e13
+    title: End-to-end climate-aware agentic workflow for urban building energy modelling
+      enabled by large language models
+    url: https://www.repository.cam.ac.uk/bitstreams/4706d2f2-a00f-4442-9836-c99314ff377b/download
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-10-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.aei.2026.105384
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.repository.cam.ac.uk/bitstreams/4706d2f2-a00f-4442-9836-c99314ff377b/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-11'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.aei.2026.105384 openalex:W7222803380
+    resolution: 'sim1: openalex location'
