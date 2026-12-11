@@ -206738,3 +206738,21 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.3389/fceng.2026.1895157 openalex:W7214915509
     resolution: 'legacy: openalex location'
+  - id: oas-10-34726-12545-2d59a9bb
+    title: 'Green Facade Digital Twin : World Congress of Building Greening 2026'
+    url: https://repositum.tuwien.at/bitstream/20.500.12708/230417/1/Korjenic-2026-Green%20Facade%20Digital%20Twin%20%20World%20Congress%20of%20Building%20Green...-vor.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-06-09'
+    document_type: conference-abstract
+    persistent_id: https://doi.org/10.34726/12545
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repositum.tuwien.at/bitstream/20.500.12708/230417/1/Korjenic-2026-Green%20Facade%20Digital%20Twin%20%20World%20Congress%20of%20Building%20Green...-vor.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-11'
+    selected_version: submittedVersion
+    origin_ids: doi:10.34726/12545 openalex:W7204955566
+    resolution: 'sim1: openalex location; resolution retry'
