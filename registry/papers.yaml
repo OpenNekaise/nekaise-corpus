@@ -206743,3 +206743,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.aei.2026.105384 openalex:W7222803380
     resolution: 'sim1: openalex location'
+  - id: oas-10-5194-acp-25-17069-2025-e90a92e3
+    title: Diurnal asymmetry in nonlinear responses of canopy urban heat island to urban
+      morphology in Beijing during heat wave periods
+    url: https://egusphere.copernicus.org/preprints/2025/egusphere-2025-2785/egusphere-2025-2785.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-11-28'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/acp-25-17069-2025
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://egusphere.copernicus.org/preprints/2025/egusphere-2025-2785/egusphere-2025-2785.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-11'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/acp-25-17069-2025 openalex:W4416777335
+    resolution: 'sim1: openalex location'
