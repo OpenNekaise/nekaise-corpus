@@ -192579,23 +192579,6 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.3390/en14102833 openalex:W3162323562
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-15055-0002000710-ed9e821a
-    title: '<研究論文>対話する都市空間と「記念亭」 : 天津租界における二つの公園を手がかりに'
-    url: https://nichibun.repo.nii.ac.jp/record/2000710/files/nike_073_073.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2026-09-30'
-    document_type: article
-    persistent_id: https://doi.org/10.15055/0002000710
-    license_evidence: no licence statement for this copy [copy https://nichibun.repo.nii.ac.jp/record/2000710/files/nike_073_073.pdf;
-      version publishedVersion; rights unknown]
-    rights_verified_at: '2026-11-27'
-    selected_version: publishedVersion
-    origin_ids: doi:10.15055/0002000710 openalex:W7221194640
-    resolution: 'sim1: openalex location; resolution retry'
   - id: arx-movable-curve-classes-and-slope-stability-on-d
     title: Movable curve classes and slope stability on Deligne-Mumford stacks
     url: https://arxiv.org/pdf/2605.26101v1
