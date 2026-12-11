@@ -22679,12 +22679,89 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-structherm-structural-wall-insulation-technical-datasheet
-    title: 'SpecifiedBy (UK manufacturer documents): Structherm_Structural-Wall-Insulation_Technical_Datasheet.pdf'
-    url: https://www.specifiedby.com/structherm-ltd/structural-external-wall-insulation-solid-wall-structures/Structherm_Structural-Wall-Insulation_Technical_Datasheet.pdf
+  - id: vnd-specifiedby-dawberry-fields-road-residential-sc-r-6765
+    title: 'SpecifiedBy (UK manufacturer documents): Dawberry Fields Road - Residential
+      SC & R (6765).pdf'
+    url: https://www.specifiedby.com/structherm-ltd/structural-external-wall-insulation-solid-wall-structures/Dawberry
+      Fields Road - Residential SC & R (6765).pdf
     source: vendor_specifiedby
     license: open
     topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-external-wall-insulation-brochure-refurb
+    title: 'SpecifiedBy (UK manufacturer documents): External Wall Insulation Brochure
+      (Refurb).pdf'
+    url: https://www.specifiedby.com/structherm-ltd/nsc3-external-wall-insulation/External
+      Wall Insulation Brochure (Refurb).pdf
+    source: vendor_specifiedby
+    license: open
+    topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-charnwood-residential-ewi-r-8552-8797-8798
+    title: 'SpecifiedBy (UK manufacturer documents): Charnwood - Residential EWI & R
+      (8552 8797 8798).pdf'
+    url: https://www.specifiedby.com/structherm-ltd/nsc2b-external-wall-insulation-dry-dash/Charnwood
+      - Residential EWI & R (8552 8797 8798).pdf
+    source: vendor_specifiedby
+    license: open
+    topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-vectaire-as-slimline-extract-fans-brochures-leaflet
+    title: 'SpecifiedBy (UK manufacturer documents): Vectaire_AS-Slimline-Extract-Fans_Brochures_Leaflet.pdf'
+    url: https://www.specifiedby.com/vectaire/as-slimline-extract-fans/Vectaire_AS-Slimline-Extract-Fans_Brochures_Leaflet.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-vectaire-elix-brochures-leaflet
+    title: 'SpecifiedBy (UK manufacturer documents): Vectaire_elix_Brochures_Leaflet.pdf
+      (elix extraction ventilation — Vectaire elix Brochures Leaflet)'
+    url: https://www.specifiedby.com/vectaire/elix-extraction-ventilation/Vectaire_elix_Brochures_Leaflet.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: equipment_systems
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-vectaire-selv-axial-extract-fans-brochures-leaflet
+    title: 'SpecifiedBy (UK manufacturer documents): Vectaire_SELV-Axial-Extract-Fans_Brochures_Leaflet.pdf'
+    url: https://www.specifiedby.com/vectaire/selv-axial-extract-fans/Vectaire_SELV-Axial-Extract-Fans_Brochures_Leaflet.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
     format: pdf
     language: en
     document_type: product-literature
