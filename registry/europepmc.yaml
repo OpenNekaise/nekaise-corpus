@@ -132410,22 +132410,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-08'
-  - id: epm-pmc8540469-the-synergy-between-bio-aggregates-and-indus
-    title: The Synergy between Bio-Aggregates and Industrial Waste in a Sustainable
-      Cement Based Composite
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540469/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-17'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14206158
-    license_evidence: 'discovery: Europe PMC search record PMC8540469 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-08'
   - id: epm-pmc8617771-study-of-the-interfacial-bond-behavior-betwe
     title: Study of the Interfacial Bond Behavior between CFRP Grid-PCM Reinforcing
       Layer and Concrete via a Simplified Mechanical Model
@@ -150328,54 +150312,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T04:38:21Z'
-  - id: epm-pmc8540905-mud-based-construction-material-promising-pr
-    title: 'Mud-Based Construction Material: Promising Properties of French Gravel Wash
-      Mud Mixed with Byproducts, Seashells and Fly Ash as a Binder'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540905/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14206216
-    license_evidence: 'discovery: Europe PMC search record PMC8540905 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8540594-strength-and-acid-resistance-of-ceramic-base
-    title: 'Strength and Acid Resistance of Ceramic-Based Self-Compacting Alkali-Activated
-      Concrete: Optimizing and Predicting Assessment'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540594/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14206208
-    license_evidence: 'discovery: Europe PMC search record PMC8540594 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8540916-metaheuristic-prediction-of-the-compressive
-    title: Metaheuristic Prediction of the Compressive Strength of Environmentally Friendly
-      Concrete Modified with Eggshell Powder Using the Hybrid ANN-SFL Optim
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540916/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14206172
-    license_evidence: 'discovery: Europe PMC search record PMC8540916 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8540599-corrosion-inhibition-mechanism-of-steel-rein
     title: 'Corrosion Inhibition Mechanism of Steel Reinforcements in Mortar Using Soluble
       Phosphates: A Critical Review'
@@ -150389,22 +150325,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14206168
     license_evidence: 'discovery: Europe PMC search record PMC8540599 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8540772-experimental-research-of-ratio-between-resid
-    title: Experimental Research of Ratio between Residual and Elastic Strains εres/εE
-      in High-Strength Concrete Beams Subjected to Bending
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540772/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14206007
-    license_evidence: 'discovery: Europe PMC search record PMC8540772 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -174207,3 +174127,86 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-11"}'
     rights_verified_at: '2026-12-11T13:15:18Z'
+  - id: epm-pmc8540469-the-synergy-between-bio-aggregates-and-indus
+    title: The Synergy between Bio-Aggregates and Industrial Waste in a Sustainable
+      Cement Based Composite
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540469/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14206158
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=67f835f25462f500ec9414715185d0b50034c5915ca9229ede949afa9836bb93;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8540469 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-11T13:51:48Z'
+  - id: epm-pmc8540905-mud-based-construction-material-promising-pr
+    title: 'Mud-Based Construction Material: Promising Properties of French Gravel Wash
+      Mud Mixed with Byproducts, Seashells and Fly Ash as a Binder'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540905/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14206216
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8fe9faa33e68033ac1ef6915126e9b3bdd4bb1f9f49765951253354a8b67123d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8540905 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-11T13:53:34Z'
+  - id: epm-pmc8540594-strength-and-acid-resistance-of-ceramic-base
+    title: 'Strength and Acid Resistance of Ceramic-Based Self-Compacting Alkali-Activated
+      Concrete: Optimizing and Predicting Assessment'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540594/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14206208
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=aeacd309466b7a9edccab8a0aff2f6365c28859a7c477d11e3c23d6ca506be47;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8540594 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-11T13:52:04Z'
+  - id: epm-pmc8540772-experimental-research-of-ratio-between-resid
+    title: Experimental Research of Ratio between Residual and Elastic Strains εres/εE
+      in High-Strength Concrete Beams Subjected to Bending
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8540772/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14206007
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d5e866cbcdb0d9060f03b240dea0d185758051da11f395cba3b80bcdb5ead757;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8540772 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-11T13:53:24Z'
