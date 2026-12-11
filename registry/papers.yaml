@@ -206570,3 +206570,39 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w2240988012
+    title: International Licentiate Opponent Vahid nik
+    url: https://pure.tue.nl/ws/files/3304339/Metis236002.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: other
+    persistent_id: https://openalex.org/W2240988012
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.tue.nl/ws/files/3304339/Metis236002.pdf; version submittedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-11'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2240988012
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w2155271533
+    title: Coordinating virtual building design teams
+    url: https://repository.tudelft.nl/file/File_108e9b01-f5cf-4895-b145-ee9f95c6c936
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2001-01-01'
+    document_type: book-chapter
+    persistent_id: https://openalex.org/W2155271533
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repository.tudelft.nl/file/File_108e9b01-f5cf-4895-b145-ee9f95c6c936;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-11'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2155271533
+    resolution: 'sim1: openalex location; resolution retry'
