@@ -206804,3 +206804,38 @@ sources:
     rights_verified_at: '2026-12-12T17:12:28Z'
     origin_ids: doi:10.31219/osf.io/j2q5c openalex:W4387938608
     resolution: 'legacy: openalex location'
+  - id: ope-a-survey-on-artificial-intelligence-assurance
+    title: A survey on artificial intelligence assurance
+    url: https://arxiv.org/pdf/2111.07505
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-04-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1186/s40537-021-00445-7
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2111.07505; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1186/s40537-021-00445-7 openalex:W3163960008
+    resolution: 'legacy: openalex location'
+  - id: ope-decoupled-photoelectrochemical-water-splitting
+    title: Decoupled Photoelectrochemical Water Splitting System for Centralized Hydrogen
+      Production
+    url: https://arxiv.org/pdf/2009.03564
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-01-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.joule.2019.12.006
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2009.03564;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.joule.2019.12.006 openalex:W2997236541
+    resolution: 'legacy: openalex location'
