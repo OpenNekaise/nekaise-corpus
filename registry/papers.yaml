@@ -206910,3 +206910,22 @@ sources:
     rights_verified_at: '2026-12-12T01:01:45Z'
     origin_ids: doi:10.1016/j.jweia.2015.06.016 openalex:W1415822139
     resolution: 'legacy: openalex location'
+  - id: oas-10-5194-acp-26-17359-2026-488012eb
+    title: 'Urban atmospheric CO 2 plumes – Part 1: Atmospheric modeling of the urban
+      boundary layer'
+    url: https://acp.copernicus.org/articles/26/17359/2026/acp-26-17359-2026.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-04'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/acp-26-17359-2026
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://acp.copernicus.org/articles/26/17359/2026/acp-26-17359-2026.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/acp-26-17359-2026 openalex:W7166816173
+    resolution: 'sim1: openalex location'
