@@ -206857,3 +206857,116 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.34382/00008958 openalex:W7207699959
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-energy-systems-in-sustainability-profiled-dist
+    title: 'Energy systems in sustainability-profiled districts in Sweden: A literature
+      review and a socio-technical ecology approach for future research'
+    url: https://liu.diva-portal.org/smash/get/diva2:1760250/FULLTEXT02
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2023-05-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.erss.2023.103118
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://liu.diva-portal.org/smash/get/diva2:1760250/FULLTEXT02; version
+      submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.erss.2023.103118 openalex:W4378071533
+    resolution: 'legacy: openalex location'
+  - id: ope-incorporation-of-controllable-supercooled-phas
+    title: 'Incorporation of controllable supercooled phase change material heat storage
+      with a solar assisted heat pump: Testing of crystallization triggering an'
+    url: https://centaur.reading.ac.uk/107617/1/1-s2.0-S2352152X22017327-main.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2022-09-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.est.2022.105744
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://centaur.reading.ac.uk/107617/1/1-s2.0-S2352152X22017327-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.est.2022.105744 openalex:W4298152013
+    resolution: 'legacy: openalex location'
+  - id: ope-mapping-research-trends-in-residential-constru
+    title: 'Mapping Research Trends in Residential Construction Retrofitting: A Scientometric
+      Literature Review'
+    url: https://eprints.qut.edu.au/213598/1/99028480.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2021-09-25'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en14196106
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.qut.edu.au/213598/1/99028480.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/en14196106 openalex:W3202649169
+    resolution: 'legacy: openalex location'
+  - id: ope-modern-eminence-and-concise-critique-of-solar-
+    title: Modern Eminence and Concise Critique of Solar Thermal Energy and Vacuum Insulation
+      Technologies for Sustainable Low-Carbon Infrastructure
+    url: https://pure.coventry.ac.uk/ws/files/31498575/1097_Article_Text_5890_1_10_20201001.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2020-06-01'
+    document_type: article
+    persistent_id: https://doi.org/10.37934/stve.1.1.5271
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.coventry.ac.uk/ws/files/31498575/1097_Article_Text_5890_1_10_20201001.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: publishedVersion
+    origin_ids: doi:10.37934/stve.1.1.5271 openalex:W3036397690
+    resolution: 'legacy: openalex location'
+  - id: ope-thermal-performance-predictions-and-tests-of-a
+    title: Thermal performance predictions and tests of a novel type of flat plate solar
+      thermal collectors by integrating with a freeze tolerance solution
+    url: https://centaur.reading.ac.uk/84735/3/Accepted%20manuscript_PrintProof.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2019-07-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enconman.2019.111784
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://centaur.reading.ac.uk/84735/3/Accepted%20manuscript_PrintProof.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enconman.2019.111784 openalex:W2957377683
+    resolution: 'legacy: openalex location'
+  - id: ope-review-of-hybrid-photovoltaic-air-updraft-sola
+    title: 'Review of Hybrid Photovoltaic- Air Updraft Solar Application: Present and
+      Proposed state Models'
+    url: https://catalog.lib.kyushu-u.ac.jp/opac_download_md/6625729/p1181-1202.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2022-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.5109/6625729
+    license_evidence: no licence statement for this copy [copy https://catalog.lib.kyushu-u.ac.jp/opac_download_md/6625729/p1181-1202.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5109/6625729 openalex:W4317677348
+    resolution: 'legacy: openalex location'
