@@ -207004,3 +207004,22 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.20626523 openalex:W7164158765
     resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-18416947-4fc1ae5c
+    title: Building Socially Grounded Multi-Agent LLM Systems Requires the Transition
+      from Static LLM Prompting to Autonomous Multi-Agent Ecosystems
+    url: https://zenodo.org/records/18416948/files/MAS_preprint.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-29'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.18416947
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/18416948/files/MAS_preprint.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.18416947 openalex:W7126047079
+    resolution: 'sim1: openalex location'
