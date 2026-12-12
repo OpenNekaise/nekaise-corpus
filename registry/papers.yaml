@@ -206588,3 +206588,103 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1002/adfm.202406430 openalex:W4399856860
     resolution: 'sim1: openalex location'
+  - id: ope-building-stock-energy-modeling-to-assess-annua
+    title: Building stock energy modeling to assess annual progress in stock energy
+      efficiency and carbon emission reduction of commercial buildings
+    url: https://ir.library.osaka-u.ac.jp/repo/ouka/all/98592/EnergyBuild_324_114909.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2024-10-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2024.114909
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ir.library.osaka-u.ac.jp/repo/ouka/all/98592/EnergyBuild_324_114909.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2024.114909 openalex:W4403404720
+    resolution: 'legacy: openalex location'
+  - id: ope-model-development-and-numerical-analysis-of-a-
+    title: Model development and numerical analysis of a vertical falling film absorption
+      heat pump
+    url: https://discovery.ucl.ac.uk/10139878/2/Wei_%20Model%20development%20and%20numerical%20analysis%20of%20a%20vertical%20falling%20film%20absorption%20heat%20pump_AAM.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2021-12-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jclepro.2021.129967
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/10139878/2/Wei_%20Model%20development%20and%20numerical%20analysis%20of%20a%20vertical%20falling%20film%20absorption%20heat%20pump_AAM.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jclepro.2021.129967 openalex:W3215948075
+    resolution: 'legacy: openalex location'
+  - id: ope-optimal-distribution-of-renewable-energy-syste
+    title: Optimal Distribution of Renewable Energy Systems Considering Aging and Long-Term
+      Weather Effect in Net-Zero Energy Building Design
+    url: https://publications.aston.ac.uk/id/eprint/41729/1/sustainability_12_05570.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2020-07-10'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su12145570
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publications.aston.ac.uk/id/eprint/41729/1/sustainability_12_05570.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su12145570 openalex:W3041562812
+    resolution: 'legacy: openalex location'
+  - id: ope-potential-analysis-and-optimization-of-combine
+    title: Potential Analysis and Optimization of Combined Cooling, Heating, and Power
+      (CCHP) Systems for Eco-Campus Design Based on Comprehensive Performance As
+    url: https://www.frontiersin.org/articles/10.3389/fenrg.2021.781634/pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2021-11-04'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fenrg.2021.781634
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fenrg.2021.781634/pdf
+      do not transfer to https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2021.781634/pdf;
+      payload sha256=094d79507c572ab526608eefe9307a133ce5087819e3902c60fcf020868a3fd6;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fenrg.2021.781634/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-12",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-12T14:55:28Z'
+    origin_ids: doi:10.3389/fenrg.2021.781634 openalex:W3208967129
+    resolution: 'legacy: openalex location'
+  - id: ope-thermal-performance-evaluation-of-an-induced-d
+    title: Thermal Performance Evaluation of an Induced Draft Evaporative Cooling System
+      through Adaptive Neuro-Fuzzy Interference System (ANFIS) Model and Mathe
+    url: https://biblio.ugent.be/publication/8620107/file/8621732.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2019-07-02'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en12132544
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/8620107/file/8621732.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/8620107/8621732;
+      payload sha256=8febb7a8c80f2fc731ef143398c21de8b4fa7a8a762e8d3620945c0b8d8f0d28;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://biblio.ugent.be/publication/8620107/file/8621732.pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-12",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-12T14:55:26Z'
+    origin_ids: doi:10.3390/en12132544 openalex:W2949421674
+    resolution: 'legacy: openalex location'
