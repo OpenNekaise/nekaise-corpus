@@ -206568,3 +206568,40 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1177/0734904112440688 openalex:W2120050579
     resolution: 'legacy: openalex location'
+  - id: oas-10-3390-su12145729-8c641942
+    title: Impact of Green Roofs on Energy Demand for Cooling in Egyptian Buildings
+    url: https://repository.tudelft.nl/file/File_8b5d770c-1e9b-4b0d-84f8-ff8795d6714b
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-07-16'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su12145729
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_8b5d770c-1e9b-4b0d-84f8-ff8795d6714b;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su12145729 openalex:W3042750500
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1002-adfm-202406430-a4f35048
+    title: Rapid and Precise Molecular Nanofiltration Using Ultra‐Thin‐Film Membranes
+      Derived from 6,6′‐Dihydroxy‐2,2′‐biphenyldiamine
+    url: https://www.pure.ed.ac.uk/ws/files/453171157/20240620McKeownadfmAAM.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-06-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/adfm.202406430
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.pure.ed.ac.uk/ws/files/453171157/20240620McKeownadfmAAM.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1002/adfm.202406430 openalex:W4399856860
+    resolution: 'sim1: openalex location'
