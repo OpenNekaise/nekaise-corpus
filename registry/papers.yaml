@@ -206970,3 +206970,93 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.5109/6625729 openalex:W4317677348
     resolution: 'legacy: openalex location'
+  - id: ope-surrogate-models-of-heat-transfer-in-fractured
+    title: Surrogate models of heat transfer in fractured rock and their use in parameter
+      estimation
+    url: https://repository.tudelft.nl/file/File_f302c7dc-2fb8-4c5c-b901-367d81b75b99
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2023-12-12'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cageo.2023.105509
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_f302c7dc-2fb8-4c5c-b901-367d81b75b99;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cageo.2023.105509 openalex:W4389627570
+    resolution: 'legacy: openalex location'
+  - id: ope-low-carbon-geoenergy-resource-options-in-the-m
+    title: Low-carbon GeoEnergy resource options in the Midland Valley of Scotland,
+      UK
+    url: https://strathprints.strath.ac.uk/70022/1/Heinemann_etal_SJG2019_Low_carbon_GeoEnergy_resource_options_in_the_Midland_Valley.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2019-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1144/sjg2019-007
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/70022/1/Heinemann_etal_SJG2019_Low_carbon_GeoEnergy_resource_options_in_the_Midland_Valley.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1144/sjg2019-007 openalex:W2972479379
+    resolution: 'legacy: openalex location'
+  - id: ope-new-tools-to-support-the-designing-of-efficien
+    title: 'New tools to support the designing of efficient and reliable ground source
+      heat exchangers: the Cheap-GSHPs databases and maps'
+    url: https://adgeo.copernicus.org/articles/49/47/2019/adgeo-49-47-2019.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2019-08-28'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/adgeo-49-47-2019
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://adgeo.copernicus.org/articles/49/47/2019/adgeo-49-47-2019.pdf; version
+      publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/adgeo-49-47-2019 openalex:W2971237600
+    resolution: 'legacy: openalex location'
+  - id: ope-performance-analysis-of-earth-tube-heat-exchan
+    title: Performance Analysis Of Earth Tube Heat Exchanger
+    url: https://zenodo.org/records/56979/files/38.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2016-07-05'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.56979
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/56979/files/38.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-12'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5281/zenodo.56979 openalex:W2468388415
+    resolution: 'legacy: openalex location'
+  - id: ope-a-web-application-for-geothermal-borefield-des
+    title: A Web Application for Geothermal Borefield Design
+    url: https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/33028.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2015-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2276350435
+    license_evidence: no licence statement for this copy [copy https://pangea.stanford.edu/ERE/db/WGC/papers/WGC/2015/33028.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-12'
+    selected_version: unstated
+    origin_ids: openalex:W2276350435
+    resolution: 'legacy: openalex location'
