@@ -207233,24 +207233,6 @@ sources:
     rights_verified_at: '2026-12-12T23:35:27Z'
     origin_ids: doi:10.1680/ener.2011.164.3.101 openalex:W2094910885
     resolution: 'legacy: openalex location'
-  - id: oas-10-1080-14733315-2011-11683954-da689e67
-    title: Natural Personalised Ventilation - A Novel Approach
-    url: https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2011-12-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1080/14733315.2011.11683954
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
-      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-13'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
-    resolution: 'sim1: openalex+unpaywall location'
   - id: ope-critical-metal-requirement-for-clean-energy-tr
     title: 'Critical metal requirement for clean energy transition: A quantitative review
       on the case of transportation electrification'
