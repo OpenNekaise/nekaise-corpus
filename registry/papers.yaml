@@ -207305,3 +207305,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.13028/e9xc-n827 openalex:W2345938113
     resolution: 'sim1: openalex location'
+  - id: oas-10-1080-14733315-2011-11683954-da689e67
+    title: Natural Personalised Ventilation - A Novel Approach
+    url: https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2011-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14733315.2011.11683954
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://figshare.com/articles/journal_contribution/Natural_personalised_ventilation_a_novel_approach/9453215;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-13'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
+    resolution: 'sim1: openalex+unpaywall location'
