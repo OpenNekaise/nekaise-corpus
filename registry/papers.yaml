@@ -206952,24 +206952,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.enconman.2019.111784 openalex:W2957377683
     resolution: 'legacy: openalex location'
-  - id: ope-review-of-hybrid-photovoltaic-air-updraft-sola
-    title: 'Review of Hybrid Photovoltaic- Air Updraft Solar Application: Present and
-      Proposed state Models'
-    url: https://catalog.lib.kyushu-u.ac.jp/opac_download_md/6625729/p1181-1202.pdf
-    source: openalex
-    license: unverified
-    topic: equipment_systems
-    format: pdf
-    language: en
-    published_at: '2022-12-01'
-    document_type: article
-    persistent_id: https://doi.org/10.5109/6625729
-    license_evidence: no licence statement for this copy [copy https://catalog.lib.kyushu-u.ac.jp/opac_download_md/6625729/p1181-1202.pdf;
-      version publishedVersion; rights unknown]
-    rights_verified_at: '2026-12-12'
-    selected_version: publishedVersion
-    origin_ids: doi:10.5109/6625729 openalex:W4317677348
-    resolution: 'legacy: openalex location'
   - id: ope-surrogate-models-of-heat-transfer-in-fractured
     title: Surrogate models of heat transfer in fractured rock and their use in parameter
       estimation
