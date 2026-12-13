@@ -195985,38 +195985,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-13'
-  - id: epm-pmc13039907-a-hybrid-machine-learning-approach-for-predi
-    title: A hybrid machine learning approach for predicting the flexural strength of
-      concrete reinforced with waste aluminium fibres
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13039907/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-03-28'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-41961-x
-    license_evidence: 'discovery: Europe PMC search record PMC13039907 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13043733-predicting-concrete-compressive-strength-usi
-    title: Predicting concrete compressive strength using optimized deep learning and
-      large language models
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13043733/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-02-26'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-41072-7
-    license_evidence: 'discovery: Europe PMC search record PMC13043733 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
   - id: epm-pmc13048446-predicting-co2-emissions-and-strength-of-fa
     title: 'Predicting CO2 emissions and strength of FA-SF geopolymer mortar: An ANN
       approach for sustainable construction'
@@ -196596,22 +196564,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym18070873
     license_evidence: 'discovery: Europe PMC search record PMC13074864 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13073580-effect-of-waste-glass-incorporation-methods
-    title: Effect of Waste Glass Incorporation Methods on the Physical, Mechanical and
-      Microstructural Properties of Cementitious Binders
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13073580/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-03-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19071346
-    license_evidence: 'discovery: Europe PMC search record PMC13073580 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-13'
@@ -201534,3 +201486,65 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-13T13:16:50Z'
+  - id: epm-pmc13039907-a-hybrid-machine-learning-approach-for-predi
+    title: A hybrid machine learning approach for predicting the flexural strength of
+      concrete reinforced with waste aluminium fibres
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13039907/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-03-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-41961-x
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=a0b7876a6b4e5c97578f94904d2608df9f3c43ded0c93370f3d1ea9b75c0efcd;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13039907 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-13T13:58:34Z'
+  - id: epm-pmc13043733-predicting-concrete-compressive-strength-usi
+    title: Predicting concrete compressive strength using optimized deep learning and
+      large language models
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13043733/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-02-26'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-41072-7
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=789c25952b8766d44b3a67a4212686f7a22e160b79729bd820a9f7112ac19a1c;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13043733 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-13T13:59:04Z'
+  - id: epm-pmc13073580-effect-of-waste-glass-incorporation-methods
+    title: Effect of Waste Glass Incorporation Methods on the Physical, Mechanical and
+      Microstructural Properties of Cementitious Binders
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13073580/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-03-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19071346
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d8b479164dc3d2a49e61703ba0e346ce68c602fa5e4cc22c819d6c502161d12e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13073580 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-13T14:01:04Z'
