@@ -207343,3 +207343,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.apenergy.2023.121773 openalex:W4386006782
     resolution: 'legacy: openalex location'
+  - id: ope-comparative-study-of-sensor-generated-operatio
+    title: Comparative study of sensor-generated operational data, equational calculation,
+      and temporal data acquisition for optimal predictive maintenance decis
+    url: https://zenodo.org/records/14921323/files/GJETA-2024-0143.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2024-08-30'
+    document_type: article
+    persistent_id: https://doi.org/10.30574/gjeta.2024.20.2.0143
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/14921323/files/GJETA-2024-0143.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-13'
+    selected_version: unstated
+    origin_ids: doi:10.30574/gjeta.2024.20.2.0143 openalex:W4401487968
+    resolution: 'legacy: openalex location'
