@@ -200801,22 +200801,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-13"}'
     rights_verified_at: '2026-12-13T18:36:12Z'
-  - id: epm-pmc13524255-comparative-machine-learning-models-for-pred
-    title: Comparative machine learning models for predicting the compressive strength
-      of ultra-high-performance concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524255/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-28'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0357153
-    license_evidence: 'discovery: Europe PMC search record PMC13524255 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
   - id: epm-pmc13139789-the-scent-of-death-a-case-study-for-volatile
     title: 'The scent of death: A case study for volatile markers of decomposition on
       a concrete floor'
@@ -201226,150 +201210,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-13T19:22:24Z'
-  - id: epm-pmc13568404-finite-element-analysis-of-the-flexural-perf
-    title: Finite Element Analysis of the Flexural Performance of ECC-Concrete Composite
-      Beams Reinforced with GFRP-Steel Composite Bars
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568404/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-03'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18172157
-    license_evidence: 'discovery: Europe PMC search record PMC13568404 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13568139-gpr-gdmi-a-geometrical-dimension-detection-a
-    title: 'GPR-GDMI: A Geometrical Dimension Detection and Morphological Inversion
-      Method of Structural Cracks in Semi-Rigid Asphalt Pavements with Ground Penetr'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568139/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s26175527
-    license_evidence: 'discovery: Europe PMC search record PMC13568139 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13568454-degradation-law-of-mechanical-properties-and
-    title: Degradation Law of Mechanical Properties and Long-Term Compressive Strength
-      Prediction Model of Unsaturated Polyester Resin Concrete in Aqueous Enviro
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568454/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18172112
-    license_evidence: 'discovery: Europe PMC search record PMC13568454 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567720-effect-of-various-recycled-construction-and
-    title: Effect of Various Recycled Construction and Demolition Fines on Cementitious
-      Mortars Rheological and Mechanical Performance
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567720/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173726
-    license_evidence: 'discovery: Europe PMC search record PMC13567720 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567217-effect-of-steel-slag-and-air-cooled-blast-fu
-    title: Effect of Steel Slag and Air-Cooled Blast Furnace Slag Aggregates on the
-      Performance of Warm-Mix Asphalt Concrete Produced with Foamed Bitumen
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567217/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-06'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173789
-    license_evidence: 'discovery: Europe PMC search record PMC13567217 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567342-mechanical-properties-and-microstructural-ch
-    title: Mechanical Properties and Microstructural Characterization of Concrete with
-      Recycled Aggregates from 20-Year Marine-Exposed Structures
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567342/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173714
-    license_evidence: 'discovery: Europe PMC search record PMC13567342 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13568268-performance-of-asphalt-mixtures-hybrid-modif
-    title: Performance of Asphalt Mixtures Hybrid-Modified with Industrial Diatomite
-      By-Products and Different Microfibres
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568268/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-03'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18172151
-    license_evidence: 'discovery: Europe PMC search record PMC13568268 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567111-a-review-of-the-effects-of-supplementary-cem
-    title: A Review of the Effects of Supplementary Cementitious Materials on the Autogenous
-      Shrinkage of High-Performance Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567111/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173594
-    license_evidence: 'discovery: Europe PMC search record PMC13567111 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567418-influence-of-fly-ash-ground-granulated-blast
-    title: 'Influence of Fly Ash-Ground Granulated Blast Furnace Slag Blends and PVA
-      Fibres on the Dimensional Stability, Durability and Microstructure of Foamed '
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567418/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-05'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173781
-    license_evidence: 'discovery: Europe PMC search record PMC13567418 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
   - id: epm-pmc13208550-study-on-the-freeze-thaw-durability-and-carb
     title: Study on the Freeze-Thaw Durability and Carbon Emission Reduction Benefits
       of Geopolymer EPS Concrete
@@ -201804,166 +201644,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-13T20:06:06Z'
-  - id: epm-pmc13567138-effect-of-mechanically-activated-fly-ash-a-s
-    title: Effect of Mechanically Activated Fly Ash, a Superplasticizer, and an Air-Entraining
-      Admixture on the Freeze-Thaw Resistance of Fine-Grained Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567138/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-04'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173777
-    license_evidence: 'discovery: Europe PMC search record PMC13567138 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567120-sustainable-mix-design-of-sugarcane-bagasse
-    title: Sustainable Mix Design of Sugarcane Bagasse Ash Concrete via AutoML-Assisted
-      Multi-Objective Optimization
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567120/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173704
-    license_evidence: 'discovery: Europe PMC search record PMC13567120 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13567001-development-and-field-evaluation-of-a-sustai
-    title: Development and Field Evaluation of a Sustainable Polymer-Mineral Modified
-      Bitumen Binder for Asphalt Pavements
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567001/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-04'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19173768
-    license_evidence: 'discovery: Europe PMC search record PMC13567001 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13570927-the-effect-of-the-cooling-process-of-ferroch
-    title: The effect of the cooling process of ferrochrome slag waste on its performance
-      as a sustainable supplementary cementitious material
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570927/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-07-01'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s11356-026-38174-0
-    license_evidence: 'discovery: Europe PMC search record PMC13570927 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13572542-predictive-modeling-of-strength-characterist
-    title: Predictive modeling of strength characteristics of sustainable concrete using
-      artificial neural networks with luffa fiber and marble dust
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13572542/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-06-22'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-58487-x
-    license_evidence: 'discovery: Europe PMC search record PMC13572542 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13578720-parametric-modeling-of-random-polygonal-aggr
-    title: Parametric modeling of random polygonal aggregates in concrete and nusssmerical
-      simulation of uniaxial compression using SPH
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578720/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-06-23'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-58544-5
-    license_evidence: 'discovery: Europe PMC search record PMC13578720 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13584846-waste-derived-fine-milled-bone-char-for-appa
-    title: Waste-Derived Fine-Milled Bone Char for Apparent Cr (VI) Removal From Water
-      and Preliminary Asphalt-Compatible Processing of the Recovered Residue
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584846/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.1002/wer.70580
-    license_evidence: 'discovery: Europe PMC search record PMC13584846 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13582433-extracellular-polymeric-substances-as-local
-    title: 'Extracellular polymeric substances as local nucleation microenvironments
-      in ureolytic MICP for concrete crack sealing: a mini review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13582433/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-03'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fmicb.2026.1921241
-    license_evidence: 'discovery: Europe PMC search record PMC13582433 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13590661-rethinking-concrete-durability-for-low-carbo
-    title: Rethinking concrete durability for low-carbon concretes through climate-informed
-      corrosion modelling
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13590661/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-08-21'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41467-026-76916-3
-    license_evidence: 'discovery: Europe PMC search record PMC13590661 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13595900-geopolymers-as-a-sustainable-chemical-platfo
-    title: 'Geopolymers as a Sustainable Chemical Platform: From Building Materials
-      to Advanced Functional Applications'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13595900/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-06-11'
-    document_type: journal-article
-    persistent_id: doi:10.1002/tcr.70191
-    license_evidence: 'discovery: Europe PMC search record PMC13595900 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
   - id: epm-pmc13593704-low-carbon-ultra-high-performance-concrete-r
     title: 'Low-carbon ultra-high-performance concrete: raw materials, particle packing
       optimization, and data-driven performance assessment-a review'
@@ -202468,22 +202148,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym18182183
     license_evidence: 'discovery: Europe PMC search record PMC13610693 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13606412-from-processing-to-performance-a-multi-scale
-    title: 'From Processing to Performance: A Multi-Scale Machine Learning Framework
-      for SBS-Modified Asphalt Gels with Multi-Target Correlation and Explainable A'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13606412/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/gels12090795
-    license_evidence: 'discovery: Europe PMC search record PMC13606412 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-13'
@@ -210474,22 +210138,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc13568442-intelligent-recognition-of-building-facade-d
-    title: 'Intelligent Recognition of Building Facade Defects: A Multilevel Review
-      from Visual Perception to Engineering Operations and Maintenance'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568442/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2026-08-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s26175498
-    license_evidence: 'discovery: Europe PMC search record PMC13568442 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13671269-design-and-modeling-of-area-enhanced-bi-poro
     title: Design and modeling of area-enhanced, bi-porous, evaporative macrochannel
       for building facade cooling
@@ -213029,22 +212677,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T13:15:56Z'
-  - id: epm-pmc13568342-multi-component-coatings-enabling-low-toxici
-    title: Multi-Component Coatings Enabling Low-Toxicity and Self-Extinguishing Polyurethane
-      Foams with Potential for Railway Fire Safety
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568342/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2026-08-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18172096
-    license_evidence: 'discovery: Europe PMC search record PMC13568342 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13860442-experimental-investigation-of-charring-and-a
     title: Experimental Investigation of Charring and Axial Deformation of Korean Larch
       Glued-Laminated Timber Columns Under Long-Duration Standard Fire Exposure
@@ -215870,3 +215502,851 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-14T19:33:36Z'
+  - id: epm-pmc9371985-neighborhood-built-environment-and-resilienc
+    title: Neighborhood, built environment and resilience in transportation during the
+      COVID-19 pandemic
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9371985/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-12'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.trd.2022.103428
+    license_evidence: 'discovery: Europe PMC search record PMC9371985 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9407880-multidisciplinary-understanding-of-the-urban
+    title: 'Multidisciplinary Understanding of the Urban Heating Problem and Mitigation:
+      A Conceptual Framework for Urban Planning'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9407880/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph191610249
+    license_evidence: 'discovery: Europe PMC search record PMC9407880 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9408217-a-mixed-methods-participatory-intervention-d
+    title: 'A Mixed-Methods Participatory Intervention Design Process to Develop Intervention
+      Options in Immediate Food and Built Environments to Support Healthy '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9408217/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph191610263
+    license_evidence: 'discovery: Europe PMC search record PMC9408217 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9411038-invite-everyone-to-the-table-but-not-to-ever
+    title: 'Invite everyone to the table, but not to every course: How Design-Thinking
+      collaboration can be implemented in smart cities to design digital services'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9411038/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-07-09'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12525-022-00567-7
+    license_evidence: 'discovery: Europe PMC search record PMC9411038 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9438358-socioeconomic-variation-in-the-relationship
+    title: Socioeconomic Variation in the Relationship Between Neighbourhoods' Built
+      Environments and the Spread of COVID-19 in Toronto, Canada
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9438358/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-02'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s42650-022-00070-6
+    license_evidence: 'discovery: Europe PMC search record PMC9438358 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9444089-data-and-its-role-in-reducing-the-risk-of-di
+    title: Data and its role in reducing the risk of disasters in the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9444089/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-05'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11069-022-05590-7
+    license_evidence: 'discovery: Europe PMC search record PMC9444089 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9449484-examining-the-associations-between-perceived
+    title: Examining the associations between perceived built environment and active
+      travel, before and after the COVID-19 outbreak in Shiraz city, Iran
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9449484/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-05-14'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.cities.2021.103255
+    license_evidence: 'discovery: Europe PMC search record PMC9449484 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9452421-investigating-the-impacts-of-covid-19-lockdo
+    title: Investigating the impacts of COVID-19 lockdown on air quality, surface Urban
+      Heat Island, air temperature and lighting energy consumption in City of M
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9452421/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-08'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC9452421 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9458886-spatially-varying-associations-between-the-b
+    title: Spatially varying associations between the built environment and older adults'
+      propensity to walk
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9458886/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-26'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2022.1003791
+    license_evidence: 'discovery: Europe PMC search record PMC9458886 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9461394-developing-strategies-to-improve-the-urban-e
+    title: 'Developing Strategies to Improve the Urban Environmental Structure Resiliency
+      During and After Corona Pandemic: A Literature Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9461394/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-01-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC9461394 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9464964-the-relationship-between-the-built-environme
+    title: 'The relationship between the built environment and respiratory health: Evidence
+      from a longitudinal study in Indonesia'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9464964/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.ssmph.2022.101193
+    license_evidence: 'discovery: Europe PMC search record PMC9464964 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9465648-designing-pandemic-resilient-cities-explorin
+    title: 'Designing pandemic resilient cities: Exploring the impacts of the built
+      environment on infection risk perception and subjective well-being'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9465648/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-12'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.tbs.2022.08.013
+    license_evidence: 'discovery: Europe PMC search record PMC9465648 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9477162-how-do-smart-city-technologies-help-to-cope
+    title: How Do Smart City Technologies Help to Cope with the Pandemic?
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9477162/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-01-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC9477162 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9477610-smart-cities-after-covid-19-building-a-conce
+    title: 'Smart Cities after COVID-19: Building a conceptual framework through a multidisciplinary
+      perspective'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9477610/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-16'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.sciaf.2022.e01374
+    license_evidence: 'discovery: Europe PMC search record PMC9477610 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9482303-comparing-effects-of-euclidean-buffers-and-n
+    title: 'Comparing effects of Euclidean buffers and network buffers on associations
+      between built environment and transport walking: the Multi-Ethnic Study of '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9482303/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-17'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12942-022-00310-7
+    license_evidence: 'discovery: Europe PMC search record PMC9482303 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9485636-intergenerational-differences-in-the-urban-v
+    title: 'Intergenerational differences in the urban vibrancy of TOD: Impacts of the
+      built environment on the activities of different age groups'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9485636/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-06'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2022.994835
+    license_evidence: 'discovery: Europe PMC search record PMC9485636 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9489365-the-big-data-model-for-urban-road-land-use-p
+    title: The Big Data Model for Urban Road Land Use Planning Is Based on a Neural
+      Network Algorithm
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9489365/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-13'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2022/2727512
+    license_evidence: 'discovery: Europe PMC search record PMC9489365 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9499520-planning-instruments-enhance-the-acceptance
+    title: Planning instruments enhance the acceptance of urban densification
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9499520/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-12'
+    document_type: journal-article
+    persistent_id: doi:10.1073/pnas.2201780119
+    license_evidence: 'discovery: Europe PMC search record PMC9499520 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9501127-land-use-planning-to-reduce-flood-risk-oppor
+    title: 'Land Use Planning to Reduce Flood Risk: Opportunities, Challenges and Uncertainties
+      in Developing Countries'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9501127/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22186957
+    license_evidence: 'discovery: Europe PMC search record PMC9501127 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9504655-wox-a-meta-model-driven-approach-to-mine-use
+    title: 'WoX+: A Meta-Model-Driven Approach to Mine User Habits and Provide Continuous
+      Authentication in the Smart City'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9504655/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22186980
+    license_evidence: 'discovery: Europe PMC search record PMC9504655 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9525227-impact-of-covid-19-restrictions-on-air-quali
+    title: Impact of COVID-19 restrictions on air quality and surface urban heat island
+      effect within the main urban area of Urumqi, China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9525227/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-10-01'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-022-23159-6
+    license_evidence: 'discovery: Europe PMC search record PMC9525227 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9564970-using-convolutional-neural-networks-to-deriv
+    title: Using Convolutional Neural Networks to Derive Neighborhood Built Environments
+      from Google Street View Images and Examine Their Associations with Healt
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9564970/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph191912095
+    license_evidence: 'discovery: Europe PMC search record PMC9564970 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9565040-seasonal-and-diurnal-variation-of-land-surfa
+    title: Seasonal and Diurnal Variation of Land Surface Temperature Distribution and
+      Its Relation to Land Use/Land Cover Patterns
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9565040/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-10-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph191912738
+    license_evidence: 'discovery: Europe PMC search record PMC9565040 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9572171-interaction-of-secure-cloud-network-and-crow
+    title: Interaction of Secure Cloud Network and Crowd Computing for Smart City Data
+      Obfuscation
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9572171/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-09-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s22197169
+    license_evidence: 'discovery: Europe PMC search record PMC9572171 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13524255-comparative-machine-learning-models-for-pred
+    title: Comparative machine learning models for predicting the compressive strength
+      of ultra-high-performance concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13524255/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-28'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0357153
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=415cff09e8262148fd9621d46d7d7c8a954cfc876ce7ff153d3da799d78332a2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13524255 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:11:28Z'
+  - id: epm-pmc13568404-finite-element-analysis-of-the-flexural-perf
+    title: Finite Element Analysis of the Flexural Performance of ECC-Concrete Composite
+      Beams Reinforced with GFRP-Steel Composite Bars
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568404/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18172157
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=e2a8d350f80fcacd8bbed7acb89e8677605c1b4b9db1dddc525437c42a306bb8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13568404 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:15:58Z'
+  - id: epm-pmc13568139-gpr-gdmi-a-geometrical-dimension-detection-a
+    title: 'GPR-GDMI: A Geometrical Dimension Detection and Morphological Inversion
+      Method of Structural Cracks in Semi-Rigid Asphalt Pavements with Ground Penetr'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568139/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s26175527
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4183f4a7e7b8234a8fff246a1e6a0d993b40b47aa9739597f3a6fd88bd3058e4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13568139 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:14:41Z'
+  - id: epm-pmc13568454-degradation-law-of-mechanical-properties-and
+    title: Degradation Law of Mechanical Properties and Long-Term Compressive Strength
+      Prediction Model of Unsaturated Polyester Resin Concrete in Aqueous Enviro
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568454/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18172112
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f5898084dcea0d5ed9bebb6030081a8f31311a4d68e117b7da89ced7a7175a2d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13568454 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:16:30Z'
+  - id: epm-pmc13567720-effect-of-various-recycled-construction-and
+    title: Effect of Various Recycled Construction and Demolition Fines on Cementitious
+      Mortars Rheological and Mechanical Performance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567720/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173726
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0b6d9c4305dcbcf88909e6d619087c50d6781fb068d2c66e222e9a7f5a81c01f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567720 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:14:22Z'
+  - id: epm-pmc13567217-effect-of-steel-slag-and-air-cooled-blast-fu
+    title: Effect of Steel Slag and Air-Cooled Blast Furnace Slag Aggregates on the
+      Performance of Warm-Mix Asphalt Concrete Produced with Foamed Bitumen
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567217/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173789
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=205d02c5ab295af96505fb2de32a791931c0af55028e89a691e4ae279ecb2034;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567217 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:13:25Z'
+  - id: epm-pmc13567342-mechanical-properties-and-microstructural-ch
+    title: Mechanical Properties and Microstructural Characterization of Concrete with
+      Recycled Aggregates from 20-Year Marine-Exposed Structures
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567342/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173714
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=31aae6736ebff7c6302e1d2701a42525827268f0cf757b993594c7ea95ffd1f0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567342 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:13:38Z'
+  - id: epm-pmc13568268-performance-of-asphalt-mixtures-hybrid-modif
+    title: Performance of Asphalt Mixtures Hybrid-Modified with Industrial Diatomite
+      By-Products and Different Microfibres
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568268/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18172151
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=41576d6a6e2d28cb90827be19b57ae4d9fe8ddd35b47f0e5709a9868d2af3fa4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13568268 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:15:01Z'
+  - id: epm-pmc13567111-a-review-of-the-effects-of-supplementary-cem
+    title: A Review of the Effects of Supplementary Cementitious Materials on the Autogenous
+      Shrinkage of High-Performance Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567111/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173594
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=b6214daf440c5575c369dcd5e7ef82a3698ff1e6fd2fa31c3cb130f5633d153c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567111 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:12:09Z'
+  - id: epm-pmc13567418-influence-of-fly-ash-ground-granulated-blast
+    title: 'Influence of Fly Ash-Ground Granulated Blast Furnace Slag Blends and PVA
+      Fibres on the Dimensional Stability, Durability and Microstructure of Foamed '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567418/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173781
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f2805206d35591e453f862b1d89e42ba3f2e33e1dfc8923a4325e20ba47e1770;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567418 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:13:56Z'
+  - id: epm-pmc13567138-effect-of-mechanically-activated-fly-ash-a-s
+    title: Effect of Mechanically Activated Fly Ash, a Superplasticizer, and an Air-Entraining
+      Admixture on the Freeze-Thaw Resistance of Fine-Grained Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567138/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173777
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=8c4eee6d3497624acdef175fb733722cf56aaabefb1b1a4223bee1ff836bdfbb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567138 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:12:55Z'
+  - id: epm-pmc13567120-sustainable-mix-design-of-sugarcane-bagasse
+    title: Sustainable Mix Design of Sugarcane Bagasse Ash Concrete via AutoML-Assisted
+      Multi-Objective Optimization
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567120/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173704
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6cb2d6cd9f58edb9b6c87f736ef6faf099a75cbb6f0c9c916fcff84e9e638861;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567120 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:12:29Z'
+  - id: epm-pmc13567001-development-and-field-evaluation-of-a-sustai
+    title: Development and Field Evaluation of a Sustainable Polymer-Mineral Modified
+      Bitumen Binder for Asphalt Pavements
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13567001/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19173768
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=467b73ee2c4e875111692677698044203ad90fd944aff4567d6ce1831edfd3ed;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13567001 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:11:49Z'
+  - id: epm-pmc13570927-the-effect-of-the-cooling-process-of-ferroch
+    title: The effect of the cooling process of ferrochrome slag waste on its performance
+      as a sustainable supplementary cementitious material
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13570927/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-07-01'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-026-38174-0
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=e08b22542eb1aae3286bf43a0d208b5811f3dfa86ac69e4e097582e2a95cfc2c;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13570927 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:17:02Z'
+  - id: epm-pmc13572542-predictive-modeling-of-strength-characterist
+    title: Predictive modeling of strength characteristics of sustainable concrete using
+      artificial neural networks with luffa fiber and marble dust
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13572542/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-06-22'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-58487-x
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8b5130039e981ddcdaf8e0029e6ce79da38b20c4c0e9a24922fc1dfe5daaa1eb;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13572542 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:17:33Z'
+  - id: epm-pmc13578720-parametric-modeling-of-random-polygonal-aggr
+    title: Parametric modeling of random polygonal aggregates in concrete and nusssmerical
+      simulation of uniaxial compression using SPH
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578720/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-06-23'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-58544-5
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=34adcdd852f7a3c93e5b8707bd4fdb957402abecf3e2982da5b4c98405944026;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13578720 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:17:44Z'
+  - id: epm-pmc13584846-waste-derived-fine-milled-bone-char-for-appa
+    title: Waste-Derived Fine-Milled Bone Char for Apparent Cr (VI) Removal From Water
+      and Preliminary Asphalt-Compatible Processing of the Recovered Residue
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584846/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.1002/wer.70580
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=daf42418c28492f84f825d4203518539960ccbdc6ca595db943e51698f11fe43;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13584846 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:18:15Z'
+  - id: epm-pmc13582433-extracellular-polymeric-substances-as-local
+    title: 'Extracellular polymeric substances as local nucleation microenvironments
+      in ureolytic MICP for concrete crack sealing: a mini review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13582433/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-03'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fmicb.2026.1921241
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c64e716125ced8ff9c20b3f343461fe5670b9d8da16b75a3c756ef1aeedd6b83;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13582433 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:18:03Z'
+  - id: epm-pmc13590661-rethinking-concrete-durability-for-low-carbo
+    title: Rethinking concrete durability for low-carbon concretes through climate-informed
+      corrosion modelling
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13590661/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-08-21'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41467-026-76916-3
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=a21d9f89303efb58cfb5507750df20b92494ba8d8a7a38db65c9a7e2518bd2ec;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13590661 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:18:35Z'
+  - id: epm-pmc13595900-geopolymers-as-a-sustainable-chemical-platfo
+    title: 'Geopolymers as a Sustainable Chemical Platform: From Building Materials
+      to Advanced Functional Applications'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13595900/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-06-11'
+    document_type: journal-article
+    persistent_id: doi:10.1002/tcr.70191
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=92bf6085f5f580d12aedef085120e83e786a706167b645a60a5f1fc25cc5c097;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13595900 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:19:47Z'
+  - id: epm-pmc13606412-from-processing-to-performance-a-multi-scale
+    title: 'From Processing to Performance: A Multi-Scale Machine Learning Framework
+      for SBS-Modified Asphalt Gels with Multi-Target Correlation and Explainable A'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13606412/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/gels12090795
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=32248aeaa00a49bd6087837682a1dfbb9c658cf597cf8927435533fdb9b7fef8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13606412 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T20:19:54Z'
+  - id: epm-pmc13568442-intelligent-recognition-of-building-facade-d
+    title: 'Intelligent Recognition of Building Facade Defects: A Multilevel Review
+      from Visual Perception to Engineering Operations and Maintenance'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568442/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-08-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s26175498
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=90b9bab8fd8edcb9dcbdbfa5bca6cb3bea4627b1c162e1c80d26ed7d62e1f73a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13568442 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T20:16:02Z'
+  - id: epm-pmc13568342-multi-component-coatings-enabling-low-toxici
+    title: Multi-Component Coatings Enabling Low-Toxicity and Self-Extinguishing Polyurethane
+      Foams with Potential for Railway Fire Safety
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568342/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2026-08-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18172096
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9906547c73cfd2783a3fb0c49240c6152aba81042b9a1190c1f98aaaabb277c2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13568342 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T20:15:27Z'
