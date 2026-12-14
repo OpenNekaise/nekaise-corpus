@@ -199494,38 +199494,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-13T15:34:34Z'
-  - id: epm-pmc13381966-a-unified-rve-based-mesoscale-framework-for
-    title: A unified RVE-based mesoscale framework for predicting mechanical performance
-      of conventional cement concrete and recycled aggregate slag-dolomite geo
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381966/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-05-19'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-50107-y
-    license_evidence: 'discovery: Europe PMC search record PMC13381966 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13384325-mechanical-behavior-of-single-concrete-frame
-    title: Mechanical behavior of single concrete frame strengthened with externally
-      prestressed cables
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13384325/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-07-20'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0350097
-    license_evidence: 'discovery: Europe PMC search record PMC13384325 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
   - id: epm-pmc13381878-mechanical-elastic-and-damage-behavior-of-st
     title: Mechanical, elastic, and damage behavior of structural green concrete incorporating
       walnut shell aggregate
@@ -199541,53 +199509,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC13381878 (open-access
       subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
       own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13390877-study-on-chloride-ion-erosion-resistance-of
-    title: Study on chloride ion erosion resistance of recycled aggregate concrete based
-      on an improved TOPSIS model integrating entropy weight and AHP
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13390877/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-07-22'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0352439
-    license_evidence: 'discovery: Europe PMC search record PMC13390877 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13390248-foamed-bitumen-stabilisation-of-recycled-ste
-    title: Foamed bitumen stabilisation of recycled steel slag aggregates utilising
-      geopolymer as a secondary binder
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13390248/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-06-18'
-    document_type: journal-article
-    persistent_id: doi:10.1080/10298436.2026.2688412
-    license_evidence: 'discovery: Europe PMC search record PMC13390248 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13409455-chloride-ion-adsorption-by-modified-pisha-sa
-    title: Chloride Ion Adsorption by Modified Pisha Sandstone-Based Cementitious Materials
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13409455/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-07-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/gels12070587
-    license_evidence: 'discovery: Europe PMC search record PMC13409455 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-13'
   - id: epm-pmc13416724-precursor-dependent-performance-of-fa-gbfs-m
     title: 'Precursor-Dependent Performance of FA-, GBFS-, MK- and WBP-Based Geopolymer
@@ -201677,22 +201598,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1038/s41598-026-56745-6
     license_evidence: 'discovery: Europe PMC search record PMC13486746 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-13'
-  - id: epm-pmc13376916-performance-driven-utilization-of-industrial
-    title: Performance-driven utilization of industrial wastes as fine aggregates in
-      ambient-cured alkali activated concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13376916/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-06-17'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-56374-z
-    license_evidence: 'discovery: Europe PMC search record PMC13376916 (open-access
       subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
       own <license> statement'
     rights_verified_at: '2026-12-13'
@@ -208046,3 +207951,126 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-14T00:46:20Z'
+  - id: epm-pmc13381966-a-unified-rve-based-mesoscale-framework-for
+    title: A unified RVE-based mesoscale framework for predicting mechanical performance
+      of conventional cement concrete and recycled aggregate slag-dolomite geo
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13381966/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-05-19'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-50107-y
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=0ce4175456890e898f0ce28d67c992ac0a55a1b9bcb0ce80dfdb12251b4cf9c1;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13381966 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-14T01:23:15Z'
+  - id: epm-pmc13384325-mechanical-behavior-of-single-concrete-frame
+    title: Mechanical behavior of single concrete frame strengthened with externally
+      prestressed cables
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13384325/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-07-20'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0350097
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ff2a130f9582d707460188a2407c07149837b4041e2c962fe4a84aba2163e5fb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13384325 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T01:23:59Z'
+  - id: epm-pmc13390877-study-on-chloride-ion-erosion-resistance-of
+    title: Study on chloride ion erosion resistance of recycled aggregate concrete based
+      on an improved TOPSIS model integrating entropy weight and AHP
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13390877/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-07-22'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0352439
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=09c8f9c791b51687e7d07f16978bc95ccad24c4f4d2bb66a988caacffdb54e8f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13390877 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T01:24:26Z'
+  - id: epm-pmc13390248-foamed-bitumen-stabilisation-of-recycled-ste
+    title: Foamed bitumen stabilisation of recycled steel slag aggregates utilising
+      geopolymer as a secondary binder
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13390248/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-06-18'
+    document_type: journal-article
+    persistent_id: doi:10.1080/10298436.2026.2688412
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0fec11f49950c9b6aefde68c37397b360abae2e4ad92b6f236a5063aa6e6b452;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13390248 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-14T01:24:09Z'
+  - id: epm-pmc13409455-chloride-ion-adsorption-by-modified-pisha-sa
+    title: Chloride Ion Adsorption by Modified Pisha Sandstone-Based Cementitious Materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13409455/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-07-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/gels12070587
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=43a92faf9f3e2cbe4a9053e27d7dc7fbad8abbbb4c669056d9ad2cc7b5a3f1bc;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13409455 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-13"}'
+    rights_verified_at: '2026-12-14T01:24:48Z'
+  - id: epm-pmc13376916-performance-driven-utilization-of-industrial
+    title: Performance-driven utilization of industrial wastes as fine aggregates in
+      ambient-cured alkali activated concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13376916/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-06-17'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-56374-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=962b8ae46c0994cbd5d48a8f734445df3c0ec240b207b47f2e86956bf9252eb3;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13376916 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-13"}'
+    rights_verified_at: '2026-12-14T01:22:04Z'
