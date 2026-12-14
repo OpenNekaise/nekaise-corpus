@@ -211145,22 +211145,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T07:39:07Z'
-  - id: epm-pmc13066601-evaluation-of-photobioreactor-designs-for-po
-    title: Evaluation of photobioreactor designs for potential application as microalgal
-      façade systems
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13066601/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2026-03-03'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-42461-8
-    license_evidence: 'discovery: Europe PMC search record PMC13066601 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc8656639-residents-attitudes-towards-wooden-facade-re
     title: Residents' Attitudes towards Wooden Facade Renovation and Additional Floor
       Construction in Finland
@@ -211970,22 +211954,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T09:06:54Z'
-  - id: epm-pmc11403489-fire-safety-status-and-evacuation-of-medical
-    title: Fire safety status and evacuation of medical facility considering elevated
-      oxygen concentrations
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11403489/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2024-08-31'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2024.e36847
-    license_evidence: 'discovery: Europe PMC search record PMC11403489 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc8400100-comparative-study-of-fire-resistance-and-ant
     title: Comparative Study of Fire Resistance and Anti-Ageing Properties of Intumescent
       Fire-Retardant Coatings Reinforced with Conch Shell Bio-Filler
@@ -213139,3 +213107,483 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T11:25:45Z'
+  - id: epm-pmc9865245-a-nitrogen-rich-dopo-based-derivate-for-incr
+    title: A Nitrogen-Rich DOPO-Based Derivate for Increasing Fire Resistance of Epoxy
+      Resin with Comparable Transparency
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9865245/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-01-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16020519
+    license_evidence: 'discovery: Europe PMC search record PMC9865245 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc9965008-electric-cable-construction-parameter-and-it
+    title: Electric Cable Construction Parameter and Its Potential to Foresee the Cable
+      Fire Properties
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9965008/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-02-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16041689
+    license_evidence: 'discovery: Europe PMC search record PMC9965008 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc10005662-bio-based-polyurethane-foams-from-kraft-lign
+    title: Bio-Based Polyurethane Foams from Kraft Lignin with Improved Fire Resistance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10005662/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-02-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15051074
+    license_evidence: 'discovery: Europe PMC search record PMC10005662 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc10042632-pedagogy-for-teaching-fire-safety-through-de
+    title: Pedagogy for Teaching Fire Safety through Design-Based Immersion of the National
+      Building Code 2016 with Feedback from Students of Undergraduate Archi
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10042632/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-03-20'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2023/4007123
+    license_evidence: 'discovery: Europe PMC search record PMC10042632 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc10254863-preparation-of-naphthalene-based-flame-retar
+    title: Preparation of Naphthalene-Based Flame Retardant for High Fire Safety and
+      Smoke Suppression of Epoxy Resin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10254863/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-05-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/molecules28114287
+    license_evidence: 'discovery: Europe PMC search record PMC10254863 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc11405400-theoretical-modelling-of-efficient-fire-safe
+    title: Theoretical modelling of efficient fire safety water networks by certified
+      domination
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405400/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-09-16'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-024-72285-3
+    license_evidence: 'discovery: Europe PMC search record PMC11405400 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc11547855-optimizing-ammonium-polyphosphate-acrylic-in
+    title: Optimizing Ammonium Polyphosphate-Acrylic Intumescent Coatings with Sustainable
+      Fillers for Naval Fire Safety
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11547855/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-10-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17215222
+    license_evidence: 'discovery: Europe PMC search record PMC11547855 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc11820067-facile-preparation-of-flexible-phenolic-sili
+    title: Facile Preparation of Flexible Phenolic-Silicone Aerogels with Good Thermal
+      Stability and Fire Resistance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11820067/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-01-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/molecules30030464
+    license_evidence: 'discovery: Europe PMC search record PMC11820067 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12518246-analysis-of-pedestrian-wayfinding-under-herd
+    title: 'Analysis of pedestrian wayfinding under herd effect in VR fire evacuation
+      at indoor library: gender difference considered'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12518246/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-09-30'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2025.1558115
+    license_evidence: 'discovery: Europe PMC search record PMC12518246 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc11740113-synergistic-effect-of-amino-modified-co-mof
+    title: Synergistic Effect of Amino-Modified Co-MOF and APP on Improvement of the
+      Fire Safety of the Rigid Polyurethane Foam
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11740113/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-12-27'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.4c08026
+    license_evidence: 'discovery: Europe PMC search record PMC11740113 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc11960448-a-cfd-analysis-of-equipment-fires-in-an-unde
+    title: A CFD analysis of equipment fires in an underground development heading for
+      improved auxiliary ventilation design
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11960448/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-03-26'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s42797-025-00119-0
+    license_evidence: 'discovery: Europe PMC search record PMC11960448 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13066601-evaluation-of-photobioreactor-designs-for-po
+    title: Evaluation of photobioreactor designs for potential application as microalgal
+      façade systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13066601/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-03-03'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-42461-8
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1977d40986d462886660829b69cfd83e421a5b1fd7220ffba52552a2aefe8348;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13066601 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:19:59Z'
+  - id: epm-pmc11403489-fire-safety-status-and-evacuation-of-medical
+    title: Fire safety status and evacuation of medical facility considering elevated
+      oxygen concentrations
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11403489/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-08-31'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2024.e36847
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fe0f9dae171a065a6b32e6871b5c7a79a56cf62b4fe805c17ddbeb60bcf3f242;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11403489 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:11:25Z'
+  - id: epm-pmc10095691-surface-treatment-of-mongolian-scots-pine-us
+    title: Surface Treatment of Mongolian Scots Pine Using Phosphate Precipitation for
+      Better Performance of Compressive Strength and Fire Resistance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10095691/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-03-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16072711
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b8e65a05045e320483c3c04c99118b78d00eec70c4527609b129108b95253fc8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10095691 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:08:58Z'
+  - id: epm-pmc10489765-effects-of-additives-on-the-mechanical-and-f
+    title: Effects of Additives on the Mechanical and Fire Resistance Properties of
+      Pultruded Composites
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10489765/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-08-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym15173581
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=e15e36b553dd47e5bf0d8ff8602f3c8785bb39837d4d5bb9b0bceaed9be5f9c6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10489765 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:10:00Z'
+  - id: epm-pmc10914951-current-learning-strategies-in-fire-evacuati
+    title: 'Current learning strategies in fire evacuation for seniors and people with
+      disabilities in private seniors'' residences and long-term care homes: a sco'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10914951/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-02-21'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fresc.2024.1305180
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7712fa827ce4aa78278a7e4de08b0dbb53bf51a2333e72de8a9dbbe700d52ac1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10914951 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:10:38Z'
+  - id: epm-pmc11050783-study-of-a-fire-resistant-plate-containing-f
+    title: 'Study of a Fire-Resistant Plate Containing Fly Ashes Generated from Municipal
+      Waste Incinerator: Fire and Mechanical Characteristics and Environmental'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11050783/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-04-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17081813
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=951e1bee7f2dab2793445c12528c7d520e2147895abf016a4fc72dd1f735bfc3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11050783 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:10:48Z'
+  - id: epm-pmc11397524-enhancing-the-fire-resistance-of-ablative-ma
+    title: 'Enhancing the Fire Resistance of Ablative Materials: Role of the Polymeric
+      Matrix and Silicon Carbide Reinforcement'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11397524/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-08-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym16172454
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=51b1e6ad9ee2fd632266270c47b39214df779a1bd0b74a34bf83a26e08b87564;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11397524 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:11:02Z'
+  - id: epm-pmc12114836-polymer-based-thermal-protective-composites
+    title: 'Polymer-Based Thermal Protective Composites: The Role of Reinforcement and
+      Matrix in Providing Strength and Fire Resistance'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12114836/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-05-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym17101419
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e9f10a6cf5bd39f08b7c072fa671b68c0cfe0b07e96ba9f21be37ab2fec3e599;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12114836 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:16:44Z'
+  - id: epm-pmc12195051-phosphorus-silicon-additive-increases-the-me
+    title: Phosphorus-Silicon Additive Increases the Mechanical and Fire Resistance
+      of Epoxy Resins
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12195051/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-06-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18122753
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=5ca1487ba327fa3b375efabb851ce074e262915ea0baba1023ebdde8dada81bb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12195051 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:17:00Z'
+  - id: epm-pmc12197251-durability-assessment-of-eco-friendly-intume
+    title: Durability Assessment of Eco-Friendly Intumescent Coatings Based on Cork
+      and Waste Glass Fillers for Naval Fire Safety
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12197251/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-06-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym17121659
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d310ce5f4beca33d64b6588d804e70c0ceaf4774f83c847bde5e86927687f30b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12197251 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:17:25Z'
+  - id: epm-pmc12471904-durability-assessment-of-cement-mortars-with
+    title: Durability Assessment of Cement Mortars with Recycled Ceramic Powders
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12471904/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-09-22'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18184420
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=9cbf5be46d338ad5fb11dd8d43754adf43daadc12c649090d4db6734c3cc7e04;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12471904 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:17:28Z'
+  - id: epm-pmc12487229-home-fire-safety-visits-by-the-fire-and-resc
+    title: 'Home Fire Safety Visits by the Fire and Rescue Service: a qualitative study
+      of the perspectives of firefighters, advocates and service leaders'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12487229/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-09-30'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-025-24429-x
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d806c93988a2063b31c84302a73bfe8889aab729214248025b7b167273828b0a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12487229 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:18:31Z'
+  - id: epm-pmc12473760-viscoelastic-foams-with-enhanced-fire-resist
+    title: Viscoelastic Foams with Enhanced Fire Resistance Using Additive and Reactive
+      Flame Retardants
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12473760/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-09-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym17182459
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1bc2af4c94663e2b65212b6115135f8ca758afcb9a7ed010125d1cfc3b98f9fe;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12473760 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:17:48Z'
+  - id: epm-pmc12031706-bi-layered-ultrathin-coating-initiated-relay
+    title: Bi-Layered, Ultrathin Coating Initiated Relay Response to Impart Superior
+      Fire Resistance for Polymeric and Metallic Substrates
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12031706/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-04-25'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s40820-025-01739-8
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=3440673bf694e9e2f80c2725d0a6b8e3baa94801aa6e44254e60c92b0d65e83b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12031706 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:16:02Z'
+  - id: epm-pmc11644656-recent-advances-in-fire-safety-of-carbon-fib
+    title: Recent Advances in Fire Safety of Carbon Fiber-Reinforced Epoxy Composites
+      for High-Pressure Hydrogen Storage Tanks
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11644656/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2024-11-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym16233343
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=05dd78356f01d50071eefdf8a4f46e4b08f933e068193da3a35e319b97f5591b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11644656 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T12:13:32Z'
