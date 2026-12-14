@@ -207838,3 +207838,57 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.2502.06052 openalex:W4407386323
     resolution: 'legacy: openalex location'
+  - id: oas-w7154928255
+    title: 'Artificial Intelligence for HVAC Diagnostics: Towards the Era of Large Language
+      Models'
+    url: https://repository.tudelft.nl/file/File_0f92049c-2bb8-49f0-b1bc-856790209f51
+    source: openalex_ai
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7154928255
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_0f92049c-2bb8-49f0-b1bc-856790209f51;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-14'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7154928255
+    resolution: 'ai1: openalex location'
+  - id: oas-w7250435368
+    title: Leveraging LLM for P&ID-based Automated Code Generation in HVAC Fault Detection
+      and Diagnosis
+    url: https://repository.tudelft.nl/file/File_9f879d81-6981-493a-9392-b295b1026940
+    source: openalex_ai
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250435368
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_9f879d81-6981-493a-9392-b295b1026940;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-14'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250435368
+    resolution: 'ai1: openalex location'
+  - id: oas-w7251523889
+    title: 'Event-Driven Operation Optimization of Off-Grid Hydrogen-Enabled Building
+      Energy Systems from Natural-Language Announcements: An Agentic AI Framework'
+    url: https://arxiv.org/pdf/2612.18108
+    source: openalex_ai
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-11'
+    document_type: preprint
+    persistent_id: https://openalex.org/W7251523889
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2612.18108;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-14'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7251523889
+    resolution: 'ai1: openalex location'
