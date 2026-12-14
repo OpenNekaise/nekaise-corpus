@@ -212965,22 +212965,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc11960448-a-cfd-analysis-of-equipment-fires-in-an-unde
-    title: A CFD analysis of equipment fires in an underground development heading for
-      improved auxiliary ventilation design
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11960448/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2025-03-26'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s42797-025-00119-0
-    license_evidence: 'discovery: Europe PMC search record PMC11960448 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13066601-evaluation-of-photobioreactor-designs-for-po
     title: Evaluation of photobioreactor designs for potential application as microalgal
       façade systems
@@ -213299,22 +213283,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1016/j.dib.2025.112410
     license_evidence: 'discovery: Europe PMC search record PMC12813490 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13117462-expanded-perlite-reinforced-magnesium-phosph
-    title: 'Expanded Perlite Reinforced Magnesium Phosphate Cement-Based Fireproof Coating:
-      Composition Optimization, Fire Resistance and High-Temperature Phase E'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13117462/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2026-04-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19081492
-    license_evidence: 'discovery: Europe PMC search record PMC13117462 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -214584,3 +214552,46 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T15:16:35Z'
+  - id: epm-pmc11960448-a-cfd-analysis-of-equipment-fires-in-an-unde
+    title: A CFD analysis of equipment fires in an underground development heading for
+      improved auxiliary ventilation design
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11960448/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2025-03-26'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s42797-025-00119-0
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=66f63b2f7ea741cb2677cb622f51fe3c5f3fcfb2bbaa47c4eba2a6046164dc0f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11960448 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T17:11:41Z'
+  - id: epm-pmc13117462-expanded-perlite-reinforced-magnesium-phosph
+    title: 'Expanded Perlite Reinforced Magnesium Phosphate Cement-Based Fireproof Coating:
+      Composition Optimization, Fire Resistance and High-Temperature Phase E'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13117462/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2026-04-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19081492
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f74b62541634cc7800c69d6e16c67c9ba42188fead49c4e46890d6b3227a381f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13117462 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T17:12:54Z'
