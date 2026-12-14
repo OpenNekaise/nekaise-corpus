@@ -207623,3 +207623,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.envsoft.2010.06.002 openalex:W2056558084
     resolution: 'legacy: openalex location'
+  - id: oas-10-3389-fbuil-2026-1964133-ded18a9f
+    title: 'Planning climate-oriented adaptive reuse of heritage houses in Koya- Iraqi
+      Kurdistan: the case of Bafra-Qandi neighborhood'
+    url: https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1964133/pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-04'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2026.1964133
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1964133/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-14'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fbuil.2026.1964133 openalex:W7242620629
+    resolution: 'sim1: openalex location; resolution retry'
