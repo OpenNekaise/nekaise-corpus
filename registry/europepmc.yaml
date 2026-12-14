@@ -210971,38 +210971,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC8371594 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc11429842-biomimetic-adaptive-building-fa-ade-modeling
-    title: 'Biomimetic Adaptive Building Façade Modeling for Sustainable Urban Freshwater
-      Ecosystems: Integration of Nature''s Water-Harvesting Strategy into Sun-B'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11429842/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2024-09-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/biomimetics9090569
-    license_evidence: 'discovery: Europe PMC search record PMC11429842 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc11430807-aerodynamic-noise-simulation-of-a-super-high
-    title: Aerodynamic Noise Simulation of a Super-High-Rise Building Facade with Shark-Like
-      Grooved Skin
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11430807/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2024-09-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/biomimetics9090570
-    license_evidence: 'discovery: Europe PMC search record PMC11430807 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc9126783-imagery-datasets-for-photobiological-lightin
     title: Imagery datasets for photobiological lighting analysis of architectural models
       with shading panels
@@ -211065,22 +211033,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc11595940-an-example-of-using-low-cost-lidar-technolog
-    title: An Example of Using Low-Cost LiDAR Technology for 3D Modeling and Assessment
-      of Degradation of Heritage Structures and Buildings
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11595940/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2024-11-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma17225445
-    license_evidence: 'discovery: Europe PMC search record PMC11595940 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc9963926-multilayered-optofluidics-for-sustainable-bu
     title: Multilayered optofluidics for sustainable buildings
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9963926/fullTextXML
@@ -211110,85 +211062,6 @@ sources:
     persistent_id: doi:10.1038/ismej.2011.211
     license_evidence: 'discovery: Europe PMC search record PMC3400407 (open-access subset),
       licence field ''cc by-nc-sa''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc12134032-fire-inside-the-cavity-of-a-non-flammable-fa
-    title: 'Fire Inside the Cavity of a Non-flammable Facade: Step-by-Step Development
-      of Multiphysics Computer Simulations'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134032/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2024-12-24'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s10694-024-01680-z
-    license_evidence: 'discovery: Europe PMC search record PMC12134032 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc12215920-restoration-of-authenticity-in-building-insu
-    title: Restoration of authenticity in building insulation-and-decoration integrated
-      board in cold regions
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12215920/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2025-07-01'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-05215-6
-    license_evidence: 'discovery: Europe PMC search record PMC12215920 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc12543471-sat-502-diagnostic-facade-a-case-of-esrd-com
-    title: 'SAT-502 Diagnostic Facade: A Case of ESRD Complicating Pheochromocytoma
-      Diagnosis'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12543471/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2025-01-01'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC12543471 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc11828925-mapping-facade-materials-utilizing-zero-shot
-    title: Mapping facade materials utilizing zero-shot segmentation for applications
-      in urban microclimate research
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11828925/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2025-02-14'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-86307-1
-    license_evidence: 'discovery: Europe PMC search record PMC11828925 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc11819471-hype-ga-based-study-on-optimal-design-of-sta
-    title: HypE-GA based study on optimal design of standard floor facade windowing
-      of high-rise office buildings facing energy saving in heating, cooling and li
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11819471/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2025-02-12'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0309817
-    license_evidence: 'discovery: Europe PMC search record PMC11819471 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
   - id: epm-pmc12565931-biocide-containing-facades-alter-culture-bas
@@ -211432,3 +211305,546 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T07:39:07Z'
+  - id: epm-pmc12564348-biomimetic-shading-systems-integrating-motor
+    title: 'Biomimetic Shading Systems: Integrating Motorised and Moisture-Responsive
+      Actuation for Adaptive Façades'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12564348/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-10-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/biomimetics10100711
+    license_evidence: 'discovery: Europe PMC search record PMC12564348 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12361793-high-resolution-building-facade-dataset-for
+    title: High resolution building facade dataset for facade elements parsing
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12361793/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-08-06'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2025.111950
+    license_evidence: 'discovery: Europe PMC search record PMC12361793 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12675827-making-a-show-of-it-reading-demonstrations-o
+    title: 'Making a show of it: Reading demonstrations of empty government innovation
+      through the metaphor of façade'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12675827/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-05-06'
+    document_type: journal-article
+    persistent_id: doi:10.1177/03063127251337781
+    license_evidence: 'discovery: Europe PMC search record PMC12675827 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12694060-uav-and-deep-learning-for-automated-detectio
+    title: UAV and Deep Learning for Automated Detection and Visualization of Façade
+      Defects in Existing Residential Buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12694060/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-11-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25237118
+    license_evidence: 'discovery: Europe PMC search record PMC12694060 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12692831-nonlinear-behaviour-of-aluminium-and-passive
+    title: 'Nonlinear Behaviour of Aluminium and Passive Brackets in Ventilated Facades:
+      Experimental Tests and Numerical Modelling'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12692831/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-11-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma18235286
+    license_evidence: 'discovery: Europe PMC search record PMC12692831 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12748977-high-resolution-urban-scale-impact-of-retro
+    title: High-resolution urban-scale impact of retro-reflective façade materials on
+      building thermal load
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12748977/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-30085-3
+    license_evidence: 'discovery: Europe PMC search record PMC12748977 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12800248-a-hybrid-multi-scale-indirect-vision-detecto
+    title: A hybrid multi-scale indirect vision detector algorithm for heritage building
+      fire detection
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12800248/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-12-26'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-31278-6
+    license_evidence: 'discovery: Europe PMC search record PMC12800248 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12838951-a-bio-inspired-approach-to-sustainable-build
+    title: 'A Bio-Inspired Approach to Sustainable Building Design Optimization: Multi-Objective
+      Flow Direction Algorithm with One-Hot Encoding'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12838951/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-01-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/biomimetics11010031
+    license_evidence: 'discovery: Europe PMC search record PMC12838951 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12856274-democratizing-environmental-impact-assessmen
+    title: 'Democratizing environmental impact assessment: An AI-augmented framework
+      for sustainable building design'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12856274/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-12-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.isci.2025.114589
+    license_evidence: 'discovery: Europe PMC search record PMC12856274 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12936084-predictive-hybrid-scan-to-bim-method-improve
+    title: Predictive hybrid scan-to-BIM method improves heritage building documentation
+      completeness and accuracy
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12936084/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-02-06'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-38200-8
+    license_evidence: 'discovery: Europe PMC search record PMC12936084 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc12941522-environmental-life-cycle-assessment-of-selec
+    title: Environmental Life Cycle Assessment of Selected Materials-Building Façades
+      in Poland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12941522/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-02-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19040807
+    license_evidence: 'discovery: Europe PMC search record PMC12941522 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13066601-evaluation-of-photobioreactor-designs-for-po
+    title: Evaluation of photobioreactor designs for potential application as microalgal
+      façade systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13066601/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-03-03'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-42461-8
+    license_evidence: 'discovery: Europe PMC search record PMC13066601 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc8656639-residents-attitudes-towards-wooden-facade-re
+    title: Residents' Attitudes towards Wooden Facade Renovation and Additional Floor
+      Construction in Finland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8656639/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2021-11-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph182312316
+    license_evidence: 'discovery: Europe PMC search record PMC8656639 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13334041-urban-scale-facade-material-mapping-from-str
+    title: Urban-scale facade material mapping from street view images using vision-language
+      models for circular construction planning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334041/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-05-05'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-51028-6
+    license_evidence: 'discovery: Europe PMC search record PMC13334041 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13416611-integrating-multi-temporal-uav-thermal-imagi
+    title: Integrating Multi-Temporal UAV Thermal Imaging and 3D Path Planning for Facade
+      Thermal Defect Diagnosis in Old Residential Buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13416611/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-07-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s26144385
+    license_evidence: 'discovery: Europe PMC search record PMC13416611 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13500811-energy-performance-optimization-of-bipv-wind
+    title: Energy performance optimization of BIPV windows in dust-prone semi-arid climates
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13500811/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-08-24'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-53426-2
+    license_evidence: 'discovery: Europe PMC search record PMC13500811 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13568442-intelligent-recognition-of-building-facade-d
+    title: 'Intelligent Recognition of Building Facade Defects: A Multilevel Review
+      from Visual Perception to Engineering Operations and Maintenance'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13568442/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-08-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s26175498
+    license_evidence: 'discovery: Europe PMC search record PMC13568442 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13671269-design-and-modeling-of-area-enhanced-bi-poro
+    title: Design and modeling of area-enhanced, bi-porous, evaporative macrochannel
+      for building facade cooling
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13671269/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-01-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC13671269 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13737915-long-term-persistence-of-encapsulated-facade
+    title: Long-Term Persistence of Encapsulated Facade Biocides and Their Transformation
+      Products Is Associated with Shifts in Microbial Community Composition a
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13737915/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-10-21'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.6c08433
+    license_evidence: 'discovery: Europe PMC search record PMC13737915 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13756346-rapid-weathering-procedure-to-assess-the-res
+    title: Rapid weathering procedure to assess the resistance of exterior renders and
+      facade paints against microbial growth
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13756346/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.mex.2026.104224
+    license_evidence: 'discovery: Europe PMC search record PMC13756346 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc13806225-evaluation-of-the-reaction-to-fire-of-histor
+    title: Evaluation of the Reaction to Fire of Historic Scots Pine (&lt;i&gt;Pinus
+      sylvestris&lt;/i&gt; L.) from a Historic Building in Poland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13806225/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2026-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224790
+    license_evidence: 'discovery: Europe PMC search record PMC13806225 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-14'
+  - id: epm-pmc11429842-biomimetic-adaptive-building-fa-ade-modeling
+    title: 'Biomimetic Adaptive Building Façade Modeling for Sustainable Urban Freshwater
+      Ecosystems: Integration of Nature''s Water-Harvesting Strategy into Sun-B'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11429842/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2024-09-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/biomimetics9090569
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c99d5e5ff4f0a2c7a7f7d49a5037af27aa73b8875fbc2f7a9a0f4e3e6edb7714;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11429842 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:22:51Z'
+  - id: epm-pmc11430807-aerodynamic-noise-simulation-of-a-super-high
+    title: Aerodynamic Noise Simulation of a Super-High-Rise Building Facade with Shark-Like
+      Grooved Skin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11430807/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2024-09-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/biomimetics9090570
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=b0ff90d27d9afe16b499c27ba52db1ce05044dea4d65a7b63772f37054fe0d45;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11430807 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:23:00Z'
+  - id: epm-pmc11595940-an-example-of-using-low-cost-lidar-technolog
+    title: An Example of Using Low-Cost LiDAR Technology for 3D Modeling and Assessment
+      of Degradation of Heritage Structures and Buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11595940/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2024-11-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma17225445
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=97f1ff1ee09dcc9aaf4815b8d65d514f629f7ba36db87a6759b6e70474442535;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11595940 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:23:22Z'
+  - id: epm-pmc12134032-fire-inside-the-cavity-of-a-non-flammable-fa
+    title: 'Fire Inside the Cavity of a Non-flammable Facade: Step-by-Step Development
+      of Multiphysics Computer Simulations'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12134032/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2024-12-24'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10694-024-01680-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=503755f6ecd6e67030cb18488b3223114443764c00afffc64ac09c8056cc225c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12134032 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:24:42Z'
+  - id: epm-pmc12543471-sat-502-diagnostic-facade-a-case-of-esrd-com
+    title: 'SAT-502 Diagnostic Facade: A Case of ESRD Complicating Pheochromocytoma
+      Diagnosis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12543471/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-01-01'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: This is an Open Access article
+      distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs
+      licence (https://creativecommons.org/licenses/by-nc-nd/4.0/), which permits non-co;
+      payload sha256=fb993fdf287281de72d82d6bb20bd8d3825846d413db5f210b246281f49d3239;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12543471 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:27:01Z'
+  - id: epm-pmc11828925-mapping-facade-materials-utilizing-zero-shot
+    title: Mapping facade materials utilizing zero-shot segmentation for applications
+      in urban microclimate research
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11828925/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-02-14'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-86307-1
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=104e4b12cb8ff80302ab2791d2c3d64a60bcb5983a03bf3f90ca4d1b3c5d8662;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC11828925 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:24:13Z'
+  - id: epm-pmc11819471-hype-ga-based-study-on-optimal-design-of-sta
+    title: HypE-GA based study on optimal design of standard floor facade windowing
+      of high-rise office buildings facing energy saving in heating, cooling and li
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11819471/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-02-12'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0309817
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=841e17af0458e68019b0e39c8ee0134861d29f57672e8e05f17b1265d263a3e4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11819471 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:23:41Z'
+  - id: epm-pmc12266515-dataset-on-energy-consumption-in-buildings-w
+    title: Dataset on energy consumption in buildings within tropical climate based
+      on design aspects of courtyards
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12266515/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-06-24'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2025.111834
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=1aeeac06883069dba49a1be05a17a339b92b2bcc77479fa598f0b1b2b8a65a1b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12266515 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:25:31Z'
+  - id: epm-pmc12521603-sustainable-reuse-evaluation-framework-for-c
+    title: Sustainable reuse evaluation framework for coastal industrial living preservation
+      of heritage buildings based on visual perception driven
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12521603/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-19848-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0bf133e2f4704c62dc64e00727de61dac013c612c5fc8d38cdc4b2d257b07551;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12521603 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:26:36Z'
+  - id: epm-pmc12650631-quantitative-assessment-of-cfd-based-micro-s
+    title: Quantitative Assessment of CFD-Based Micro-Scale Renovation of Existing Building
+      Component Envelopes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12650631/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2025-11-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/biomimetics10110733
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4c314e799063d6f0f523f21f0d011df8569a5f8ca3b1cef6da559b09676c141f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12650631 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-14T08:28:59Z'
