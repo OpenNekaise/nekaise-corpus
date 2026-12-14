@@ -207892,3 +207892,40 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7251523889
     resolution: 'ai1: openalex location'
+  - id: oas-10-48550-arxiv-2608-03674-f69335fc
+    title: 'Counterfactual Worlds, Real Diagnosis: Training Diagnostic LLMs with Data
+      Flywheels, Causal Weakness Mining, and Stage-Localized RL'
+    url: https://arxiv.org/pdf/2608.03674
+    source: openalex_ai
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-04'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2608.03674
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2608.03674;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-14'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2608.03674 openalex:W7172486657
+    resolution: 'ai1: openalex location'
+  - id: oas-w7250308923
+    title: 'From P&ID to DBN: Automated HVAC FDD modelling framework using large language
+      models'
+    url: https://repository.tudelft.nl/file/File_833ce7fd-b8dc-4e5c-9397-c1577951e91e
+    source: openalex_ai
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250308923
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_833ce7fd-b8dc-4e5c-9397-c1577951e91e;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-14'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250308923
+    resolution: 'ai1: openalex location'
