@@ -208882,3 +208882,177 @@ sources:
     rights_verified_at: '2026-12-15T21:16:28Z'
     origin_ids: doi:10.3389/feart.2021.795457 openalex:W3215215018
     resolution: 'legacy: openalex location'
+  - id: ope-potential-rockfalls-and-analysis-of-slope-dyna
+    title: Potential rockfalls and analysis of slope dynamics in the Palatine archaeological
+      area (Rome, Italy)
+    url: https://revistes.ub.edu/index.php/GEOACTA/article/download/105.000001834/9850
+    source: openalex
+    license: cc-by-sa
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2012-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1244/105.000001834
+    license_evidence: openalex.license=cc-by-sa; openalex.license_id=https://openalex.org/licenses/cc-by-sa
+      [copy https://revistes.ub.edu/index.php/GEOACTA/article/download/105.000001834/9850;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1244/105.000001834 openalex:W2155132281
+    resolution: 'legacy: openalex location'
+  - id: ope-papers-presented-at-the-twenty-eighth-annual-c
+    title: Papers presented at the twenty-eighth annual Conference on Highway Engineering,
+      March 5-7, 1941. Circular / Engineering Experiment Station ; [no. 42]
+    url: https://www.ideals.illinois.edu/items/49998/bitstreams/145731/data.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '1942-01-20'
+    document_type: article
+    persistent_id: https://openalex.org/W7220811484
+    license_evidence: no licence statement for this copy [copy https://www.ideals.illinois.edu/items/49998/bitstreams/145731/data.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7220811484
+    resolution: 'legacy: openalex location'
+  - id: ope-pseudo-static-slope-stability-analysis-and-num
+    title: Pseudo-static slope stability analysis and numerical settlement assessment
+      of rubble mound breakwater under hydrodynamic conditions
+    url: https://zenodo.org/records/10836895/files/WJARR-2023-1542.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-08-30'
+    document_type: article
+    persistent_id: https://doi.org/10.30574/wjarr.2023.19.2.1542
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/10836895/files/WJARR-2023-1542.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: unstated
+    origin_ids: doi:10.30574/wjarr.2023.19.2.1542 openalex:W4385630828
+    resolution: 'legacy: openalex location'
+  - id: ope-identification-of-problems-faced-in-road-maint
+    title: Identification of Problems Faced in Road Maintenance
+    url: https://zenodo.org/records/8114253/files/6_identification-of-problems-faced-in-road-maintenance%20(1).pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-07-07'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.8114252
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/8114253/files/6_identification-of-problems-faced-in-road-maintenance%20(1).pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.8114252 openalex:W4383053363
+    resolution: 'legacy: openalex location'
+  - id: ope-on-worst-case-correlation-length-in-probabilis
+    title: On worst-case correlation length in probabilistic 3D bearing capacity assessments
+    url: https://repository.tudelft.nl/file/File_88639c40-3107-43f4-b673-939790ea1c5e
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-10-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/17499518.2022.2132262
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repository.tudelft.nl/file/File_88639c40-3107-43f4-b673-939790ea1c5e;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/17499518.2022.2132262 openalex:W4306250064
+    resolution: 'legacy: openalex location'
+  - id: oas-w2726023550
+    title: '建築物瑕疵に係る裁判上の認定を対象とした研究 : 建築請負における瑕疵分類に係る裁判例(JASS基準・公庫基準に反する設計施工)を中心に'
+    url: https://toyo.repo.nii.ac.jp/record/9091/files/daigakuin53-D_001-017.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2016-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2726023550
+    license_evidence: no licence statement for this copy [copy https://toyo.repo.nii.ac.jp/record/9091/files/daigakuin53-D_001-017.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: openalex:W2726023550
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-thermally-induced-strains-and-stresses-in-cast
+    title: 'Thermally induced strains and stresses in cast iron water distribution pipes:
+      an experimental investigation'
+    url: https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138782790002346/13140631850002346
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2010-06-01'
+    document_type: article
+    persistent_id: https://doi.org/10.2166/aqua.2010.078
+    license_evidence: 'redirect: rights of requested copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138782790002346/13140631850002346
+      do not transfer to https://eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1797372257588/Surrey_thermal_Aqua.pdf?AccessRightAllowDownload=true&Expires=1797372377&Signature=g8MdblacI6EWU6BieOAp8jgsxEkeUy7pgWGkTw586l4qStbjLWNahIeRslnJ5BmMDPcQvI17nbxoKNsC3onH0-~v8P5N5DIqIgRrce9APyaLXu1TXoQY2AxpN0ZmQGKwZ-ckQYhh8aSEE2pUGJ49DMU4yntV343ZvtEcZzc3Zm~UBhl7cgD79N9U65cCIZJauuHNz~p73pB8MAZp8SNZFBNS3tO0yBoUeNyiAu0URKhssZIywr1Fw6zIPCIv8M4QGZ0bRPKGWGRWz-VoNH1nLUXJ0Jjn0~icz6ZtlrRNgLnEkj2s6rTxlw93zI1gYH76EyApKajbi3GDpxHo8dh1IA__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=c8a87ae4d078889bf7186f74b921a86a21c7c065b28d2219e1e88d695a719f71;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138782790002346/13140631850002346;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-15",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-15T22:04:18Z'
+    origin_ids: doi:10.2166/aqua.2010.078 openalex:W2092591276
+    resolution: 'legacy: openalex location'
+  - id: ope-seismic-retrofit-of-existing-structures-based-
+    title: 'Seismic Retrofit of Existing Structures Based on Digital Surveying, Non-Destructive
+      Testing and Nonlinear Structural Analysis: The Case of Gjirokastra'
+    url: https://infoscience.epfl.ch/bitstreams/683c1a94-1fc2-4a7e-93c1-f1088e29f98f/download
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-11-26'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/app122312106
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/683c1a94-1fc2-4a7e-93c1-f1088e29f98f/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/82/15/63/82156362035591101182454604572455967374?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22applsci-12-12106-v3+%281%29.pdf%22%3B+filename*%3DUTF-8%27%27applsci-12-12106-v3%2520%25281%2529.pdf&Expires=1797372375&Signature=FQcErVI9hYiCgOxMPAGs1xzvXtEqJE342L~4tLmEcksSUdEoYrrTSD0eIiW80BNuE36yZQMu~D07xp1XtsDXxsN0IWHD3bwb79LCWAU1~eXGxXdpie-b4TRRz1-PXVsgj6dRpbw18UgHjaOzElNA699SpDIhESkWaqmx0LeQptM4CYI0~gSRq5mh~2lULNTeT1rIwyfH4xX8pLd24V3gypuYik3uvlEzymhCpl4Saa5OopLPe5G4d5sMKiQ63-~lKAbz8KZtwIbK5yZv7X9qg0QU9-3oavpzh95Sz5rUCwrIKhah6iobDhQs0VBaj19FS9PyAgnpLDZuQzh5-fvtHw__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=03e9a03268647a995024940e79e781b6b527eb0ef30f7e8f00a316953daf278e;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://infoscience.epfl.ch/bitstreams/683c1a94-1fc2-4a7e-93c1-f1088e29f98f/download;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-15",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-15T22:04:16Z'
+    origin_ids: doi:10.3390/app122312106 openalex:W4310236397
+    resolution: 'legacy: openalex location'
+  - id: ope-stability-assessment-of-multi-stage-slopes-con
+    title: Stability Assessment of Multi-Stage Slopes Considering Local Failure
+    url: https://www.frontiersin.org/articles/10.3389/feart.2022.798791/pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-06-20'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/feart.2022.798791
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/feart.2022.798791/pdf
+      do not transfer to https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.798791/pdf;
+      payload sha256=6b993e5b257a65a970f4f5cfe49a779d69bf165b89ffb1769cc0211e335255bb;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/feart.2022.798791/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-15",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-15T22:04:17Z'
+    origin_ids: doi:10.3389/feart.2022.798791 openalex:W4283155797
+    resolution: 'legacy: openalex location'
