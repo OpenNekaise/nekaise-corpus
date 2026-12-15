@@ -207980,3 +207980,258 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W3153485729
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-axial-and-hysteretic-behavior-of-t-shaped-stee
+    title: Axial and hysteretic behavior of T-shaped steel–concrete composite shear
+      walls
+    url: https://openaccess.city.ac.uk/id/eprint/27590/1/STRUCTURES-D-21-02570_Depoisit.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-02-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.istruc.2022.01.091
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://openaccess.city.ac.uk/id/eprint/27590/1/STRUCTURES-D-21-02570_Depoisit.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.istruc.2022.01.091 openalex:W4210989843
+    resolution: 'legacy: openalex location'
+  - id: ope-continuous-reinforced-concrete-beams-strengthe
+    title: 'Continuous Reinforced Concrete Beams Strengthened with Fabric-Reinforced
+      Cementitious Matrix: Experimental Investigation and Numerical Simulation'
+    url: https://eprints.qut.edu.au/231660/1/buildings_12_00027_v2.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-12-31'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings12010027
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.qut.edu.au/231660/1/buildings_12_00027_v2.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings12010027 openalex:W4206004426
+    resolution: 'legacy: openalex location'
+  - id: ope-tendon-stress-evaluation-of-unbonded-post-tens
+    title: Tendon stress evaluation of unbonded post-tensioned concrete segmental bridges
+      with two-variable response surfaces
+    url: http://bura.brunel.ac.uk/bitstream/2438/27018/3/FullText.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-08-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2021.112984
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy http://bura.brunel.ac.uk/bitstream/2438/27018/3/FullText.pdf; version submittedVersion;
+      rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.engstruct.2021.112984 openalex:W3195448698
+    resolution: 'legacy: openalex location'
+  - id: ope-nonlinear-truss-models-for-strain-based-seismi
+    title: Nonlinear truss models for strain‐based seismic evaluation of planar RC walls
+    url: https://vtechworks.lib.vt.edu/bitstreams/fabc5855-999f-48d8-a5b3-4b0a902a292c/download
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-06-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/eqe.3480
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://vtechworks.lib.vt.edu/bitstreams/fabc5855-999f-48d8-a5b3-4b0a902a292c/download;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1002/eqe.3480 openalex:W3166424078
+    resolution: 'legacy: openalex location'
+  - id: ope-shear-resistance-of-headed-shear-studs-welded-
+    title: Shear resistance of headed shear studs welded on welded plates in composite
+      floors
+    url: https://lirias.kuleuven.be/retrieve/dfc5914c-5184-49da-8c1e-17b79300c6f9
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-08-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2019.109412
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/dfc5914c-5184-49da-8c1e-17b79300c6f9;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.engstruct.2019.109412 openalex:W2964773361
+    resolution: 'legacy: openalex location'
+  - id: ope-smart-helical-structures-inspired-by-the-pelli
+    title: Smart helical structures inspired by the pellicle of euglenids
+    url: https://arxiv.org/pdf/2005.11813
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2018-11-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jmps.2018.09.036
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2005.11813;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jmps.2018.09.036 openalex:W2902295141
+    resolution: 'legacy: openalex location'
+  - id: ope-nonlinear-dynamic-analysis-of-masonry-building
+    title: Nonlinear Dynamic Analysis of Masonry Buildings and Definition of Seismic
+      Damage States
+    url: https://openaccess.city.ac.uk/id/eprint/16022/1/OpenCons%26BdgTech_Kappos%20%26%20Papanikolaou2016.pdf
+    source: openalex
+    license: cc-by-nc
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2016-05-31'
+    document_type: article
+    persistent_id: https://doi.org/10.2174/1874836801610010192
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc
+      [copy https://openaccess.city.ac.uk/id/eprint/16022/1/OpenCons%26BdgTech_Kappos%20%26%20Papanikolaou2016.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.2174/1874836801610010192 openalex:W2259069454
+    resolution: 'legacy: openalex location'
+  - id: ope-simulating-reinforced-concrete-members-part-2-
+    title: 'Simulating reinforced concrete members. Part 2: displacement-based analyses'
+    url: https://pureadmin.qub.ac.uk/ws/files/17002768/Oehlers_et_al_2014_Simulating_RC_members_part_II_displacement_based_analyses.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2014-07-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/stbu.13.00072
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pureadmin.qub.ac.uk/ws/files/17002768/Oehlers_et_al_2014_Simulating_RC_members_part_II_displacement_based_analyses.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1680/stbu.13.00072 openalex:W2068885642
+    resolution: 'legacy: openalex location'
+  - id: ope-performance-of-rehabilitated-urm-shear-walls-f
+    title: 'Performance of Rehabilitated URM Shear Walls: Flexural Behavior of Piers'
+    url: https://www.ideals.illinois.edu/items/9249/bitstreams/34610/data.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2003-10-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7939849
+    license_evidence: no licence statement for this copy [copy https://www.ideals.illinois.edu/items/9249/bitstreams/34610/data.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7939849
+    resolution: 'legacy: openalex location'
+  - id: ope-flexural-and-deflection-behaviour-of-synthetic
+    title: Flexural and deflection behaviour of synthetic fibre reinforced concrete
+      beams reinforced with glass fibre reinforced polymers bars under sustained se
+    url: https://eprints.whiterose.ac.uk/id/eprint/230939/3/AlMarahla-Shehzad-Garcia-Taengua2023.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-06-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.istruc.2023.05.134
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.whiterose.ac.uk/id/eprint/230939/3/AlMarahla-Shehzad-Garcia-Taengua2023.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.istruc.2023.05.134 openalex:W4379136558
+    resolution: 'legacy: openalex location'
+  - id: ope-engineering-design-of-optimized-reinforced-con
+    title: Engineering design of optimized reinforced concrete floor grillages
+    url: https://eprints.whiterose.ac.uk/id/eprint/231908/1/1-s2.0-S2352012423004058-main.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-03-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.istruc.2023.03.116
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.whiterose.ac.uk/id/eprint/231908/1/1-s2.0-S2352012423004058-main.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.istruc.2023.03.116 openalex:W4361223909
+    resolution: 'legacy: openalex location'
+  - id: ope-bamboo-stick-diameter-volume-and-aspect-ratios
+    title: Bamboo stick diameter, volume and aspect ratios effect on the compressive
+      behavior of bamboo sticks reinforced concrete mixed with sea sand and seawat
+    url: https://discovery.ucl.ac.uk/id/eprint/10170641/3/Lorenzo_Bamboo%20Stick%20Diameter%2C%20Volume%20and%20Aspect%20Ratios%20Effect%20on%20the%20Compressive%20Behavior%20of%20Bamboo%20Sticks%20Reinforced%20Concrete%20Mixed%20with%20Sea%20Sand%20and%20Seawater.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2023.130437
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/id/eprint/10170641/3/Lorenzo_Bamboo%20Stick%20Diameter%2C%20Volume%20and%20Aspect%20Ratios%20Effect%20on%20the%20Compressive%20Behavior%20of%20Bamboo%20Sticks%20Reinforced%20Concrete%20Mixed%20with%20Sea%20Sand%20and%20Seawater.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2023.130437 openalex:W4318832953
+    resolution: 'legacy: openalex location'
+  - id: ope-flat-slabs-in-eccentric-punching-shear-experim
+    title: 'Flat Slabs in Eccentric Punching Shear: Experimental Database and Code Analysis'
+    url: https://repository.tudelft.nl/file/File_b18d30f8-6e82-4ede-bfab-745294dc00da
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-11-29'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings12122092
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_b18d30f8-6e82-4ede-bfab-745294dc00da;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings12122092 openalex:W4310375424
+    resolution: 'legacy: openalex location'
+  - id: oas-w3165249496
+    title: '藻類を用いた「光合成建築」に関する考察 : 廃棄する藻類を利用したPSIIバイオ燃料電池と窓の一体化'
+    url: https://setsunan.repo.nii.ac.jp/record/1384/files/2020_006_01_004ts_kawakami.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2021-03-16'
+    document_type: article
+    persistent_id: https://openalex.org/W3165249496
+    license_evidence: no licence statement for this copy [copy https://setsunan.repo.nii.ac.jp/record/1384/files/2020_006_01_004ts_kawakami.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: openalex:W3165249496
+    resolution: 'sim1: openalex location; resolution retry'
