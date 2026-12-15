@@ -208198,3 +208198,54 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W3165249496
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w3024455798
+    title: 小学生を対象に1/10 組立模型を 用いた建築講座の活動報告
+    url: https://nagaoka-id.repo.nii.ac.jp/record/263/files/p109-115.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2020-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3024455798
+    license_evidence: no licence statement for this copy [copy https://nagaoka-id.repo.nii.ac.jp/record/263/files/p109-115.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3024455798
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w3160969924
+    title: '中国・青島市における里院建築地区の形成・変容・再生に関する研究 : 大鮑島地区を事例として'
+    url: https://kwansei.repo.nii.ac.jp/record/28717/files/4.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2020-03-31'
+    document_type: article
+    persistent_id: https://openalex.org/W3160969924
+    license_evidence: no licence statement for this copy [copy https://kwansei.repo.nii.ac.jp/record/28717/files/4.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3160969924
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w3173386707
+    title: 'F・キャンデラの建築作品における形態分析 : HPシェル構造の形態と開口部形状'
+    url: https://mu.repo.nii.ac.jp/record/1287/files/%E5%BB%BA%E7%AF%89%E7%A0%94%E7%A9%B6%E6%89%80%E7%B4%80%E8%A6%811_04.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2020-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3173386707
+    license_evidence: no licence statement for this copy [copy https://mu.repo.nii.ac.jp/record/1287/files/%E5%BB%BA%E7%AF%89%E7%A0%94%E7%A9%B6%E6%89%80%E7%B4%80%E8%A6%811_04.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: openalex:W3173386707
+    resolution: 'sim1: openalex location; resolution retry'
