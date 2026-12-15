@@ -204278,22 +204278,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc13807677-salt-dependent-mechanical-and-viscoelastic-d
-    title: Salt-Dependent Mechanical and Viscoelastic Deterioration of Epoxy Asphalt
-      Binder Under Repeated Wet-Dry Cycling
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13807677/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18222912
-    license_evidence: 'discovery: Europe PMC search record PMC13807677 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13807563-polymer-modified-cementitious-repair-mortars
     title: 'Polymer-Modified Cementitious Repair Mortars: A Critical Review of Interfacial
       Bonding, Curing-Compatibility Relationships, and Durability-Based Selec'
@@ -204340,21 +204324,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC13817547 (open-access
       subset), licence field ''cc by-nc''; the loader verifies the fetched article''s
       own <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13834774-porosity-and-water-uptake-of-biochar-for-car
-    title: Porosity and water uptake of biochar for carbon-storing concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13834774/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-18'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.mex.2026.104261
-    license_evidence: 'discovery: Europe PMC search record PMC13834774 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-14'
   - id: epm-pmc13413939-comparison-of-destructive-strength-testing-w
     title: 'Comparison of Destructive Strength Testing with Non-Destructive Ultrasonic
@@ -204560,38 +204529,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-14T02:52:50Z'
-  - id: epm-pmc13839524-penetration-resistance-of-fiber-reinforced-b
-    title: 'Penetration resistance of fiber-reinforced basic magnesium sulfate concrete:
-      Experimental and numerical investigations'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13839524/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-03-22'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.jare.2026.03.041
-    license_evidence: 'discovery: Europe PMC search record PMC13839524 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13847386-mechanical-performance-and-durability-of-fly
-    title: 'Mechanical performance and durability of fly ash geopolymer mortars reinforced
-      with polypropylene, jute and nylon fibres: Comparing natural and synthe'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13847386/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-12-08'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0362961
-    license_evidence: 'discovery: Europe PMC search record PMC13847386 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13860319-study-on-the-performance-of-asphalt-mixtures
     title: Study on the Performance of Asphalt Mixtures Incorporating Phase Change Materials
       and Sustained Release Deicing Salts
@@ -204923,22 +204860,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma19235085
     license_evidence: 'discovery: Europe PMC search record PMC13860777 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13860105-small-sample-fracture-energy-prediction-for
-    title: Small-Sample Fracture Energy Prediction for Fiber-Reinforced Asphalt Mixtures
-      Integrating Interfacial Behaviors
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860105/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19235102
-    license_evidence: 'discovery: Europe PMC search record PMC13860105 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -225175,3 +225096,104 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T13:31:30Z'
+  - id: epm-pmc13807677-salt-dependent-mechanical-and-viscoelastic-d
+    title: Salt-Dependent Mechanical and Viscoelastic Deterioration of Epoxy Asphalt
+      Binder Under Repeated Wet-Dry Cycling
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13807677/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18222912
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a360fb8e97dd111f31393f7a60de938b09ba17d55f49adcd2b53c53a0661cae4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13807677 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T14:16:58Z'
+  - id: epm-pmc13834774-porosity-and-water-uptake-of-biochar-for-car
+    title: Porosity and water uptake of biochar for carbon-storing concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13834774/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.mex.2026.104261
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7ce8773ec7cf044832d0ea66a4d5216547dae0d36b80c7fe3ea6612f80c53e64;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13834774 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T14:18:36Z'
+  - id: epm-pmc13839524-penetration-resistance-of-fiber-reinforced-b
+    title: 'Penetration resistance of fiber-reinforced basic magnesium sulfate concrete:
+      Experimental and numerical investigations'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13839524/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-03-22'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.jare.2026.03.041
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=094df6bdba2f2317502a0e04c62cf1c702986e5ed2b11d6ca67fa1f4b3922383;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13839524 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-15T14:18:53Z'
+  - id: epm-pmc13847386-mechanical-performance-and-durability-of-fly
+    title: 'Mechanical performance and durability of fly ash geopolymer mortars reinforced
+      with polypropylene, jute and nylon fibres: Comparing natural and synthe'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13847386/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0362961
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c23eebf29a03e72d36ec2968c77eabd5cb328e42b64f0408cfa524fe39e1fd53;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13847386 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T14:19:30Z'
+  - id: epm-pmc13860105-small-sample-fracture-energy-prediction-for
+    title: Small-Sample Fracture Energy Prediction for Fiber-Reinforced Asphalt Mixtures
+      Integrating Interfacial Behaviors
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860105/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19235102
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=a209dece78329d84c3f3e2bfce23eba3f36e185792acdd6dcb9e74ab42560a6f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13860105 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T14:21:26Z'
