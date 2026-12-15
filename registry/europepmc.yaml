@@ -204240,38 +204240,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-13"}'
     rights_verified_at: '2026-12-14T01:22:04Z'
-  - id: epm-pmc13766018-self-healing-behavior-of-medium-temperature
-    title: 'Self-Healing Behavior of Medium-Temperature Thermoresponsive Polyurethane-Modified
-      Asphalt: Multiscale Structure-Property Relationships'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13766018/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym18212711
-    license_evidence: 'discovery: Europe PMC search record PMC13766018 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13804513-robust-inverse-design-of-cementitious-materi
-    title: Robust Inverse Design of Cementitious Materials for Biogenic Degradation
-      Resistance
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804513/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224795
-    license_evidence: 'discovery: Europe PMC search record PMC13804513 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13806211-quantitative-evaluation-of-asphalt-coarse-ag
     title: Quantitative Evaluation of Asphalt-Coarse Aggregate Adhesion Using a Boiling-Water
       Test and Multi-View Image Analysis
@@ -204418,38 +204386,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma19224877
     license_evidence: 'discovery: Europe PMC search record PMC13806236 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13804846-properties-of-eco-friendly-grade-c60-high-pe
-    title: Properties of Eco-Friendly Grade C60 High-Performance Concrete for Marine
-      Structures in Coastal Central Vietnam
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804846/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224797
-    license_evidence: 'discovery: Europe PMC search record PMC13804846 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13801432-environmental-durability-and-microstructural
-    title: Environmental Durability and Microstructural Evolution of Industrial-Waste-Modified
-      Pisha Sandstone Cementitious Composites
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13801432/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-10-23'
-    document_type: journal-article
-    persistent_id: doi:10.3390/gels12110952
-    license_evidence: 'discovery: Europe PMC search record PMC13801432 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -223621,3 +223557,457 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T10:45:43Z'
+  - id: epm-pmc7345548-study-on-the-impact-of-historic-district-bui
+    title: 'Study on the Impact of Historic District Built Environment and Its Influence
+      on Residents'' Walking Trips: A Case Study of Zhangzhou Ancient City''s His'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7345548/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-06-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17124367
+    license_evidence: 'discovery: Europe PMC search record PMC7345548 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7344704-biomimicry-for-regenerative-built-environmen
+    title: 'Biomimicry for Regenerative Built Environments: Mapping Design Strategies
+      for Producing Ecosystem Services'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7344704/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-05-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/biomimetics5020018
+    license_evidence: 'discovery: Europe PMC search record PMC7344704 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7329687-the-contribution-of-dry-indoor-built-environ
+    title: 'The contribution of dry indoor built environment on the spread of Coronavirus:
+      Data from various Indian states'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7329687/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-02'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.scs.2020.102371
+    license_evidence: 'discovery: Europe PMC search record PMC7329687 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7344418-three-year-longitudinal-association-between
+    title: 'Three-Year Longitudinal Association Between Built Environmental Factors
+      and Decline in Older Adults'' Step Count: Gaining insights for Age-Friendly Urb'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7344418/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-06-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17124247
+    license_evidence: 'discovery: Europe PMC search record PMC7344418 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7369701-impact-of-residential-green-space-on-sleep-q
+    title: Impact of Residential Green Space on Sleep Quality and Sufficiency in Children
+      and Adolescents Residing in Australia and Germany
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7369701/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17134894
+    license_evidence: 'discovery: Europe PMC search record PMC7369701 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7373213-security-privacy-and-risks-within-smart-citi
+    title: 'Security, Privacy and Risks Within Smart Cities: Literature Review and Development
+      of a Smart City Interaction Framework'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7373213/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-21'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10796-020-10044-1
+    license_evidence: 'discovery: Europe PMC search record PMC7373213 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7392073-assessing-the-sustainability-of-contrasting
+    title: Assessing the sustainability of contrasting land use scenarios through the
+      Socioecological Integrated Analysis (SIA) of the metropolitan green infrast
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392073/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.landurbplan.2020.103905
+    license_evidence: 'discovery: Europe PMC search record PMC7392073 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7379755-covid-19-challenge-information-technologies
+    title: 'COVID-19 Challenge, Information Technologies, and Smart Cities: Considerations
+      for Well-Being'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7379755/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-24'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s42413-020-00068-5
+    license_evidence: 'discovery: Europe PMC search record PMC7379755 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7442911-the-interplay-of-circular-economy-with-indus
+    title: The interplay of circular economy with industry 4.0 enabled smart city drivers
+      of healthcare waste disposal
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7442911/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-22'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.jclepro.2020.123854
+    license_evidence: 'discovery: Europe PMC search record PMC7442911 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7424309-administrative-boundaries-and-urban-areas-in
+    title: 'Administrative boundaries and urban areas in Italy: A perspective from scaling
+      laws'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7424309/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-13'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.landurbplan.2020.103906
+    license_evidence: 'discovery: Europe PMC search record PMC7424309 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7431053-the-carbon-footprint-of-household-energy-use
+    title: The carbon footprint of household energy use in the United States
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7431053/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-20'
+    document_type: journal-article
+    persistent_id: doi:10.1073/pnas.1922205117
+    license_evidence: 'discovery: Europe PMC search record PMC7431053 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7433399-incompleteness-of-urban-infrastructures-in-t
+    title: 'Incompleteness of urban infrastructures in transition: Scenarios from the
+      mobile age in Nairobi'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7433399/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-05-26'
+    document_type: journal-article
+    persistent_id: doi:10.1177/0306312720927088
+    license_evidence: 'discovery: Europe PMC search record PMC7433399 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7452575-effect-of-land-cover-composition-and-buildin
+    title: Effect of land cover composition and building configuration on land surface
+      temperature in an urban-sprawl city, case study in Bangkok Metropolitan Ar
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7452575/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-20'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2020.e04485
+    license_evidence: 'discovery: Europe PMC search record PMC7452575 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7472257-blocksiem-protecting-smart-city-services-thr
+    title: 'BlockSIEM: Protecting Smart City Services through a Blockchain-based and
+      Distributed SIEM'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7472257/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20164636
+    license_evidence: 'discovery: Europe PMC search record PMC7472257 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7479410-impact-of-lived-experiences-of-people-with-d
+    title: Impact of lived experiences of people with disabilities in the built environment
+      in South Africa
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7479410/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-06'
+    document_type: journal-article
+    persistent_id: doi:10.4102/ajod.v9i0.518
+    license_evidence: 'discovery: Europe PMC search record PMC7479410 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7499053-the-covid-19-pandemic-impacts-on-cities-and
+    title: 'The COVID-19 pandemic: Impacts on cities and major lessons for urban planning,
+      design, and management'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7499053/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.scitotenv.2020.142391
+    license_evidence: 'discovery: Europe PMC search record PMC7499053 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7501060-is-there-enough-trust-for-the-smart-city-exp
+    title: Is there enough trust for the smart city? exploring acceptance for use of
+      mobile phone data in oslo and tallinn
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7501060/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-19'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.techfore.2020.120314
+    license_evidence: 'discovery: Europe PMC search record PMC7501060 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7512245-fog-computing-enabling-the-management-and-or
+    title: 'Fog Computing: Enabling the Management and Orchestration of Smart City Applications
+      in 5G Networks'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7512245/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-12-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/e20010004
+    license_evidence: 'discovery: Europe PMC search record PMC7512245 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7516555-smart-cities-as-a-platform-for-technological
+    title: 'Smart cities as a platform for technological and social innovation in productivity,
+      sustainability, and livability: A conceptual framework'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7516555/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-25'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC7516555 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7516374-smart-cities-beyond-covid-19
+    title: Smart cities beyond COVID-19
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7516374/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-25'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC7516374 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7504319-using-164-million-google-street-view-images
+    title: Using 164 Million Google Street View Images to Derive Built Environment Predictors
+      of COVID-19 Cases
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7504319/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17176359
+    license_evidence: 'discovery: Europe PMC search record PMC7504319 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7526424-different-neighborhood-walkability-indexes-f
+    title: Different neighborhood walkability indexes for active commuting to school
+      are necessary for urban and rural children and adolescents
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7526424/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-29'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12966-020-01028-0
+    license_evidence: 'discovery: Europe PMC search record PMC7526424 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7542910-an-audit-tool-for-longitudinal-assessment-of
+    title: 'An audit tool for longitudinal assessment of the health-related characteristics
+      of urban neighborhoods: implementation methods and reliability results'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7542910/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-07'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-020-09424-8
+    license_evidence: 'discovery: Europe PMC search record PMC7542910 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7554388-spatio-temporal-mechanism-underlying-the-eff
+    title: Spatio-Temporal Mechanism Underlying the Effect of Urban Heat Island on Cardiovascular
+      Diseases
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7554388/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.18502/ijph.v49i8.3889
+    license_evidence: 'discovery: Europe PMC search record PMC7554388 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc13766018-self-healing-behavior-of-medium-temperature
+    title: 'Self-Healing Behavior of Medium-Temperature Thermoresponsive Polyurethane-Modified
+      Asphalt: Multiscale Structure-Property Relationships'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13766018/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18212711
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6e182847c3af8d3227f821a57e6cfe3d89d80d7e72c604e359dd46ba7f1f72c4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13766018 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T11:23:33Z'
+  - id: epm-pmc13804513-robust-inverse-design-of-cementitious-materi
+    title: Robust Inverse Design of Cementitious Materials for Biogenic Degradation
+      Resistance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804513/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224795
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=1ea32b5995a36db08e6ac805eaff123b3f08aeedd2d050283de84f8ebc462bb4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13804513 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T11:23:58Z'
+  - id: epm-pmc13804846-properties-of-eco-friendly-grade-c60-high-pe
+    title: Properties of Eco-Friendly Grade C60 High-Performance Concrete for Marine
+      Structures in Coastal Central Vietnam
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804846/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224797
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c852b4291222ca8647d42d2dc1112ba5ed0f7c0a626aa1e4113c3cfcf77d96f7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13804846 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T11:24:23Z'
+  - id: epm-pmc13801432-environmental-durability-and-microstructural
+    title: Environmental Durability and Microstructural Evolution of Industrial-Waste-Modified
+      Pisha Sandstone Cementitious Composites
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13801432/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-10-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/gels12110952
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=473c8f56aa41a501a9b1dfad0cc0fee2d0d5ab7e99002cb634718906bd8961be;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13801432 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T11:23:50Z'
