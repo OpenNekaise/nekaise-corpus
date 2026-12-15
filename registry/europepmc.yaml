@@ -204466,22 +204466,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-14T02:52:50Z'
-  - id: epm-pmc13860319-study-on-the-performance-of-asphalt-mixtures
-    title: Study on the Performance of Asphalt Mixtures Incorporating Phase Change Materials
-      and Sustained Release Deicing Salts
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860319/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-25'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19234994
-    license_evidence: 'discovery: Europe PMC search record PMC13860319 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13861689-mechanical-performance-and-crack-behavior-of
     title: Mechanical Performance and Crack Behavior of Polypropylene Fiber-Reinforced
       Concrete
@@ -204495,38 +204479,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym18233052
     license_evidence: 'discovery: Europe PMC search record PMC13861689 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13860271-mixture-design-optimisation-of-lc3-based-sel
-    title: Mixture-Design Optimisation of LC3-Based Self-Compacting Mortar with Partial
-      Substitution of Calcined Clay by Fly-Ash Cenospheres and Natural Pozzolan
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860271/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19235057
-    license_evidence: 'discovery: Europe PMC search record PMC13860271 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13860374-epoxy-based-materials-for-wet-substrate-and
-    title: 'Epoxy-Based Materials for Wet-Substrate and Underwater Concrete Repair:
-      Advances in Material Design, Interfacial Bonding, and Durability'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860374/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-21'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19234937
-    license_evidence: 'discovery: Europe PMC search record PMC13860374 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -204591,22 +204543,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/s26237586
     license_evidence: 'discovery: Europe PMC search record PMC13862076 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13860577-axial-compressive-behaviour-of-helical-steel
-    title: Axial Compressive Behaviour of Helical Steel-Cased Concrete Columns for Roadside
-      Support in Gob-Side Entry Retaining
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860577/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-12-04'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19235185
-    license_evidence: 'discovery: Europe PMC search record PMC13860577 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -204752,22 +204688,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma19235002
     license_evidence: 'discovery: Europe PMC search record PMC13860248 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13860807-a-hydration-heat-cooling-method-for-mass-con
-    title: A Hydration Heat Cooling Method for Mass Concrete Using Saturated Loess-like
-      Silty Clay as a Natural Heat Sink and Its Application
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860807/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-12-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19235128
-    license_evidence: 'discovery: Europe PMC search record PMC13860807 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -225666,3 +225586,482 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T16:31:20Z'
+  - id: epm-pmc8516204-procedure-for-the-selection-and-evaluation-o
+    title: Procedure for the selection and evaluation of prefabricated housing buildings
+      for the implementation of green roofs in the context of Urban Heat Islan
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8516204/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0258641
+    license_evidence: 'discovery: Europe PMC search record PMC8516204 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8591430-smart-city-community-governance-system-based
+    title: Smart city community governance system based on online and offline aggregation
+      services
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8591430/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-15'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12652-021-03451-y
+    license_evidence: 'discovery: Europe PMC search record PMC8591430 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8521115-fantasy-visions-informal-urbanization-and-lo
+    title: 'Fantasy visions, informal urbanization, and local conflict: an evolutionary
+      perspective on smart city governance in India'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8521115/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-18'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10708-021-10521-3
+    license_evidence: 'discovery: Europe PMC search record PMC8521115 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8536032-developing-a-dynamic-model-for-assessing-gre
+    title: Developing a Dynamic Model for Assessing Green Infrastructure Investments
+      in Urban Areas
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8536032/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph182010994
+    license_evidence: 'discovery: Europe PMC search record PMC8536032 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8535333-nonlinear-associations-of-the-built-environm
+    title: Nonlinear Associations of the Built Environment with Cycling Frequency among
+      Older Adults in Zhongshan, China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535333/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph182010723
+    license_evidence: 'discovery: Europe PMC search record PMC8535333 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8547632-built-environment-profiles-for-latin-america
+    title: 'Built environment profiles for Latin American urban settings: The SALURBAL
+      study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8547632/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-26'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0257528
+    license_evidence: 'discovery: Europe PMC search record PMC8547632 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8547093-adolescent-s-movement-behaviors-and-built-en
+    title: 'Adolescent''s movement behaviors and built environment: a latent class analysis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8547093/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-25'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-021-11974-4
+    license_evidence: 'discovery: Europe PMC search record PMC8547093 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8562036-analysis-of-urban-heat-island-and-heat-waves
+    title: 'Analysis of Urban Heat Island and Heat Waves Using Sentinel-3 Images: a
+      Study of Andalusian Cities in Spain'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8562036/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-02'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s41748-021-00268-9
+    license_evidence: 'discovery: Europe PMC search record PMC8562036 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8588079-smart-watch-versus-classic-receivers-static
+    title: 'Smart Watch Versus Classic Receivers: Static Validity of Three GPS Devices
+      in Different Types of Built Environments'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8588079/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21217232
+    license_evidence: 'discovery: Europe PMC search record PMC8588079 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8578915-assessment-of-air-pollution-at-greater-cairo
+    title: Assessment of air pollution at Greater Cairo in relation to the spatial variability
+      of surface urban heat island
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578915/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-10'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-021-17383-9
+    license_evidence: 'discovery: Europe PMC search record PMC8578915 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8593850-patient-access-utilization-and-perceptions-o
+    title: Patient Access, Utilization, and Perceptions of Neighborhood and Built Environment
+      Resources
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8593850/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-16'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11695-021-05788-x
+    license_evidence: 'discovery: Europe PMC search record PMC8593850 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8608385-impacts-of-the-covid-19-confinement-on-air-q
+    title: Impacts of the COVID-19 confinement on air quality, the Land Surface Temperature
+      and the urban heat island in eight cities of Andalusia (Spain)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8608385/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-19'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.rsase.2021.100667
+    license_evidence: 'discovery: Europe PMC search record PMC8608385 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8638916-a-novel-approach-of-creating-sustainable-urb
+    title: 'A novel approach of creating sustainable urban planning solutions that optimise
+      the local air quality and environmental equity in Helsinki, Finland: T'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8638916/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-02'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0260009
+    license_evidence: 'discovery: Europe PMC search record PMC8638916 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8631549-change-in-walking-steps-and-association-with
+    title: 'Change in walking steps and association with built environments during the
+      COVID-19 state of emergency: A longitudinal comparison with the first half '
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8631549/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-03-10'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.healthplace.2021.102544
+    license_evidence: 'discovery: Europe PMC search record PMC8631549 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8655776-impact-of-exposure-to-natural-and-built-envi
+    title: 'Impact of Exposure to Natural and Built Environments on Positive and Negative
+      Affect: A Systematic Review and Meta-Analysis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8655776/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-25'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2021.758457
+    license_evidence: 'discovery: Europe PMC search record PMC8655776 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8652265-evaluating-urban-greening-scenarios-for-urba
+    title: 'Evaluating urban greening scenarios for urban heat mitigation: a spatially
+      explicit approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8652265/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.1098/rsos.202174
+    license_evidence: 'discovery: Europe PMC search record PMC8652265 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8665591-protocol-for-a-meta-narrative-review-on-rese
+    title: Protocol for a meta-narrative review on research paradigms addressing the
+      urban built environment and human health
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8665591/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s13643-021-01848-6
+    license_evidence: 'discovery: Europe PMC search record PMC8665591 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8693596-air-pollution-prediction-in-smart-city-deep
+    title: Air-pollution prediction in smart city, deep learning approach
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8693596/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-22'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s40537-021-00548-1
+    license_evidence: 'discovery: Europe PMC search record PMC8693596 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8691993-construction-of-smart-city-street-landscape
+    title: Construction of Smart City Street Landscape Big Data-Driven Intelligent System
+      Based on Industry 4.0
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8691993/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-14'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2021/1716396
+    license_evidence: 'discovery: Europe PMC search record PMC8691993 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8712570-on-the-impact-of-information-technologies-se
+    title: 'On the Impact of Information Technologies Secondary-School Capacity in Business
+      Development: Evidence From Smart Cities Around the World'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8712570/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-14'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2021.731443
+    license_evidence: 'discovery: Europe PMC search record PMC8712570 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8701923-quantitative-analysis-of-a-spatial-distribut
+    title: 'Quantitative Analysis of a Spatial Distribution and Driving Factors of the
+      Urban Heat Island Effect: A Case Study of Fuzhou Central Area, China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8701923/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph182413088
+    license_evidence: 'discovery: Europe PMC search record PMC8701923 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8747801-current-insights-into-optimal-lighting-for-p
+    title: 'Current Insights into Optimal Lighting for Promoting Sleep and Circadian
+      Health: Brighter Days and the Importance of Sunlight in the Built Environment'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8747801/fullTextXML
+    source: europepmc
+    license: cc-by-nc
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-01-06'
+    document_type: journal-article
+    persistent_id: doi:10.2147/nss.s251712
+    license_evidence: 'discovery: Europe PMC search record PMC8747801 (open-access subset),
+      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8750910-evaluation-of-a-program-to-reduce-home-envir
+    title: Evaluation of a Program to Reduce Home Environment Risks for Children with
+      Asthma Residing in Urban Areas
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8750910/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph19010172
+    license_evidence: 'discovery: Europe PMC search record PMC8750910 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc8772392-estimating-heat-related-exposures-and-urban
+    title: 'Estimating Heat-Related Exposures and Urban Heat Island Impacts: A Case
+      Study for the 2012 Chicago Heatwave'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8772392/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1029/2021gh000535
+    license_evidence: 'discovery: Europe PMC search record PMC8772392 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc13860319-study-on-the-performance-of-asphalt-mixtures
+    title: Study on the Performance of Asphalt Mixtures Incorporating Phase Change Materials
+      and Sustained Release Deicing Salts
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860319/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19234994
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2201b3bec0e28c4ece922216a9732ad38d709f0277ad4341f41356a642ec86bd;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13860319 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T17:20:06Z'
+  - id: epm-pmc13860271-mixture-design-optimisation-of-lc3-based-sel
+    title: Mixture-Design Optimisation of LC3-Based Self-Compacting Mortar with Partial
+      Substitution of Calcined Clay by Fly-Ash Cenospheres and Natural Pozzolan
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860271/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19235057
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7a0ac8895bd83bf07424506f6ef50fb1fbc6558e4b47ccfbe63902f9bb44ae11;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13860271 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T17:19:51Z'
+  - id: epm-pmc13860374-epoxy-based-materials-for-wet-substrate-and
+    title: 'Epoxy-Based Materials for Wet-Substrate and Underwater Concrete Repair:
+      Advances in Material Design, Interfacial Bonding, and Durability'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860374/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19234937
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=aa64b9ee1b2d9ea77bcc9846b9e5a265721bedd461a1a262acfad5690eac49f7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13860374 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T17:21:09Z'
+  - id: epm-pmc13860577-axial-compressive-behaviour-of-helical-steel
+    title: Axial Compressive Behaviour of Helical Steel-Cased Concrete Columns for Roadside
+      Support in Gob-Side Entry Retaining
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860577/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-12-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19235185
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=504204ebf43f18012747f9b5fc567c4da6365c5b5b0fdf07cb14007f69fd3811;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13860577 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T17:21:23Z'
+  - id: epm-pmc13860807-a-hydration-heat-cooling-method-for-mass-con
+    title: A Hydration Heat Cooling Method for Mass Concrete Using Saturated Loess-like
+      Silty Clay as a Natural Heat Sink and Its Application
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13860807/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-12-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19235128
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=983ea635cf9ce89d73589b365357d703c975882832eb545c7f02cc1a3e03c8ef;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13860807 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T17:21:50Z'
