@@ -208249,3 +208249,24 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W3173386707
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w2099242631
+    title: 'Simulatie : efficient en producerend (Editorial themanummer)'
+    url: https://research.tue.nl/p/file/document/3623324/Metis253651.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2011-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2099242631
+    license_evidence: 'redirect: rights of requested copy https://research.tue.nl/p/file/document/3623324/Metis253651.pdf
+      do not transfer to https://pure.tue.nl/ws/files/3623324/Metis253651.pdf; payload
+      sha256=8abdfe44d40d5e86f8cc79f9eeb4b958407396d24ea83c60c51374365ef3769a; original
+      evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://research.tue.nl/p/file/document/3623324/Metis253651.pdf;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-15",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-15T10:40:59Z'
+    origin_ids: openalex:W2099242631
+    resolution: 'sim1: openalex location'

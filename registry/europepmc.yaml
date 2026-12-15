@@ -203786,21 +203786,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-13"}'
     rights_verified_at: '2026-12-13T23:52:15Z'
-  - id: epm-pmc13771035-multifunctional-submicron-scale-porous-water
-    title: Multifunctional submicron-scale porous water-foamed cementitious materials
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13771035/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-10-16'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41467-026-78691-7
-    license_evidence: 'discovery: Europe PMC search record PMC13771035 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13369922-microstructural-and-mechanical-characteristi
     title: Microstructural and mechanical characteristics evaluation of alkali-activated
       slag concrete and optimize with supervised hybrid machine learning model
@@ -204271,22 +204256,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc13786320-machine-learning-driven-comparative-predicti
-    title: Machine Learning-Driven Comparative Prediction of Compressive Strength in
-      True Geopolymer and Hybrid Alkali-Activated Cement Systems
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13786320/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-04'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsomega.6c07604
-    license_evidence: 'discovery: Europe PMC search record PMC13786320 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13804513-robust-inverse-design-of-cementitious-materi
     title: Robust Inverse Design of Cementitious Materials for Biogenic Degradation
       Resistance
@@ -204369,22 +204338,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma19224895
     license_evidence: 'discovery: Europe PMC search record PMC13805677 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13804935-microstructural-evolution-and-compressive-st
-    title: Microstructural Evolution and Compressive Strength Degradation of Hydraulic
-      Asphalt Concrete Under Extreme Freeze-Thaw Cycles
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804935/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224783
-    license_evidence: 'discovery: Europe PMC search record PMC13804935 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -204545,22 +204498,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma19224831
     license_evidence: 'discovery: Europe PMC search record PMC13806252 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13804263-microstructural-evolution-and-durability-of
-    title: 'Microstructural Evolution and Durability of Fly Ash-Bentonite Cementitious
-      Composites Under Freeze-Thaw and Wet-Dry Cycling in Sulfate Environments: A'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804263/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-10-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/gels12110988
-    license_evidence: 'discovery: Europe PMC search record PMC13804263 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -223623,3 +223560,64 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T10:03:11Z'
+  - id: epm-pmc13771035-multifunctional-submicron-scale-porous-water
+    title: Multifunctional submicron-scale porous water-foamed cementitious materials
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13771035/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-10-16'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41467-026-78691-7
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=416122e23f2e41fbfc462b386ef53e9486f8a718bad006ebd105003126cca65f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13771035 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T10:42:02Z'
+  - id: epm-pmc13786320-machine-learning-driven-comparative-predicti
+    title: Machine Learning-Driven Comparative Prediction of Compressive Strength in
+      True Geopolymer and Hybrid Alkali-Activated Cement Systems
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13786320/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-04'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.6c07604
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4fc19bab78c2cf16eda64f1a798fe0cfa8a5316fc1b28738cb49789d2324f4d5;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13786320 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-15T10:42:36Z'
+  - id: epm-pmc13804935-microstructural-evolution-and-compressive-st
+    title: Microstructural Evolution and Compressive Strength Degradation of Hydraulic
+      Asphalt Concrete Under Extreme Freeze-Thaw Cycles
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804935/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224783
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ce896e2bcba0cc5e2e1a4a07feb0300b448192a2e77548033ba5d83b13a996b1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13804935 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T10:45:43Z'
