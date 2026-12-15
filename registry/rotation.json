@@ -114,7 +114,7 @@
   },
   "find_repo": {
     "flag": "--cursor",
-    "next": "{\"r\":3,\"s\":{\"aau-projects\":{\"i\":0,\"p\":\"2026-12-03\",\"w\":\"2026-12-04\"},\"aau-vbn\":{\"i\":0,\"p\":\"2026-12-04\",\"w\":\"2026-12-06\"},\"auburn-etd\":{\"i\":0,\"p\":\"2026-12-12\",\"w\":\"2026-12-13\"},\"hcu-hamburg\":{\"i\":0,\"p\":\"2026-12-12\",\"w\":\"2026-12-13\"},\"kluedo\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"luh-repo\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"lund-student-papers\":{\"i\":0,\"p\":\"2026-12-13\",\"w\":\"2026-12-14\"},\"rwth-publications\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"tdx\":{\"i\":0,\"p\":\"2026-12-09\",\"w\":\"2026-12-10\"},\"umanitoba-mspace\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"uminho\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"vtechworks\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"}}}",
+    "next": "{\"r\":5,\"s\":{\"aau-projects\":{\"i\":0,\"p\":\"2026-12-03\",\"w\":\"2026-12-04\"},\"aau-vbn\":{\"i\":0,\"p\":\"2026-12-04\",\"w\":\"2026-12-06\"},\"auburn-etd\":{\"i\":0,\"p\":\"2026-12-12\",\"w\":\"2026-12-13\"},\"hcu-hamburg\":{\"i\":0,\"p\":\"2026-12-12\",\"w\":\"2026-12-13\"},\"kluedo\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"luh-repo\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"lund-student-papers\":{\"i\":0,\"p\":\"2026-12-13\",\"w\":\"2026-12-14\"},\"rwth-publications\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"tdx\":{\"i\":0,\"p\":\"2026-12-09\",\"w\":\"2026-12-10\"},\"umanitoba-mspace\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"uminho\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"},\"vtechworks\":{\"i\":0,\"p\":\"2026-12-10\",\"w\":\"2026-12-11\"}}}",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-10-12: JSON {r: round-robin position over the enabled repositories of registry/repositories.json (sorted keys), s: {key: {i: index into that repository's sets (append-only), t: OAI resumptionToken, f: from-date of this pass, d: date this pass started, w: date the last pass ended, p: from-date for the next pass}}}. First pass = full history per set; then a from= pass every 7 days. A failing repository keeps its state and is retried on its next turn. START = empty state."
@@ -183,14 +183,14 @@
   },
   "find_openalex_sim": {
     "flag": "--family-cursor",
-    "next": "sim1 t=2292 q=13 w=4 p=1 k=0 sq=6 sw=4 sp=1 sk=0",
+    "next": "sim1 t=2293 q=0 w=0 p=1 k=0 sq=6 sw=4 sp=1 sk=0",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-09-25: openalex_families cursor 'sim1 t=<runs> q=<query> w=<date window> p=<page> k=<results finished on that page>' for the simulation walk plus sq/sw/sp/sk for the SSRN-origin walk. Which walk searches in a round comes from the round id (openalex_families.budget_slot), never from this cursor. A --max or lookup-cap stop keeps the page with its k; a failed or malformed search keeps the whole cursor. Changing openalex_families.SIMULATION queries/windows needs a new version and a reviewed cursor migration."
   },
   "find_openalex_ai": {
     "flag": "--family-cursor",
-    "next": "ai1 t=2378 q=0 w=2 p=1 k=0",
+    "next": "ai1 t=2379 q=0 w=2 p=1 k=0",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-09-25: openalex_families BUILDING_AI cursor 'ai1 t q w p k' (same semantics as find_openalex_sim's main walk)."
@@ -204,7 +204,7 @@
   },
   "find_vendor": {
     "flag": "--cursor",
-    "next": 4455,
+    "next": 4456,
     "step": 1,
     "note": "Round-robin over ENABLED vendors in registry/vendors.json (cursor % V); progress inside a vendor is the registry/manifest/blocklist dedup, so the pointer only spreads consecutive rounds across hosts. No rotation hold by design. NEW 2026-08-28 (operator: ingest HVAC/AEC manufacturer product literature).",
     "vendor_retry": {
@@ -214,26 +214,6 @@
           "first_failure_at": 0,
           "next_retry_at": 0,
           "pages": [
-            "https://www.sauter-controls.com/produkt/2-wege-regelkugelhahn-mit-aussengewinde-pn-40/",
-            "https://www.sauter-controls.com/produkt/remote-management/",
-            "https://www.sauter-controls.com/produkt/8-x-ao-und-8-x-di-ci-i-o-modul-modu671-io/",
-            "https://www.sauter-controls.com/produkt/volumenstrom-additionsrelais/",
-            "https://www.sauter-controls.com/produkt/mischventil-mit-gewindeanschluss-pn-10/",
-            "https://www.sauter-controls.com/produkt/2-wege-ventil-mit-aussengewinde-pn-16/",
-            "https://www.sauter-controls.com/produkt/pneumatische-relais-steckbar/",
-            "https://www.sauter-controls.com/produkt/funkinterface-enocean-ecoscom581/",
-            "https://www.sauter-controls.com/produkt/3-wege-flanschventil-pn-16/",
-            "https://www.sauter-controls.com/produkt/pneum-kanal-temperaturregler/",
-            "https://www.sauter-controls.com/produkt/2-wege-flanschventil-pn-16/",
-            "https://www.sauter-controls.com/produkt/druckreduzierstation/",
-            "https://www.sauter-controls.com/produkt/elektronischer-regler-fuer-einfache-anwendungen-flexotron400/",
-            "https://www.sauter-controls.com/produkt/2-wege-flanschventil-pn-25-16-el/",
-            "https://www.sauter-controls.com/produkt/3-wege-kleinventil-pn-16/",
-            "https://www.sauter-controls.com/produkt/kommunikationsmodul-mit-m-bus-und-eia-232-schnittstelle-modu731/",
-            "https://www.sauter-controls.com/produkt/3-wege-flanschventil-pn-25-16-pn/",
-            "https://www.sauter-controls.com/produkt/ventilantrieb-2/",
-            "https://www.sauter-controls.com/produkt/router-novanet291/",
-            "https://www.sauter-controls.com/produkt/wegmessumformer/",
             "https://www.sauter-controls.com/produkt/6-wege-kugelhahn-mit-aussengewinde-pn-16/",
             "https://www.sauter-controls.com/produkt/2-wege-regelkugelhahn-mit-innengewinde-pn-40/",
             "https://www.sauter-controls.com/produkt/ventilantrieb-3/",
@@ -612,7 +592,7 @@
   },
   "find_ojs": {
     "flag": "--cursor",
-    "next": "f=2026-12-04 s=2026-12-12 i=198 a=73 d=111111111110111111111111011101010111111111111011111111110110111011111101011111100111111110101111111111011111111001111111011111111111111011111011110101111000011111111111111111111111101111111111011111",
+    "next": "f=2026-12-04 s=2026-12-12 i=198 a=92 d=111111111110111111111111011101010111111111111011111111110110111011111101011111100111111110101111111111011111111001111111011111111111111011111011110101111000011111111111111111111111101111111111011111",
     "step": 0,
     "dynamic": true,
     "note": "RE-AIMED 2026-10-12 from the integer --site index. Every venue starts with bit 0, the first 8 too: the old finder kept only CC BY/BY-SA/CC0 records, so they are backfilled again under the classify-all licence policy (dedup skips what is held). 'f=<OAI from date of the current watch cycle> s=<day the cycle started> i=<next venue of the cycle> a=<round-robin start of the backfill> d=<one completion bit per index into ojs_sites.SITES (append-only); a missing bit is 0>'. Venues with bit 0 are backfilled round-robin (a capped walk resumes from a scratch resumption token; only a walk from the first OAI page that reaches the end sets the bit). Complete venues are re-read with from=f; after the last one the cursor idles until s + 7 days, then f = s - 1 day. A venue that fails in a watch cycle loses its bit and is walked again. Never EXHAUSTED: append venues to ojs_sites.SITES and they are backfilled."
@@ -689,14 +669,14 @@
   },
   "find_crossref": {
     "flag": "--cursor",
-    "next": "{\"r\":1,\"s\":{\"iafss\":{\"d\":\"2025-02-07\",\"g\":[\"7e15a4a0ae\"],\"t\":1738952350000,\"w\":\"2026-12-13\"},\"iglc\":{\"d\":\"2026-08-18\",\"g\":[\"2dbd07e765\"],\"t\":1787037330000,\"w\":\"2026-12-13\"},\"isarc\":{\"d\":\"2026-06-26\",\"g\":[\"d3d614ec9a\",\"0cdd82b6ec\",\"92fdd24032\",\"2a3321ec1d\"],\"t\":1782445506000,\"w\":\"2026-12-15\"},\"itcon\":{\"d\":\"2026-12-08\",\"g\":[\"fac892b485\"],\"t\":1796725436000,\"w\":\"2026-12-13\"}}}",
+    "next": "{\"r\":2,\"s\":{\"iafss\":{\"d\":\"2025-02-07\",\"g\":[\"7e15a4a0ae\"],\"t\":1738952350000,\"w\":\"2026-12-13\"},\"iglc\":{\"d\":\"2026-08-18\",\"g\":[\"2dbd07e765\"],\"t\":1787037330000,\"w\":\"2026-12-13\"},\"isarc\":{\"d\":\"2026-06-26\",\"g\":[\"d3d614ec9a\",\"0cdd82b6ec\",\"92fdd24032\",\"2a3321ec1d\"],\"t\":1782445506000,\"w\":\"2026-12-15\"},\"itcon\":{\"d\":\"2026-12-08\",\"g\":[\"fac892b485\"],\"t\":1796725436000,\"w\":\"2026-12-13\"}}}",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-11-28: JSON {r: round-robin position over the enabled venues of registry/crossref_venues.json (sorted keys), s: {key: {d: the Crossref listing is asked from-deposit-date:<d> (absent: from the beginning), t: deposit timestamp (ms) of the last handled work (absent: none in this window yet; works deposited before t are skipped as handled), g: 10-hex sha1(DOI) hashes of EVERY handled work deposited at exactly t, accepted or skipped (the other works of that timestamp are examined, in whatever order Crossref lists them), s: date this pass started, w: date the last pass ended}}}. A Crossref cursor is never stored (it lives minutes). First pass = full history; then a pass every 7 days that starts 7 days before the stored window. A venue whose listing answers unexpectedly keeps its state. START = empty state."
   },
   "find_europepmc": {
     "flag": "--cursor",
-    "next": "q=11 n=1550 c=AoJw0uCA55QDKDQyNjQzMDk4 since=2026-11-28",
+    "next": "q=11 n=1700 c=AoJwy6Oj55QDKDQzNjQxODMy since=2026-11-28",
     "step": 0,
     "dynamic": true,
     "note": "NEW 2026-11-28: 'q=<index into find_europepmc.QUERIES (append-only)> n=<records of the completed pages of this pass over the query> c=<Europe PMC cursorMark of the page to read, * = first page>[ r=1 while the query is being replayed][ since=<walk start date>]', then 'watch:<date>' / 'watch:<since>:<until> q=.. n=.. c=..[ r=1]' (a pass every 7 days over the first-index and full-text dates since the last one, 3 days of overlap). Records are read in ascending full-text date order. A run that reaches --max inside a page leaves the cursor on that page and the next run reads it again (no position inside a page is stored). A query that ends below its reported hit count is replayed once from its first page, then HOLDS. The first run stamps since=<today>. Never EXHAUSTED. After appending a query re-aim to 'q=<its index> n=0 c=* since=<current watch date>'."
