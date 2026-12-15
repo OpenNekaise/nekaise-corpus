@@ -208661,3 +208661,91 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1007/s00158-021-02953-9 openalex:W3168464464
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-jobe-2016-04-005-7b1d2cd9
+    title: An integrated control-oriented modelling for HVAC performance benchmarking
+    url: https://repository.tudelft.nl/file/File_a6fb0d3e-00fd-4d7b-aee7-7e44907644ff
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-05-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2016.04.005
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_a6fb0d3e-00fd-4d7b-aee7-7e44907644ff;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jobe.2016.04.005 openalex:W2342119443
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-w3126299822
+    title: 'Optimization on Thermostat Location in an Office Room Using the Coupled
+      Simulation Platform in Modelica Buildings Library: A Pilot Study'
+    url: https://par.nsf.gov/servlets/purl/10064653
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3126299822
+    license_evidence: no licence statement for this copy [copy https://par.nsf.gov/servlets/purl/10064653;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: unstated
+    origin_ids: openalex:W3126299822
+    resolution: 'sim1: openalex location'
+  - id: oas-w2580439663
+    title: Modeling of a Novel Low-Exergy System for Office Buildings with Modelica
+    url: https://vbn.aau.dk/files/233778812/paper_144.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2580439663
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://vbn.aau.dk/files/233778812/paper_144.pdf; version publishedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: openalex:W2580439663
+    resolution: 'sim1: openalex location'
+  - id: oas-w3174645903
+    title: '建築と庭園の結びつきの視点 : 森蘊と堀口捨己・西澤文隆の桂離宮意匠論'
+    url: https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2017-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3174645903
+    license_evidence: no licence statement for this copy [copy https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: openalex:W3174645903
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w596078562
+    title: '明治後期竣工の幼稚園舎二棟の建築と教育に見る地域力 : 愛珠幼稚園(大阪市)と旭東幼稚園(岡山市)'
+    url: https://serve.repo.nii.ac.jp/record/694/files/2151.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2008-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W596078562
+    license_evidence: no licence statement for this copy [copy https://serve.repo.nii.ac.jp/record/694/files/2151.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: openalex:W596078562
+    resolution: 'sim1: openalex location; resolution retry'
