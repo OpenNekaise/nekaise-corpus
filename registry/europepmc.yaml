@@ -204256,22 +204256,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc13805387-comparative-experimental-investigation-of-th
-    title: Comparative Experimental Investigation of the Repeated-Impact Behaviour of
-      High-Strength Concrete Slabs Reinforced with Steel, GFRP, and BFRP Bars
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13805387/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224904
-    license_evidence: 'discovery: Europe PMC search record PMC13805387 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13381878-mechanical-elastic-and-damage-behavior-of-st
     title: Mechanical, elastic, and damage behavior of structural green concrete incorporating
       walnut shell aggregate
@@ -204309,38 +204293,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc13805580-3d-printed-concrete-reinforcement-technologi
-    title: '3D-Printed Concrete Reinforcement Technologies: A Critical Review and Future
-      Perspectives on the 3DPHT Concept'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13805580/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-13'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224823
-    license_evidence: 'discovery: Europe PMC search record PMC13805580 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13805396-effect-of-chiseling-depth-on-aggregate-expos
-    title: Effect of Chiseling Depth on Aggregate Exposure and Interfacial Shear Behavior
-      of New-to-Existing Concrete Interfaces
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13805396/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-20'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224926
-    license_evidence: 'discovery: Europe PMC search record PMC13805396 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13805340-exploratory-investigation-on-the-delay-of-ch
     title: Exploratory Investigation on the Delay of Chloride Ion Penetration and Potential
       Rebar Protection in Concrete Using Direct Current Static Solenoid Mag
@@ -204354,22 +204306,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma19224849
     license_evidence: 'discovery: Europe PMC search record PMC13805340 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc13806004-pre-wetted-ceramsite-as-a-dual-functional-li
-    title: Pre-Wetted Ceramsite as a Dual-Functional Lightweight Aggregate and Internal
-      Curing Reservoir for Lightweight Ultra-High-Performance Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13806004/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-13'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma19224826
-    license_evidence: 'discovery: Europe PMC search record PMC13806004 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-14'
@@ -224011,3 +223947,457 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T11:23:50Z'
+  - id: epm-pmc7560741-cooling-effect-and-control-factors-of-common
+    title: Cooling effect and control factors of common shrubs on the urban heat island
+      effect in a southern city in China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7560741/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-020-74559-y
+    license_evidence: 'discovery: Europe PMC search record PMC7560741 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7644015-roost-selection-by-mauritian-tomb-bats-tapho
+    title: Roost selection by Mauritian tomb bats (Taphozus mauritianus) in Lilongwe
+      city, Malawi - importance of woodland for sustainable urban planning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7644015/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-05'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0240434
+    license_evidence: 'discovery: Europe PMC search record PMC7644015 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7578064-development-of-a-holistic-urban-heat-island
+    title: Development of a holistic urban heat island evaluation methodology
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7578064/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-21'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-020-75018-4
+    license_evidence: 'discovery: Europe PMC search record PMC7578064 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7578768-association-of-the-built-environment-with-ch
+    title: Association of the Built Environment With Childhood Psychosocial Stress
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7578768/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-01'
+    document_type: journal-article
+    persistent_id: doi:10.1001/jamanetworkopen.2020.17634
+    license_evidence: 'discovery: Europe PMC search record PMC7578768 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7588892-the-elaboration-of-an-intersectoral-partners
+    title: 'The Elaboration of an Intersectoral Partnership to Perform Health Impact
+      Assessment in Urban Planning: The Experience of Quebec City (Canada)'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7588892/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17207556
+    license_evidence: 'discovery: Europe PMC search record PMC7588892 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7578930-examining-older-adults-perspectives-on-the-b
+    title: Examining Older Adults' Perspectives on the Built Environment and Correlates
+      of Healthy Aging in an American Age-Friendly Community
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7578930/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17197056
+    license_evidence: 'discovery: Europe PMC search record PMC7578930 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7584044-the-use-of-low-cost-unmanned-aerial-vehicles
+    title: The Use of Low-Cost Unmanned Aerial Vehicles in the Process of Building Models
+      for Cultural Tourism, 3D Web and Augmented/Mixed Reality Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7584044/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-23'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20195457
+    license_evidence: 'discovery: Europe PMC search record PMC7584044 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7607375-platform-urbanism-and-the-chinese-smart-city
+    title: 'Platform urbanism and the Chinese smart city: the co-production and territorialisation
+      of Hangzhou City Brain'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7607375/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-03'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10708-020-10320-2
+    license_evidence: 'discovery: Europe PMC search record PMC7607375 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7600694-public-spaces-as-knowledgescapes-understandi
+    title: 'Public Spaces as Knowledgescapes: Understanding the Relationship between
+      the Built Environment and Creative Encounters at Dutch University Campuses an'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7600694/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-12'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17207421
+    license_evidence: 'discovery: Europe PMC search record PMC7600694 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7660965-using-electronic-health-records-for-populati
+    title: 'Using electronic health records for population health sciences: a case study
+      to evaluate the associations between changes in left ventricular ejection'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7660965/fullTextXML
+    source: europepmc
+    license: cc-by-nc
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-28'
+    document_type: journal-article
+    persistent_id: doi:10.1093/jamiaopen/ooaa038
+    license_evidence: 'discovery: Europe PMC search record PMC7660965 (open-access subset),
+      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7608895-urbanization-and-health-the-effects-of-the-b
+    title: 'Urbanization and health: The effects of the built environment on chronic
+      disease risk factors among women in Tanzania'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7608895/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-03'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0241810
+    license_evidence: 'discovery: Europe PMC search record PMC7608895 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7659416-significant-change-in-air-quality-parameters
+    title: 'Significant change in air quality parameters during the year 2020 over 1st
+      smart city of India: Bhubaneswar'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7659416/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-12'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s42452-020-03831-7
+    license_evidence: 'discovery: Europe PMC search record PMC7659416 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7656096-public-opinion-mining-using-natural-language
+    title: Public opinion mining using natural language processing technique for improvisation
+      towards smart city
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7656096/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-11'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10772-020-09766-z
+    license_evidence: 'discovery: Europe PMC search record PMC7656096 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7656894-after-covid-19-urban-design-as-spatial-medic
+    title: 'After Covid-19: urban design as spatial medicine'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7656894/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-11'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC7656894 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7674396-associations-between-built-environment-chara
+    title: 'Associations Between Built Environment Characteristics and Walking in Older
+      Adults in a High-Density City: A Study From a Chinese Megacity'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7674396/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-05'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2020.577140
+    license_evidence: 'discovery: Europe PMC search record PMC7674396 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7662977-federated-learning-in-smart-city-sensing-cha
+    title: 'Federated Learning in Smart City Sensing: Challenges and Opportunities'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7662977/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20216230
+    license_evidence: 'discovery: Europe PMC search record PMC7662977 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7662262-the-moderating-effect-of-distance-on-feature
+    title: The Moderating Effect of Distance on Features of the Built Environment and
+      Active School Transport
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7662262/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17217856
+    license_evidence: 'discovery: Europe PMC search record PMC7662262 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7678484-built-environment-and-the-metropolitan-pande
+    title: 'Built environment and the metropolitan pandemic: Analysis of the COVID-19
+      spread in Hong Kong'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7678484/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-20'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2020.107471
+    license_evidence: 'discovery: Europe PMC search record PMC7678484 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7699239-improving-the-pedestrian-s-perceptions-of-sa
+    title: Improving the Pedestrian's Perceptions of Safety on Street Crossings. Psychological
+      and Neurophysiological Effects of Traffic Lanes, Artificial Lighti
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7699239/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-11-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17228576
+    license_evidence: 'discovery: Europe PMC search record PMC7699239 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7711032-resilient-urban-form-to-pandemics-lessons-fr
+    title: 'Resilient urban form to pandemics: Lessons from COVID-19'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7711032/fullTextXML
+    source: europepmc
+    license: cc-by-nc-sa
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-06-30'
+    document_type: journal-article
+    persistent_id: doi:10.34171/mjiri.34.71
+    license_evidence: 'discovery: Europe PMC search record PMC7711032 (open-access subset),
+      licence field ''cc by-nc-sa''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7729771-active-transport-to-school-and-school-neighb
+    title: Active Transport to School and School Neighbourhood Built Environment across
+      Urbanisation Settings in Otago, New Zealand
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7729771/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-12-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17239013
+    license_evidence: 'discovery: Europe PMC search record PMC7729771 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7731156-city-data-hub-implementation-of-standard-bas
+    title: 'City Data Hub: Implementation of Standard-Based Smart City Data Platform
+      for Interoperability'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7731156/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-12-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20237000
+    license_evidence: 'discovery: Europe PMC search record PMC7731156 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7730892-sociodemographic-and-built-environment-assoc
+    title: 'Sociodemographic and Built Environment Associates of Travel to School by
+      Car among New Zealand Adolescents: Meta-Analysis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7730892/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-12-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17239138
+    license_evidence: 'discovery: Europe PMC search record PMC7730892 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc7778396-distributed-and-scalable-platform-architectu
+    title: 'Distributed and scalable platform architecture for smart cities complex
+      events data collection: Covid19 pandemic use case'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7778396/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-01-02'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12652-020-02852-9
+    license_evidence: 'discovery: Europe PMC search record PMC7778396 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-15'
+  - id: epm-pmc13805387-comparative-experimental-investigation-of-th
+    title: Comparative Experimental Investigation of the Repeated-Impact Behaviour of
+      High-Strength Concrete Slabs Reinforced with Steel, GFRP, and BFRP Bars
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13805387/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224904
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ae49e9875684964f0ff890c3429cc299836f115f53c88909f36c419b442440d3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13805387 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T12:03:35Z'
+  - id: epm-pmc13805580-3d-printed-concrete-reinforcement-technologi
+    title: '3D-Printed Concrete Reinforcement Technologies: A Critical Review and Future
+      Perspectives on the 3DPHT Concept'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13805580/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224823
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=677e21e78d6114a3cfc32e09bd374e950b15040fc6d4860e74e74d31ae7bff82;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13805580 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T12:04:31Z'
+  - id: epm-pmc13805396-effect-of-chiseling-depth-on-aggregate-expos
+    title: Effect of Chiseling Depth on Aggregate Exposure and Interfacial Shear Behavior
+      of New-to-Existing Concrete Interfaces
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13805396/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224926
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=36b5924224ce4d9a487684dafc8a04649113d210ae113ba570e9a4f983fa3098;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13805396 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T12:03:58Z'
+  - id: epm-pmc13806004-pre-wetted-ceramsite-as-a-dual-functional-li
+    title: Pre-Wetted Ceramsite as a Dual-Functional Lightweight Aggregate and Internal
+      Curing Reservoir for Lightweight Ultra-High-Performance Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13806004/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma19224826
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=94441923f9dad83fd64c17935acd5af7aae6804dfde1925809f3ed878e7e6117;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13806004 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T12:06:29Z'
