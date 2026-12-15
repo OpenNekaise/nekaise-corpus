@@ -208749,3 +208749,20 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W596078562
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w3032223539
+    title: 'みちくさ保険物語 画像に見る保険の歴史 034 : 近代建築史上の保険会社 (5) 第二世代の建築家_中山與資平'
+    url: https://hit-u.repo.nii.ac.jp/record/2056315/files/0912001301.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2016-08-08'
+    document_type: other
+    persistent_id: https://openalex.org/W3032223539
+    license_evidence: no licence statement for this copy [copy https://hit-u.repo.nii.ac.jp/record/2056315/files/0912001301.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: acceptedVersion
+    origin_ids: openalex:W3032223539
+    resolution: 'sim1: openalex location; resolution retry'
