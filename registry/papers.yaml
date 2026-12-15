@@ -208766,3 +208766,119 @@ sources:
     selected_version: acceptedVersion
     origin_ids: openalex:W3032223539
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-biocementation-of-a-well-graded-gravelly-soil-
+    title: Biocementation of a Well-Graded Gravelly Soil and Macromechanical Characterization
+    url: https://www.repository.cam.ac.uk/bitstreams/ed44e1fa-46a8-483a-a9ff-f40fc121d6ac/download
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-06-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1061/jggefk.gteng-12091
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.repository.cam.ac.uk/bitstreams/ed44e1fa-46a8-483a-a9ff-f40fc121d6ac/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1061/jggefk.gteng-12091 openalex:W4399294046
+    resolution: 'legacy: openalex location'
+  - id: ope-finite-element-based-geotechnical-risk-analysi
+    title: Finite element-based geotechnical risk analysis for anchor-supported deep
+      excavations
+    url: https://research.chalmers.se/publication/538873/file/538873_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-07-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12517-023-11463-5
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://research.chalmers.se/publication/538873/file/538873_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s12517-023-11463-5 openalex:W4384130929
+    resolution: 'legacy: openalex location'
+  - id: ope-dynamics-of-strength-gain-in-sandy-soil-stabil
+    title: Dynamics of Strength Gain in Sandy Soil Stabilised with Mixed Binders Evaluated
+      by Elastic P-Waves during Compressive Loading
+    url: https://zenodo.org/record/7291289/files/materials-15-07798.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-11-04'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/ma15217798
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/7291289/files/materials-15-07798.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: unstated
+    origin_ids: doi:10.3390/ma15217798 openalex:W4308444196
+    resolution: 'legacy: openalex location'
+  - id: ope-the-dingo-database-of-axial-pile-load-tests-fo
+    title: 'The DINGO database of axial pile load tests for the UK: settlement prediction
+      in fine-grained soils'
+    url: https://ndownloader.figshare.com/files/30806975
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-09-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/17499518.2021.1971249
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ndownloader.figshare.com/files/30806975; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/17499518.2021.1971249 openalex:W3201244189
+    resolution: 'legacy: openalex location'
+  - id: ope-effect-of-soil-permeability-on-soil-structure-
+    title: Effect of soil permeability on soil–structure and structure–soil–structure
+      interaction of low-rise structures
+    url: https://discovery.dundee.ac.uk/ws/files/59317867/AAM_20_P_109_R2.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-03-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/jgeot.20.p.109
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://discovery.dundee.ac.uk/ws/files/59317867/AAM_20_P_109_R2.pdf; version
+      publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1680/jgeot.20.p.109 openalex:W3135947980
+    resolution: 'legacy: openalex location'
+  - id: ope-multi-step-combined-control-technology-for-kar
+    title: Multi-Step Combined Control Technology for Karst and Fissure Water Inrush
+      Disaster During Shield Tunneling in Spring Areas
+    url: https://www.frontiersin.org/articles/10.3389/feart.2021.795457/pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-12-02'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/feart.2021.795457
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/feart.2021.795457/pdf
+      do not transfer to https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.795457/pdf;
+      payload sha256=13e090310fb5a2361af921e0b37e8b857566e20e573d72872c65c98823572f6f;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/feart.2021.795457/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-15",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-15T21:16:28Z'
+    origin_ids: doi:10.3389/feart.2021.795457 openalex:W3215215018
+    resolution: 'legacy: openalex location'
