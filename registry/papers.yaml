@@ -208558,3 +208558,54 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.20670/00000251 openalex:W3091429718
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-24546-81010847-12043748
+    title: '書評 宮本健市郎著『空間と時間の教育史 : アメリカの学校建築と授業時間割からみる』'
+    url: https://da.lib.kobe-u.ac.jp/da/kernel/81010847/81010847.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2019-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.24546/81010847
+    license_evidence: no licence statement for this copy [copy https://da.lib.kobe-u.ac.jp/da/kernel/81010847/81010847.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.24546/81010847 openalex:W2978160755
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-19002-an00257999-69-7-4cf5f941
+    title: 'プロー『田園建築』と『装飾農園』 : 庭園と農業の関係をめぐって'
+    url: https://wakayama-u.repo.nii.ac.jp/record/2003581/files/AN00257999.69.7.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2019-02-01'
+    document_type: article
+    persistent_id: https://doi.org/10.19002/an00257999.69.7
+    license_evidence: no licence statement for this copy [copy https://wakayama-u.repo.nii.ac.jp/record/2003581/files/AN00257999.69.7.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.19002/an00257999.69.7 openalex:W3110931951
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w3083558659
+    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
+    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2018-09-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3083558659
+    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3083558659
+    resolution: 'sim1: openalex location; resolution retry'
