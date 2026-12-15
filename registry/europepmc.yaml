@@ -204262,21 +204262,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-13"}'
     rights_verified_at: '2026-12-14T02:02:14Z'
-  - id: epm-pmc13817547-systematic-review-of-pulmonary-and-cardiovas
-    title: Systematic review of pulmonary and cardiovascular disease among asphalt pavers
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13817547/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2026-11-01'
-    document_type: journal-article
-    persistent_id: doi:10.1093/occmed/kqag063
-    license_evidence: 'discovery: Europe PMC search record PMC13817547 (open-access
-      subset), licence field ''cc by-nc''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13413939-comparison-of-destructive-strength-testing-w
     title: 'Comparison of Destructive Strength Testing with Non-Destructive Ultrasonic
       Pulse Velocity Testing for Waste Marble Aggregate Concrete: An Experimental'
@@ -225586,3 +225571,22 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T15:14:29Z'
+  - id: epm-pmc13817547-systematic-review-of-pulmonary-and-cardiovas
+    title: Systematic review of pulmonary and cardiovascular disease among asphalt pavers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13817547/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2026-11-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/occmed/kqag063
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=66a3b5d9e92867e7969465df6e90df9ec9c62b22ea02b13549c2c6abf122a13b;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC13817547 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-15T15:52:45Z'

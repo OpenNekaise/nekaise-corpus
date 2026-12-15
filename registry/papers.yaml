@@ -207964,25 +207964,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.3390/buildings12010027 openalex:W4206004426
     resolution: 'legacy: openalex location'
-  - id: ope-tendon-stress-evaluation-of-unbonded-post-tens
-    title: Tendon stress evaluation of unbonded post-tensioned concrete segmental bridges
-      with two-variable response surfaces
-    url: http://bura.brunel.ac.uk/bitstream/2438/27018/3/FullText.pdf
-    source: openalex
-    license: cc-by-nc-nd
-    topic: structures_civil
-    format: pdf
-    language: en
-    published_at: '2021-08-17'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.engstruct.2021.112984
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy http://bura.brunel.ac.uk/bitstream/2438/27018/3/FullText.pdf; version submittedVersion;
-      rights restricted]
-    rights_verified_at: '2026-12-15'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.engstruct.2021.112984 openalex:W3195448698
-    resolution: 'legacy: openalex location'
   - id: ope-nonlinear-truss-models-for-strain-based-seismi
     title: Nonlinear truss models for strain‐based seismic evaluation of planar RC walls
     url: https://vtechworks.lib.vt.edu/bitstreams/fabc5855-999f-48d8-a5b3-4b0a902a292c/download
@@ -208609,3 +208590,74 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-social-interactions-for-autonomous-driving-a-r
+    title: 'Social Interactions for Autonomous Driving: A Review and Perspectives'
+    url: https://arxiv.org/pdf/2208.07541
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1561/2300000078
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2208.07541;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1561/2300000078 openalex:W4308044468
+    resolution: 'legacy: openalex location'
+  - id: ope-jax-fem-a-differentiable-gpu-accelerated-3d-fi
+    title: 'JAX-FEM: A differentiable GPU-accelerated 3D finite element solver for automatic
+      inverse design and mechanistic data science'
+    url: https://arxiv.org/pdf/2212.00964
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-05-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cpc.2023.108802
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2212.00964;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cpc.2023.108802 openalex:W4379196907
+    resolution: 'legacy: openalex location'
+  - id: ope-data-driven-topology-optimization-of-spinodoid
+    title: Data-driven topology optimization of spinodoid metamaterials with seamlessly
+      tunable anisotropy
+    url: https://arxiv.org/pdf/2012.15744
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-05-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cma.2021.113894
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2012.15744;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cma.2021.113894 openalex:W3126876084
+    resolution: 'legacy: openalex location'
+  - id: ope-integrating-deep-learning-into-cad-cae-system-
+    title: 'Integrating deep learning into CAD/CAE system: generative design and evaluation
+      of 3D conceptual wheel'
+    url: https://arxiv.org/pdf/2006.02138
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-06-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s00158-021-02953-9
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2006.02138;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s00158-021-02953-9 openalex:W3168464464
+    resolution: 'legacy: openalex location'
