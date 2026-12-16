@@ -3994,19 +3994,6 @@ sources:
     license_evidence: (c) dormakaba, all rights reserved; no explicit download/redistribution/automation
       clause found
     rights_verified_at: '2026-08-28'
-  - id: vnd-velux-uk-fad87790
-    title: 'VELUX UK: 9f87a 4f35c ee478 downloadOriginal — fad87790'
-    url: https://contenthub.velux.com/api/public/content/9f87a-4f35c-ee478_downloadOriginal?v=fad87790
-    source: vendor_velux
-    license: open
-    topic: architecture
-    format: pdf
-    language: en
-    document_type: product-literature
-    license_url: https://www.velux.com/legal-notice
-    license_evidence: reproduction or use of all or part of the material in any form
-      is prohibited other than for personal non-commercial use; no automation clause
-    rights_verified_at: '2026-08-28'
   - id: vnd-velux-uk-7a8d8d9f
     title: 'VELUX UK: product guide 454911 — 7a8d8d9f'
     url: https://contenthub.velux.com/api/public/content/product-guide_454911?v=7a8d8d9f
@@ -23848,3 +23835,16 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
+  - id: vnd-velux-uk-product-guide-454269
+    title: 'VELUX UK: content — product guide 454269'
+    url: https://contenthub.velux.com/api/public/content/product-guide_454269
+    source: vendor_velux
+    license: open
+    topic: architecture
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.velux.com/legal-notice
+    license_evidence: reproduction or use of all or part of the material in any form
+      is prohibited other than for personal non-commercial use; no automation clause
+    rights_verified_at: '2026-08-28'

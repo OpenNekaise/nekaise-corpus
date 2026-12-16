@@ -209874,3 +209874,21 @@ sources:
     rights_verified_at: '2026-12-16T16:23:40Z'
     origin_ids: doi:10.14256/jce.2966.2020 openalex:W3111963358
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-scs-2026-107786-07969c52
+    title: Community thermal energy storage, a cost-effective pathway for the decarbonisation
+      of suburban cooling in Australia
+    url: https://openresearch-repository.anu.edu.au/bitstreams/08978f1e-62b7-4a65-8d96-4170ac8816f1/download
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-08-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2026.107786
+    license_evidence: no licence statement for this copy [copy https://openresearch-repository.anu.edu.au/bitstreams/08978f1e-62b7-4a65-8d96-4170ac8816f1/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2026.107786 openalex:W7172506545
+    resolution: 'sim1: openalex+unpaywall location'
