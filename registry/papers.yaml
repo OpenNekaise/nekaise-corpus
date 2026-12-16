@@ -208769,25 +208769,6 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.3390/ma15217798 openalex:W4308444196
     resolution: 'legacy: openalex location'
-  - id: ope-the-dingo-database-of-axial-pile-load-tests-fo
-    title: 'The DINGO database of axial pile load tests for the UK: settlement prediction
-      in fine-grained soils'
-    url: https://ndownloader.figshare.com/files/30806975
-    source: openalex
-    license: cc-by
-    topic: structures_civil
-    format: pdf
-    language: en
-    published_at: '2021-09-16'
-    document_type: article
-    persistent_id: https://doi.org/10.1080/17499518.2021.1971249
-    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
-      [copy https://ndownloader.figshare.com/files/30806975; version submittedVersion;
-      rights accepted]
-    rights_verified_at: '2026-12-15'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1080/17499518.2021.1971249 openalex:W3201244189
-    resolution: 'legacy: openalex location'
   - id: ope-effect-of-soil-permeability-on-soil-structure-
     title: Effect of soil permeability on soil–structure and structure–soil–structure
       interaction of low-rise structures
