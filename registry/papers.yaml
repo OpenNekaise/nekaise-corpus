@@ -209331,3 +209331,55 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-12-16'
+  - id: oas-w1131031793
+    title: 第2回環境建築・建築設備技能調査(大阪)報告
+    url: https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI30000861&elmid=Body&fname=006.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2015-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W1131031793
+    license_evidence: no licence statement for this copy [copy https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI30000861&elmid=Body&fname=006.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: openalex:W1131031793
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-generating-extreme-preserving-actual-meteorolo
+    title: 'Generating extreme-preserving Actual Meteorological Year weather files (AMYs):
+      an open, quality-controlled method for building performance simulation'
+    url: https://arxiv.org/pdf/2612.18188v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-12-11'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.18188
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.18188 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-16'
+  - id: arx-pollutant-dispersion-in-consecutive-urban-stre
+    title: 'Pollutant Dispersion in Consecutive Urban Street Canyons with Void-Deck
+      Buildings: A Numerical Study'
+    url: https://arxiv.org/pdf/2612.19787v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-12-12'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.19787
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.19787 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-16'

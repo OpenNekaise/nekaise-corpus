@@ -228213,22 +228213,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc10001516-evaluation-of-satisfaction-with-the-built-en
-    title: Evaluation of Satisfaction with the Built Environment of University Buildings
-      under the Epidemic and Its Impact on Student Anxiety
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10001516/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-02-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph20054183
-    license_evidence: 'discovery: Europe PMC search record PMC10001516 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc10024446-walkability-and-urban-built-environments-a-s
     title: Walkability and urban built environments-a systematic review of health impact
       assessments (HIA)
@@ -229052,3 +229036,23 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-16T00:50:57Z'
+  - id: epm-pmc10001516-evaluation-of-satisfaction-with-the-built-en
+    title: Evaluation of Satisfaction with the Built Environment of University Buildings
+      under the Epidemic and Its Impact on Student Anxiety
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10001516/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-02-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph20054183
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=15e2ae5125702fae7a6cca662ca28d806b26aa8ab7b209906a8bdf3f4efdc6de;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10001516 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-16T01:26:46Z'
