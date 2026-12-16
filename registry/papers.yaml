@@ -209655,3 +209655,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.3390/buildings15101731 openalex:W4410517902
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-enbuild-2025-115407-0774de1f
+    title: 'A critical assessment on China’s old neighborhood renovation: Barriers analysis,
+      solutions and future research prospects'
+    url: https://repository.tudelft.nl/file/File_5ac6343a-76ce-4e55-8a58-d68c06be0953
+    source: openalex_ai
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-02-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2025.115407
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_5ac6343a-76ce-4e55-8a58-d68c06be0953;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2025.115407 openalex:W4407196404
+    resolution: 'ai1: openalex+unpaywall location'
