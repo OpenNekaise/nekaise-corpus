@@ -209614,3 +209614,20 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.inffus.2024.102606 openalex:W4399794065
     resolution: 'legacy: openalex location'
+  - id: oas-w423237247
+    title: 〈書評〉大里浩秋・貴志俊彦・孫安石編著 『中国・朝鮮における租界の歴史と建築遺産』（神奈川大学人文学研究叢書27）
+    url: https://kanagawa-u.repo.nii.ac.jp/record/5942/files/06%20%E3%80%88%E6%9B%B8%E8%A9%95%E3%80%89%E5%A4%A7%E9%87%8C%E6%B5%A9%E7%A7%8B%E3%83%BB%E8%B2%B4%E5%BF%97%E4%BF%8A%E5%BD%A6%E3%83%BB%E5%AD%AB%E5%AE%89%E7%9F%B3%E7%B7%A8%E8%91%97%E3%80%80%E3%80%8E%E4%B8%AD%E5%9B%BD%E3%83%BB%E6%9C%9D%E9%AE%AE%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%A7%9F%E7%95%8C%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%81%A8%E5%BB%BA%E7%AF%89%E9%81%BA%E7%94%A3%E3%80%8F%EF%BC%88%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%A4%A7%E5%AD%A6%E4%BA%BA%E6%96%87%E5%AD%A6%E7%A0%94%E7%A9%B6%E5%8F%A2%E6%9B%B827%EF%BC%89.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2011-03-25'
+    document_type: book-review
+    persistent_id: https://openalex.org/W423237247
+    license_evidence: no licence statement for this copy [copy https://kanagawa-u.repo.nii.ac.jp/record/5942/files/06%20%E3%80%88%E6%9B%B8%E8%A9%95%E3%80%89%E5%A4%A7%E9%87%8C%E6%B5%A9%E7%A7%8B%E3%83%BB%E8%B2%B4%E5%BF%97%E4%BF%8A%E5%BD%A6%E3%83%BB%E5%AD%AB%E5%AE%89%E7%9F%B3%E7%B7%A8%E8%91%97%E3%80%80%E3%80%8E%E4%B8%AD%E5%9B%BD%E3%83%BB%E6%9C%9D%E9%AE%AE%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%A7%9F%E7%95%8C%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%81%A8%E5%BB%BA%E7%AF%89%E9%81%BA%E7%94%A3%E3%80%8F%EF%BC%88%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%A4%A7%E5%AD%A6%E4%BA%BA%E6%96%87%E5%AD%A6%E7%A0%94%E7%A9%B6%E5%8F%A2%E6%9B%B827%EF%BC%89.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: openalex:W423237247
+    resolution: 'sim1: openalex location; resolution retry'
