@@ -209673,3 +209673,56 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.enbuild.2025.115407 openalex:W4407196404
     resolution: 'ai1: openalex+unpaywall location'
+  - id: oas-10-5281-zenodo-24976367-3799e340
+    title: Simulation-Based Retrofit and Ventilation Assessment of a 1913 Vienna Apartment
+      Building
+    url: https://zenodo.org/records/24976368/files/DMP_Simulation-Based_Retrofit_and_Ventilation_Assessment_of_a_1913_Vienna_Apartment_Building_20261208-2.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.24976367
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/24976368/files/DMP_Simulation-Based_Retrofit_and_Ventilation_Assessment_of_a_1913_Vienna_Apartment_Building_20261208-2.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-16'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.24976367 openalex:W7248776333
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-enbuild-2026-118513-f2b62e5f
+    title: A PCM-clay board with high thermal energy storage density for passive cooling
+    url: https://ora.ox.ac.uk/objects/uuid:cd0481fe-9421-4a46-a985-10fd4e94d250/files/rz890rx06p
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-11-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2026.118513
+    license_evidence: no licence statement for this copy [copy https://ora.ox.ac.uk/objects/uuid:cd0481fe-9421-4a46-a985-10fd4e94d250/files/rz890rx06p;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2026.118513 openalex:W7233590712
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-w3083558659
+    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
+    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2018-09-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3083558659
+    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3083558659
+    resolution: 'sim1: openalex location; resolution retry'
