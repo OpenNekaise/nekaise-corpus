@@ -209911,3 +209911,78 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1115/1.4070911 openalex:W7124471109
     resolution: 'sim1: openalex location'
+  - id: ope-design-and-characterization-of-a-low-vibration
+    title: Design and characterization of a low-vibration laboratory with cylindrical
+      inertia block geometry
+    url: https://arxiv.org/pdf/2101.06815
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2021-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1063/5.0004964
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2101.06815;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1063/5.0004964 openalex:W3122037504
+    resolution: 'legacy: openalex location'
+  - id: ope-evaluation-of-rice-husk-ash-as-a-partial-repla
+    title: Evaluation of Rice Husk Ash as a Partial Replacement of Cement in Self-Compacting
+      Concrete Using Mix Design
+    url: https://zenodo.org/records/18956326/files/evaluation-of-rice-husk-ash-as-a-partial-replacement-of-cement-in-self-compacting-concrete-using-mix-design-IJERTV9IS070576.pdf
+    source: openalex
+    license: cc-by-nc
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2020-08-01'
+    document_type: article
+    persistent_id: https://doi.org/10.17577/ijertv9is070576
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc
+      [copy https://zenodo.org/records/18956326/files/evaluation-of-rice-husk-ash-as-a-partial-replacement-of-cement-in-self-compacting-concrete-using-mix-design-IJERTV9IS070576.pdf;
+      version unstated; rights restricted]
+    rights_verified_at: '2026-12-16'
+    selected_version: unstated
+    origin_ids: doi:10.17577/ijertv9is070576 openalex:W3046915358
+    resolution: 'legacy: openalex location'
+  - id: ope-analytical-research-on-ferrocement-design-stre
+    title: 'Analytical Research on Ferrocement : Design, Strength and Servicibility
+      Aspects'
+    url: https://zenodo.org/records/21600834/files/667.pdf
+    source: openalex
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2016-02-25'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.21600833
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/21600834/files/667.pdf; version unstated; rights
+      accepted]
+    rights_verified_at: '2026-12-16'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21600833 openalex:W2345029930
+    resolution: 'legacy: openalex location'
+  - id: ope-concepts-and-prototypes-for-flexible-moulds-fo
+    title: Concepts and prototypes for flexible moulds for production of double curved
+      elements
+    url: https://repository.tudelft.nl/file/File_f1edd202-636a-46aa-b379-c198a603def5
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2015-08-16'
+    document_type: article
+    persistent_id: https://openalex.org/W1754251709
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repository.tudelft.nl/file/File_f1edd202-636a-46aa-b379-c198a603def5;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: openalex:W1754251709
+    resolution: 'legacy: openalex location'
