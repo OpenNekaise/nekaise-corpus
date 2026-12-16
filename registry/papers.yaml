@@ -209187,3 +209187,129 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.3390/su12083102 openalex:W3015327337
     resolution: 'legacy: openalex location'
+  - id: ope-an-engineering-approach-to-evaluate-stress-con
+    title: An engineering approach to evaluate stress concentrations at openings in
+      CLT shear walls
+    url: https://repositum.tuwien.at/bitstream/20.500.12708/221914/1/Detter-2025-Engineering%20Structures-vor.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-09-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2025.121249
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repositum.tuwien.at/bitstream/20.500.12708/221914/1/Detter-2025-Engineering%20Structures-vor.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.engstruct.2025.121249 openalex:W4413991388
+    resolution: 'legacy: openalex location'
+  - id: ope-fragility-functions-for-low-damage-post-tensio
+    title: Fragility functions for low‐damage post‐tensioned timber frames
+    url: https://repository.tudelft.nl/file/File_5e711223-3518-4fc8-a2a5-741220ab16c5
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-09-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/eqe.4242
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_5e711223-3518-4fc8-a2a5-741220ab16c5;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1002/eqe.4242 openalex:W4402872776
+    resolution: 'legacy: openalex location'
+  - id: ope-shape-changing-wood-joints-in-crafts-and-indus
+    title: 'Shape-Changing Wood Joints in Crafts and Industry and Their Potential for
+      Building Construction and Wood Culture: State-of-the-Art of Utilizing the Hy'
+    url: https://repository.tudelft.nl/file/File_cba2ddd5-e53e-4d73-966b-ec572acd766d
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-03-07'
+    document_type: article
+    persistent_id: https://doi.org/10.1163/27723194-bja10031
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_cba2ddd5-e53e-4d73-966b-ec572acd766d;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1163/27723194-bja10031 openalex:W4392593485
+    resolution: 'legacy: openalex location'
+  - id: ope-vibration-and-impact-sound-properties-of-hybri
+    title: Vibration and impact sound properties of hybrid steel-timber floor structures
+    url: https://lirias.kuleuven.be/retrieve/703fe253-2a96-4809-a099-53d5d6cdef57
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-02-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1051/aacus/2024001
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://lirias.kuleuven.be/retrieve/703fe253-2a96-4809-a099-53d5d6cdef57;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1051/aacus/2024001 openalex:W4392172654
+    resolution: 'legacy: openalex location'
+  - id: ope-comparison-of-mechanical-properties-according-
+    title: Comparison of mechanical properties according to the structural materials
+      of lumber, GLT, CLT, and Ply-lam CLT
+    url: https://bioresources.cnr.ncsu.edu/wp-content/uploads/2023/08/BioRes_18_4_6971_Yang_CKLK_Mechan_Props_Struc_Lumber_GLT_CLT_Plylam_22757.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-08-16'
+    document_type: article
+    persistent_id: https://doi.org/10.15376/biores.18.4.6971-6985
+    license_evidence: no licence statement for this copy [copy https://bioresources.cnr.ncsu.edu/wp-content/uploads/2023/08/BioRes_18_4_6971_Yang_CKLK_Mechan_Props_Struc_Lumber_GLT_CLT_Plylam_22757.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.15376/biores.18.4.6971-6985 openalex:W4385955536
+    resolution: 'legacy: openalex location'
+  - id: oas-10-1184-r1-6720239-6265dbb8
+    title: Integrated Building Heating, Cooling and Ventilation Control
+    url: http://repository.cmu.edu/dissertations/4
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: dissertation
+    persistent_id: https://doi.org/10.1184/r1/6720239
+    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-15025-00000115-2477b978
+    title: 近年の住宅建築における立面の資料整理―「新建築住宅特集」を資料として―
+    url: https://scu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=134&item_no=1&attribute_id=22&file_no=1
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2015-06-30'
+    document_type: article
+    persistent_id: https://doi.org/10.15025/00000115
+    license_evidence: no licence statement for this copy [copy https://scu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=134&item_no=1&attribute_id=22&file_no=1;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-15'
+    selected_version: publishedVersion
+    origin_ids: doi:10.15025/00000115 openalex:W2182735238
+    resolution: 'sim1: openalex location; resolution retry'
