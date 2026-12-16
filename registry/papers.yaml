@@ -209487,3 +209487,77 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-12-16'
+  - id: ope-conceptual-risk-pathway-model-for-lifting-and-
+    title: Conceptual Risk Pathway Model for Lifting and Rigging Operations in Heavy
+      Industrial Construction
+    url: https://zenodo.org/records/21746093/files/GISRRJ2256237.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-09-01'
+    document_type: article
+    persistent_id: https://doi.org/10.32628/gisrrj2256237
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/21746093/files/GISRRJ2256237.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-16'
+    selected_version: unstated
+    origin_ids: doi:10.32628/gisrrj2256237 openalex:W7131275638
+    resolution: 'legacy: openalex location'
+  - id: ope-quantifying-community-resilience-based-on-fluc
+    title: Quantifying community resilience based on fluctuations in visits to points-of-interest
+      derived from digital trace data
+    url: https://arxiv.org/pdf/2011.07440
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-04-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1098/rsif.2021.0158
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2011.07440;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1098/rsif.2021.0158 openalex:W3157786111
+    resolution: 'legacy: openalex location'
+  - id: ope-integration-of-insar-and-gpr-techniques-for-mo
+    title: Integration of InSAR and GPR techniques for monitoring transition areas in
+      railway bridges
+    url: https://repository.uwl.ac.uk/id/eprint/6944/1/Tosti_etal_NDT%26E_Int._2020_Integration_of_InSAR_and_GPR_techniques_for_monitoring_transition_areas_in_railway_bridges.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2020-05-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ndteint.2020.102291
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://repository.uwl.ac.uk/id/eprint/6944/1/Tosti_etal_NDT%26E_Int._2020_Integration_of_InSAR_and_GPR_techniques_for_monitoring_transition_areas_in_railway_bridges.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.ndteint.2020.102291 openalex:W3022355161
+    resolution: 'legacy: openalex location'
+  - id: ope-reliability-analysis-and-updating-of-deteriora
+    title: Reliability analysis and updating of deteriorating systems with subset simulation
+    url: https://backend.orbit.dtu.dk/ws/files/143521306/schneider_thoens_straub_manuscript_system_reliability_updating_with_subs.._.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2016-10-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.strusafe.2016.09.002
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://backend.orbit.dtu.dk/ws/files/143521306/schneider_thoens_straub_manuscript_system_reliability_updating_with_subs.._.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.strusafe.2016.09.002 openalex:W2532340973
+    resolution: 'legacy: openalex location'
