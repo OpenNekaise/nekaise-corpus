@@ -208662,24 +208662,6 @@ sources:
     selected_version: unstated
     origin_ids: openalex:W3126299822
     resolution: 'sim1: openalex location'
-  - id: oas-w2580439663
-    title: Modeling of a Novel Low-Exergy System for Office Buildings with Modelica
-    url: https://vbn.aau.dk/files/233778812/paper_144.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2016-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2580439663
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://vbn.aau.dk/files/233778812/paper_144.pdf; version publishedVersion;
-      rights unknown]
-    rights_verified_at: '2026-12-15'
-    selected_version: publishedVersion
-    origin_ids: openalex:W2580439663
-    resolution: 'sim1: openalex location'
   - id: oas-w3174645903
     title: '建築と庭園の結びつきの視点 : 森蘊と堀口捨己・西澤文隆の桂離宮意匠論'
     url: https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf
@@ -209596,3 +209578,58 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W892710219
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-third-party-logistics-in-construction-the-case
+    title: 'Third-party logistics in construction: the case of a large hospital project'
+    url: https://kth.diva-portal.org/smash/get/diva2:1253156/FULLTEXT01
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2016-03-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/01446193.2016.1186809
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://kth.diva-portal.org/smash/get/diva2:1253156/FULLTEXT01; version
+      submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/01446193.2016.1186809 openalex:W2416850798
+    resolution: 'legacy: openalex location'
+  - id: ope-urban-and-river-flooding-comparison-of-flood-r
+    title: 'Urban and river flooding: Comparison of flood risk management approaches
+      in the UK and China and an assessment of future knowledge needs'
+    url: https://pure.coventry.ac.uk/ws/files/27574361/Binder1.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2019-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.wse.2019.12.004
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://pure.coventry.ac.uk/ws/files/27574361/Binder1.pdf; version publishedVersion;
+      rights restricted]
+    rights_verified_at: '2026-12-16'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.wse.2019.12.004 openalex:W2996682326
+    resolution: 'legacy: openalex location'
+  - id: ope-deep-learning-for-cross-domain-data-fusion-in-
+    title: 'Deep learning for cross-domain data fusion in urban computing: Taxonomy,
+      advances, and outlook'
+    url: https://arxiv.org/pdf/2402.19348
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2024-08-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.inffus.2024.102606
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2402.19348;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.inffus.2024.102606 openalex:W4399794065
+    resolution: 'legacy: openalex location'
