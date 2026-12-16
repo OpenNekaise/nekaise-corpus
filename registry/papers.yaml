@@ -209003,24 +209003,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.jsv.2015.06.026 openalex:W762042731
     resolution: 'legacy: openalex location'
-  - id: ope-beyond-hydrogeologic-evidence-challenging-the-
-    title: 'Beyond hydrogeologic evidence: challenging the current assumptions about
-      salinity processes in the Corangamite region, Australia'
-    url: https://researchonline.federation.edu.au/vital/access/services/Download/vital:219/SOURCE1
-    source: openalex
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: en
-    published_at: '2008-05-29'
-    document_type: article
-    persistent_id: https://doi.org/10.1007/s10040-008-0313-2
-    license_evidence: no licence statement for this copy [copy https://researchonline.federation.edu.au/vital/access/services/Download/vital:219/SOURCE1;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-15'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1007/s10040-008-0313-2 openalex:W1623011319
-    resolution: 'legacy: openalex location'
   - id: ope-numerical-analysis-of-solar-chimney-power-plan
     title: Numerical analysis of solar chimney power plant integrated with CH4 photocatalytic
       reactors for fighting global warming under ambient crosswind
@@ -209631,3 +209613,43 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W423237247
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-the-impact-of-environmental-regulations-on-urb
+    title: 'The impact of environmental regulations on urban Green innovation efficiency:
+      The case of Xi''an'
+    url: https://eprints.qut.edu.au/198127/1/56883013.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2020-03-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2020.102123
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.qut.edu.au/198127/1/56883013.pdf; version submittedVersion;
+      rights restricted]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2020.102123 openalex:W3010135068
+    resolution: 'legacy: openalex location'
+  - id: ope-clay-calcination-technology-state-of-the-art-r
+    title: 'Clay calcination technology: state-of-the-art review by the RILEM TC 282-CCL'
+    url: https://infoscience.epfl.ch/bitstreams/1dbfacc9-990a-4f80-896e-f50240948d87/download
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2021-12-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1617/s11527-021-01807-6
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/1dbfacc9-990a-4f80-896e-f50240948d87/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/16/42/56/164256789301344792777725377418394888953?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22s11527-021-01807-6.pdf%22%3B+filename*%3DUTF-8%27%27s11527-021-01807-6.pdf&Expires=1797426457&Signature=XNt7jf9nfP0b16tuTXVlUHIm2WDwJSd0OQs-U4x4rbGEzeAhjx~G1vG6xpftxkFgfxCKZirY1unqu2iDgY59If4U~4p4FGodj7QRPiq-Ud8KpZQ5ItVobtFkucpHA0F5iiVveN6RaIHYXXzNPjuDumQ-4ttb992JhaEhyVFawR4cJoQZ4vQtRY8fAiXCmst5bgrN6t2KV6Okv7B90x3HWKkWH6jluLli-oe5XYvzjUeSBYKVcoX5RVZJyweaCUTrwXGs01YmyS9j9XNvA5RpkfsK4ZwzT6sOvB4uFofhjdMUcd-S1MD9f3L1nsVb4~WhrpCXGAia8KzxIunQVuPTag__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=1e1cda2feaec9b09ffbc553f4f45a535ca5db36afc88f588671350a315a636d8;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://infoscience.epfl.ch/bitstreams/1dbfacc9-990a-4f80-896e-f50240948d87/download;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-16",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-16T13:05:38Z'
+    origin_ids: doi:10.1617/s11527-021-01807-6 openalex:W4200622450
+    resolution: 'legacy: openalex location'

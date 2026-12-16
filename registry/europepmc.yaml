@@ -232116,34 +232116,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc11860746-natural-soundscapes-urban-design-and-psychol
-    title: Natural soundscapes, urban design and psychological well-being
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11860746/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-08-27'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC11860746 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc11860895-embodied-cognition-and-urban-design-thoughts
-    title: 'Embodied cognition and urban design: Thoughts through epigenetic advances'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11860895/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-08-27'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC11860895 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc11958255-608-geomapping-and-spatial-analysis-to-exami
     title: 608 Geomapping and Spatial Analysis to Examine Socioeconomics, the Built
       Environment, and House Fires
@@ -233748,3 +233720,21 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T12:28:03Z'
+  - id: epm-pmc11860746-natural-soundscapes-urban-design-and-psychol
+    title: Natural soundscapes, urban design and psychological well-being
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11860746/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-08-27'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6a13d056c0a8db53710924fdb84309b0f45b9d3b213d3b28c33e7b032caca274;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11860746 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T13:05:45Z'
