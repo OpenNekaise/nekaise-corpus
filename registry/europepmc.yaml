@@ -232116,38 +232116,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc12403373-occupants-and-surface-types-drive-microbial
-    title: Occupants and surface types drive microbial dynamics in controlled indoor
-      environments
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12403373/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s40793-025-00775-6
-    license_evidence: 'discovery: Europe PMC search record PMC12403373 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12460395-does-new-infrastructure-improve-public-healt
-    title: Does new infrastructure improve public health? Evidence from smart city pilot
-      program in China
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12460395/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-09-11'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2025.1655119
-    license_evidence: 'discovery: Europe PMC search record PMC12460395 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc11061683-manganese-dioxide-coated-biocarbon-for-integ
     title: Manganese dioxide-coated biocarbon for integrated adsorption-photocatalytic
       degradation of formaldehyde in indoor conditions
@@ -232691,38 +232659,6 @@ sources:
       subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
       own <license> statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc12480447-travel-efficiency-in-urban-space-the-role-of
-    title: 'Travel efficiency in urban space: the role of built environment in shaping
-      excess travel distance across transport modes'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12480447/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-09-29'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-17878-2
-    license_evidence: 'discovery: Europe PMC search record PMC12480447 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12491397-privacy-preserving-communication-in-smart-ci
-    title: Privacy-preserving communication in smart city transportation using elliptic
-      curve cryptography
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12491397/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-10-02'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-16810-y
-    license_evidence: 'discovery: Europe PMC search record PMC12491397 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12513986-towards-a-digital-twin-for-smart-resilient-c
     title: 'Towards a digital twin for smart resilient cities: real-time fire and smoke
       tracking and prediction platform for community awareness (FireCom)'
@@ -232835,22 +232771,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc12514217-place-attachment-and-walkability-and-their-a
-    title: Place attachment and walkability and their associations with walking in urban
-      neighbourhoods
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12514217/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-10-10'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-19319-6
-    license_evidence: 'discovery: Europe PMC search record PMC12514217 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc7116544-understanding-the-role-of-standards-in-the-n
     title: Understanding the Role of Standards in the Negotiation of a Healthy Built
       Environment
@@ -232866,21 +232786,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7116544 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12416635-city-wide-built-environment-sars-cov-2-detec
-    title: City-wide built environment SARS-CoV-2 detection for COVID-19 surveillance
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12416635/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-09-08'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pgph.0004306
-    license_evidence: 'discovery: Europe PMC search record PMC12416635 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc7616649-commentary-a-road-map-for-future-data-driven
     title: 'Commentary: A road map for future data-driven urban planning and environmental
@@ -233627,70 +233532,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T13:05:45Z'
-  - id: epm-pmc12378381-hybrid-bayesian-deep-learning-model-for-pred
-    title: Hybrid Bayesian deep learning model for predicting urban heat island intensity
-      in African cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12378381/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-25'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-13492-4
-    license_evidence: 'discovery: Europe PMC search record PMC12378381 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12443759-analysis-of-technology-acceptance-and-planne
-    title: Analysis of technology acceptance and planned behavior of using shared E-biked
-      to support the sustainable transportation development goal in smart cit
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12443759/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-09-04'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpsyg.2025.1551522
-    license_evidence: 'discovery: Europe PMC search record PMC12443759 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12354602-exploring-the-influence-factors-and-operatin
-    title: 'Exploring the influence factors and operating mechanisms of age-friendly
-      communities in urban fringe areas from the resilience perspective: a case stu'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12354602/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2025.1624641
-    license_evidence: 'discovery: Europe PMC search record PMC12354602 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12379020-integrating-behavioral-science-into-urban-pl
-    title: 'Integrating behavioral science into urban planning: a framework for human-centered
-      spatial design'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12379020/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-12'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpsyg.2025.1632523
-    license_evidence: 'discovery: Europe PMC search record PMC12379020 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12365082-integrating-land-use-simulation-and-carbon-a
     title: Integrating land use simulation and carbon assessment for sustainable urban
       planning in Fuzhou metropolitan area using PLUS and InVEST models
@@ -234660,22 +234501,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T16:24:19Z'
-  - id: epm-pmc12395951-social-disparities-in-exposures-to-neighbour
-    title: Social disparities in exposures to neighbourhood obesogenic built environments
-      in Czechia
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12395951/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.1093/pubmed/fdaf065
-    license_evidence: 'discovery: Europe PMC search record PMC12395951 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12448365-exploring-the-relationship-between-built-env
     title: 'Exploring the relationship between built environment and multidimensional
       street market vitality: Insights from urban villages in Shenzhen using multi'
@@ -234801,22 +234626,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7616758 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12394559-geospatial-analysis-of-vegetation-and-land-s
-    title: Geospatial analysis of vegetation and land surface temperature for urban
-      heat island mitigation in Hawassa City, Ethiopia
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12394559/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-28'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-17014-0
-    license_evidence: 'discovery: Europe PMC search record PMC12394559 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc12293611-a-systematic-review-of-the-bibliometrics-and
     title: A Systematic Review of the Bibliometrics and Methodological Research Used
@@ -235127,37 +234936,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-16T18:13:51Z'
-  - id: epm-pmc12365147-the-impact-of-objective-urban-features-on-pe
-    title: The impact of objective urban features on perception of neighbourhood environments
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12365147/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-19'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-025-16108-z
-    license_evidence: 'discovery: Europe PMC search record PMC12365147 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12396097-mapping-the-mismatch-between-building-and-po
-    title: 'Mapping the mismatch between building and population growth: A global study
-      of 1,700 cities'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12396097/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-05'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.isci.2025.113289
-    license_evidence: 'discovery: Europe PMC search record PMC12396097 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12453809-multi-objective-optimization-for-smart-citie
     title: 'Multi-objective optimization for smart cities: a systematic review of algorithms,
       challenges, and future directions'
@@ -235419,38 +235197,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc12392316-built-environment-and-residential-blocks-car
-    title: 'Built environment and residential blocks carbon emissions: a study using
-      advanced metering infrastructure data'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12392316/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-14'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2025.1645402
-    license_evidence: 'discovery: Europe PMC search record PMC12392316 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12376471-impact-of-urban-heat-island-effect-on-dengue
-    title: 'Impact of urban heat island effect on dengue incidence: a remote sensing
-      approach using thermal and high-resolution optical imagery'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12376471/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-25'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-025-23763-4
-    license_evidence: 'discovery: Europe PMC search record PMC12376471 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12562349-biophilic-design-and-restorative-effects-a-n
     title: 'Biophilic Design and Restorative Effects: A Neuropsychological Study of
       Healthy Indoor Workspaces in Urban Contexts'
@@ -235479,22 +235225,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1088/1748-9326/ae09bc
     license_evidence: 'discovery: Europe PMC search record PMC12560947 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc12390479-a-data-driven-framework-for-digital-transfor
-    title: 'A Data-Driven Framework for Digital Transformation in Smart Cities: Integrating
-      AI, Dashboards, and IoT Readiness'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12390479/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-08-20'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s25165179
-    license_evidence: 'discovery: Europe PMC search record PMC12390479 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-16'
@@ -236454,3 +236184,352 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T20:25:58Z'
+  - id: epm-pmc12403373-occupants-and-surface-types-drive-microbial
+    title: Occupants and surface types drive microbial dynamics in controlled indoor
+      environments
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12403373/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s40793-025-00775-6
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=0915926bdd430dc6fa36579f74d05033fcf39d483c3b2c04c0a9d18e7343d002;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12403373 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:12:42Z'
+  - id: epm-pmc12460395-does-new-infrastructure-improve-public-healt
+    title: Does new infrastructure improve public health? Evidence from smart city pilot
+      program in China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12460395/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-09-11'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2025.1655119
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=74547ce23ac975912822441024e86595cdd775059da7f33eb0fc4c787e7c388e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12460395 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:15:05Z'
+  - id: epm-pmc12480447-travel-efficiency-in-urban-space-the-role-of
+    title: 'Travel efficiency in urban space: the role of built environment in shaping
+      excess travel distance across transport modes'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12480447/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-09-29'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-17878-2
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0177bccc3171e7886ebee4f28e36a980983b39330184e6901c89a90e6daeb129;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12480447 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:16:03Z'
+  - id: epm-pmc12491397-privacy-preserving-communication-in-smart-ci
+    title: Privacy-preserving communication in smart city transportation using elliptic
+      curve cryptography
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12491397/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-10-02'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-16810-y
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=203df49d6388a0b3c8c60d7e4b74572ed482424eb1288f5d228668117b7b64fb;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12491397 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:16:30Z'
+  - id: epm-pmc12514217-place-attachment-and-walkability-and-their-a
+    title: Place attachment and walkability and their associations with walking in urban
+      neighbourhoods
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12514217/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-10-10'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-19319-6
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=55b9c3f1fa30d488002681ef5ca83517bf28cc1be4c3ef6331602e5443a98888;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12514217 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:17:33Z'
+  - id: epm-pmc12416635-city-wide-built-environment-sars-cov-2-detec
+    title: City-wide built environment SARS-CoV-2 detection for COVID-19 surveillance
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12416635/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-09-08'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pgph.0004306
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f7f18157c2e41e45cf2df0d1e64a3402b47e2089aeeb4657cbcd62d6a2d2bffe;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12416635 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:13:04Z'
+  - id: epm-pmc12378381-hybrid-bayesian-deep-learning-model-for-pred
+    title: Hybrid Bayesian deep learning model for predicting urban heat island intensity
+      in African cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12378381/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-25'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-13492-4
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=fda15d16f9638559777b35e3df22316235ba3cef79b03f7f49685fe6b8a48962;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12378381 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:10:24Z'
+  - id: epm-pmc12443759-analysis-of-technology-acceptance-and-planne
+    title: Analysis of technology acceptance and planned behavior of using shared E-biked
+      to support the sustainable transportation development goal in smart cit
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12443759/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-09-04'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2025.1551522
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=002a58e898e09ce4d8fb3d0482bcb27fb80435f290597e89541a3b3ad6a7acd2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12443759 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:13:14Z'
+  - id: epm-pmc12354602-exploring-the-influence-factors-and-operatin
+    title: 'Exploring the influence factors and operating mechanisms of age-friendly
+      communities in urban fringe areas from the resilience perspective: a case stu'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12354602/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2025.1624641
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=cc210c615b1886ce73c80f6712bbf1f9a5b220b5d6d1687a86857183ae94a842;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12354602 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:08:21Z'
+  - id: epm-pmc12379020-integrating-behavioral-science-into-urban-pl
+    title: 'Integrating behavioral science into urban planning: a framework for human-centered
+      spatial design'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12379020/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-12'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpsyg.2025.1632523
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a93eb7fcfbb2d9aaf188d2dfebd1f578098ad1636a6beb0ce15b85ac102dc7cf;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12379020 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:10:47Z'
+  - id: epm-pmc12395951-social-disparities-in-exposures-to-neighbour
+    title: Social disparities in exposures to neighbourhood obesogenic built environments
+      in Czechia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12395951/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/pubmed/fdaf065
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=49c5443c6aea2bdecce9e1122ccd0b456ad365595b1b29ae00fb1737b63bfc72;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12395951 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:12:13Z'
+  - id: epm-pmc12394559-geospatial-analysis-of-vegetation-and-land-s
+    title: Geospatial analysis of vegetation and land surface temperature for urban
+      heat island mitigation in Hawassa City, Ethiopia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12394559/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-17014-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1a667f3f354283097dad3d3fc8099faf8231dbb8d1316181f60c934b8075afe6;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12394559 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:11:45Z'
+  - id: epm-pmc12365147-the-impact-of-objective-urban-features-on-pe
+    title: The impact of objective urban features on perception of neighbourhood environments
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12365147/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-19'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-025-16108-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=90a5a0751087883bd3879b57810b74f5a4c49ae1af987856fcd8b919fdfba0b7;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12365147 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:09:32Z'
+  - id: epm-pmc12396097-mapping-the-mismatch-between-building-and-po
+    title: 'Mapping the mismatch between building and population growth: A global study
+      of 1,700 cities'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12396097/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.isci.2025.113289
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=913697a2be7988d9e812d46d30d81ece2b0bcfb7275880e5fe350f72cf1bc7c5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12396097 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:12:29Z'
+  - id: epm-pmc12392316-built-environment-and-residential-blocks-car
+    title: 'Built environment and residential blocks carbon emissions: a study using
+      advanced metering infrastructure data'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12392316/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-14'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2025.1645402
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=70d79d56a7768933f65e465db1d9d9bb66eaa45abe67fde99cb2237cd11a899a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12392316 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:11:27Z'
+  - id: epm-pmc12376471-impact-of-urban-heat-island-effect-on-dengue
+    title: 'Impact of urban heat island effect on dengue incidence: a remote sensing
+      approach using thermal and high-resolution optical imagery'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12376471/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-25'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-025-23763-4
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=3bfb17c6768ac6d8a0b55235250c17a85be61a6305ac655a5bde3827a97b7db4;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC12376471 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:09:59Z'
+  - id: epm-pmc12390479-a-data-driven-framework-for-digital-transfor
+    title: 'A Data-Driven Framework for Digital Transformation in Smart Cities: Integrating
+      AI, Dashboards, and IoT Readiness'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12390479/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2025-08-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s25165179
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=00b4e1f51e855948e57f03af5d17302d1a80e46e7e78dedb2e74e95d6140f6f3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC12390479 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T21:11:18Z'
