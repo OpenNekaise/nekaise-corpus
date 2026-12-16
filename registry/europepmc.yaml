@@ -228478,22 +228478,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-15T23:59:13Z'
-  - id: epm-pmc10666637-heterogeneous-influence-of-neighborhood-feat
-    title: 'Heterogeneous influence of neighborhood features on community satisfaction:
-      a comparative study in Beijing''s urban and suburban communities'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10666637/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-11-09'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2023.1288868
-    license_evidence: 'discovery: Europe PMC search record PMC10666637 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc10958354-smart-cities-and-innovative-urban-management
     title: 'Smart cities and innovative urban management: Perspectives of integrated
       technological solutions in urban environments'
@@ -230265,3 +230249,24 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T03:27:54Z'
+  - id: epm-pmc10666637-heterogeneous-influence-of-neighborhood-feat
+    title: 'Heterogeneous influence of neighborhood features on community satisfaction:
+      a comparative study in Beijing''s urban and suburban communities'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10666637/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-11-09'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2023.1288868
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=81737d47a3e7f7bf821fb9fca7ffb1fcd409ec256394718a32032cbba0bcdfd0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10666637 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T04:06:02Z'
