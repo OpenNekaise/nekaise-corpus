@@ -228478,22 +228478,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-15T23:59:13Z'
-  - id: epm-pmc10470114-revealing-the-impact-of-built-environment-ai
-    title: 'Revealing the impact of built environment, air pollution and housing price
-      on health inequality: an empirical analysis of Nanjing, China'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10470114/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-08-17'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2023.1153021
-    license_evidence: 'discovery: Europe PMC search record PMC10470114 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc10666637-heterogeneous-influence-of-neighborhood-feat
     title: 'Heterogeneous influence of neighborhood features on community satisfaction:
       a comparative study in Beijing''s urban and suburban communities'
@@ -228507,102 +228491,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3389/fpubh.2023.1288868
     license_evidence: 'discovery: Europe PMC search record PMC10666637 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc10690611-advancing-application-of-satellite-remote-se
-    title: Advancing application of satellite remote sensing technologies for linking
-      atmospheric and built environment to health
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10690611/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-11-15'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2023.1270033
-    license_evidence: 'discovery: Europe PMC search record PMC10690611 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc10707587-evaluation-of-the-qos-policy-model-of-an-ord
-    title: Evaluation of the QoS policy model of an ordinary 5G smart city cluster with
-      predominant URLLC and eMBB traffic
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10707587/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-12-08'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0295252
-    license_evidence: 'discovery: Europe PMC search record PMC10707587 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc10714453-a-systematic-review-on-the-relationship-betw
-    title: A systematic review on the relationship between the built environment and
-      children's quality of life
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10714453/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-12-11'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-023-17388-8
-    license_evidence: 'discovery: Europe PMC search record PMC10714453 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc10708828-towards-semantic-smart-cities-a-study-on-the
-    title: 'Towards Semantic Smart Cities: A Study on the Conceptualization and Implementation
-      of Semantic Context Inference Systems'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10708828/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-11-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s23239392
-    license_evidence: 'discovery: Europe PMC search record PMC10708828 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc10731228-machine-learning-based-assessment-and-simula
-    title: Machine learning-based assessment and simulation of land use modification
-      effects on seasonal and annual land surface temperature variations
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10731228/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-11-29'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2023.e23043
-    license_evidence: 'discovery: Europe PMC search record PMC10731228 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc10770034-climatic-comparison-of-surface-urban-heat-is
-    title: Climatic comparison of surface urban heat island using satellite remote sensing
-      in Tehran and suburbs
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10770034/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-01-05'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-023-50757-2
-    license_evidence: 'discovery: Europe PMC search record PMC10770034 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-16'
@@ -229468,3 +229356,524 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T02:07:07Z'
+  - id: epm-pmc6193304-daylight-exposure-modulates-bacterial-commun
+    title: Daylight exposure modulates bacterial communities associated with household
+      dust
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6193304/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-10-18'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s40168-018-0559-4
+    license_evidence: 'discovery: Europe PMC search record PMC6193304 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11266779-ground-urban-heat-island-strengthening-the-c
+    title: 'Ground Urban Heat Island: Strengthening the Connection Between Spaceborne
+      Thermal Observations and Urban Heat Risk Management'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11266779/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-24'
+    document_type: journal-article
+    persistent_id: doi:10.1029/2024gh001114
+    license_evidence: 'discovery: Europe PMC search record PMC11266779 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc6393488-man-made-microbial-resistances-in-built-envi
+    title: Man-made microbial resistances in built environments
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6393488/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-02-27'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41467-019-08864-0
+    license_evidence: 'discovery: Europe PMC search record PMC6393488 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11269843-comprehensive-spatiotemporal-evaluation-of-u
+    title: Comprehensive spatiotemporal evaluation of urban growth, surface urban heat
+      island, and urban thermal conditions on Java island of Indonesia and impli
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11269843/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-06-27'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2024.e33708
+    license_evidence: 'discovery: Europe PMC search record PMC11269843 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11268652-developing-a-transit-desert-interactive-dash
+    title: 'Developing a transit desert interactive dashboard: Supervised modeling for
+      forecasting transit deserts'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11268652/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-24'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0306782
+    license_evidence: 'discovery: Europe PMC search record PMC11268652 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11281947-promoting-active-mobility-in-old-age-through
+    title: '[Promoting active mobility in old age through urban design]'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11281947/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: de
+    published_at: '2024-07-10'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s00103-024-03922-5
+    license_evidence: 'discovery: Europe PMC search record PMC11281947 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11276901-is-having-urban-green-space-in-the-neighborh
+    title: Is Having Urban Green Space in the Neighborhood Enough to Make a Difference?
+      Insights for Healthier City Design
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11276901/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph21070937
+    license_evidence: 'discovery: Europe PMC search record PMC11276901 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11276721-built-environment-and-gender-based-vulnerabi
+    title: Built Environment and Gender-Based Vulnerability as Key Drivers of Food Insecurity
+      in Allegheny County
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11276721/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph21070906
+    license_evidence: 'discovery: Europe PMC search record PMC11276721 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11282212-improving-real-time-object-detection-in-inte
+    title: Improving real-time object detection in Internet-of-Things smart city traffic
+      with YOLOv8-DSAF method
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11282212/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-26'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-024-68115-1
+    license_evidence: 'discovery: Europe PMC search record PMC11282212 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7262970-impact-of-dna-extraction-method-on-variation
+    title: Impact of DNA Extraction Method on Variation in Human and Built Environment
+      Microbial Community and Functional Profiles Assessed by Shotgun Metagenomi
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7262970/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-05-25'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fmicb.2020.00953
+    license_evidence: 'discovery: Europe PMC search record PMC7262970 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11285763-analysis-of-direct-traffic-at-the-transport
+    title: Analysis of direct traffic at the transport protocol level in the WiMax-1/2
+      cluster oriented to offload the smart city's wireless ecosystem
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11285763/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-03'
+    document_type: journal-article
+    persistent_id: doi:10.1098/rsos.240206
+    license_evidence: 'discovery: Europe PMC search record PMC11285763 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc11290616-waste-management-2-0-leveraging-internet-of
+    title: Waste management 2.0 leveraging internet of things for an efficient and eco-friendly
+      smart city solution
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11290616/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-31'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0307608
+    license_evidence: 'discovery: Europe PMC search record PMC11290616 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7592187-mapping-green-infrastructure-and-socioeconom
+    title: 'Mapping green infrastructure and socioeconomic indicators as a public management
+      tool: the case of the municipalities of Andalusia (Spain)'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7592187/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-28'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12302-020-00418-2
+    license_evidence: 'discovery: Europe PMC search record PMC7592187 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7448966-segmenting-areas-of-potential-contamination
+    title: Segmenting areas of potential contamination for adaptive robotic disinfection
+      in built environments
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7448966/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-08-26'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2020.107226
+    license_evidence: 'discovery: Europe PMC search record PMC7448966 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7233655-measuring-hospital-qualities-a-preliminary-i
+    title: Measuring hospital qualities. A preliminary investigation on Health Impact
+      Assessment possibilities for evaluating complex buildings
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7233655/fullTextXML
+    source: europepmc
+    license: cc-by-nc-sa
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-09-13'
+    document_type: journal-article
+    persistent_id: doi:10.23750/abm.v90i9-s.8713
+    license_evidence: 'discovery: Europe PMC search record PMC7233655 (open-access subset),
+      licence field ''cc by-nc-sa''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7990966-younger-north-americans-are-exposed-to-more
+    title: Younger North Americans are exposed to more radon gas due to occupancy biases
+      within the residential built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7990966/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-03-24'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-021-86096-3
+    license_evidence: 'discovery: Europe PMC search record PMC7990966 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7828419-urban-lighting-research-transdisciplinary-fr
+    title: Urban Lighting Research Transdisciplinary Framework-A Collaborative Process
+      with Lighting Professionals
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7828419/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-01-13'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18020624
+    license_evidence: 'discovery: Europe PMC search record PMC7828419 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc8125721-mixed-assessment-of-virtual-serious-games-ap
+    title: Mixed Assessment of Virtual Serious Games Applied in Architectural and Urban
+      Design Education
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125721/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-04-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21093102
+    license_evidence: 'discovery: Europe PMC search record PMC8125721 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc9942622-decentralizing-online-food-delivery-services
+    title: 'Decentralizing Online Food Delivery Services: A Blockchain and IoT Model
+      for Smart Cities'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9942622/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-02-20'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11036-023-02119-5
+    license_evidence: 'discovery: Europe PMC search record PMC9942622 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc8390026-on-the-potential-of-augmented-and-virtual-re
+    title: '[On the Potential of Augmented and Virtual Reality for the Digital Participation
+      of Citizens in Construction and Urban Planning]'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8390026/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: de
+    published_at: '2021-08-26'
+    document_type: journal-article
+    persistent_id: doi:10.1365/s40702-021-00772-6
+    license_evidence: 'discovery: Europe PMC search record PMC8390026 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc7172674-urban-planning-of-the-endoplasmic-reticulum
+    title: 'Urban planning of the endoplasmic reticulum (ER): how diverse mechanisms
+      segregate the many functions of the ER'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7172674/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2011-07-02'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.bbamcr.2011.06.011
+    license_evidence: 'discovery: Europe PMC search record PMC7172674 is in the open-access
+      subset but states no licence'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc8616577-chronicles-from-the-new-normal-urban-plannin
+    title: 'Chronicles from the new normal: Urban planning, mobility and land-use management
+      in the face of the COVID-19 crisis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8616577/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-11-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.trip.2021.100503
+    license_evidence: 'discovery: Europe PMC search record PMC8616577 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc8834822-spatial-differences-in-the-effect-of-communi
+    title: 'Spatial Differences in the Effect of Communities'' Built Environment on
+      Residents'' Health: A Case Study in Wuhan, China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8834822/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-01-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph19031392
+    license_evidence: 'discovery: Europe PMC search record PMC8834822 (open-access subset),
+      licence field ''cc by''; the loader verifies the fetched article''s own <license>
+      statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc8814639-systematic-review-on-quantifying-pedestrian
+    title: Systematic review on quantifying pedestrian injury when evaluating changes
+      to the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8814639/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-01-19'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.pmedr.2022.101703
+    license_evidence: 'discovery: Europe PMC search record PMC8814639 (open-access subset),
+      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-16'
+  - id: epm-pmc10470114-revealing-the-impact-of-built-environment-ai
+    title: 'Revealing the impact of built environment, air pollution and housing price
+      on health inequality: an empirical analysis of Nanjing, China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10470114/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-08-17'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2023.1153021
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b92158669d9a30ab8b0608aca8f42285b963295bb36891ad1c146c30abf25a8e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10470114 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:45:55Z'
+  - id: epm-pmc10690611-advancing-application-of-satellite-remote-se
+    title: Advancing application of satellite remote sensing technologies for linking
+      atmospheric and built environment to health
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10690611/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-11-15'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2023.1270033
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=5c6d32c6cd5b60aa544ce8dbeddb8593ef2eeba6fbc778b6b8e82c8b03670419;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10690611 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:46:52Z'
+  - id: epm-pmc10707587-evaluation-of-the-qos-policy-model-of-an-ord
+    title: Evaluation of the QoS policy model of an ordinary 5G smart city cluster with
+      predominant URLLC and eMBB traffic
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10707587/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0295252
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=2d23f17db68d8aa1c5201cdc08724d5e4478d9b899d96b6f8b52fdfeca21def3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10707587 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:47:23Z'
+  - id: epm-pmc10714453-a-systematic-review-on-the-relationship-betw
+    title: A systematic review on the relationship between the built environment and
+      children's quality of life
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10714453/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-023-17388-8
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d5436489280091c2720941ca074821e3cd419487a105ecc050c97ce71afe7af1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10714453 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:47:35Z'
+  - id: epm-pmc10708828-towards-semantic-smart-cities-a-study-on-the
+    title: 'Towards Semantic Smart Cities: A Study on the Conceptualization and Implementation
+      of Semantic Context Inference Systems'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10708828/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-11-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23239392
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6d7b59d2c7701fc57d354abeac600982a4ad0a7a385725026fe785d021e55926;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10708828 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:47:29Z'
+  - id: epm-pmc10731228-machine-learning-based-assessment-and-simula
+    title: Machine learning-based assessment and simulation of land use modification
+      effects on seasonal and annual land surface temperature variations
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10731228/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-11-29'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.heliyon.2023.e23043
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4e245c98b38cb8075b33385f23350110eae85af4fb54d311925b8f694a099570;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC10731228 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:47:52Z'
+  - id: epm-pmc10770034-climatic-comparison-of-surface-urban-heat-is
+    title: Climatic comparison of surface urban heat island using satellite remote sensing
+      in Tehran and suburbs
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10770034/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-01-05'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-023-50757-2
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4102d697fae39bcee8414957c6786d55800f686bcb4833caa5dc0a690b9d8745;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC10770034 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T02:48:17Z'
