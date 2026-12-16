@@ -228753,22 +228753,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc11014301-smartlaundry-a-real-time-system-for-public-l
-    title: 'SmartLaundry: A Real-Time System for Public Laundry Allocation in Smart
-      Cities'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11014301/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-03-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s24072159
-    license_evidence: 'discovery: Europe PMC search record PMC11014301 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc11014076-end-to-end-emulation-of-lorawan-architecture
     title: End-to-End Emulation of LoRaWAN Architecture and Infrastructure in Complex
       Smart City Scenarios Exploiting Containers
@@ -229223,22 +229207,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1007/s00103-024-03922-5
     license_evidence: 'discovery: Europe PMC search record PMC11281947 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc11276901-is-having-urban-green-space-in-the-neighborh
-    title: Is Having Urban Green Space in the Neighborhood Enough to Make a Difference?
-      Insights for Healthier City Design
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11276901/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-07-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph21070937
-    license_evidence: 'discovery: Europe PMC search record PMC11276901 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-16'
@@ -231091,3 +231059,44 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T06:21:55Z'
+  - id: epm-pmc11014301-smartlaundry-a-real-time-system-for-public-l
+    title: 'SmartLaundry: A Real-Time System for Public Laundry Allocation in Smart
+      Cities'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11014301/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-03-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s24072159
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=678f832d313dce46d5504bda7bab56c0232fc5a42401ad3c40df8520a3e8ae9a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11014301 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T06:58:44Z'
+  - id: epm-pmc11276901-is-having-urban-green-space-in-the-neighborh
+    title: Is Having Urban Green Space in the Neighborhood Enough to Make a Difference?
+      Insights for Healthier City Design
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11276901/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-07-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph21070937
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c7d71ff6807226c224ead2cbe21ce1be41891fb918011c7e992a4f11d7cb765e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11276901 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-16T06:58:27Z'

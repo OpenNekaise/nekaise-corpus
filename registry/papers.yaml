@@ -209544,3 +209544,38 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.strusafe.2016.09.002 openalex:W2532340973
     resolution: 'legacy: openalex location'
+  - id: oas-w1728241236
+    title: 'Keynote Lecture : The Significance of Structural Engineering Education in
+      Japan : Through Two Valuable Lessons, the Great Hanshin-Awaji and the Great '
+    url: https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI30001023&elmid=Body&fname=009.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2014-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W1728241236
+    license_evidence: no licence statement for this copy [copy https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI30001023&elmid=Body&fname=009.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: openalex:W1728241236
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w1728595507
+    title: 基調講演 イタリアでの耐震設計の取り組み ウンブリア州立新緊急避難センターを例に (建築構造物の耐震設計と持続的な展開に関する国際シンポジウム)
+    url: https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI30001022&elmid=Body&fname=008.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2014-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W1728595507
+    license_evidence: no licence statement for this copy [copy https://kguopac.kanto-gakuin.ac.jp/webopac/bdyview.do?bodyid=NI30001022&elmid=Body&fname=008.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-16'
+    selected_version: submittedVersion
+    origin_ids: openalex:W1728595507
+    resolution: 'sim1: openalex location; resolution retry'
