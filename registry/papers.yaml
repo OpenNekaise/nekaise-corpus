@@ -209313,3 +209313,21 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.15025/00000115 openalex:W2182735238
     resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-can-ai-based-urban-checkups-improve-existing-u
+    title: Can AI-Based Urban Checkups Improve Existing Urban Design under Incomplete
+      Data? A Blind Diagnosis of the 2023 Guangzhou New Central Axis South Plan
+    url: https://arxiv.org/pdf/2612.17383v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2026-09-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.17383
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.17383 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-16'
