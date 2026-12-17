@@ -238064,38 +238064,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-17"}'
     rights_verified_at: '2026-12-17T12:19:31Z'
-  - id: epm-pmc13379036-agentic-ai-enhanced-digital-twins-for-smart
-    title: 'Agentic AI-enhanced digital twins for Smart City civil infrastructure: A
-      secure, autonomous and auditable management framework'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13379036/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-07-17'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0353610
-    license_evidence: 'discovery: Europe PMC search record PMC13379036 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
-  - id: epm-pmc13464416-aesthetics-over-health-stakeholder-perceptio
-    title: 'Aesthetics over health: stakeholder perceptions of residential window design,
-      indoor ventilation, disease risk, and energy use in urban Dar es Salaam,'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13464416/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-07-29'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2026.1867864
-    license_evidence: 'discovery: Europe PMC search record PMC13464416 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc13524350-maximizing-mobility-distributed-controllers
     title: 'Maximizing mobility: Distributed controllers of a Segway swarm for autonomous
       navigation in smart city environments'
@@ -239755,3 +239723,24 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-17"}'
     rights_verified_at: '2026-12-17T19:24:45Z'
+  - id: epm-pmc13379036-agentic-ai-enhanced-digital-twins-for-smart
+    title: 'Agentic AI-enhanced digital twins for Smart City civil infrastructure: A
+      secure, autonomous and auditable management framework'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13379036/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-07-17'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0353610
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=00449f563c6112b60d00d253e0589da5266403e62b953435543edaa80890a0ea;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13379036 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T20:07:06Z'
