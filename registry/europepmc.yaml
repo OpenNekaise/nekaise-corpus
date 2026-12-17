@@ -205204,21 +205204,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T04:51:52Z'
-  - id: epm-pmc5680360-the-past-ubiquity-and-environment-of-the-los
-    title: The Past Ubiquity and Environment of the Lost Earth Buildings of Scotland
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5680360/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2017-09-15'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s10745-017-9931-4
-    license_evidence: 'discovery: Europe PMC search record PMC5680360 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc5858456-advances-in-residential-design-related-to-th
     title: Advances in Residential Design Related to the Influence of Geomagnetism
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5858456/fullTextXML
@@ -207523,22 +207508,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym13213668
     license_evidence: 'discovery: Europe PMC search record PMC8587740 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc5677227-secure-utilization-of-beacons-and-uavs-in-em
-    title: Secure Utilization of Beacons and UAVs in Emergency Response Systems for
-      Building Fire Hazard
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5677227/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2017-09-25'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17102200
-    license_evidence: 'discovery: Europe PMC search record PMC5677227 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-14'
@@ -215959,287 +215928,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T03:13:29Z'
-  - id: epm-pmc5496211-development-and-testing-of-a-community-audit
-    title: 'Development and testing of a community audit tool to assess rural built
-      environments: Inventories for Community Health Assessment in Rural Towns'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5496211/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-06-24'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.pmedr.2017.06.008
-    license_evidence: 'discovery: Europe PMC search record PMC5496211 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5424765-a-latency-and-coverage-optimized-data-collec
-    title: A Latency and Coverage Optimized Data Collection Scheme for Smart Cities
-      Based on Vehicular Ad-hoc Networks
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5424765/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-04-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17040888
-    license_evidence: 'discovery: Europe PMC search record PMC5424765 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5492189-electromagnetic-field-assessment-as-a-smart
-    title: 'Electromagnetic Field Assessment as a Smart City Service: The SmartSantander
-      Use-Case'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5492189/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-05-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17061250
-    license_evidence: 'discovery: Europe PMC search record PMC5492189 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5478362-the-built-environment-and-cognitive-disorder
-    title: 'The Built Environment and Cognitive Disorders: Results From the Cognitive
-      Function and Ageing Study II'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5478362/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-01-09'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.amepre.2016.11.020
-    license_evidence: 'discovery: Europe PMC search record PMC5478362 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5500494-the-role-of-city-size-and-urban-form-in-the
-    title: The role of city size and urban form in the surface urban heat island
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5500494/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-07-06'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-017-04242-2
-    license_evidence: 'discovery: Europe PMC search record PMC5500494 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5486293-getting-to-know-a-place-built-environment-wa
-    title: 'Getting to Know a Place: Built Environment Walkability and Children''s Spatial
-      Representation of Their Home-School (h-s) Route'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5486293/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-06-06'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph14060607
-    license_evidence: 'discovery: Europe PMC search record PMC5486293 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5486733-effects-of-the-urban-heat-island-on-the-phen
-    title: Effects of the urban heat island on the phenology of Odonata in London, UK
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5486733/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-02-11'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s00484-017-1311-7
-    license_evidence: 'discovery: Europe PMC search record PMC5486733 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5539555-interference-effects-redress-over-power-effi
-    title: Interference Effects Redress over Power-Efficient Wireless-Friendly Mesh
-      Networks for Ubiquitous Sensor Communications across Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5539555/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-07-21'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17071678
-    license_evidence: 'discovery: Europe PMC search record PMC5539555 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5551216-modeling-the-effects-of-urban-design-on-emer
-    title: Modeling the Effects of Urban Design on Emergency Medical Response Calls
-      during Extreme Heat Events in Toronto, Canada
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5551216/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-07-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph14070778
-    license_evidence: 'discovery: Europe PMC search record PMC5551216 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5591211-synergies-between-urban-heat-island-and-heat
-    title: Synergies between Urban Heat Island and Heat Waves in Athens (Greece), during
-      an extremely hot summer (2012)
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5591211/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-09-08'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-017-11407-6
-    license_evidence: 'discovery: Europe PMC search record PMC5591211 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5598022-association-of-built-environment-characteris
-    title: Association of built environment characteristics with adiposity and glycaemic
-      measures
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5598022/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-07-11'
-    document_type: journal-article
-    persistent_id: doi:10.1002/osp4.115
-    license_evidence: 'discovery: Europe PMC search record PMC5598022 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5595981-urban-heat-island-impacted-by-fine-particles
-    title: Urban heat island impacted by fine particles in Nanjing, China
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595981/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-09-12'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-017-11705-z
-    license_evidence: 'discovery: Europe PMC search record PMC5595981 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5617747-going-green-ex-post-valuation-of-a-multipurp
-    title: Going green? Ex-post valuation of a multipurpose water infrastructure in
-      Northern Italy
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5617747/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-10-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.ecoser.2017.07.015
-    license_evidence: 'discovery: Europe PMC search record PMC5617747 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5579805-a-comprehensive-system-for-monitoring-urban
-    title: A Comprehensive System for Monitoring Urban Accessibility in Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5579805/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-08-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17081834
-    license_evidence: 'discovery: Europe PMC search record PMC5579805 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5609293-bioprotection-of-the-built-environment-and-c
-    title: Bioprotection of the built environment and cultural heritage
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5609293/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-07-24'
-    document_type: journal-article
-    persistent_id: doi:10.1111/1751-7915.12750
-    license_evidence: 'discovery: Europe PMC search record PMC5609293 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5640920-indoor-microbiota-in-severely-moisture-damag
-    title: Indoor microbiota in severely moisture damaged homes and the impact of interventions
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5640920/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-10-13'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s40168-017-0356-5
-    license_evidence: 'discovery: Europe PMC search record PMC5640920 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5622884-fostering-incidental-experiences-of-nature-t
-    title: Fostering incidental experiences of nature through green infrastructure planning
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5622884/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-04-25'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s13280-017-0920-z
-    license_evidence: 'discovery: Europe PMC search record PMC5622884 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5716232-designing-healthy-communities-creating-evide
-    title: 'Designing healthy communities: creating evidence on metrics for built environment
-      features associated with walkable neighbourhood activity centres'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5716232/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-12-04'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12966-017-0621-9
-    license_evidence: 'discovery: Europe PMC search record PMC5716232 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc5730413-evaluating-the-association-between-the-built
     title: Evaluating the association between the built environment and primary care
       access for new Medicaid enrollees in an urban environment using Walk and Tra
@@ -216565,21 +216253,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T03:59:34Z'
-  - id: epm-pmc5713098-a-middleware-solution-for-wireless-iot-appli
-    title: A Middleware Solution for Wireless IoT Applications in Sparse Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5713098/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-11-03'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17112525
-    license_evidence: 'discovery: Europe PMC search record PMC5713098 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc5751623-open-iot-ecosystem-for-enhanced-interoperabi
     title: Open IoT Ecosystem for Enhanced Interoperability in Smart Cities-Example
       of Métropole De Lyon
@@ -216687,21 +216360,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC5795564 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5673263-built-environment-and-active-commuting-rural
-    title: 'Built Environment and Active Commuting: Rural-Urban Differences in the U.S'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5673263/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-05-10'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.ssmph.2017.05.007
-    license_evidence: 'discovery: Europe PMC search record PMC5673263 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc5856067-a-mobility-management-using-follow-me-cloud
     title: A Mobility Management Using Follow-Me Cloud-Cloudlet in Fog-Computing-Based
@@ -229721,38 +229379,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T08:46:45Z'
-  - id: epm-pmc5527401-longitudinal-associations-between-built-envi
-    title: Longitudinal associations between built environment characteristics and changes
-      in active commuting
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5527401/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-05-17'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-017-4396-3
-    license_evidence: 'discovery: Europe PMC search record PMC5527401 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc5632953-beyond-wilderness-towards-an-anthropology-of
-    title: 'Beyond wilderness: towards an anthropology of infrastructure and the built
-      environment in the Russian North'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5632953/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-01-01'
-    document_type: journal-article
-    persistent_id: doi:10.1080/2154896x.2017.1334427
-    license_evidence: 'discovery: Europe PMC search record PMC5632953 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc5768176-urban-heat-island-effect-on-cicada-densities
     title: Urban heat island effect on cicada densities in metropolitan Seoul
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5768176/fullTextXML
@@ -237037,3 +236663,473 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-17T02:12:32Z'
+  - id: epm-pmc5680360-the-past-ubiquity-and-environment-of-the-los
+    title: The Past Ubiquity and Environment of the Lost Earth Buildings of Scotland
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5680360/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2017-09-15'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10745-017-9931-4
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a6b1a86f923c6d11ca6235f9ad39dfde230a96129c4b264f19f0c912658bb07e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5680360 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-17T02:52:22Z'
+  - id: epm-pmc5677227-secure-utilization-of-beacons-and-uavs-in-em
+    title: Secure Utilization of Beacons and UAVs in Emergency Response Systems for
+      Building Fire Hazard
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5677227/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2017-09-25'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17102200
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=5724f04a961de6c693fa427bcbd539602574e63b427150a33414fb1d68f0fbe6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5677227 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-17T02:52:10Z'
+  - id: epm-pmc5496211-development-and-testing-of-a-community-audit
+    title: 'Development and testing of a community audit tool to assess rural built
+      environments: Inventories for Community Health Assessment in Rural Towns'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5496211/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-06-24'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.pmedr.2017.06.008
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=3fa879fc93ffb523262c48617d4a9a5e565216dd8e2ffe1a7a9793dfb7967c0c;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC5496211 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:49:21Z'
+  - id: epm-pmc5424765-a-latency-and-coverage-optimized-data-collec
+    title: A Latency and Coverage Optimized Data Collection Scheme for Smart Cities
+      Based on Vehicular Ad-hoc Networks
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5424765/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-04-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17040888
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c3f5db574dbda9230b949a2dc3e098c1012a79e74b49921a75e2bea1df88ddcf;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5424765 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:48:38Z'
+  - id: epm-pmc5492189-electromagnetic-field-assessment-as-a-smart
+    title: 'Electromagnetic Field Assessment as a Smart City Service: The SmartSantander
+      Use-Case'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5492189/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-05-31'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17061250
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=3d1ca3ec7fec621222811ecd48b15fd3f51ef2cba7ad899bf4f1e637a72b181e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5492189 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:49:12Z'
+  - id: epm-pmc5478362-the-built-environment-and-cognitive-disorder
+    title: 'The Built Environment and Cognitive Disorders: Results From the Cognitive
+      Function and Ageing Study II'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5478362/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-01-09'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.amepre.2016.11.020
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by/4.0/; payload sha256=ec05ad2850806d7a15f38c1edf020628ede2146740c1e95317eb2675faf390c0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5478362 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:48:41Z'
+  - id: epm-pmc5500494-the-role-of-city-size-and-urban-form-in-the
+    title: The role of city size and urban form in the surface urban heat island
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5500494/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-07-06'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-017-04242-2
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=64916a2a57347f5919c0ebeaa5b0e7a81d9ed1fcf4f85ba09688e2d86cec39ab;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5500494 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:49:31Z'
+  - id: epm-pmc5486293-getting-to-know-a-place-built-environment-wa
+    title: 'Getting to Know a Place: Built Environment Walkability and Children''s Spatial
+      Representation of Their Home-School (h-s) Route'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5486293/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-06-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph14060607
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=831853ba96ff7bda617365b40f144049521f33f439db510d2b2e986369a34ab8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5486293 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:48:50Z'
+  - id: epm-pmc5486733-effects-of-the-urban-heat-island-on-the-phen
+    title: Effects of the urban heat island on the phenology of Odonata in London, UK
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5486733/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-02-11'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s00484-017-1311-7
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is distributed
+      under the terms of the Creative Commons Attribution 4.0 International License
+      (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use,
+      dis; payload sha256=b8147050f7e0cc9363f9c0fe97c5ecbe9dee4a53e9560b98481061edee59b168;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5486733 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:49:02Z'
+  - id: epm-pmc5539555-interference-effects-redress-over-power-effi
+    title: Interference Effects Redress over Power-Efficient Wireless-Friendly Mesh
+      Networks for Ubiquitous Sensor Communications across Smart Cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5539555/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-07-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17071678
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=97f181c773dc9c6d7082740c6a94629af4063ca79c2dc9ecd269e43b93171026;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5539555 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:50:02Z'
+  - id: epm-pmc5551216-modeling-the-effects-of-urban-design-on-emer
+    title: Modeling the Effects of Urban Design on Emergency Medical Response Calls
+      during Extreme Heat Events in Toronto, Canada
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5551216/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-07-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph14070778
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=58cac79be6b498921354b09f39a1d17010f73a6e80c871923f4149a0a4af9b01;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5551216 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:50:11Z'
+  - id: epm-pmc5591211-synergies-between-urban-heat-island-and-heat
+    title: Synergies between Urban Heat Island and Heat Waves in Athens (Greece), during
+      an extremely hot summer (2012)
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5591211/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-09-08'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-017-11407-6
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=d035cc4b672bfb1d815b85ee4e6ea24671224f242d41ccfd4f9191822d245b1c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5591211 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:50:39Z'
+  - id: epm-pmc5595981-urban-heat-island-impacted-by-fine-particles
+    title: Urban heat island impacted by fine particles in Nanjing, China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595981/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-09-12'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-017-11705-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=46ee1fe6e755c703ff2c4b441d32809f5150934abcd4f83fdc481f759c196b71;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5595981 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:50:54Z'
+  - id: epm-pmc5617747-going-green-ex-post-valuation-of-a-multipurp
+    title: Going green? Ex-post valuation of a multipurpose water infrastructure in
+      Northern Italy
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5617747/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-10-01'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.ecoser.2017.07.015
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=55c88103a57d1a97b8158300590a62824fc75123bb02be8851f9c5b92b8b16a7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5617747 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:51:26Z'
+  - id: epm-pmc5579805-a-comprehensive-system-for-monitoring-urban
+    title: A Comprehensive System for Monitoring Urban Accessibility in Smart Cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5579805/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-08-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17081834
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=2c516acf66ab9845460cb5ff414a7a82fb017ae44731c11943fc4a8cba93f8b6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5579805 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:50:27Z'
+  - id: epm-pmc5609293-bioprotection-of-the-built-environment-and-c
+    title: Bioprotection of the built environment and cultural heritage
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5609293/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-07-24'
+    document_type: journal-article
+    persistent_id: doi:10.1111/1751-7915.12750
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=172667232d9623d0d62301cefdefd73e157b98c45b21fdb479ded920cbdf7d56;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5609293 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:51:06Z'
+  - id: epm-pmc5640920-indoor-microbiota-in-severely-moisture-damag
+    title: Indoor microbiota in severely moisture damaged homes and the impact of interventions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5640920/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-10-13'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s40168-017-0356-5
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is distributed
+      under the terms of the Creative Commons Attribution 4.0 International License
+      (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use,
+      dist; payload sha256=55962e96b1ab935d168b921c376878998190715a858200aea5eddb426249ce88;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5640920 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:51:55Z'
+  - id: epm-pmc5622884-fostering-incidental-experiences-of-nature-t
+    title: Fostering incidental experiences of nature through green infrastructure planning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5622884/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-04-25'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s13280-017-0920-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is distributed
+      under the terms of the Creative Commons Attribution 4.0 International License
+      (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use,
+      dist; payload sha256=5523fa04501ac2423902ac785311c53f5faae1bb1e2d9935b5f9140f112af5e7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5622884 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:51:28Z'
+  - id: epm-pmc5716232-designing-healthy-communities-creating-evide
+    title: 'Designing healthy communities: creating evidence on metrics for built environment
+      features associated with walkable neighbourhood activity centres'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5716232/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-12-04'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12966-017-0621-9
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=54ba67eba22b298b2c28055bde28919d75b9da96ec2da57ee26f63bd4f322f35;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5716232 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:52:40Z'
+  - id: epm-pmc5713098-a-middleware-solution-for-wireless-iot-appli
+    title: A Middleware Solution for Wireless IoT Applications in Sparse Smart Cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5713098/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-11-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17112525
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=26849f41ecc6da11c57009edac3bf388df76779866af51549339299125e7b222;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5713098 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:52:30Z'
+  - id: epm-pmc5673263-built-environment-and-active-commuting-rural
+    title: 'Built Environment and Active Commuting: Rural-Urban Differences in the U.S'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5673263/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-05-10'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.ssmph.2017.05.007
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=48035731e88971d38dd19ec0bdb8ee6371ecf50a6bb9e1b38d54c36fdcb6ffa0;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC5673263 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T02:52:00Z'
+  - id: epm-pmc5527401-longitudinal-associations-between-built-envi
+    title: Longitudinal associations between built environment characteristics and changes
+      in active commuting
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5527401/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-05-17'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-017-4396-3
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is distributed
+      under the terms of the Creative Commons Attribution 4.0 International License
+      (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use,
+      dist; payload sha256=b6ea022d558ebf71d7c6827f8dd75d5c9f2e07c66c5c6d18065ffa0ce0717990;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5527401 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-17T02:49:51Z'
+  - id: epm-pmc5632953-beyond-wilderness-towards-an-anthropology-of
+    title: 'Beyond wilderness: towards an anthropology of infrastructure and the built
+      environment in the Russian North'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5632953/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1080/2154896x.2017.1334427
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: This is an Open Access article distributed
+      under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/),
+      which permits unrestricted use, distribution, and ; payload sha256=3f26b1c9d60e4e545a989c66b05e9e1567ae61e5ec444a90a7505301e0e4d19c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5632953 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-17T02:51:47Z'
