@@ -210423,3 +210423,21 @@ sources:
     rights_verified_at: '2026-12-17T03:27:35Z'
     origin_ids: doi:10.1016/j.cscm.2023.e01981 openalex:W4323322495
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-enbuild-2024-114562-4e391e8d
+    title: 'Energy optimization algorithms for multi-residential buildings: A model
+      predictive control application'
+    url: https://zenodo.org/records/13847408/files/ENB-S-24-00153.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-07-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2024.114562
+    license_evidence: no licence statement for this copy [copy https://zenodo.org/records/13847408/files/ENB-S-24-00153.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: unstated
+    origin_ids: doi:10.1016/j.enbuild.2024.114562 openalex:W4400721587
+    resolution: 'sim1: openalex+unpaywall location'

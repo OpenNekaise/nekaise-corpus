@@ -3503,20 +3503,6 @@ sources:
     persistent_id: doi:10.5281/zenodo.8362531
     license_evidence: Zenodo record metadata.license.id = cc-by-4.0
     rights_verified_at: '2026-10-02'
-  - id: zns-energy-optimization-algorithms-for-residential-build
-    title: 'Energy optimization algorithms for residential buildings: A Model Predictive
-      Control application'
-    url: https://zenodo.org/api/records/10567815/files/ENB-S-24-00153.pdf/content
-    source: zenodo_sim
-    license: unverified
-    topic: simulation_modeling
-    format: pdf
-    published_at: '2024'
-    document_type: article
-    persistent_id: doi:10.5281/zenodo.10567815
-    license_evidence: Zenodo record metadata.license.id = none (not a recognised reuse
-      licence)
-    rights_verified_at: '2026-10-02'
   - id: zns-evaluation-of-advanced-control-strategies-for-buildi
     title: Evaluation of advanced control strategies for building energy systems
     url: https://zenodo.org/api/records/13458313/files/1-s2.0-S0378778822008805-main.pdf/content
