@@ -237628,22 +237628,6 @@ sources:
       subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
       own <license> statement'
     rights_verified_at: '2026-12-17'
-  - id: epm-pmc13076887-optimal-deep-neural-network-based-road-traff
-    title: Optimal deep neural network based road traffic management system for Internet
-      of Things based smart city environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13076887/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-03-05'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-026-42542-8
-    license_evidence: 'discovery: Europe PMC search record PMC13076887 (open-access
-      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc13099833-the-role-of-green-infrastructure-in-enhancin
     title: 'The Role of Green Infrastructure in Enhancing Flood Resilience: A Spatial
       Perspective'
@@ -237689,54 +237673,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1371/journal.pone.0346916
     license_evidence: 'discovery: Europe PMC search record PMC13120707 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
-  - id: epm-pmc13115999-linking-children-s-emotional-experiences-of
-    title: 'Linking Children''s Emotional Experiences of Space with Health-Oriented
-      Urban Design: Towards School Streets in Belgrade'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13115999/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-04-17'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph23040516
-    license_evidence: 'discovery: Europe PMC search record PMC13115999 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
-  - id: epm-pmc13111544-judicial-review-of-algorithmic-administrativ
-    title: Judicial review of algorithmic administrative systems legality evidence and
-      remedies in the smart city state
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13111544/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-04-13'
-    document_type: journal-article
-    persistent_id: doi:10.3389/frai.2026.1802986
-    license_evidence: 'discovery: Europe PMC search record PMC13111544 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
-  - id: epm-pmc13128737-embodied-carbon-quantification-of-luminaires
-    title: 'Embodied carbon quantification of luminaires using life cycle assessment
-      and CIBSE TM65 methodologies: A comparison case study'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13128737/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-10-13'
-    document_type: journal-article
-    persistent_id: doi:10.1111/jiec.13449
-    license_evidence: 'discovery: Europe PMC search record PMC13128737 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-17'
@@ -237787,22 +237723,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC13168468 (open-access
       subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
       own <license> statement'
-    rights_verified_at: '2026-12-17'
-  - id: epm-pmc13162460-implementation-of-change-club-action-plans-t
-    title: Implementation of Change Club action plans to promote built environment change
-      in rural communities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13162460/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-03-31'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12966-026-01908-x
-    license_evidence: 'discovery: Europe PMC search record PMC13162460 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-17'
   - id: epm-pmc12930818-a-new-framework-to-consider-equity-in-urban
     title: 'A new framework to consider equity in urban intervention planning, implementation
@@ -238113,22 +238033,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-17"}'
     rights_verified_at: '2026-12-17T11:37:07Z'
-  - id: epm-pmc13167267-has-smart-healthcare-improved-older-adults-h
-    title: Has smart healthcare improved older adults' health? Evidence from China's
-      smart city pilot program- a quasi-natural experiment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13167267/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-01-01'
-    document_type: journal-article
-    persistent_id: doi:10.1177/20552076261450604
-    license_evidence: 'discovery: Europe PMC search record PMC13167267 (open-access
-      subset), licence field ''cc by-nc''; the loader verifies the fetched article''s
-      own <license> statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc13180713-smart-city-development-and-medical-service-p
     title: 'Smart city development and medical service performance: evidence from a
       province-level panel study in China'
@@ -239186,3 +239090,126 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-17"}'
     rights_verified_at: '2026-12-17T14:02:24Z'
+  - id: epm-pmc13076887-optimal-deep-neural-network-based-road-traff
+    title: Optimal deep neural network based road traffic management system for Internet
+      of Things based smart city environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13076887/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-03-05'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-026-42542-8
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=562f467e3c02d9b281bcee10ee6c3481094940c6de1909fdd106f1c7b0098dfb;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13076887 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-17"}'
+    rights_verified_at: '2026-12-17T14:39:46Z'
+  - id: epm-pmc13115999-linking-children-s-emotional-experiences-of
+    title: 'Linking Children''s Emotional Experiences of Space with Health-Oriented
+      Urban Design: Towards School Streets in Belgrade'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13115999/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-04-17'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph23040516
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=50cf0a3c49932ae09aed7000686596b9238caeecbd3139e74adda3b922db2201;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13115999 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T14:42:27Z'
+  - id: epm-pmc13111544-judicial-review-of-algorithmic-administrativ
+    title: Judicial review of algorithmic administrative systems legality evidence and
+      remedies in the smart city state
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13111544/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-04-13'
+    document_type: journal-article
+    persistent_id: doi:10.3389/frai.2026.1802986
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b5b5ef2608ecabbe5862ad21808ed0bb58b83a42a95f74cd08dea09be1704a0e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13111544 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T14:42:08Z'
+  - id: epm-pmc13128737-embodied-carbon-quantification-of-luminaires
+    title: 'Embodied carbon quantification of luminaires using life cycle assessment
+      and CIBSE TM65 methodologies: A comparison case study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13128737/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2023-10-13'
+    document_type: journal-article
+    persistent_id: doi:10.1111/jiec.13449
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=34de44052bffb1f164b51146084fb2c0f715d9098f5bae859c0db77795a529cb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13128737 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T14:43:34Z'
+  - id: epm-pmc13162460-implementation-of-change-club-action-plans-t
+    title: Implementation of Change Club action plans to promote built environment change
+      in rural communities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13162460/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-03-31'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12966-026-01908-x
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=f4bf748ed456bd8156f306e1651a450ed48dadd5def9ac68d5546617a6ce724b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13162460 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T14:45:26Z'
+  - id: epm-pmc13167267-has-smart-healthcare-improved-older-adults-h
+    title: Has smart healthcare improved older adults' health? Evidence from China's
+      smart city pilot program- a quasi-natural experiment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13167267/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1177/20552076261450604
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3c605d400ad9f73389755d229db5f1aa167628a9cd19997ce670329056c9a9ad;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC13167267 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T14:45:45Z'
