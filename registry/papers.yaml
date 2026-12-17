@@ -210781,3 +210781,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.buildenv.2024.111479 openalex:W4394603085
     resolution: 'ai1: openalex+unpaywall location'
+  - id: oas-10-5194-egusphere-2026-5867-ee087f2a
+    title: A machine-learning emulator of gross primary productivity from JULES over
+      Europe
+    url: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5867/egusphere-2026-5867.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-04'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5194/egusphere-2026-5867
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5867/egusphere-2026-5867.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/egusphere-2026-5867 openalex:W7242578015
+    resolution: 'sim1: openalex location; resolution retry'
