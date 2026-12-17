@@ -210424,3 +210424,40 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.1016/j.enbuild.2024.114562 openalex:W4400721587
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1109-access-2023-3262934-07d066b6
+    title: Design of an EnergyPlus Model-Based Smart Controller for Maintaining Thermal
+      Comfortable Environment in Non-Domestic Building
+    url: https://e-space.mmu.ac.uk/632483/1/10086530.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/access.2023.3262934
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://e-space.mmu.ac.uk/632483/1/10086530.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1080-17508975-2022-2049190-d6f23142
+    title: Room energy demand and thermal comfort predictions in early stages of design
+      based on the Machine Learning methods
+    url: https://repository.tudelft.nl/file/File_d64b1ee0-bc75-413d-81b1-f3b0e15e111a
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-04-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/17508975.2022.2049190
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_d64b1ee0-bc75-413d-81b1-f3b0e15e111a;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/17508975.2022.2049190 openalex:W4224312056
+    resolution: 'sim1: openalex+unpaywall location'

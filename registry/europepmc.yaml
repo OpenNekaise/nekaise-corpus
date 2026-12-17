@@ -216313,69 +216313,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T04:39:55Z'
-  - id: epm-pmc6072749-developing-china-s-ecological-redline-policy
-    title: Developing China's Ecological Redline Policy using ecosystem services assessments
-      for land use planning
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6072749/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-08-02'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41467-018-05306-1
-    license_evidence: 'discovery: Europe PMC search record PMC6072749 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6087975-one-health-approach-through-interactive-urba
-    title: One Health Approach Through Interactive Urban Health Governance Framework
-      in a Smart City, India
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6087975/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-01-01'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC6087975 (open-access subset),
-      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6068826-stampede-prevention-design-of-primary-school
-    title: 'Stampede Prevention Design of Primary School Buildings in China: A Sustainable
-      Built Environment Perspective'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6068826/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-07-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph15071517
-    license_evidence: 'discovery: Europe PMC search record PMC6068826 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6108038-assessing-potential-future-urban-heat-island
-    title: Assessing potential future urban heat island patterns following climate scenarios,
-      socio-economic developments and spatial planning strategies
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108038/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2015-03-27'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s11027-015-9646-z
-    license_evidence: 'discovery: Europe PMC search record PMC6108038 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6116365-the-role-of-the-natural-and-built-environmen
     title: The role of the natural and built environment in cycling duration in the
       Netherlands
@@ -228956,22 +228893,6 @@ sources:
       licence field ''cc0''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc6099879-a-framework-to-diagnose-factors-influencing
-    title: A framework to diagnose factors influencing proenvironmental behaviors in
-      water-sensitive urban design
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6099879/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.1073/pnas.1802293115
-    license_evidence: 'discovery: Europe PMC search record PMC6099879 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc11013974-smart-city-scenario-editor-for-general-what
     title: Smart City Scenario Editor for General What-If Analysis
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11013974/fullTextXML
@@ -237176,3 +237097,85 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-17T04:09:05Z'
+  - id: epm-pmc6072749-developing-china-s-ecological-redline-policy
+    title: Developing China's Ecological Redline Policy using ecosystem services assessments
+      for land use planning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6072749/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-08-02'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41467-018-05306-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3e9c41b7626273c3a8390b4cb638a910cddcd6b07a7dee57152cadd36951be2d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6072749 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T05:21:46Z'
+  - id: epm-pmc6087975-one-health-approach-through-interactive-urba
+    title: One Health Approach Through Interactive Urban Health Governance Framework
+      in a Smart City, India
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6087975/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-01-01'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc: ISDS Annual Conference Proceedings
+      2018.; payload sha256=3814fa4daa077c1ad2e7d25209217f1479d889257dba87ef0f00a09675371076;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC6087975 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T05:22:10Z'
+  - id: epm-pmc6068826-stampede-prevention-design-of-primary-school
+    title: 'Stampede Prevention Design of Primary School Buildings in China: A Sustainable
+      Built Environment Perspective'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6068826/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-07-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph15071517
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=98e8c90aacba4e046da68774883caeb7572faba3a77e9a521017b82e35f3a581;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6068826 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T05:21:33Z'
+  - id: epm-pmc6099879-a-framework-to-diagnose-factors-influencing
+    title: A framework to diagnose factors influencing proenvironmental behaviors in
+      water-sensitive urban design
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6099879/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1073/pnas.1802293115
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: This open access article is
+      distributed under Creative Commons Attribution-NonCommercial-NoDerivatives License
+      4.0 (CC BY-NC-ND) (https://creativecommons.org/licenses/by-nc-nd/4.0/).; payload
+      sha256=1bc69e76cc9f5d45d70fbab6c7fafdd2d178caa43c6019403621753dd75eca9d; discovery
+      evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery: Europe PMC
+      search record PMC6099879 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-17T05:22:42Z'
