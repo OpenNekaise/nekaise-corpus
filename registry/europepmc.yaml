@@ -216253,36 +216253,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T03:59:34Z'
-  - id: epm-pmc5751623-open-iot-ecosystem-for-enhanced-interoperabi
-    title: Open IoT Ecosystem for Enhanced Interoperability in Smart Cities-Example
-      of Métropole De Lyon
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5751623/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-12-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17122849
-    license_evidence: 'discovery: Europe PMC search record PMC5751623 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5743849-ancient-chinese-capital-models-measurement-s
-    title: Ancient Chinese capital models - Measurement system in urban planning
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5743849/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-01-01'
-    document_type: journal-article
-    persistent_id: doi:10.2183/pjab.93.045
-    license_evidence: 'discovery: Europe PMC search record PMC5743849 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc5757896-neighbourhood-social-and-built-environment-f
     title: 'Neighbourhood social and built environment factors and falls in community-dwelling
       canadian older adults: A validation study and exploration of struct'
@@ -216298,37 +216268,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC5757896 (open-access subset),
       licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
       <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5757767-built-environment-assessment-multidisciplina
-    title: 'Built environment assessment: Multidisciplinary perspectives'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5757767/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2016-02-13'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.ssmph.2016.02.002
-    license_evidence: 'discovery: Europe PMC search record PMC5757767 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc5751601-a-game-theory-based-incentive-framework-for
-    title: A Game-Theory Based Incentive Framework for an Intelligent Traffic System
-      as Part of a Smart City Initiative
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5751601/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-12-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s17122874
-    license_evidence: 'discovery: Europe PMC search record PMC5751601 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc5796352-application-of-computational-intelligence-to
     title: Application of Computational Intelligence to Improve Education in Smart Cities
@@ -229273,21 +229212,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7125512 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc5730130-aspergillus-subgenus-polypaecilum-from-the-b
-    title: Aspergillus subgenus Polypaecilum from the built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5730130/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.simyco.2017.11.001
-    license_evidence: 'discovery: Europe PMC search record PMC5730130 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc6347938-urban-rural-differences-in-the-association-b
     title: 'Urban-rural differences in the association between blood lipids and characteristics
       of the built environment: a systematic review and meta-analysis'
@@ -237133,3 +237057,102 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-17T02:51:47Z'
+  - id: epm-pmc5751623-open-iot-ecosystem-for-enhanced-interoperabi
+    title: Open IoT Ecosystem for Enhanced Interoperability in Smart Cities-Example
+      of Métropole De Lyon
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5751623/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17122849
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=49c64b4051cb0391d5f075308a357d645b06e3a0b49ccb90f3b01094ec8be2cd;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5751623 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T03:30:01Z'
+  - id: epm-pmc5743849-ancient-chinese-capital-models-measurement-s
+    title: Ancient Chinese capital models - Measurement system in urban planning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5743849/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.2183/pjab.93.045
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4d5e60357960a9f2fb4ca3df1d3b69dbb9a13b4336f589da19a00cbb188f5a9b;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC5743849 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-15"}'
+    rights_verified_at: '2026-12-17T03:29:17Z'
+  - id: epm-pmc5757767-built-environment-assessment-multidisciplina
+    title: 'Built environment assessment: Multidisciplinary perspectives'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5757767/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2016-02-13'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.ssmph.2016.02.002
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=214ed60fe99d3d260c48bcd51df2fcd7dcda9964ae169908c63045f0dbfdd9b9;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC5757767 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T03:30:34Z'
+  - id: epm-pmc5751601-a-game-theory-based-incentive-framework-for
+    title: A Game-Theory Based Incentive Framework for an Intelligent Traffic System
+      as Part of a Smart City Initiative
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5751601/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s17122874
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=bbf29376ace8513065b989aed1488826fa50021d65fbabcd3a9f0f40f1b0fcf9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC5751601 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-17T03:29:19Z'
+  - id: epm-pmc5730130-aspergillus-subgenus-polypaecilum-from-the-b
+    title: Aspergillus subgenus Polypaecilum from the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5730130/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2017-09-01'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.simyco.2017.11.001
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      http://creativecommons.org/licenses/by-nc-nd/4.0/; payload sha256=6df215931262d840322322a1d08c867144c8081d31317faec987b0da29cb5428;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC5730130 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-17T03:28:06Z'
