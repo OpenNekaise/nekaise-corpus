@@ -216192,38 +216192,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T03:59:34Z'
-  - id: epm-pmc6038294-the-relationship-between-objectively-measure
-    title: The relationship between objectively-measured attributes of the built environment
-      and selected cardiovascular risk factors in a South African urban se
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6038294/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-07-09'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-018-5772-3
-    license_evidence: 'discovery: Europe PMC search record PMC6038294 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6063409-the-role-of-the-built-environment-and-privat
-    title: The role of the built environment and private rooms for reducing central
-      line-associated bloodstream infections
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6063409/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-07-27'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0201002
-    license_evidence: 'discovery: Europe PMC search record PMC6063409 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc13666092-crushing-performance-and-crack-development-i
     title: Crushing Performance and Crack Development in Polymer-Fiber-Reinforced Precast
       Concrete Manhole Rings
@@ -216345,22 +216313,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T04:39:55Z'
-  - id: epm-pmc6068490-managing-pervasive-sensing-campaigns-via-an
-    title: Managing Pervasive Sensing Campaigns via an Experimentation-as-a-Service
-      Platform for Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6068490/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-07-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s18072125
-    license_evidence: 'discovery: Europe PMC search record PMC6068490 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6072749-developing-china-s-ecological-redline-policy
     title: Developing China's Ecological Redline Policy using ecosystem services assessments
       for land use planning
