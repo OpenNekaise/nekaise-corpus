@@ -239276,22 +239276,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-17'
-  - id: epm-pmc11101119-detection-of-sars-cov-2-in-schools-using-bui
-    title: 'Detection of SARS-CoV-2 in schools using built environment testing in Ottawa,
-      Canada: A multi-facility prospective surveillance study'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11101119/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-05-17'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0300397
-    license_evidence: 'discovery: Europe PMC search record PMC11101119 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc11126634-fungal-diversity-differences-in-the-indoor-d
     title: Fungal diversity differences in the indoor dust microbiome from built environments
       on earth and in space
@@ -239324,21 +239308,6 @@ sources:
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-17'
-  - id: epm-pmc11125110-efficient-iot-assisted-waste-collection-for
-    title: Efficient IoT-Assisted Waste Collection for Urban Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11125110/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-05-16'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s24103167
-    license_evidence: 'discovery: Europe PMC search record PMC11125110 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc11153763-neighborhood-access-to-the-built-environment
     title: 'Neighborhood Access to the Built Environment and Allostatic Load: A Systematic
       Review of the Use of Geographic Information Systems'
@@ -239352,21 +239321,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3389/phrs.2024.1606624
     license_evidence: 'discovery: Europe PMC search record PMC11153763 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
-  - id: epm-pmc10181420-a-honeybee-inspired-framework-for-a-smart-ci
-    title: A Honeybee-Inspired Framework for a Smart City Free of Internet Scams
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10181420/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2023-04-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s23094284
-    license_evidence: 'discovery: Europe PMC search record PMC10181420 (open-access
       subset), licence field ''cc by''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-17'
@@ -239609,3 +239563,279 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-17"}'
     rights_verified_at: '2026-12-17T15:24:18Z'
+  - id: epm-pmc13698219-urban-planning-and-community-health-defining
+    title: 'Urban planning and community health: defining research-action priorities
+      via cross-sector consensus'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13698219/fullTextXML
+    source: europepmc
+    license: cc-by-nc
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-10-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC13698219 (open-access
+      subset), licence field ''cc by-nc''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13713489-using-geoxai-to-reveal-gender-differences-in
+    title: Using GeoXAI to reveal gender differences in the spatially nonstationary
+      influence of built environment on area-level happiness
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13713489/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.1962036
+    license_evidence: 'discovery: Europe PMC search record PMC13713489 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13726353-spatial-synergy-in-the-digital-era-a-geo-ana
+    title: 'Spatial synergy in the digital era: a geo-analytics framework for detecting
+      regional health patterns in urban smart city development'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13726353/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-05-25'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-026-27688-4
+    license_evidence: 'discovery: Europe PMC search record PMC13726353 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13727587-spatiotemporal-associations-between-the-buil
+    title: Spatiotemporal associations between the built environment and carbon emission
+      reduction potential of shared on-demand transit
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13727587/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-10-20'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.1927997
+    license_evidence: 'discovery: Europe PMC search record PMC13727587 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13738189-moisture-and-material-shape-microbial-commun
+    title: Moisture and material shape microbial communities in the built environment
+      through disturbance-productivity relationships
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13738189/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-11-02'
+    document_type: journal-article
+    persistent_id: doi:10.7717/peerj.21859
+    license_evidence: 'discovery: Europe PMC search record PMC13738189 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13740456-urban-housing-preferences-and-public-accepta
+    title: Urban Housing Preferences and Public Acceptance of Modular Housing Across
+      Different City Typologies in Indonesia
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13740456/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-11-03'
+    document_type: journal-article
+    persistent_id: doi:10.12688/f1000research.185553.2
+    license_evidence: 'discovery: Europe PMC search record PMC13740456 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13749902-snow-sensitive-built-environment-metrics-and
+    title: 'Snow-sensitive built environment metrics and active behaviour: a systematic
+      review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13749902/fullTextXML
+    source: europepmc
+    license: cc-by-nc-nd
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-07-24'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-026-28674-6
+    license_evidence: 'discovery: Europe PMC search record PMC13749902 (open-access
+      subset), licence field ''cc by-nc-nd''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13748375-nonlinear-effects-of-built-environment-on-me
+    title: 'Nonlinear effects of built environment on metro-feeder bike-sharing as a
+      dynamic green exposure pathway: a dual perspective of connection frequency an'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13748375/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-10-27'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.1951162
+    license_evidence: 'discovery: Europe PMC search record PMC13748375 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13759704-built-environment-and-emergency-medical-serv
+    title: 'Built environment and emergency medical services response time in a high-density
+      megacity: multilevel evidence from urban-suburban'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13759704/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-10-30'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.1930880
+    license_evidence: 'discovery: Europe PMC search record PMC13759704 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13776656-urban-and-residential-environments-and-osteo
+    title: 'Urban and residential environments and osteoarthritis: evidence for disease
+      onset, symptoms, and care'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13776656/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-11-03'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.1985992
+    license_evidence: 'discovery: Europe PMC search record PMC13776656 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13807934-sustainable-bonding-for-the-built-environmen
+    title: 'Sustainable Bonding for the Built Environment: A Review on Bio-Based Adhesives
+      and Their Multifunctional Synergistic Design'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13807934/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-11-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym18222876
+    license_evidence: 'discovery: Europe PMC search record PMC13807934 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13810634-effects-of-neighborhood-amenities-services-a
+    title: 'Effects of neighborhood amenities, services, and built infrastructure on
+      cognitive health: A longitudinal study of older Chinese immigrants in Chicago'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13810634/fullTextXML
+    source: europepmc
+    license: cc-by-nc
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-03-23'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.socscimed.2026.119223
+    license_evidence: 'discovery: Europe PMC search record PMC13810634 (open-access
+      subset), licence field ''cc by-nc''; the loader verifies the fetched article''s
+      own <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13816553-built-environment-metabolic-risk-factors-and
+    title: 'Built Environment, Metabolic Risk Factors, and Self-Reported Kidney Disease
+      in Missouri: A Population-Level Descriptive Study Using Public Health Beha'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816553/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-10-29'
+    document_type: journal-article
+    persistent_id: doi:10.7759/cureus.118807
+    license_evidence: 'discovery: Europe PMC search record PMC13816553 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13820238-short-term-changes-in-daily-mobility-after-r
+    title: 'Short-term changes in daily mobility after residential move: a panel analysis'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13820238/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-01-01'
+    document_type: journal-article
+    license_evidence: 'discovery: Europe PMC search record PMC13820238 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc13849140-urbanclimsense-an-open-source-low-cost-lora
+    title: 'UrbanClimSense: An open-source low-cost LoRa weather station for urban microclimate
+      and outdoor thermal comfort monitoring'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13849140/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2026-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.ohx.2026.e00862
+    license_evidence: 'discovery: Europe PMC search record PMC13849140 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-17'
+  - id: epm-pmc11101119-detection-of-sars-cov-2-in-schools-using-bui
+    title: 'Detection of SARS-CoV-2 in schools using built environment testing in Ottawa,
+      Canada: A multi-facility prospective surveillance study'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11101119/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-05-17'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0300397
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=28792b8debb9f4c4d65b063fcbad617753469104d66c5f76fbd9b39f47dfcd9c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11101119 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T16:04:36Z'
+  - id: epm-pmc11125110-efficient-iot-assisted-waste-collection-for
+    title: Efficient IoT-Assisted Waste Collection for Urban Smart Cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11125110/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2024-05-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s24103167
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=db33513634ad8ac67e72860b5d7b7ee84a2885f91a0a46c14b8ade5b1411f553;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC11125110 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-17"}'
+    rights_verified_at: '2026-12-17T16:05:01Z'
