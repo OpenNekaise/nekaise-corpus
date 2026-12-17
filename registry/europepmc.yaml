@@ -228861,38 +228861,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T08:46:45Z'
-  - id: epm-pmc6030578-the-architecture-of-network-collective-intel
-    title: 'The architecture of network collective intelligence: correlations between
-      social network structure, spatial layout and prestige outcomes in an office'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6030578/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.1098/rstb.2017.0238
-    license_evidence: 'discovery: Europe PMC search record PMC6030578 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc6108845-correlates-of-the-built-environment-and-acti
-    title: 'Correlates of the Built Environment and Active Travel: Evidence from 20
-      US Metropolitan Areas'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108845/fullTextXML
-    source: europepmc
-    license: cc0
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-07-30'
-    document_type: journal-article
-    persistent_id: doi:10.1289/ehp3389
-    license_evidence: 'discovery: Europe PMC search record PMC6108845 (open-access subset),
-      licence field ''cc0''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc11013974-smart-city-scenario-editor-for-general-what
     title: Smart City Scenario Editor for General What-If Analysis
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11013974/fullTextXML
@@ -237179,3 +237147,43 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-17T05:22:42Z'
+  - id: epm-pmc6030578-the-architecture-of-network-collective-intel
+    title: 'The architecture of network collective intelligence: correlations between
+      social network structure, spatial layout and prestige outcomes in an office'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6030578/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1098/rstb.2017.0238
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=46657cfd7b31631934ac599b51232acc29b3bb4e662ac084eb40ee0563c15c30;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6030578 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-17T05:59:32Z'
+  - id: epm-pmc6108845-correlates-of-the-built-environment-and-acti
+    title: 'Correlates of the Built Environment and Active Travel: Evidence from 20
+      US Metropolitan Areas'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6108845/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2018-07-30'
+    document_type: journal-article
+    persistent_id: doi:10.1289/ehp3389
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f3a0a8e82dc9b346d7ccec613e45cac06d334054732a7d5ee0096f1c04e42109;
+      discovery evidence: {"license": "cc0", "license_evidence": "discovery: Europe
+      PMC search record PMC6108845 (open-access subset), licence field ''cc0''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-17T06:00:12Z'

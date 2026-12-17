@@ -210461,3 +210461,98 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1080/17508975.2022.2049190 openalex:W4224312056
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-effect-of-binder-grade-on-performance-paramete
+    title: Effect of binder grade on performance parameters of asphaltic concrete paving
+      mixtures
+    url: https://eprints.qut.edu.au/211407/1/86990958.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2017-12-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ijprt.2017.11.006
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.qut.edu.au/211407/1/86990958.pdf; version submittedVersion;
+      rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.ijprt.2017.11.006 openalex:W2775404637
+    resolution: 'legacy: openalex location'
+  - id: ope-influence-of-sustainable-grout-material-on-the
+    title: Influence of Sustainable Grout Material on the Moisture Damage of Semi-flexible
+      Pavement
+    url: https://researchonline.ljmu.ac.uk/id/eprint/23310/1/PPCI_23373_OF.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2024-05-17'
+    document_type: article
+    persistent_id: https://doi.org/10.3311/ppci.23373
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://researchonline.ljmu.ac.uk/id/eprint/23310/1/PPCI_23373_OF.pdf; version
+      submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3311/ppci.23373 openalex:W4397012039
+    resolution: 'legacy: openalex location'
+  - id: ope-investigating-the-rheological-properties-and-c
+    title: Investigating the rheological properties and compatibility behaviours of
+      RET/PE and WR/CR/SBS compound-modified bitumen
+    url: https://researchonline.ljmu.ac.uk/id/eprint/20126/1/Investigating%20the%20rheological%20properties.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-06-06'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14680629.2023.2221347
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://researchonline.ljmu.ac.uk/id/eprint/20126/1/Investigating%20the%20rheological%20properties.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14680629.2023.2221347 openalex:W4379648508
+    resolution: 'legacy: openalex location'
+  - id: ope-investigation-of-high-density-polyethylene-pyr
+    title: 'Investigation of high-density polyethylene pyrolyzed wax for asphalt binder
+      modification: Mechanism, thermal properties, and ageing performance'
+    url: https://publications.aston.ac.uk/id/eprint/44970/1/C_Abdy_Y_Zhang_J_Wang_et_al_AAM_Investigation_of_high_density_polyethylene_pyrolyzed_wax_for_asphalt_binder_modification.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-03-31'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jclepro.2023.136960
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://publications.aston.ac.uk/id/eprint/44970/1/C_Abdy_Y_Zhang_J_Wang_et_al_AAM_Investigation_of_high_density_polyethylene_pyrolyzed_wax_for_asphalt_binder_modification.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jclepro.2023.136960 openalex:W4362455050
+    resolution: 'legacy: openalex location'
+  - id: ope-geotechnical-properties-of-soil-stabilized-wit
+    title: Geotechnical Properties of Soil Stabilized with Blended Binders for Sustainable
+      Road Base Applications
+    url: https://zenodo.org/records/7725323/files/constrmater-03-00008.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-03-12'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/constrmater3010008
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/7725323/files/constrmater-03-00008.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: unstated
+    origin_ids: doi:10.3390/constrmater3010008 openalex:W4324046240
+    resolution: 'legacy: openalex location'
