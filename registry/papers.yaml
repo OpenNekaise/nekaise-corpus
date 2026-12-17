@@ -210615,24 +210615,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.compositesb.2019.107356 openalex:W2967362982
     resolution: 'legacy: openalex location'
-  - id: ope-long-term-structural-health-monitoring-of-the-
-    title: 'Long-term structural health monitoring of the Cleddau bridge: evaluation
-      of quasi-static temperature effects on bearing movements'
-    url: https://ore.exeter.ac.uk/articles/journal_contribution/Long-term_SHM_of_the_Cleddau_Bridge_Evaluation_of_quasi-static_temperature_effects_on_bearing_movements/29709080/1/files/56960264.pdf
-    source: openalex
-    license: unverified
-    topic: materials
-    format: pdf
-    language: en
-    published_at: '2015-12-17'
-    document_type: article
-    persistent_id: https://doi.org/10.1080/15732479.2015.1117113
-    license_evidence: no licence statement for this copy [copy https://ore.exeter.ac.uk/articles/journal_contribution/Long-term_SHM_of_the_Cleddau_Bridge_Evaluation_of_quasi-static_temperature_effects_on_bearing_movements/29709080/1/files/56960264.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-17'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1080/15732479.2015.1117113 openalex:W2310313322
-    resolution: 'legacy: openalex location'
   - id: ope-fatigue-life-analysis-of-fiber-reinforced-conc
     title: Fatigue life analysis of fiber reinforced concrete with a fracture mechanics
       based model
@@ -210875,3 +210857,38 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1080/14733315.2018.1524210 openalex:W2916511687
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-physics-informed-neural-networks-for-parameter
+    title: Physics-informed neural networks for parameter learning of wildfire spreading
+    url: https://arxiv.org/pdf/2406.14591
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2024-11-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cma.2024.117545
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2406.14591;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cma.2024.117545 openalex:W4404667443
+    resolution: 'legacy: openalex location'
+  - id: ope-a-multiscale-experimental-characterisation-of-
+    title: A multiscale experimental characterisation of Dutch unreinforced masonry
+      buildings
+    url: https://repository.tudelft.nl/file/File_6ea1072a-0217-41b3-a2fd-c17c28fcf8ef
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2018-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2886636491
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_6ea1072a-0217-41b3-a2fd-c17c28fcf8ef;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2886636491
+    resolution: 'legacy: openalex location'
