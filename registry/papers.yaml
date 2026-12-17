@@ -210837,3 +210837,41 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.apenergy.2018.09.188 openalex:W2895294973
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-enconman-2015-05-049-3d2c4cfc
+    title: Joint energy demand and thermal comfort optimization in photovoltaic-equipped
+      interconnected microgrids
+    url: https://repository.tudelft.nl/file/File_8aacf84a-d866-4e8c-8bb9-7d28c3275958
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2015-06-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enconman.2015.05.049
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_8aacf84a-d866-4e8c-8bb9-7d28c3275958;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enconman.2015.05.049 openalex:W645846159
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1080-14733315-2018-1524210-12ed83de
+    title: 'Natural summer ventilation strategies for energy-saving in high-rise buildings:
+      a case study in the Netherlands'
+    url: https://repository.tudelft.nl/file/File_bf2bdc39-42fe-4141-af4b-0cca4015101f
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-02-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14733315.2018.1524210
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_bf2bdc39-42fe-4141-af4b-0cca4015101f;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14733315.2018.1524210 openalex:W2916511687
+    resolution: 'sim1: openalex+unpaywall location'
