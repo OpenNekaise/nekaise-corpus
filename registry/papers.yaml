@@ -210781,3 +210781,59 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.5194/egusphere-2026-5867 openalex:W7242578015
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-apenergy-2018-08-065-7830c8c9
+    title: Energy flexible building through smart demand-side management and latent
+      heat storage
+    url: https://www.pure.ed.ac.uk/ws/files/70387282/2018_Lizana_Friedrich_etal_smart_DSM_preprint.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-08-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2018.08.065
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://www.pure.ed.ac.uk/ws/files/70387282/2018_Lizana_Friedrich_etal_smart_DSM_preprint.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-17'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.apenergy.2018.08.065 openalex:W2889121659
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbuild-2019-109666-aba0e409
+    title: 'Zero energy potential of a high-rise office building in a Mediterranean
+      climate: Using multi-objective optimization to understand the impact of design'
+    url: https://repository.tudelft.nl/file/File_2f4119a5-2603-4201-81d8-01ae75fed7fe
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-12-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2019.109666
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_2f4119a5-2603-4201-81d8-01ae75fed7fe;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2019.109666 openalex:W2990623810
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-apenergy-2018-09-188-3300c342
+    title: 'Automating occupant-building interaction via smart zoning of thermostatic
+      loads: A switched self-tuning approach'
+    url: https://repository.tudelft.nl/file/File_637614ac-94be-421c-99c6-afd1b706dae1
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-10-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2018.09.188
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_637614ac-94be-421c-99c6-afd1b706dae1;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2018.09.188 openalex:W2895294973
+    resolution: 'sim1: openalex location'
