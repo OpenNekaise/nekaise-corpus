@@ -238544,22 +238544,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-17"}'
     rights_verified_at: '2026-12-17T15:24:18Z'
-  - id: epm-pmc13816553-built-environment-metabolic-risk-factors-and
-    title: 'Built Environment, Metabolic Risk Factors, and Self-Reported Kidney Disease
-      in Missouri: A Population-Level Descriptive Study Using Public Health Beha'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816553/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2026-10-29'
-    document_type: journal-article
-    persistent_id: doi:10.7759/cureus.118807
-    license_evidence: 'discovery: Europe PMC search record PMC13816553 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc11101119-detection-of-sars-cov-2-in-schools-using-bui
     title: 'Detection of SARS-CoV-2 in schools using built environment testing in Ottawa,
       Canada: A multi-facility prospective surveillance study'

@@ -201461,24 +201461,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.mlwa.2025.100622 openalex:W4406615479
     resolution: 'legacy: openalex location'
-  - id: oas-w2577324473
-    title: Analysis of Bremsstrahlung from RO Concentrated Water Storage Tank in Fukushima
-      Daiichi Nuclear Power Station
-    url: https://tohtech.repo.nii.ac.jp/record/32/files/14046187_02%E6%A2%85%E7%94%B0.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2015-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2577324473
-    license_evidence: no licence statement for this copy [copy https://tohtech.repo.nii.ac.jp/record/32/files/14046187_02%E6%A2%85%E7%94%B0.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-03'
-    selected_version: submittedVersion
-    origin_ids: openalex:W2577324473
-    resolution: 'sim1: openalex location'
   - id: oas-10-5075-epfl-cisbat2015-705-710-f779fb5b
     title: 'Evaluation and optimization of renewable energy in the “Quartier Nord”:
       objective zero-power'
@@ -210891,4 +210873,155 @@ sources:
     rights_verified_at: '2026-12-17'
     selected_version: submittedVersion
     origin_ids: openalex:W2886636491
+    resolution: 'legacy: openalex location'
+  - id: ope-circular-building-adaptability-in-multi-reside
+    title: Circular building adaptability in multi-residential buildings – the status
+      quo and a conceptual design framework
+    url: https://research.chalmers.se/publication/540339/file/540339_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2024-02-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1108/ijbpa-08-2023-0110
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/540339/file/540339_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1108/ijbpa-08-2023-0110 openalex:W4392389575
+    resolution: 'legacy: openalex location'
+  - id: ope-optimizing-the-view-percentage-daylight-autono
+    title: 'Optimizing the View Percentage, Daylight Autonomy, Sunlight Exposure, and
+      Energy Use: Data-Driven-Based Approach for Maximum Space Utilization in Resi'
+    url: https://discovery.ucl.ac.uk/10198240/1/5%20energies-17-00684%20%286%29.pdf
+    source: openalex
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2024-01-31'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en17030684
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://discovery.ucl.ac.uk/10198240/1/5%20energies-17-00684%20%286%29.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/en17030684 openalex:W4391385749
+    resolution: 'legacy: openalex location'
+  - id: ope-comparative-study-of-thermal-breakage-of-annea
+    title: Comparative study of thermal breakage of annealed and tempered glazing with
+      different thicknesses under uniform radiation conditions
+    url: https://www.pure.ed.ac.uk/ws/files/366012960/Clean_Manuscript_FISJ_D_22_00726.pdf
+    source: openalex
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2023-07-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.firesaf.2023.103867
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.pure.ed.ac.uk/ws/files/366012960/Clean_Manuscript_FISJ_D_22_00726.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.firesaf.2023.103867 openalex:W4385202042
+    resolution: 'legacy: openalex location'
+  - id: ope-quantifying-energy-reduction-and-thermal-comfo
+    title: 'Quantifying Energy Reduction and Thermal Comfort for a Residential Building
+      Ventilated with a Window-Windcatcher: A Case Study'
+    url: https://vtechworks.lib.vt.edu/bitstreams/116e00e2-2ff5-4834-98c9-569dd50b369a/download
+    source: openalex
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2022-12-29'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings13010086
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://vtechworks.lib.vt.edu/bitstreams/116e00e2-2ff5-4834-98c9-569dd50b369a/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings13010086 openalex:W4313317208
+    resolution: 'legacy: openalex location'
+  - id: ope-housing-growth-impacts-on-density-space-consum
+    title: 'Housing growth: impacts on density, space consumption and urban morphology'
+    url: https://discovery.ucl.ac.uk/id/eprint/10120164/1/75-2610-1-PB.pdf
+    source: openalex
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2021-01-11'
+    document_type: article
+    persistent_id: https://doi.org/10.5334/bc.75
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://discovery.ucl.ac.uk/id/eprint/10120164/1/75-2610-1-PB.pdf; version
+      submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5334/bc.75 openalex:W3120313527
+    resolution: 'legacy: openalex location'
+  - id: ope-a-holistic-decision-support-tool-for-facade-de
+    title: A Holistic Decision Support Tool for Facade Design
+    url: https://repository.tudelft.nl/file/File_ebd5c63c-fb88-4155-b2e0-dc604efa6c84
+    source: openalex
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2019-08-14'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings9080186
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_ebd5c63c-fb88-4155-b2e0-dc604efa6c84;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-17'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings9080186 openalex:W2968668077
+    resolution: 'legacy: openalex location'
+  - id: ope-integration-of-point-cloud-data-and-hyperspect
+    title: Integration of point cloud data and hyperspectral imaging as a data gathering
+      methodology for refurbishment projects using building information modell
+    url: https://pure.manchester.ac.uk/ws/files/66511258/Intgration_of_point_cloud_etc_Journal_of_Facilities_Management_2018_PDF_Proof.pdf
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2018-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1108/jfm-11-2017-0064
+    license_evidence: no licence statement for this copy [copy https://pure.manchester.ac.uk/ws/files/66511258/Intgration_of_point_cloud_etc_Journal_of_Facilities_Management_2018_PDF_Proof.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-17'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1108/jfm-11-2017-0064 openalex:W2790565648
+    resolution: 'legacy: openalex location'
+  - id: ope-living-and-working-in-tall-buildings-satisfact
+    title: 'Living and Working in Tall Buildings: Satisfaction and Perceived Benefits
+      and Concerns of Occupants'
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2017.00070/pdf
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2017-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2017.00070
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2017.00070/pdf
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2017.00070/pdf;
+      payload sha256=7ab598b7cfa27d399c8f54496f22395289b4f9351521f113a6482192a075b1d0;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2017.00070/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-17",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-17T23:11:46Z'
+    origin_ids: doi:10.3389/fbuil.2017.00070 openalex:W2772029826
     resolution: 'legacy: openalex location'
