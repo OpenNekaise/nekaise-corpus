@@ -210112,22 +210112,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7090680 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc5078783-from-savannas-to-settlements-exploring-cogni
-    title: 'From Savannas to Settlements: Exploring Cognitive Foundations for the Design
-      of Urban Spaces'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5078783/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2016-10-25'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpsyg.2016.01607
-    license_evidence: 'discovery: Europe PMC search record PMC5078783 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc5120821-built-environment-selected-risk-factors-and
     title: 'Built Environment, Selected Risk Factors and Major Cardiovascular Disease
       Outcomes: A Systematic Review'
