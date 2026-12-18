@@ -211709,3 +211709,22 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.21275/sr26524132043 openalex:W7164582032
     resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-25266364-acf67ef1
+    title: 'A Resilient and Interpretable Predictive Control Framework for Intelligent
+      Building Operations: Integrating MPC, PCEL, and Agentic AI'
+    url: https://zenodo.org/records/25266365/files/A_Resilient_and_Interpretable_Predictive.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-04-09'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.25266364
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/25266365/files/A_Resilient_and_Interpretable_Predictive.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.25266364 openalex:W7252581121
+    resolution: 'sim1: openalex location'
