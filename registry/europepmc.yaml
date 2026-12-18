@@ -216913,67 +216913,6 @@ sources:
       Europe PMC search record PMC10169203 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-12-15"}'
     rights_verified_at: '2026-12-15T07:06:42Z'
-  - id: epm-pmc6539227-a-robust-noise-mitigation-method-for-the-mob
-    title: A Robust Noise Mitigation Method for the Mobile RFID Location in Built Environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539227/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-05-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19092143
-    license_evidence: 'discovery: Europe PMC search record PMC6539227 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6540244-edge-computing-video-analytics-for-real-time
-    title: Edge-Computing Video Analytics for Real-Time Traffic Monitoring in a Smart
-      City
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6540244/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-05-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19092048
-    license_evidence: 'discovery: Europe PMC search record PMC6540244 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6539127-optimal-path-planning-for-selective-waste-co
-    title: Optimal Path Planning for Selective Waste Collection in Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539127/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-04-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19091973
-    license_evidence: 'discovery: Europe PMC search record PMC6539127 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6539964-object-tracking-for-a-smart-city-using-iot-a
-    title: Object Tracking for a Smart City Using IoT and Edge Computing
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539964/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-04-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19091987
-    license_evidence: 'discovery: Europe PMC search record PMC6539964 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6547573-probabilistic-walking-models-using-built-env
     title: Probabilistic walking models using built environment and sociodemographic
       predictors
@@ -239137,3 +239076,42 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T01:11:27Z'
+  - id: epm-pmc6539227-a-robust-noise-mitigation-method-for-the-mob
+    title: A Robust Noise Mitigation Method for the Mobile RFID Location in Built Environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539227/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-05-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19092143
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d45688c341513342d157dc425d4307d67c77f7d2258c694cfdca14a1e424e65d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6539227 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T02:20:59Z'
+  - id: epm-pmc6539127-optimal-path-planning-for-selective-waste-co
+    title: Optimal Path Planning for Selective Waste Collection in Smart Cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6539127/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-04-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19091973
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=9c3d096291c7a2ecbc4a5d6903206718d232a808968e2e280ebc00c458c32b40;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6539127 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T02:20:24Z'
