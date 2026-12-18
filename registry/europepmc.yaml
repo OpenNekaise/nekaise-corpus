@@ -209444,21 +209444,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T17:12:54Z'
-  - id: epm-pmc7134456-hospital-and-community-acquired-infection-an
-    title: Hospital and community acquired infection and the built environment--design
-      and testing of infection control rooms
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7134456/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2007-06-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/s0195-6701(07)60014-0
-    license_evidence: 'discovery: Europe PMC search record PMC7134456 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13514732-tensile-response-and-energy-absorption-of-ga
     title: Tensile Response and Energy Absorption of Galvanized Steel Mesh-Reinforced
       Cement Mortar with Alkali-Resistant Glass Fibers
