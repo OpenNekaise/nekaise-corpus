@@ -225957,21 +225957,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc7388911-housing-and-neighbourhood-diagnosis-for-agei
-    title: 'Housing and neighbourhood diagnosis for ageing in place: Multidimensional
-      Assessment System of the Built Environment (MASBE)'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7388911/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-07-29'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scs.2020.102422
-    license_evidence: 'discovery: Europe PMC search record PMC7388911 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc8078784-astronomical-aspects-of-group-e-type-complex
     title: Astronomical aspects of Group E-type complexes and implications for understanding
       ancient Maya architecture and urban planning
@@ -226605,22 +226590,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T10:54:42Z'
-  - id: epm-pmc7616717-incorporating-practitioner-knowledge-to-test
-    title: Incorporating practitioner knowledge to test and improve a new conceptual
-      framework for healthy urban design and planning
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7616717/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-06-08'
-    document_type: journal-article
-    persistent_id: doi:10.1080/23748834.2020.1773035
-    license_evidence: 'discovery: Europe PMC search record PMC7616717 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc7616730-towards-healthy-urbanism-inclusive-equitable
     title: 'Towards healthy urbanism: inclusive, equitable and sustainable (THRIVES)
       - an urban design and planning framework from theory to praxis'

@@ -211613,3 +211613,97 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7204323076
     resolution: 'sim1: openalex location'
+  - id: ope-quantifying-cascading-power-outages-during-cli
+    title: Quantifying cascading power outages during climate extremes considering renewable
+      energy integration
+    url: https://arxiv.org/pdf/2407.01758
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2025-03-16'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s41467-025-57565-4
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2407.01758;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1038/s41467-025-57565-4 openalex:W4408478393
+    resolution: 'legacy: openalex location'
+  - id: ope-assessing-the-impact-of-climate-change-on-grou
+    title: Assessing the Impact of Climate Change on Groundwater Quality of the Shallow
+      Coastal Aquifer of Eastern Dahomey Basin, Southwestern Nigeria
+    url: https://strathprints.strath.ac.uk/71102/1/Aladenana_etal_Water_2020_Assessing_the_impact_of_climate_change_on_groundwater.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2020-01-14'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/w12010224
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://strathprints.strath.ac.uk/71102/1/Aladenana_etal_Water_2020_Assessing_the_impact_of_climate_change_on_groundwater.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/w12010224 openalex:W3000265421
+    resolution: 'legacy: openalex location'
+  - id: ope-extreme-events-defined-a-conceptual-discussion
+    title: Extreme events defined—A conceptual discussion applying a complex systems
+      approach
+    url: https://publikationen.bibliothek.kit.edu/1000101239/58272785
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2019-11-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.futures.2019.102490
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000101239/58272785; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.futures.2019.102490 openalex:W2990786911
+    resolution: 'legacy: openalex location'
+  - id: ope-incorporating-stakeholders-preferences-into-a-
+    title: Incorporating stakeholders’ preferences into a multi-criteria framework for
+      planning large-scale Nature-Based Solutions
+    url: https://repository.tudelft.nl/file/File_068dc4b2-1423-4164-a34b-41a2bbef5083
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2020-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s13280-020-01419-4
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_068dc4b2-1423-4164-a34b-41a2bbef5083;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s13280-020-01419-4 openalex:W3109240589
+    resolution: 'legacy: openalex location'
+  - id: ope-understanding-business-disruption-and-economic
+    title: Understanding Business Disruption and Economic Losses Due to Electricity
+      Failures and Flooding
+    url: https://ora.ox.ac.uk/objects/uuid:65301202-6282-4d6a-995f-49fcba2b1169/files/mdfc7a4115e27e403ca93d9736f15426c
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2019-09-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s13753-019-00236-y
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ora.ox.ac.uk/objects/uuid:65301202-6282-4d6a-995f-49fcba2b1169/files/mdfc7a4115e27e403ca93d9736f15426c;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1007/s13753-019-00236-y openalex:W2975512514
+    resolution: 'legacy: openalex location'
