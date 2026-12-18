@@ -177317,21 +177317,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-11'
-  - id: epm-pmc7412144-mechanical-properties-of-natural-fiber-reinf
-    title: Mechanical Properties of Natural Fiber Reinforced Foamed Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7412144/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-07-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13143060
-    license_evidence: 'discovery: Europe PMC search record PMC7412144 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
   - id: epm-pmc7663091-influence-of-electrostatic-precipitator-ash
     title: Influence of Electrostatic Precipitator Ash "Zolest-Bet" and Silica Fume
       on Sulfate Resistance of Portland Cement
@@ -217417,36 +217402,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7329687 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc7392073-assessing-the-sustainability-of-contrasting
-    title: Assessing the sustainability of contrasting land use scenarios through the
-      Socioecological Integrated Analysis (SIA) of the metropolitan green infrast
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392073/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-07-30'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.landurbplan.2020.103905
-    license_evidence: 'discovery: Europe PMC search record PMC7392073 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7379755-covid-19-challenge-information-technologies
-    title: 'COVID-19 Challenge, Information Technologies, and Smart Cities: Considerations
-      for Well-Being'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7379755/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-07-24'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s42413-020-00068-5
-    license_evidence: 'discovery: Europe PMC search record PMC7379755 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7442911-the-interplay-of-circular-economy-with-indus
     title: The interplay of circular economy with industry 4.0 enabled smart city drivers
       of healthcare waste disposal
@@ -217461,22 +217416,6 @@ sources:
     persistent_id: doi:10.1016/j.jclepro.2020.123854
     license_evidence: 'discovery: Europe PMC search record PMC7442911 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7424309-administrative-boundaries-and-urban-areas-in
-    title: 'Administrative boundaries and urban areas in Italy: A perspective from scaling
-      laws'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7424309/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-13'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.landurbplan.2020.103906
-    license_evidence: 'discovery: Europe PMC search record PMC7424309 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc7431053-the-carbon-footprint-of-household-energy-use
     title: The carbon footprint of household energy use in the United States
@@ -217525,22 +217464,6 @@ sources:
       licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc7472257-blocksiem-protecting-smart-city-services-thr
-    title: 'BlockSIEM: Protecting Smart City Services through a Blockchain-based and
-      Distributed SIEM'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7472257/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20164636
-    license_evidence: 'discovery: Europe PMC search record PMC7472257 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7479410-impact-of-lived-experiences-of-people-with-d
     title: Impact of lived experiences of people with disabilities in the built environment
       in South Africa
@@ -217586,22 +217509,6 @@ sources:
     persistent_id: doi:10.1016/j.techfore.2020.120314
     license_evidence: 'discovery: Europe PMC search record PMC7501060 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7512245-fog-computing-enabling-the-management-and-or
-    title: 'Fog Computing: Enabling the Management and Orchestration of Smart City Applications
-      in 5G Networks'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7512245/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-12-23'
-    document_type: journal-article
-    persistent_id: doi:10.3390/e20010004
-    license_evidence: 'discovery: Europe PMC search record PMC7512245 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc7516555-smart-cities-as-a-platform-for-technological
     title: 'Smart cities as a platform for technological and social innovation in productivity,
@@ -226590,22 +226497,6 @@ sources:
     persistent_id: doi:10.1016/j.scs.2020.102422
     license_evidence: 'discovery: Europe PMC search record PMC7388911 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7490577-park-use-perceived-park-proximity-and-neighb
-    title: 'Park use, perceived park proximity, and neighborhood characteristics: Evidence
-      from 11 cities in Latin America'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7490577/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-10-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.cities.2020.102817
-    license_evidence: 'discovery: Europe PMC search record PMC7490577 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc7558688-association-between-perceived-neighborhood-b
     title: 'Association between Perceived Neighborhood Built Environment and Walking
@@ -237957,3 +237848,22 @@ sources:
       Europe PMC search record PMC7260528 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-18T16:18:28Z'
+  - id: epm-pmc7392073-assessing-the-sustainability-of-contrasting
+    title: Assessing the sustainability of contrasting land use scenarios through the
+      Socioecological Integrated Analysis (SIA) of the metropolitan green infrast
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7392073/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-07-30'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.landurbplan.2020.103905
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=e004632a255280d4342519b8b25a2e7972229dd43e9f3e9bf4e87070a3bc529a;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7392073 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-15"}'
+    rights_verified_at: '2026-12-18T16:58:18Z'
