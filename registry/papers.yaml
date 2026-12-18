@@ -211313,3 +211313,189 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7250185570
     resolution: 'sim1: openalex location'
+  - id: ope-paved-or-unpaved-a-deep-learning-derived-road-
+    title: Paved or unpaved? A deep learning derived road surface global dataset from
+      mapillary street-view imagery
+    url: https://arxiv.org/pdf/2410.19874
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2025-03-27'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.isprsjprs.2025.02.020
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2410.19874; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.isprsjprs.2025.02.020 openalex:W4408902398
+    resolution: 'legacy: openalex location'
+  - id: ope-innovations-in-recycled-construction-materials
+    title: 'Innovations in recycled construction materials: paving the way towards sustainable
+      road infrastructure'
+    url: https://public-pages-files-2025.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2024.1449970/pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-09-24'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2024.1449970
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://public-pages-files-2025.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2024.1449970/pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3389/fbuil.2024.1449970 openalex:W4402783629
+    resolution: 'legacy: openalex location'
+  - id: ope-multi-haul-quasi-network-flow-model-for-vertic
+    title: Multi-haul quasi network flow model for vertical alignment optimization
+    url: https://arxiv.org/pdf/1701.01768
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2017-01-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/0305215x.2016.1271880
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/1701.01768;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/0305215x.2016.1271880 openalex:W3101903158
+    resolution: 'legacy: openalex location'
+  - id: ope-the-future-of-spatial-data-infrastructures-cap
+    title: 'The Future of Spatial Data Infrastructures: Capacity-building for the Emergence
+      of Municipal SDIs'
+    url: http://ece.wpi.edu/CityLab/Publications/Journals/IJSDIR-07-Carrera-Ferreira.pdf
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2008-03-05'
+    document_type: article
+    persistent_id: https://doi.org/10.2902/ijsdir.v2i2.39
+    license_evidence: no licence statement for this copy [copy http://ece.wpi.edu/CityLab/Publications/Journals/IJSDIR-07-Carrera-Ferreira.pdf;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: unstated
+    origin_ids: doi:10.2902/ijsdir.v2i2.39 openalex:W1937616142
+    resolution: 'legacy: openalex location'
+  - id: ope-epoxy-steel-slag-asphalt-mixture-achieving-bre
+    title: 'Epoxy steel slag asphalt mixture: Achieving breakthrough in pavement performance
+      and efficient waste resource utilization'
+    url: https://eprints.whiterose.ac.uk/id/eprint/229662/3/Revised%20manuscript%20%281%29.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2025-07-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cej.2025.166262
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.whiterose.ac.uk/id/eprint/229662/3/Revised%20manuscript%20%281%29.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cej.2025.166262 openalex:W4412529183
+    resolution: 'legacy: openalex location'
+  - id: ope-experimental-study-of-a-3d-printed-geogrid-emb
+    title: Experimental study of a 3D printed geogrid embedded with FBG sensor for reinforcement
+      of subgrade with underlying cave
+    url: https://ore.exeter.ac.uk/repository/bitstream/handle/10871/133840/Experimental%20study%20of%20a%203D%20printed%20geogrid%20embedded%20with%20FBG%20sensor%20for%20reinforcement%20of%20subgrade%20with%20underlying%20karst%20cave.pdf;jsessionid=1662DEC88B349377092B5CF844B29BE1?sequence=1
+    source: openalex
+    license: cc-by-nc-nd
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2023-06-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.geotexmem.2023.05.001
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://ore.exeter.ac.uk/repository/bitstream/handle/10871/133840/Experimental%20study%20of%20a%203D%20printed%20geogrid%20embedded%20with%20FBG%20sensor%20for%20reinforcement%20of%20subgrade%20with%20underlying%20karst%20cave.pdf;jsessionid=1662DEC88B349377092B5CF844B29BE1?sequence=1;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.geotexmem.2023.05.001 openalex:W4379284525
+    resolution: 'legacy: openalex location'
+  - id: oas-w3083558659
+    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
+    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2018-09-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3083558659
+    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3083558659
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-selfpro-single-image-to-editable-element-level
+    title: 'SELFPro: Single Image to Editable Element-Level Facade Programs'
+    url: https://arxiv.org/pdf/2612.25137v2
+    source: arxiv
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-12-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.25137
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.25137 (v2, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-18'
+  - id: ope-the-challenges-of-urban-street-trees-and-how-t
+    title: The challenges of urban street trees and how to overcome them
+    url: https://www.frontiersin.org/articles/10.3389/frsc.2024.1394056/pdf?isPublishedV2=False
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-05-30'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/frsc.2024.1394056
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/frsc.2024.1394056/pdf?isPublishedV2=False
+      do not transfer to https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2024.1394056/pdf;
+      payload sha256=73f93d8cff96c6cf0c14fb22474cfbdc1d177b9ef078b1aa27df9b09bb5cb907;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/frsc.2024.1394056/pdf?isPublishedV2=False;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-18",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-18T16:13:32Z'
+    origin_ids: doi:10.3389/frsc.2024.1394056 openalex:W4399181436
+    resolution: 'legacy: openalex location'
+  - id: ope-assessment-of-road-run-off-and-domestic-wastew
+    title: Assessment of road run-off and domestic wastewater contribution to microplastic
+      pollution in a densely populated area (Flanders, Belgium)
+    url: https://biblio.ugent.be/publication/01H9JW9NSDQWDBCFEC8BDGN6N2/file/01H9QBHN399MXAB9JE867GV3MN.pdf
+    source: openalex
+    license: unverified
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2023-06-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.envpol.2023.122090
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/01H9JW9NSDQWDBCFEC8BDGN6N2/file/01H9QBHN399MXAB9JE867GV3MN.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/01H9JW9NSDQWDBCFEC8BDGN6N2/01H9QBHN399MXAB9JE867GV3MN;
+      payload sha256=8838e3b435c0087c63235e2324abf340d5ecb91f9c59c54b74f44e0aa20eb1f0;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://biblio.ugent.be/publication/01H9JW9NSDQWDBCFEC8BDGN6N2/file/01H9QBHN399MXAB9JE867GV3MN.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-12-18",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-18T16:13:30Z'
+    origin_ids: doi:10.1016/j.envpol.2023.122090 openalex:W4381513893
+    resolution: 'legacy: openalex location'
