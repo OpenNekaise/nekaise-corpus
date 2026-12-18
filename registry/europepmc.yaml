@@ -217295,37 +217295,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc6650841-the-relationship-between-sound-and-amenities
-    title: The Relationship between Sound and Amenities of Transit-Oriented Developments
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650841/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-07-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16132413
-    license_evidence: 'discovery: Europe PMC search record PMC6650841 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6650913-effects-of-smart-city-policies-on-green-tota
-    title: 'Effects of Smart City Policies on Green Total Factor Productivity: Evidence
-      from a Quasi-Natural Experiment in China'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650913/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-07-05'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16132396
-    license_evidence: 'discovery: Europe PMC search record PMC6650913 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6749296-the-impact-of-the-land-cover-dynamics-on-sur
     title: 'The Impact of the Land Cover Dynamics on Surface Urban Heat Island Variations
       in Semi-Arid Cities: A Case Study in Ahmedabad City, India, Using Multi-'
@@ -238962,3 +238931,42 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T04:45:02Z'
+  - id: epm-pmc6650841-the-relationship-between-sound-and-amenities
+    title: The Relationship between Sound and Amenities of Transit-Oriented Developments
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650841/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-07-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16132413
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f6985af90ad59b8420d02c47b181b22281374ab9afde67599096c25e23f75f5b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6650841 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T05:58:44Z'
+  - id: epm-pmc6650913-effects-of-smart-city-policies-on-green-tota
+    title: 'Effects of Smart City Policies on Green Total Factor Productivity: Evidence
+      from a Quasi-Natural Experiment in China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6650913/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-07-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16132396
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ae12d215122118c51ab7a5caa2637be03c3d2532eb930577ea0098e9d993a64b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6650913 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T05:59:10Z'
