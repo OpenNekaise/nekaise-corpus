@@ -211728,3 +211728,41 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.25266364 openalex:W7252581121
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-enbuild-2023-113753-55af9231
+    title: Model predictive control of distributed energy resources in residential buildings
+      considering forecast uncertainties
+    url: https://publikationen.bibliothek.kit.edu/1000164564/151908516
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2023-11-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2023.113753
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000164564/151908516; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2023.113753 openalex:W4388799083
+    resolution: 'sim1: openalex location'
+  - id: oas-10-3390-buildings12020238-bb998f84
+    title: A Review of Mathematical Models of Building Physics and Energy Technologies
+      for Environmentally Friendly Integrated Energy Management Systems
+    url: https://repository.tudelft.nl/file/File_1d32fe61-979b-4967-9aa7-dfec44347f16
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-02-18'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings12020238
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_1d32fe61-979b-4967-9aa7-dfec44347f16;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings12020238 openalex:W4213291818
+    resolution: 'sim1: openalex location'
