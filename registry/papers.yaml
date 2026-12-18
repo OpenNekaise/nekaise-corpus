@@ -211153,3 +211153,89 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.enbuild.2025.116070 openalex:W4411990050
     resolution: 'sim1: openalex location'
+  - id: arx-aa-lio-axis-aware-lidar-inertial-odometry-for-
+    title: 'AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically
+      Degenerate Road Tunnels'
+    url: https://arxiv.org/pdf/2612.26110v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-12-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.26110
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.26110 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-18'
+  - id: arx-raylift-beyond-rank-one-lifting-for-3d-occupan
+    title: 'RayLift: Beyond Rank-One Lifting for 3D Occupancy Prediction'
+    url: https://arxiv.org/pdf/2612.26376v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-12-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.26376
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.26376 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-18'
+  - id: arx-changequery-unified-building-damage-assessment
+    title: 'ChangeQuery: Unified Building Damage Assessment with Optical-SAR Imagery'
+    url: https://arxiv.org/pdf/2604.22333v2
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-24'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2604.22333
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2604.22333 (v2, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-18'
+  - id: arx-embedding-human-spatial-experience-in-architec
+    title: 'Embedding Human Spatial Experience in Architectural Design Tools: An HCI
+      Bridging Lens across Cognitive Science, Neuroscience, AI and Design'
+    url: https://arxiv.org/pdf/2612.27567v1
+    source: arxiv
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-12-16'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.27567
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.27567 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-18'
+  - id: arx-circuplan-circulation-first-language-to-buildi
+    title: 'CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey
+      Public Architecture'
+    url: https://arxiv.org/pdf/2612.27786v1
+    source: arxiv
+    license: cc-by
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-12-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.27786
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.27786 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-18'
