@@ -205204,36 +205204,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T04:51:52Z'
-  - id: epm-pmc6559141-indoor-mould-testing-in-a-historic-building
-    title: 'Indoor mould testing in a historic building: Blickling Hall'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6559141/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2018-08-30'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s40494-018-0218-x
-    license_evidence: 'discovery: Europe PMC search record PMC6559141 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc6599769-a-compactness-measure-of-sustainable-buildin
-    title: A compactness measure of sustainable building forms
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6599769/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2019-06-12'
-    document_type: journal-article
-    persistent_id: doi:10.1098/rsos.181265
-    license_evidence: 'discovery: Europe PMC search record PMC6599769 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc6686251-a-crack-in-the-facade-situating-singapore-in
     title: A crack in the facade? Situating Singapore in global flows of electronic
       waste
@@ -217356,37 +217326,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-15T07:55:24Z'
-  - id: epm-pmc6568388-examining-seasonal-effect-of-urban-heat-isla
-    title: Examining seasonal effect of urban heat island in a coastal city
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6568388/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-06-14'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0217850
-    license_evidence: 'discovery: Europe PMC search record PMC6568388 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6604068-characterization-and-efficient-management-of
-    title: Characterization and Efficient Management of Big Data in IoT-Driven Smart
-      City Development
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6604068/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-05-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19112430
-    license_evidence: 'discovery: Europe PMC search record PMC6604068 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6617371-multi-temporal-effects-of-urban-forms-and-fu
     title: Multi-Temporal Effects of Urban Forms and Functions on Urban Heat Islands
       Based on Local Climate Zone Classification
@@ -225844,22 +225783,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1007/s44212-022-00002-4
     license_evidence: 'discovery: Europe PMC search record PMC9458483 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc6558862-the-built-environment-and-active-transportat
-    title: 'The built environment and active transportation safety in children and youth:
-      a study protocol'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6558862/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-06-11'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-019-7024-6
-    license_evidence: 'discovery: Europe PMC search record PMC6558862 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
@@ -239115,3 +239038,22 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T02:20:24Z'
+  - id: epm-pmc6599769-a-compactness-measure-of-sustainable-buildin
+    title: A compactness measure of sustainable building forms
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6599769/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: architecture
+    format: jats
+    language: en
+    published_at: '2019-06-12'
+    document_type: journal-article
+    persistent_id: doi:10.1098/rsos.181265
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=59c3dd872139682d42cca9439bc96839592aba578a9060de1d8a30e86fb0c8a2;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6599769 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-18T04:06:07Z'

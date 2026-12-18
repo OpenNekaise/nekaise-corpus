@@ -210655,23 +210655,6 @@ sources:
     rights_verified_at: '2026-12-17T10:11:43Z'
     origin_ids: doi:10.1155/2021/6667965 openalex:W3132707228
     resolution: 'legacy: openalex location'
-  - id: oas-w3083558659
-    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
-    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2018-09-01'
-    document_type: article
-    persistent_id: https://openalex.org/W3083558659
-    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
-      version publishedVersion; rights unknown]
-    rights_verified_at: '2026-12-17'
-    selected_version: publishedVersion
-    origin_ids: openalex:W3083558659
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-10-1109-jas-2020-1003123-eecf2095
     title: Scalable distributed sensor fault diagnosis for smart buildings
     url: https://repository.tudelft.nl/file/File_5b981f98-27d4-475f-8e97-6edb9f497e84
