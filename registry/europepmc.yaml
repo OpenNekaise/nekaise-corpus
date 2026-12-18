@@ -226590,38 +226590,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T10:54:42Z'
-  - id: epm-pmc7616730-towards-healthy-urbanism-inclusive-equitable
-    title: 'Towards healthy urbanism: inclusive, equitable and sustainable (THRIVES)
-      - an urban design and planning framework from theory to praxis'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7616730/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-06-26'
-    document_type: journal-article
-    persistent_id: doi:10.1080/23748834.2020.1769527
-    license_evidence: 'discovery: Europe PMC search record PMC7616730 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7616649-commentary-a-road-map-for-future-data-driven
-    title: 'Commentary: A road map for future data-driven urban planning and environmental
-      health research'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7616649/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2024-12-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.cities.2024.105340
-    license_evidence: 'discovery: Europe PMC search record PMC7616649 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc11368923-the-relationships-between-the-campus-built-e
     title: The relationships between the campus built environment and walking activity
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11368923/fullTextXML
@@ -228272,22 +228240,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T16:24:19Z'
-  - id: epm-pmc7616758-built-environment-stakeholders-experiences-o
-    title: 'Built environment stakeholders'' experiences of implementing healthy urban
-      development: an exploratory study'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7616758/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-01-22'
-    document_type: journal-article
-    persistent_id: doi:10.1080/23748834.2021.1876376
-    license_evidence: 'discovery: Europe PMC search record PMC7616758 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12293611-a-systematic-review-of-the-bibliometrics-and
     title: A Systematic Review of the Bibliometrics and Methodological Research Used
       on Studies Focused on School Neighborhood Built Environment and the Physical
@@ -229206,22 +229158,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-16T19:47:55Z'
-  - id: epm-pmc7618419-they-ll-be-the-ones-that-s-looking-after-it
-    title: '"They''ll be the ones that''s looking after it" - Unravelling institutional
-      factors that shape children''s participation in urban planning for informal s'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618419/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-12-28'
-    document_type: journal-article
-    persistent_id: doi:10.1080/14733285.2022.2159331
-    license_evidence: 'discovery: Europe PMC search record PMC7618419 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc12270525-health-in-harmony-integrating-community-stre
     title: 'Health in Harmony: Integrating Community Strengths to Bridge Disparities'
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12270525/fullTextXML
@@ -234512,22 +234448,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-17T07:54:29Z'
-  - id: epm-pmc7618568-high-resolution-mapping-of-residential-wood
-    title: 'High-resolution mapping of residential wood burning heat sources using Energy
-      Performance Certificates: A case study of England and Wales'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618568/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2025-06-03'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.envint.2025.109537
-    license_evidence: 'discovery: Europe PMC search record PMC7618568 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-17'
   - id: epm-pmc12732635-urban-housing-and-hypertension-among-women-i
     title: 'Urban Housing and Hypertension Among Women in India: Comparing Slum and
       Non-Slum Contexts Using National Survey Data'
@@ -237349,3 +237269,23 @@ sources:
       record PMC7615291 (open-access subset), licence field ''cc by''; the loader verifies
       the fetched article''s own <license> statement", "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-18T18:29:39Z'
+  - id: epm-pmc7618419-they-ll-be-the-ones-that-s-looking-after-it
+    title: '"They''ll be the ones that''s looking after it" - Unravelling institutional
+      factors that shape children''s participation in urban planning for informal s'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618419/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-12-28'
+    document_type: journal-article
+    persistent_id: doi:10.1080/14733285.2022.2159331
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a817f3d8157a80bce1928ec10ba5beba1b017770ceead36d762305857e65c8de;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7618419 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-18T22:06:44Z'

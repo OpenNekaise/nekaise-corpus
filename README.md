@@ -13,14 +13,14 @@ locally and retain their original licenses.
 | | |
 |---|---|
 | **Training tokens** | **≈20.333B** (cleaned, training-ready) |
-| **Documents** | **1,669,456** |
+| **Documents** | **1,669,457** |
 | **Extracted text** | ≈21.338B tokens (~85.353B chars) |
 | **Raw originals** | not stored: deleted after extraction; the manifest keeps each sha256 |
 | **Topics** | 12 |
 
-**By topic:** equipment_systems 537,152 · construction 442,326 · building_energy 220,955 · structures_civil 177,975 · materials 118,534 · infrastructure 77,905 · architecture 51,500 · standards_protocols 13,007 · controls_bas 10,869 · urban 10,326 · simulation_modeling 8,480 · commissioning_fdd 427.
+**By topic:** equipment_systems 537,152 · construction 442,326 · building_energy 220,955 · structures_civil 177,975 · materials 118,534 · infrastructure 77,905 · architecture 51,500 · standards_protocols 13,007 · controls_bas 10,870 · urban 10,326 · simulation_modeling 8,480 · commissioning_fdd 427.
 
-_The default training view, auto-generated from the manifest. Another **145,417** rows (collected and kept) stay outside it: policy-held or restricted licences. The bytes are not shipped; run the loader to fetch your own copy._
+_The default training view, auto-generated from the manifest. Another **145,418** rows (collected and kept) stay outside it: policy-held or restricted licences. The bytes are not shipped; run the loader to fetch your own copy._
 <!-- STATS:END -->
 
 ### Engine status (2026-11-28)

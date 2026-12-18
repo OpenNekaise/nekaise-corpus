@@ -211690,3 +211690,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1007/s13753-019-00236-y openalex:W2975512514
     resolution: 'legacy: openalex location'
+  - id: oas-10-21275-sr26524132043-4c200710
+    title: An Operational Live Simulation Platform for Small Gyms to Improve Operational
+      Planning, Energy Efficiency, and Trainee Experience
+    url: https://zenodo.org/records/17963070/files/An%20Operational%20Live%20Simulation%20Platform%20for%20Small%20Gyms%20to%20Improve%20Operational%20Planning.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-06-12'
+    document_type: article
+    persistent_id: https://doi.org/10.21275/sr26524132043
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/17963070/files/An%20Operational%20Live%20Simulation%20Platform%20for%20Small%20Gyms%20to%20Improve%20Operational%20Planning.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: unstated
+    origin_ids: doi:10.21275/sr26524132043 openalex:W7164582032
+    resolution: 'sim1: openalex location'
