@@ -217119,19 +217119,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T08:40:38Z'
-  - id: epm-pmc7134253-smart-city-and-economy-bibliographic-couplin
-    title: 'SMART City and Economy: Bibliographic Coupling and Co-occurrence'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7134253/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-06'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC7134253 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc13765550-strength-development-and-microstructural-obs
     title: Strength Development and Microstructural Observations of Concrete Incorporating
       Corn Straw Ash and KH570-Treated Crumb Rubber
