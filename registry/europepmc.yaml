@@ -205204,22 +205204,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T04:51:52Z'
-  - id: epm-pmc6686251-a-crack-in-the-facade-situating-singapore-in
-    title: A crack in the facade? Situating Singapore in global flows of electronic
-      waste
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6686251/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2016-05-26'
-    document_type: journal-article
-    persistent_id: doi:10.1111/sjtg.12149
-    license_evidence: 'discovery: Europe PMC search record PMC6686251 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc6849736-essentially-it-s-just-a-lot-of-bedrooms-arch
     title: '''Essentially it''s just a lot of bedrooms'': architectural design, prescribed
       personalisation and the construction of care homes for later life'
@@ -217279,22 +217263,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-15T07:55:24Z'
-  - id: epm-pmc6617371-multi-temporal-effects-of-urban-forms-and-fu
-    title: Multi-Temporal Effects of Urban Forms and Functions on Urban Heat Islands
-      Based on Local Climate Zone Classification
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617371/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-06-17'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16122140
-    license_evidence: 'discovery: Europe PMC search record PMC6617371 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6749296-the-impact-of-the-land-cover-dynamics-on-sur
     title: 'The Impact of the Land Cover Dynamics on Surface Urban Heat Island Variations
       in Semi-Arid Cities: A Case Study in Ahmedabad City, India, Using Multi-'
@@ -217311,38 +217279,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc6702733-the-occurrence-of-listeria-monocytogenes-is
-    title: The occurrence of Listeria monocytogenes is associated with built environment
-      microbiota in three tree fruit processing facilities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6702733/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-08-21'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s40168-019-0726-2
-    license_evidence: 'discovery: Europe PMC search record PMC6702733 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6730917-urban-heat-island-conditions-experienced-by
-    title: 'Urban heat island conditions experienced by the Western black widow spider
-      (Latrodectus hesperus): Extreme heat slows development but results in behav'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6730917/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-09-06'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0220153
-    license_evidence: 'discovery: Europe PMC search record PMC6730917 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6720808-how-does-the-built-environment-in-compact-me
     title: How Does the Built Environment in Compact Metropolitan Cities Affect Health?
       A Systematic Review of Korean Studies
@@ -217356,22 +217292,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ijerph16162921
     license_evidence: 'discovery: Europe PMC search record PMC6720808 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6721248-urban-design-factors-influencing-surface-urb
-    title: Urban Design Factors Influencing Surface Urban Heat Island in the High-Density
-      City of Guangzhou Based on the Local Climate Zone
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6721248/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-08-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19163459
-    license_evidence: 'discovery: Europe PMC search record PMC6721248 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -238970,3 +238890,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T05:59:10Z'
+  - id: epm-pmc6702733-the-occurrence-of-listeria-monocytogenes-is
+    title: The occurrence of Listeria monocytogenes is associated with built environment
+      microbiota in three tree fruit processing facilities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6702733/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-08-21'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s40168-019-0726-2
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=647adbb6f6fd20b98ebfc1e03b20836892cfb27ce9eade919dab698f5451c503;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6702733 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T06:45:41Z'
