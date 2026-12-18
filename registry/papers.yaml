@@ -211239,3 +211239,22 @@ sources:
       version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
       -> cc-by (canonical Creative Commons grant)'
     rights_verified_at: '2026-12-18'
+  - id: oas-10-1029-2020ms002141-631e5cd6
+    title: Inclusion of Building‐Resolving Capabilities Into the FastEddy® GPU‐LES Model
+      Using an Immersed Body Force Method
+    url: https://repository.tudelft.nl/file/File_dd4fcd76-4558-4314-abaf-9552b1081146
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1029/2020ms002141
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_dd4fcd76-4558-4314-abaf-9552b1081146;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1029/2020ms002141 openalex:W3095464402
+    resolution: 'sim1: openalex+unpaywall location'

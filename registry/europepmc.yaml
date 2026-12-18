@@ -217353,38 +217353,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T09:24:39Z'
-  - id: epm-pmc7224232-assessment-and-simulation-of-land-use-and-la
-    title: Assessment and simulation of land use and land cover change impacts on the
-      land surface temperature of Chaoyang District in Beijing, China
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7224232/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-05-11'
-    document_type: journal-article
-    persistent_id: doi:10.7717/peerj.9115
-    license_evidence: 'discovery: Europe PMC search record PMC7224232 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7151018-on-the-coronavirus-covid-19-outbreak-and-the
-    title: 'On the Coronavirus (COVID-19) Outbreak and the Smart City Network: Universal
-      Data Sharing Standards Coupled with Artificial Intelligence (AI) to Benef'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7151018/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/healthcare8010046
-    license_evidence: 'discovery: Europe PMC search record PMC7151018 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7257196-spatial-predictive-properties-of-built-envir
     title: Spatial predictive properties of built environment characteristics assessed
       by drop-and-spin virtual neighborhood auditing
@@ -217398,22 +217366,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1186/s12942-020-00213-5
     license_evidence: 'discovery: Europe PMC search record PMC7257196 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7215999-chronic-disease-the-built-environment-and-un
-    title: Chronic Disease, the Built Environment, and Unequal Health Risks in the 500
-      Largest U.S. Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7215999/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-04-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17082961
-    license_evidence: 'discovery: Europe PMC search record PMC7215999 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -225114,20 +225066,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC8691014 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7220848-covid-resilience-and-the-built-environment
-    title: COVID, resilience, and the built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7220848/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-05-14'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s10669-020-09773-0
-    license_evidence: 'discovery: Europe PMC search record PMC7220848 is in the open-access
-      subset but states no licence'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc8872203-what-is-the-effect-of-cultural-greenway-proj
     title: What Is the Effect of Cultural Greenway Projects in High-Density Urban Municipalities?
@@ -238117,3 +238055,62 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-18T13:44:23Z'
+  - id: epm-pmc7151018-on-the-coronavirus-covid-19-outbreak-and-the
+    title: 'On the Coronavirus (COVID-19) Outbreak and the Smart City Network: Universal
+      Data Sharing Standards Coupled with Artificial Intelligence (AI) to Benef'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7151018/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-02-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/healthcare8010046
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=aa5357be2dab1ae59ba795f8eefde1bda9e655c2b7783831ec1629e209fecd85;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7151018 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T14:51:50Z'
+  - id: epm-pmc7215999-chronic-disease-the-built-environment-and-un
+    title: Chronic Disease, the Built Environment, and Unequal Health Risks in the 500
+      Largest U.S. Cities
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7215999/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-04-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17082961
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=5a63d407cb2f42aa300857f614985a4ec8add1377ac3b553579c44d4c5a458c6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7215999 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T14:52:07Z'
+  - id: epm-pmc7220848-covid-resilience-and-the-built-environment
+    title: COVID, resilience, and the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7220848/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-05-14'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s10669-020-09773-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9513d32bd24a2b18c29a6af813d1bc2e73b8b538d646094c427819395a73b1cd;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7220848 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-18T14:52:30Z'
