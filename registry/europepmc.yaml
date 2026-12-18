@@ -205204,70 +205204,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T04:51:52Z'
-  - id: epm-pmc6849736-essentially-it-s-just-a-lot-of-bedrooms-arch
-    title: '''Essentially it''s just a lot of bedrooms'': architectural design, prescribed
-      personalisation and the construction of care homes for later life'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6849736/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2018-04-27'
-    document_type: journal-article
-    persistent_id: doi:10.1111/1467-9566.12747
-    license_evidence: 'discovery: Europe PMC search record PMC6849736 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc6880997-study-on-characteristics-of-fire-plume-in-bu
-    title: Study on characteristics of fire plume in building facade window under lateral
-      blow
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6880997/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2019-11-27'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0225120
-    license_evidence: 'discovery: Europe PMC search record PMC6880997 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc6911940-data-on-records-of-temperature-and-relative
-    title: Data on records of temperature and relative humidity in a building model
-      with green facade systems
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6911940/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2019-11-27'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.dib.2019.104896
-    license_evidence: 'discovery: Europe PMC search record PMC6911940 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc6918185-a-study-of-the-thermal-degradation-and-combu
-    title: A Study of the Thermal Degradation and Combustion Characteristics of Some
-      Materials Commonly Used in the Construction Sector
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6918185/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2019-11-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym11111833
-    license_evidence: 'discovery: Europe PMC search record PMC6918185 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc7085780-multi-sensor-orientation-tracking-for-a-fa-a
     title: Multi-Sensor Orientation Tracking for a Façade-Cleaning Robot
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7085780/fullTextXML
@@ -207356,22 +207292,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-14'
-  - id: epm-pmc6926742-experimental-assessment-of-the-fire-resistan
-    title: Experimental Assessment of the Fire Resistance Mechanisms of Timber-Steel
-      Composites
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6926742/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2019-12-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma12234003
-    license_evidence: 'discovery: Europe PMC search record PMC6926742 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc10675156-deep-learning-based-fire-risk-detection-on-c
     title: Deep Learning Based Fire Risk Detection on Construction Sites
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10675156/fullTextXML
@@ -207783,22 +207703,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T10:38:59Z'
-  - id: epm-pmc6960927-synergistic-effects-of-two-dimensional-mxene
-    title: Synergistic Effects of Two-Dimensional MXene and Ammonium Polyphosphate on
-      Enhancing the Fire Safety of Polyvinyl Alcohol Composite Aerogels
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6960927/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2019-11-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym11121964
-    license_evidence: 'discovery: Europe PMC search record PMC6960927 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc7023565-core-shell-graphitic-carbon-nitride-zinc-phy
     title: Core-Shell Graphitic Carbon Nitride/Zinc Phytate as a Novel Efficient Flame
       Retardant for Fire Safety and Smoke Suppression in Epoxy Resin
@@ -209613,21 +209517,6 @@ sources:
     document_type: journal-article
     license_evidence: 'discovery: Europe PMC search record PMC7121537 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc6840680-the-role-of-sense-of-community-in-changing-t
-    title: 'THE ROLE OF SENSE OF COMMUNITY IN CHANGING THE HEALTH-PROMOTING EFFECT OF
-      BUILT ENVIRONMENT: A COMMUNITY SURVEY'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6840680/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-11-01'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC6840680 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-14'
   - id: epm-pmc7090680-tracer-gas-is-a-suitable-surrogate-of-exhale
     title: Tracer gas is a suitable surrogate of exhaled droplet nuclei for studying
@@ -217263,132 +217152,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-15T07:55:24Z'
-  - id: epm-pmc6749296-the-impact-of-the-land-cover-dynamics-on-sur
-    title: 'The Impact of the Land Cover Dynamics on Surface Urban Heat Island Variations
-      in Semi-Arid Cities: A Case Study in Ahmedabad City, India, Using Multi-'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6749296/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-08-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19173701
-    license_evidence: 'discovery: Europe PMC search record PMC6749296 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6720808-how-does-the-built-environment-in-compact-me
-    title: How Does the Built Environment in Compact Metropolitan Cities Affect Health?
-      A Systematic Review of Korean Studies
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6720808/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-08-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16162921
-    license_evidence: 'discovery: Europe PMC search record PMC6720808 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6736118-assessing-effectiveness-of-recommended-resid
-    title: Assessing Effectiveness of Recommended Residential Yard Management Measures
-      Against Ticks
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6736118/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.1093/jme/tjz077
-    license_evidence: 'discovery: Europe PMC search record PMC6736118 (open-access subset),
-      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6777541-restructuring-the-built-environment-to-chang
-    title: 'Restructuring the built environment to change adult health behaviors: a
-      scoping review integrated with behavior change frameworks'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6777541/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2018-01-01'
-    document_type: journal-article
-    persistent_id: doi:10.1080/23748834.2019.1574954
-    license_evidence: 'discovery: Europe PMC search record PMC6777541 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6825676-influencing-mechanisms-of-urban-heat-island
-    title: Influencing Mechanisms of Urban Heat Island on Respiratory Diseases
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6825676/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.18502/ijph.v48i9.3023
-    license_evidence: 'discovery: Europe PMC search record PMC6825676 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6864587-microservices-suite-for-smart-city-applicati
-    title: MicroServices Suite for Smart City Applications
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6864587/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-11-04'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19214798
-    license_evidence: 'discovery: Europe PMC search record PMC6864587 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6849589-spatial-optimization-of-future-urban-develop
-    title: Spatial Optimization of Future Urban Development with Regards to Climate
-      Risk and Sustainability Objectives
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6849589/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2017-02-23'
-    document_type: journal-article
-    persistent_id: doi:10.1111/risa.12777
-    license_evidence: 'discovery: Europe PMC search record PMC6849589 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6876680-fukuoka-adapting-to-climate-change-through-u
-    title: 'Fukuoka: Adapting to climate change through urban green space and the built
-      environment?'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6876680/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-10-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.cities.2019.05.007
-    license_evidence: 'discovery: Europe PMC search record PMC6876680 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc13764650-mechanical-behavior-and-mix-design-optimizat
     title: Mechanical Behavior and Mix Design Optimization of Hybrid Mudstone-Sandstone
       Coal Gangue Aggregate Concrete
@@ -217430,86 +217193,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T08:40:38Z'
-  - id: epm-pmc6925255-impact-of-biophysical-mechanisms-on-urban-he
-    title: Impact of Biophysical Mechanisms on Urban Heat Island Associated with Climate
-      Variation and Urban Morphology
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6925255/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-12-20'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-019-55847-8
-    license_evidence: 'discovery: Europe PMC search record PMC6925255 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6920230-built-environment-interventions-to-increase
-    title: 'Built Environment Interventions to Increase Active Travel: a Critical Review
-      and Discussion'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6920230/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-12-01'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s40572-019-00254-4
-    license_evidence: 'discovery: Europe PMC search record PMC6920230 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6936292-investigation-of-the-changing-patterns-of-th
-    title: Investigation of the changing patterns of the land use land cover over Osogbo
-      and its environs
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6936292/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-12-11'
-    document_type: journal-article
-    persistent_id: doi:10.1098/rsos.191021
-    license_evidence: 'discovery: Europe PMC search record PMC6936292 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6928954-optimized-capsnet-for-traffic-jam-speed-pred
-    title: Optimized CapsNet for Traffic Jam Speed Prediction Using Mobile Sensor Data
-      under Urban Swarming Transportation
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6928954/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-11-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s19235277
-    license_evidence: 'discovery: Europe PMC search record PMC6928954 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6926876-impacts-of-built-environment-on-urban-vitali
-    title: 'Impacts of Built Environment on Urban Vitality: Regression Analyses of Beijing
-      and Chengdu, China'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6926876/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-11-20'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16234592
-    license_evidence: 'discovery: Europe PMC search record PMC6926876 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc6982330-impact-of-high-density-urban-built-environme
     title: 'Impact of High-Density Urban Built Environment on Chronic Obstructive Pulmonary
       Disease: A Case Study of Jing''an District, Shanghai'
@@ -217539,22 +217222,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/s20010170
     license_evidence: 'discovery: Europe PMC search record PMC6983106 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6982187-a-geospatial-analysis-of-access-to-ethnic-fo
-    title: 'A Geospatial Analysis of Access to Ethnic Food Retailers in Two Michigan
-      Cities: Investigating the Importance of Outlet Type within Active Travel Neig'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6982187/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-12-25'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17010166
-    license_evidence: 'discovery: Europe PMC search record PMC6982187 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -226722,22 +226389,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC9729651 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc6843819-how-do-the-multi-temporal-centroid-trajector
-    title: 'How Do the Multi-Temporal Centroid Trajectories of Urban Heat Island Correspond
-      to Impervious Surface Changes: A Case Study in Wuhan, China'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6843819/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-10-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16203865
-    license_evidence: 'discovery: Europe PMC search record PMC6843819 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc9921044-harnessing-the-power-of-the-law-a-qualitativ
     title: '''Harnessing the power of the law'': a qualitative analysis of the legal
       determinants of health in English urban planning and recommendations for fairer'
@@ -227903,22 +227554,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/plants12030636
     license_evidence: 'discovery: Europe PMC search record PMC9921580 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc6843675-what-is-the-relationship-between-the-neighbo
-    title: What Is the Relationship between the Neighbourhood Built Environment and
-      Time Spent in Outdoor Play? A Systematic Review
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6843675/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-10-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph16203840
-    license_evidence: 'discovery: Europe PMC search record PMC6843675 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
@@ -238910,3 +238545,103 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T06:45:41Z'
+  - id: epm-pmc6926742-experimental-assessment-of-the-fire-resistan
+    title: Experimental Assessment of the Fire Resistance Mechanisms of Timber-Steel
+      Composites
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6926742/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-12-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma12234003
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=eddfac1e586c4974ac6b1dae23f7173d76a45bc8cb97f8b75bad9d8f9e8ae82f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6926742 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-18T07:28:13Z'
+  - id: epm-pmc6960927-synergistic-effects-of-two-dimensional-mxene
+    title: Synergistic Effects of Two-Dimensional MXene and Ammonium Polyphosphate on
+      Enhancing the Fire Safety of Polyvinyl Alcohol Composite Aerogels
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6960927/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2019-11-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym11121964
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=507d51f2d5c44329a01f3046e3c481eef61cb5d969c9a7b238e32e29b3f6c653;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6960927 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-18T07:30:04Z'
+  - id: epm-pmc6864587-microservices-suite-for-smart-city-applicati
+    title: MicroServices Suite for Smart City Applications
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6864587/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-11-04'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s19214798
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6449ac42914a07b1be13a5db783bcf32ef6d27846b75ee6e41c967e1e1c0c88b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6864587 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T07:26:27Z'
+  - id: epm-pmc6936292-investigation-of-the-changing-patterns-of-th
+    title: Investigation of the changing patterns of the land use land cover over Osogbo
+      and its environs
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6936292/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-12-11'
+    document_type: journal-article
+    persistent_id: doi:10.1098/rsos.191021
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4cfabadadc0bf5b07e5eed2be128778089e64d3d2caa535ff2950c3148a0da2f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6936292 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T07:29:19Z'
+  - id: epm-pmc6926876-impacts-of-built-environment-on-urban-vitali
+    title: 'Impacts of Built Environment on Urban Vitality: Regression Analyses of Beijing
+      and Chengdu, China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6926876/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-11-20'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph16234592
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=6d5eecb5787fa49a821986a21dcf32e7f91e8dbb189b1e4149ea5fe50d8c0467;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC6926876 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T07:28:24Z'
