@@ -211115,3 +211115,58 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W1542024110
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-enbuild-2025-115971-5ca4e9e6
+    title: 'Building energy simulation calibration accuracy and modelling complexity:
+      Implications for energy performance improvement'
+    url: https://ora.ox.ac.uk/objects/uuid:8199a317-8051-4585-86d6-901cccef7379/files/snc580q34f
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-06-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2025.115971
+    license_evidence: no licence statement for this copy [copy https://ora.ox.ac.uk/objects/uuid:8199a317-8051-4585-86d6-901cccef7379/files/snc580q34f;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2025.115971 openalex:W4411040380
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-scs-2025-106629-9560d80f
+    title: Reanalysis-data-based approach to generate urban local weather data to support
+      building energy design in a tropical climate
+    url: https://repository.tudelft.nl/file/File_9452d44c-c7a2-4611-a9ee-b42a202e6728
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-07-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2025.106629
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_9452d44c-c7a2-4611-a9ee-b42a202e6728;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2025.106629 openalex:W4412441052
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbuild-2025-116070-68d912d7
+    title: 'Enhancing urban energy modeling: A case study of data acquisition, enrichment,
+      and evaluation in Berlin'
+    url: https://repository.tudelft.nl/file/File_56a98b62-c4ff-4832-8108-f5b8d699d074
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-07-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2025.116070
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_56a98b62-c4ff-4832-8108-f5b8d699d074;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2025.116070 openalex:W4411990050
+    resolution: 'sim1: openalex location'

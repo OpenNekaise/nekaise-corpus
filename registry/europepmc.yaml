@@ -205204,21 +205204,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T04:51:52Z'
-  - id: epm-pmc7085780-multi-sensor-orientation-tracking-for-a-fa-a
-    title: Multi-Sensor Orientation Tracking for a Façade-Cleaning Robot
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7085780/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2020-03-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20051483
-    license_evidence: 'discovery: Europe PMC search record PMC7085780 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc7185700-adopting-lift-up-building-design-to-improve
     title: Adopting 'lift-up' building design to improve the surrounding pedestrian-level
       wind environment
@@ -207703,37 +207688,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T10:38:59Z'
-  - id: epm-pmc7023565-core-shell-graphitic-carbon-nitride-zinc-phy
-    title: Core-Shell Graphitic Carbon Nitride/Zinc Phytate as a Novel Efficient Flame
-      Retardant for Fire Safety and Smoke Suppression in Epoxy Resin
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7023565/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2020-01-15'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym12010212
-    license_evidence: 'discovery: Europe PMC search record PMC7023565 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc7098011-effect-of-functionalized-carbon-microspheres
-    title: Effect of Functionalized Carbon Microspheres Combined with Ammonium Polyphosphate
-      on Fire Safety Performance of Thermoplastic Polyurethane
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7098011/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2020-03-12'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsomega.9b04462
-    license_evidence: 'discovery: Europe PMC search record PMC7098011 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc7285012-analysis-of-the-thermal-insulation-and-fire
     title: Analysis of the Thermal Insulation and Fire-Resistance Capacity of Particleboards
       Made from Vine (Vitis vinifera L.) Prunings
@@ -209516,21 +209470,6 @@ sources:
     published_at: '2006-01-01'
     document_type: journal-article
     license_evidence: 'discovery: Europe PMC search record PMC7121537 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc7090680-tracer-gas-is-a-suitable-surrogate-of-exhale
-    title: Tracer gas is a suitable surrogate of exhaled droplet nuclei for studying
-      airborne transmission in the built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7090680/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-21'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s12273-020-0614-5
-    license_evidence: 'discovery: Europe PMC search record PMC7090680 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-14'
   - id: epm-pmc13514732-tensile-response-and-energy-absorption-of-ga
@@ -217193,180 +217132,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T08:40:38Z'
-  - id: epm-pmc7044520-analysis-of-key-performance-indicators-of-a
-    title: Analysis of key performance indicators of a 4G LTE network based on experimental
-      data obtained from a densely populated smart city
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7044520/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-17'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.dib.2020.105304
-    license_evidence: 'discovery: Europe PMC search record PMC7044520 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7038491-probabilistic-modelling-for-unsupervised-ana
-    title: Probabilistic Modelling for Unsupervised Analysis of Human Behaviour in Smart
-      Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7038491/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-01-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20030784
-    license_evidence: 'discovery: Europe PMC search record PMC7038491 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7052287-necessity-of-the-needs-map-in-the-service-de
-    title: Necessity of the Needs Map in the Service Design for Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7052287/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-25'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpsyg.2020.00202
-    license_evidence: 'discovery: Europe PMC search record PMC7052287 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7044198-using-deep-learning-to-forecast-the-magnitud
-    title: Using deep-learning to forecast the magnitude and characteristics of urban
-      heat island in Seoul Korea
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7044198/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-26'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-020-60632-z
-    license_evidence: 'discovery: Europe PMC search record PMC7044198 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7038353-lorawan-for-smart-city-iot-deployments-a-lon
-    title: 'LoRaWAN for Smart City IoT Deployments: A Long Term Evaluation'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7038353/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-01-23'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20030648
-    license_evidence: 'discovery: Europe PMC search record PMC7038353 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7068057-a-global-dataset-on-tools-frameworks-and-ind
-    title: A global dataset on tools, frameworks, and indicator sets for smart city
-      assessment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7068057/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-02'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.dib.2020.105364
-    license_evidence: 'discovery: Europe PMC search record PMC7068057 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7070816-distributed-learning-based-joint-communicati
-    title: Distributed Learning Based Joint Communication and Computation Strategy of
-      IoT Devices in Smart Cities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7070816/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20040973
-    license_evidence: 'discovery: Europe PMC search record PMC7070816 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7074071-an-ethnographic-perspective-on-urban-plannin
-    title: 'An Ethnographic Perspective on Urban Planning in Brazil: Temporality, Diversity
-      and Critical Urban Theory'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7074071/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-05-06'
-    document_type: journal-article
-    persistent_id: doi:10.1111/1468-2427.12765
-    license_evidence: 'discovery: Europe PMC search record PMC7074071 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7068446-can-age-friendly-planning-promote-equity-in
-    title: Can Age-Friendly Planning Promote Equity in Community Health Across the Rural-Urban
-      Divide in the US?
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7068446/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-17'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17041275
-    license_evidence: 'discovery: Europe PMC search record PMC7068446 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7068602-experiences-of-the-built-environment-falls-a
-    title: 'Experiences of the Built Environment, Falls and Fear of Falling Outdoors
-      among Older Adults: An Exploratory Study and Future Directions'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7068602/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17041224
-    license_evidence: 'discovery: Europe PMC search record PMC7068602 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7084532-study-on-the-characteristics-of-urban-reside
-    title: 'Study on the Characteristics of Urban Residents'' Commuting Behavior and
-      Influencing Factors from the Perspective of Resilience Theory: Theoretical Con'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7084532/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-25'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17051475
-    license_evidence: 'discovery: Europe PMC search record PMC7084532 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7134253-smart-city-and-economy-bibliographic-couplin
     title: 'SMART City and Economy: Bibliographic Coupling and Co-occurrence'
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7134253/fullTextXML
@@ -217379,22 +217144,6 @@ sources:
     document_type: journal-article
     license_evidence: 'discovery: Europe PMC search record PMC7134253 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7113518-the-built-environment-and-its-impact-on-heal
-    title: The built environment and its impact on health outcomes and experiences of
-      patients, significant others and staff-A protocol for a systematic review
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7113518/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-01-22'
-    document_type: journal-article
-    persistent_id: doi:10.1002/nop2.452
-    license_evidence: 'discovery: Europe PMC search record PMC7113518 (open-access subset),
-      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc13765550-strength-development-and-microstructural-obs
     title: Strength Development and Microstructural Observations of Concrete Incorporating
@@ -217675,19 +217424,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7170613 (open-access subset),
       licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7134298-using-theories-to-design-a-value-alignment-m
-    title: Using Theories to Design a Value Alignment Model for Smart City Initiatives
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7134298/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-06'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC7134298 is in the open-access
-      subset but states no licence'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc7142717-individual-and-community-engagement-in-respo
     title: Individual and Community Engagement in Response to Environmental Challenges
@@ -227024,36 +226760,6 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-16T08:05:56Z'
-  - id: epm-pmc7100162-building-upon-current-knowledge-and-techniqu
-    title: Building upon current knowledge and techniques of indoor microbiology to
-      construct the next era of theory into microorganisms, health, and the built e
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7100162/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-07-15'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41370-019-0157-y
-    license_evidence: 'discovery: Europe PMC search record PMC7100162 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7125512-emerging-infectious-disease-the-household-bu
-    title: 'Emerging infectious disease, the household built environment characteristics,
-      and urban planning: Evidence on avian influenza in Vietnam'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7125512/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-10-14'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.landurbplan.2019.103681
-    license_evidence: 'discovery: Europe PMC search record PMC7125512 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc10809537-the-built-environment-purpose-specific-walki
     title: 'The built environment, purpose-specific walking behaviour and overweight:
       evidence from Wuhan metropolis in central China'
@@ -228280,22 +227986,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1080/23748834.2020.1769527
     license_evidence: 'discovery: Europe PMC search record PMC7616730 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7116544-understanding-the-role-of-standards-in-the-n
-    title: Understanding the Role of Standards in the Negotiation of a Healthy Built
-      Environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7116544/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-11-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/su12239884
-    license_evidence: 'discovery: Europe PMC search record PMC7116544 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
@@ -238569,3 +238259,61 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T08:08:23Z'
+  - id: epm-pmc7023565-core-shell-graphitic-carbon-nitride-zinc-phy
+    title: Core-Shell Graphitic Carbon Nitride/Zinc Phytate as a Novel Efficient Flame
+      Retardant for Fire Safety and Smoke Suppression in Epoxy Resin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7023565/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2020-01-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym12010212
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=244af59c6dbbcb92a589d609bd73d50105befa52a2e30f4d022bf2099423a7d0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7023565 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-18T11:12:55Z'
+  - id: epm-pmc7090680-tracer-gas-is-a-suitable-surrogate-of-exhale
+    title: Tracer gas is a suitable surrogate of exhaled droplet nuclei for studying
+      airborne transmission in the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7090680/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-02-21'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s12273-020-0614-5
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=bd884d10f8a4979f225038f692e81a81dd329e8230abb5bfaa6fcad165688f7d;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7090680 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-14"}'
+    rights_verified_at: '2026-12-18T11:15:40Z'
+  - id: epm-pmc7125512-emerging-infectious-disease-the-household-bu
+    title: 'Emerging infectious disease, the household built environment characteristics,
+      and urban planning: Evidence on avian influenza in Vietnam'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7125512/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2019-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.landurbplan.2019.103681
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=55ad1a7e53d226ff525ae955aab4e1d1ae70b5e4e9772d48631e43c73a3afe29;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7125512 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-16"}'
+    rights_verified_at: '2026-12-18T11:17:42Z'
