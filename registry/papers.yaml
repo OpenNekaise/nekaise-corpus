@@ -211078,3 +211078,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W2591919157
     resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-25052740-d8fdabe2
+    title: Energy Auditing Techniques in Medium Scale Manufacturing Plants
+    url: https://zenodo.org/records/25052741/files/ijrmeet-10458.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-01-03'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.25052740
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/25052741/files/ijrmeet-10458.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.25052740 openalex:W7250266768
+    resolution: 'sim1: openalex location'
