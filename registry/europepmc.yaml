@@ -205204,21 +205204,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T04:51:52Z'
-  - id: epm-pmc7185700-adopting-lift-up-building-design-to-improve
-    title: Adopting 'lift-up' building design to improve the surrounding pedestrian-level
-      wind environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7185700/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: architecture
-    format: jats
-    language: en
-    published_at: '2017-03-10'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2017.03.011
-    license_evidence: 'discovery: Europe PMC search record PMC7185700 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc7287964-identification-of-the-destruction-model-of-v
     title: Identification of the Destruction Model of Ventilated Facade under the Influence
       of Fire
@@ -217368,38 +217353,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T09:24:39Z'
-  - id: epm-pmc7170613-built-environment-changes-and-active-transpo
-    title: 'Built environment changes and active transport to school among adolescents:
-      BEATS Natural Experiment Study protocol'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7170613/fullTextXML
-    source: europepmc
-    license: cc-by-nc
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-25'
-    document_type: journal-article
-    persistent_id: doi:10.1136/bmjopen-2019-034899
-    license_evidence: 'discovery: Europe PMC search record PMC7170613 (open-access subset),
-      licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7142717-individual-and-community-engagement-in-respo
-    title: Individual and Community Engagement in Response to Environmental Challenges
-      Experienced in Four Low-Income Urban Neighborhoods
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7142717/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17061831
-    license_evidence: 'discovery: Europe PMC search record PMC7142717 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7224232-assessment-and-simulation-of-land-use-and-la
     title: Assessment and simulation of land use and land cover change impacts on the
       land surface temperature of Chaoyang District in Beijing, China
@@ -217416,38 +217369,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc7145202-associations-of-the-objective-built-environm
-    title: 'Associations of the objective built environment along the route to school
-      with children''s modes of commuting: A multilevel modelling analysis (the SLI'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7145202/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-04-09'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0231478
-    license_evidence: 'discovery: Europe PMC search record PMC7145202 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7177319-school-neighbourhood-built-environment-asses
-    title: 'School Neighbourhood Built Environment Assessment for Adolescents'' Active
-      Transport to School: Modification of an Environmental Audit Tool and Protoco'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7177319/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-25'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17072194
-    license_evidence: 'discovery: Europe PMC search record PMC7177319 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7151018-on-the-coronavirus-covid-19-outbreak-and-the
     title: 'On the Coronavirus (COVID-19) Outbreak and the Smart City Network: Universal
       Data Sharing Standards Coupled with Artificial Intelligence (AI) to Benef'
@@ -217461,83 +217382,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/healthcare8010046
     license_evidence: 'discovery: Europe PMC search record PMC7151018 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7151935-indoor-microbiome-and-airborne-pathogens
-    title: Indoor Microbiome and Airborne Pathogens
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7151935/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-01-01'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC7151935 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7170813-ageing-friendly-cities-for-assessing-older-a
-    title: 'Ageing-friendly cities for assessing older adults'' decline: IoT-based system
-      for continuous monitoring of frailty risks using smart city infrastructur'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7170813/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-06-21'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s40520-019-01238-y
-    license_evidence: 'discovery: Europe PMC search record PMC7170813 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7160583-visualizing-public-transit-system-operation
-    title: 'Visualizing public transit system operation with GTFS data: A case study
-      of Calgary, Canada'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7160583/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-04-14'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2020.e03729
-    license_evidence: 'discovery: Europe PMC search record PMC7160583 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7177458-a-gis-based-method-for-analysing-the-associa
-    title: A GIS-Based Method for Analysing the Association Between School-Built Environment
-      and Home-School Route Measures with Active Commuting to School in Ur
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7177458/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17072295
-    license_evidence: 'discovery: Europe PMC search record PMC7177458 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7177215-smart-city-and-high-tech-urban-interventions
-    title: 'Smart City and High-Tech Urban Interventions Targeting Human Health: An
-      Equity-Focused Systematic Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7177215/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17072325
-    license_evidence: 'discovery: Europe PMC search record PMC7177215 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -217570,38 +217414,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ijerph17082961
     license_evidence: 'discovery: Europe PMC search record PMC7215999 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7219040-determining-the-optimal-restricted-driving-z
-    title: Determining the Optimal Restricted Driving Zone Using Genetic Algorithm in
-      a Smart City
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7219040/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-04-16'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20082276
-    license_evidence: 'discovery: Europe PMC search record PMC7219040 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7215411-built-environment-and-childhood-weight-statu
-    title: 'Built Environment and Childhood Weight Status: A Multi-Level Study Using
-      Population-Based Data in the City of Hannover, Germany'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7215411/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-04-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17082694
-    license_evidence: 'discovery: Europe PMC search record PMC7215411 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -225098,21 +224910,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc7172674-urban-planning-of-the-endoplasmic-reticulum
-    title: 'Urban planning of the endoplasmic reticulum (ER): how diverse mechanisms
-      segregate the many functions of the ER'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7172674/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2011-07-02'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.bbamcr.2011.06.011
-    license_evidence: 'discovery: Europe PMC search record PMC7172674 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc8616577-chronicles-from-the-new-normal-urban-plannin
     title: 'Chronicles from the new normal: Urban planning, mobility and land-use management
       in the face of the COVID-19 crisis'
@@ -227156,22 +226953,6 @@ sources:
     persistent_id: doi:10.1016/j.landusepol.2020.104805
     license_evidence: 'discovery: Europe PMC search record PMC7260528 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7205844-analysis-of-spatial-planning-documents-and-s
-    title: 'Analysis of spatial planning documents and strategic environmental assessment
-      reports with regard to hazards of major industrial accidents: a case stu'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7205844/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-03-16'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s11356-020-08346-7
-    license_evidence: 'discovery: Europe PMC search record PMC7205844 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc7388911-housing-and-neighbourhood-diagnosis-for-agei
     title: 'Housing and neighbourhood diagnosis for ageing in place: Multidimensional
@@ -238276,3 +238057,63 @@ sources:
       Europe PMC search record PMC7125512 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-18T11:17:42Z'
+  - id: epm-pmc7219040-determining-the-optimal-restricted-driving-z
+    title: Determining the Optimal Restricted Driving Zone Using Genetic Algorithm in
+      a Smart City
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7219040/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-04-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s20082276
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6287b15b4c13092450b1b4404bba13aae68a76638bd68070efc02afb9c427bcc;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7219040 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T13:41:00Z'
+  - id: epm-pmc7215411-built-environment-and-childhood-weight-statu
+    title: 'Built Environment and Childhood Weight Status: A Multi-Level Study Using
+      Population-Based Data in the City of Hannover, Germany'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7215411/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-04-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17082694
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0b57cdf3f48f21c280311632f0a17833910028f6437c89da3e7539d7ca2ff679;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7215411 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T13:44:51Z'
+  - id: epm-pmc7205844-analysis-of-spatial-planning-documents-and-s
+    title: 'Analysis of spatial planning documents and strategic environmental assessment
+      reports with regard to hazards of major industrial accidents: a case stu'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7205844/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-03-16'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s11356-020-08346-7
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9f5796e3d9782c88748d974fad181cf0e3b7506e06f385d16dc6e3feb74621ea;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7205844 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-18T13:44:23Z'
