@@ -177285,38 +177285,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-11"}'
     rights_verified_at: '2026-12-11T20:03:31Z'
-  - id: epm-pmc7436153-incorporation-of-alkali-activated-municipal
-    title: 'Incorporation of Alkali-Activated Municipal Solid Waste Incinerator Bottom
-      Ash in Mortar and Concrete: A Critical Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7436153/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-08-03'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13153428
-    license_evidence: 'discovery: Europe PMC search record PMC7436153 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
-  - id: epm-pmc7436004-corrosion-behavior-of-aisi-1018-carbon-steel
-    title: Corrosion Behavior of AISI 1018 Carbon Steel in Localized Repairs of Mortars
-      with Alkaline Cements and Engineered Cementitious Composites
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7436004/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2020-07-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13153327
-    license_evidence: 'discovery: Europe PMC search record PMC7436004 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
   - id: epm-pmc7663091-influence-of-electrostatic-precipitator-ash
     title: Influence of Electrostatic Precipitator Ash "Zolest-Bet" and Silica Fume
       on Sulfate Resistance of Portland Cement
@@ -207642,22 +207610,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T10:38:59Z'
-  - id: epm-pmc7345967-experimental-investigation-on-the-fire-resis
-    title: Experimental Investigation on the Fire Resistance of Glued-In Rod Timber
-      Joints with Heat Resistant Modified Epoxy Resin
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7345967/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2020-06-16'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma13122731
-    license_evidence: 'discovery: Europe PMC search record PMC7345967 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc7587603-enhanced-fire-safety-of-rigid-polyurethane-f
     title: Enhanced Fire Safety of Rigid Polyurethane Foam via Synergistic Effect of
       Phosphorus/Nitrogen Compounds and Expandable Graphite
@@ -217387,129 +217339,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T10:45:43Z'
-  - id: epm-pmc7329687-the-contribution-of-dry-indoor-built-environ
-    title: 'The contribution of dry indoor built environment on the spread of Coronavirus:
-      Data from various Indian states'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7329687/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-07-02'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scs.2020.102371
-    license_evidence: 'discovery: Europe PMC search record PMC7329687 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7442911-the-interplay-of-circular-economy-with-indus
-    title: The interplay of circular economy with industry 4.0 enabled smart city drivers
-      of healthcare waste disposal
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7442911/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-22'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.jclepro.2020.123854
-    license_evidence: 'discovery: Europe PMC search record PMC7442911 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7431053-the-carbon-footprint-of-household-energy-use
-    title: The carbon footprint of household energy use in the United States
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7431053/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-07-20'
-    document_type: journal-article
-    persistent_id: doi:10.1073/pnas.1922205117
-    license_evidence: 'discovery: Europe PMC search record PMC7431053 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7433399-incompleteness-of-urban-infrastructures-in-t
-    title: 'Incompleteness of urban infrastructures in transition: Scenarios from the
-      mobile age in Nairobi'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7433399/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-05-26'
-    document_type: journal-article
-    persistent_id: doi:10.1177/0306312720927088
-    license_evidence: 'discovery: Europe PMC search record PMC7433399 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7452575-effect-of-land-cover-composition-and-buildin
-    title: Effect of land cover composition and building configuration on land surface
-      temperature in an urban-sprawl city, case study in Bangkok Metropolitan Ar
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7452575/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-20'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.heliyon.2020.e04485
-    license_evidence: 'discovery: Europe PMC search record PMC7452575 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7479410-impact-of-lived-experiences-of-people-with-d
-    title: Impact of lived experiences of people with disabilities in the built environment
-      in South Africa
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7479410/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-06'
-    document_type: journal-article
-    persistent_id: doi:10.4102/ajod.v9i0.518
-    license_evidence: 'discovery: Europe PMC search record PMC7479410 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7499053-the-covid-19-pandemic-impacts-on-cities-and
-    title: 'The COVID-19 pandemic: Impacts on cities and major lessons for urban planning,
-      design, and management'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7499053/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-09-18'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scitotenv.2020.142391
-    license_evidence: 'discovery: Europe PMC search record PMC7499053 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7501060-is-there-enough-trust-for-the-smart-city-exp
-    title: Is there enough trust for the smart city? exploring acceptance for use of
-      mobile phone data in oslo and tallinn
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7501060/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-09-19'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.techfore.2020.120314
-    license_evidence: 'discovery: Europe PMC search record PMC7501060 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7516555-smart-cities-as-a-platform-for-technological
     title: 'Smart cities as a platform for technological and social innovation in productivity,
       sustainability, and livability: A conceptual framework'
@@ -217523,83 +217352,6 @@ sources:
     document_type: journal-article
     license_evidence: 'discovery: Europe PMC search record PMC7516555 is in the open-access
       subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7516374-smart-cities-beyond-covid-19
-    title: Smart cities beyond COVID-19
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7516374/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-09-25'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC7516374 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7504319-using-164-million-google-street-view-images
-    title: Using 164 Million Google Street View Images to Derive Built Environment Predictors
-      of COVID-19 Cases
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7504319/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-09-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17176359
-    license_evidence: 'discovery: Europe PMC search record PMC7504319 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7526424-different-neighborhood-walkability-indexes-f
-    title: Different neighborhood walkability indexes for active commuting to school
-      are necessary for urban and rural children and adolescents
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7526424/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-09-29'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12966-020-01028-0
-    license_evidence: 'discovery: Europe PMC search record PMC7526424 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7542910-an-audit-tool-for-longitudinal-assessment-of
-    title: 'An audit tool for longitudinal assessment of the health-related characteristics
-      of urban neighborhoods: implementation methods and reliability results'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7542910/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-10-07'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-020-09424-8
-    license_evidence: 'discovery: Europe PMC search record PMC7542910 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7554388-spatio-temporal-mechanism-underlying-the-eff
-    title: Spatio-Temporal Mechanism Underlying the Effect of Urban Heat Island on Cardiovascular
-      Diseases
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7554388/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.18502/ijph.v49i8.3889
-    license_evidence: 'discovery: Europe PMC search record PMC7554388 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-15'
   - id: epm-pmc13766018-self-healing-behavior-of-medium-temperature
     title: 'Self-Healing Behavior of Medium-Temperature Thermoresponsive Polyurethane-Modified
@@ -217683,22 +217435,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T11:23:50Z'
-  - id: epm-pmc7560741-cooling-effect-and-control-factors-of-common
-    title: Cooling effect and control factors of common shrubs on the urban heat island
-      effect in a southern city in China
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7560741/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-10-14'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-020-74559-y
-    license_evidence: 'discovery: Europe PMC search record PMC7560741 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7644015-roost-selection-by-mauritian-tomb-bats-tapho
     title: Roost selection by Mauritian tomb bats (Taphozus mauritianus) in Lilongwe
       city, Malawi - importance of woodland for sustainable urban planning
@@ -217712,21 +217448,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1371/journal.pone.0240434
     license_evidence: 'discovery: Europe PMC search record PMC7644015 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7578064-development-of-a-holistic-urban-heat-island
-    title: Development of a holistic urban heat island evaluation methodology
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7578064/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-10-21'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-020-75018-4
-    license_evidence: 'discovery: Europe PMC search record PMC7578064 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -224387,21 +224108,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc7448966-segmenting-areas-of-potential-contamination
-    title: Segmenting areas of potential contamination for adaptive robotic disinfection
-      in built environments
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7448966/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-26'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2020.107226
-    license_evidence: 'discovery: Europe PMC search record PMC7448966 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc7990966-younger-north-americans-are-exposed-to-more
     title: Younger North Americans are exposed to more radon gas due to occupancy biases
       within the residential built environment
@@ -226498,22 +226204,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7388911 is in the open-access
       subset but states no licence'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc7558688-association-between-perceived-neighborhood-b
-    title: 'Association between Perceived Neighborhood Built Environment and Walking
-      and Cycling for Transport among Inhabitants from Latin America: The ELANS Stu'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7558688/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-09-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17186858
-    license_evidence: 'discovery: Europe PMC search record PMC7558688 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc7579214-statistical-review-of-quality-parameters-of
     title: Statistical Review of Quality Parameters of Blue-Green Infrastructure Elements
       Important in Mitigating the Effect of the Urban Heat Island in the Temp
@@ -226529,21 +226219,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC7579214 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7434321-on-the-linkage-between-urban-heat-island-and
-    title: 'On the linkage between urban heat island and urban pollution island: Three-decade
-      literature review towards a conceptual framework'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7434321/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-08-18'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.scitotenv.2020.141727
-    license_evidence: 'discovery: Europe PMC search record PMC7434321 is in the open-access
-      subset but states no licence'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc8078784-astronomical-aspects-of-group-e-type-complex
     title: Astronomical aspects of Group E-type complexes and implications for understanding
@@ -237867,3 +237542,103 @@ sources:
       Europe PMC search record PMC7392073 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-12-15"}'
     rights_verified_at: '2026-12-18T16:58:18Z'
+  - id: epm-pmc7345967-experimental-investigation-on-the-fire-resis
+    title: Experimental Investigation on the Fire Resistance of Glued-In Rod Timber
+      Joints with Heat Resistant Modified Epoxy Resin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7345967/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2020-06-16'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma13122731
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f62f0f4f9b68c8acf0e1103f484326e18bb8c8d458181293ce35ef9b63738ac7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7345967 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-18T17:37:44Z'
+  - id: epm-pmc7516374-smart-cities-beyond-covid-19
+    title: Smart cities beyond COVID-19
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7516374/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-25'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a43b23618e7b0e03d8e5a9589dd768f27fddaaeface3aad34944ac49c5b01701;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC7516374 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-15"}'
+    rights_verified_at: '2026-12-18T17:42:01Z'
+  - id: epm-pmc7542910-an-audit-tool-for-longitudinal-assessment-of
+    title: 'An audit tool for longitudinal assessment of the health-related characteristics
+      of urban neighborhoods: implementation methods and reliability results'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7542910/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-07'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-020-09424-8
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=793bb10fd837e725ee0edbaeccde492e8bea13f21c9f1389aaf5d5bdda734f99;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7542910 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T17:43:38Z'
+  - id: epm-pmc7560741-cooling-effect-and-control-factors-of-common
+    title: Cooling effect and control factors of common shrubs on the urban heat island
+      effect in a southern city in China
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7560741/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-10-14'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-020-74559-y
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8d881b9df81c7f4e1ce9df34f6ba03d4ec04f5ae2e572d403c9c23143adc89a7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7560741 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T17:44:49Z'
+  - id: epm-pmc7558688-association-between-perceived-neighborhood-b
+    title: 'Association between Perceived Neighborhood Built Environment and Walking
+      and Cycling for Transport among Inhabitants from Latin America: The ELANS Stu'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7558688/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-09-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph17186858
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=dc178c6f76bb8d860b6020422b4a186b8ac1f419eb66301a9da94865ce65b861;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7558688 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-18T17:44:16Z'

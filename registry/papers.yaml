@@ -211499,3 +211499,22 @@ sources:
     rights_verified_at: '2026-12-18T16:13:30Z'
     origin_ids: doi:10.1016/j.envpol.2023.122090 openalex:W4381513893
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-autcon-2015-04-014-da6c69bd
+    title: 'PassivBIM: Enhancing interoperability between BIM and low energy design
+      software'
+    url: https://cris.brighton.ac.uk/ws/files/382443/PassivBIM_FINAL_150426_RM%20(Converis).pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2015-05-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.autcon.2015.04.014
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa;
+      unpaywall.license=other-oa [copy https://cris.brighton.ac.uk/ws/files/382443/PassivBIM_FINAL_150426_RM%20(Converis).pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.autcon.2015.04.014 openalex:W219824979
+    resolution: 'sim1: openalex+unpaywall location'
