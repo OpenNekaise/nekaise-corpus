@@ -217193,86 +217193,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T08:40:38Z'
-  - id: epm-pmc6982330-impact-of-high-density-urban-built-environme
-    title: 'Impact of High-Density Urban Built Environment on Chronic Obstructive Pulmonary
-      Disease: A Case Study of Jing''an District, Shanghai'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6982330/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-12-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17010252
-    license_evidence: 'discovery: Europe PMC search record PMC6982330 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc6983106-a-distributed-multi-tier-emergency-alerting
-    title: A Distributed Multi-Tier Emergency Alerting System Exploiting Sensors-Based
-      Event Detection to Support Smart City Applications
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6983106/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2019-12-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20010170
-    license_evidence: 'discovery: Europe PMC search record PMC6983106 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7013619-exploring-the-relationship-between-green-spa
-    title: 'Exploring the Relationship between Green Space in a Neighbourhood and Cardiovascular
-      Health in the Winter City of China: A Study Using a Health Survey'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7013619/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-01-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17020513
-    license_evidence: 'discovery: Europe PMC search record PMC7013619 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7017447-health-and-the-built-environment-in-united-s
-    title: 'Health and the built environment in United States cities: measuring associations
-      using Google Street View-derived indicators of the built environment'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7017447/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-02-12'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-020-8300-1
-    license_evidence: 'discovery: Europe PMC search record PMC7017447 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7013473-citizen-science-informed-community-master-pl
-    title: 'Citizen Science-Informed Community Master Planning: Land Use and Built Environment
-      Changes to Increase Flood Resilience and Decrease Contaminant Expos'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7013473/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-01-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph17020486
-    license_evidence: 'discovery: Europe PMC search record PMC7013473 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc7044520-analysis-of-key-performance-indicators-of-a
     title: Analysis of key performance indicators of a 4G LTE network based on experimental
       data obtained from a densely populated smart city
@@ -227554,22 +227474,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/plants12030636
     license_evidence: 'discovery: Europe PMC search record PMC9921580 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc7014536-design-and-implementation-of-a-smart-traffic
-    title: Design and Implementation of a Smart Traffic Signal Control System for Smart
-      City Applications
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7014536/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2020-01-16'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s20020508
-    license_evidence: 'discovery: Europe PMC search record PMC7014536 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
@@ -238645,3 +238549,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-18T07:28:24Z'
+  - id: epm-pmc7017447-health-and-the-built-environment-in-united-s
+    title: 'Health and the built environment in United States cities: measuring associations
+      using Google Street View-derived indicators of the built environment'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7017447/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2020-02-12'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-020-8300-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ea7d217d5d390ced4d95736b2b569c2b7a0a16d651c1d0ad0355b057ce42906f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7017447 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-18T08:08:23Z'
