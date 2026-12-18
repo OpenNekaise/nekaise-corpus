@@ -211258,3 +211258,58 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1029/2020ms002141 openalex:W3095464402
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-3390-en15072410-74fe8829
+    title: 'Indoor Summer Thermal Comfort in a Changing Climate: The Case of a Nearly
+      Zero Energy House in Wallonia (Belgium)'
+    url: https://repository.tudelft.nl/file/File_37408ab7-12aa-4a4d-b55b-0387b4f2b938
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-03-25'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en15072410
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_37408ab7-12aa-4a4d-b55b-0387b4f2b938;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/en15072410 openalex:W4220758956
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1002-bapi-202200027-c7afcacc
+    title: 'Teaching data analysis for building performance simulation – Series: Building
+      simulation and calculation tools in teaching'
+    url: https://repository.tudelft.nl/file/File_2438d042-837a-4a26-a7ad-6b7eac37a288
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-10-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/bapi.202200027
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_2438d042-837a-4a26-a7ad-6b7eac37a288;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1002/bapi.202200027 openalex:W4304606603
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-w7250185570
+    title: Coupling between detailed building energy models and a data driven urban
+      canopy model
+    url: https://repository.tudelft.nl/file/File_72211111-f78f-4373-803f-9343d1ca23a8
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250185570
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_72211111-f78f-4373-803f-9343d1ca23a8;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-18'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250185570
+    resolution: 'sim1: openalex location'
