@@ -211042,3 +211042,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-design2real-programmable-indoor-walkthrough-vi
+    title: 'Design2Real: Programmable Indoor Walkthrough Video Generation from Floor
+      Plans'
+    url: https://arxiv.org/pdf/2612.24569v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-15'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.24569
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.24569 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-18'
