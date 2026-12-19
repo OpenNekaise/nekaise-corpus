@@ -150532,54 +150532,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8585220-study-of-concrete-under-combined-action-of-a
-    title: Study of Concrete under Combined Action of Aggressive Environment and Long-Term
-      Loading
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585220/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-03'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216612
-    license_evidence: 'discovery: Europe PMC search record PMC8585220 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8585244-application-of-the-c-s-h-phase-nucleating-ag
-    title: Application of the C-S-H Phase Nucleating Agents to Improve the Performance
-      of Sustainable Concrete Composites Containing Fly Ash for Use in the Preca
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585244/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216514
-    license_evidence: 'discovery: Europe PMC search record PMC8585244 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8585218-the-relationship-of-compressive-strength-and
-    title: The Relationship of Compressive Strength and Chemically Bound Water Content
-      of High-Volume Fly Ash-Cement Mortar
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585218/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-21'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216273
-    license_evidence: 'discovery: Europe PMC search record PMC8585218 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8588182-waste-rubber-from-end-of-life-tires-in-lean
     title: Waste Rubber from End-of-Life Tires in 'Lean' Asphalt Mixtures-A Laboratory
       and Field Investigation in the Arid Climate Region
@@ -236400,3 +236352,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-08"}'
     rights_verified_at: '2026-12-19T11:26:54Z'
+  - id: epm-pmc8585218-the-relationship-of-compressive-strength-and
+    title: The Relationship of Compressive Strength and Chemically Bound Water Content
+      of High-Volume Fly Ash-Cement Mortar
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585218/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14216273
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=86d07e5ca443016451ef23e3e139a188e725f6c7f9f605b6eb25e01d5e467302;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8585218 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T12:06:09Z'

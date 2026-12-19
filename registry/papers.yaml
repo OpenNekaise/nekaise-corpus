@@ -211935,3 +211935,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.5194/isprs-annals-x-4-w6-2025-225-2025 openalex:W4414317880
     resolution: 'sim1: openalex location'
+  - id: oas-10-5194-isprs-archives-l-2-w2-2026-303-2-65b44e45
+    title: Towards building energy Digital Twins with a low-cost portable mobile mapping
+      system
+    url: https://isprs-archives.copernicus.org/articles/L-2-W2-2026/303/2026/isprs-archives-L-2-W2-2026-303-2026.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-14'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/isprs-archives-l-2-w2-2026-303-2026
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://isprs-archives.copernicus.org/articles/L-2-W2-2026/303/2026/isprs-archives-L-2-W2-2026-303-2026.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/isprs-archives-l-2-w2-2026-303-2026 openalex:W7251858337
+    resolution: 'sim1: openalex location'
