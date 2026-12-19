@@ -211986,3 +211986,170 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7250308435
     resolution: 'sim1: openalex location'
+  - id: ope-the-pump-scheduling-problem-a-real-world-scena
+    title: 'The Pump Scheduling Problem: A Real-World Scenario for Reinforcement Learning'
+    url: https://arxiv.org/pdf/2210.11111
+    source: openalex
+    license: cc-by-sa
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-10-20'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2210.11111
+    license_evidence: openalex.license=cc-by-sa; openalex.license_id=https://openalex.org/licenses/cc-by-sa
+      [copy https://arxiv.org/pdf/2210.11111; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2210.11111 openalex:W4307077131
+    resolution: 'legacy: openalex location'
+  - id: ope-towards-a-rigorous-consideration-of-occupant-b
+    title: 'Towards a Rigorous Consideration of Occupant Behaviours of Residential Households
+      for Effective Electrical Energy Savings: An Overview'
+    url: https://publikationen.bibliothek.kit.edu/1000170800/152887175
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-02-25'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en15051741
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000170800/152887175; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: publishedVersion
+    origin_ids: doi:10.3390/en15051741 openalex:W4214490675
+    resolution: 'legacy: openalex location'
+  - id: ope-distributionally-robust-energy-consumption-sch
+    title: Distributionally robust energy consumption scheduling of HVAC considering
+      the uncertainty of outdoor temperature and human activities
+    url: https://livrepository.liverpool.ac.uk/3149485/1/Robust_Energy_Consumption_Scheduling_of_HVAC_Considering_the_Uncertainty_of_Outdoor_Temperature_and_Human_Activities_Paper_.pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.17775/cseejpes.2021.08170
+    license_evidence: no licence statement for this copy [copy https://livrepository.liverpool.ac.uk/3149485/1/Robust_Energy_Consumption_Scheduling_of_HVAC_Considering_the_Uncertainty_of_Outdoor_Temperature_and_Human_Activities_Paper_.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.17775/cseejpes.2021.08170 openalex:W4285133694
+    resolution: 'legacy: openalex location'
+  - id: ope-grasping-the-nonconformities-in-building-const
+    title: Grasping the Nonconformities in Building Construction Supply Chains
+    url: https://eprints.qut.edu.au/207193/2/Final_Manuscript_final_.pdf
+    source: openalex
+    license: cc-by-nc
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2020-12-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1061/(asce)cf.1943-5509.0001546
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc
+      [copy https://eprints.qut.edu.au/207193/2/Final_Manuscript_final_.pdf; version
+      submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1061/(asce)cf.1943-5509.0001546 openalex:W3110073407
+    resolution: 'legacy: openalex location'
+  - id: ope-cyber-physical-system-for-energy-efficient-sta
+    title: 'Cyber-Physical System for Energy-Efficient Stadium Operation: Methodology
+      and Experimental Validation'
+    url: https://arxiv.org/pdf/1807.05059
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2018-07-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1145/3140235
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/1807.05059;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1145/3140235 openalex:W4289542646
+    resolution: 'legacy: openalex location'
+  - id: ope-suraksha-ai-powered-blockchain-framework-for-h
+    title: 'SuRaksha: AI-Powered Blockchain Framework for HVAC Tamper Detection and
+      Authentication in Smart Classrooms'
+    url: https://repository.londonmet.ac.uk/10319/1/SuRaksha_AI-Powered_Blockchain_Framework_for_HVAC_Tamper_Detection_and_Authentication_in_Smart_Classrooms.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-04-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/jiot.2025.3560077
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.londonmet.ac.uk/10319/1/SuRaksha_AI-Powered_Blockchain_Framework_for_HVAC_Tamper_Detection_and_Authentication_in_Smart_Classrooms.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1109/jiot.2025.3560077 openalex:W4409356806
+    resolution: 'legacy: openalex location'
+  - id: ope-impact-pathways-a-bottom-up-modelling-framewor
+    title: IMPACT pathways – a bottom-up modelling framework to guide sustainable growth
+      and avoid carbon lock-in of cities
+    url: https://arxiv.org/pdf/2202.07458
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2024-08-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/19401493.2024.2388229
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2202.07458; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/19401493.2024.2388229 openalex:W4401457124
+    resolution: 'legacy: openalex location'
+  - id: ope-perceptions-of-built-environment-professionals
+    title: 'Perceptions of built environment professionals on intelligent office buildings:
+      The interplay between technology, design for sustainability and respon'
+    url: https://centaur.reading.ac.uk/117023/3/IoB%20Concept_manuscript_final_publication.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2024-07-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2024.110088
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://centaur.reading.ac.uk/117023/3/IoB%20Concept_manuscript_final_publication.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jobe.2024.110088 openalex:W4400251200
+    resolution: 'legacy: openalex location'
+  - id: ope-fast-detailed-accurate-simulation-of-a-thermal
+    title: Fast, Detailed, Accurate Simulation of a Thermal Car-Cabin Using Machine-Learning
+    url: https://www.frontiersin.org/articles/10.3389/fmech.2022.753169/pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-03-10'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fmech.2022.753169
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fmech.2022.753169/pdf
+      do not transfer to https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2022.753169/pdf;
+      payload sha256=bc205a325afe6b6746e66ff6da576959e549b18fcb1431d71fb11dda37a83037;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fmech.2022.753169/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-19",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-19T22:29:37Z'
+    origin_ids: doi:10.3389/fmech.2022.753169 openalex:W4220706683
+    resolution: 'legacy: openalex location'

@@ -150550,22 +150550,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658416-shear-strength-characteristics-of-recycled-c
-    title: Shear Strength Characteristics of Recycled Concrete Aggregate and Recycled
-      Tire Waste Mixtures from Monotonic Triaxial Tests
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658416/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237400
-    license_evidence: 'discovery: Europe PMC search record PMC8658416 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc7372463-use-of-recycled-fine-aggregates-from-c-dw-fo
     title: Use of Recycled Fine Aggregates from C&DW for Unbound Road Sub-Base
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7372463/fullTextXML
@@ -150832,54 +150816,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T08:11:06Z'
-  - id: epm-pmc8658448-mechanical-performance-of-single-graded-copo
-    title: Mechanical Performance of Single-Graded Copolymer-Modified Pervious Concrete
-      in a Corrosive Environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658448/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237304
-    license_evidence: 'discovery: Europe PMC search record PMC8658448 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658367-transition-zone-enhancement-with-waste-limes
-    title: Transition Zone Enhancement with Waste Limestone Powder as a Reason for Concrete
-      Compressive Strength Increase
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658367/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237254
-    license_evidence: 'discovery: Europe PMC search record PMC8658367 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658395-combined-freeze-thaw-and-chloride-attack-res
-    title: Combined Freeze-Thaw and Chloride Attack Resistance of Concrete Made with
-      Recycled Brick-Concrete Aggregate
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658395/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237267
-    license_evidence: 'discovery: Europe PMC search record PMC8658395 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8659728-evaluation-of-the-performance-and-ductility
     title: Evaluation of the Performance and Ductility Index of Concrete Structures
       Using Advanced Composite Material Strengthening Methods
@@ -151005,22 +150941,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14237203
     license_evidence: 'discovery: Europe PMC search record PMC8658486 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658483-experimental-investigation-of-moisture-sensi
-    title: Experimental Investigation of Moisture Sensitivity and Damage Evolution of
-      Porous Asphalt Mixtures
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658483/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237151
-    license_evidence: 'discovery: Europe PMC search record PMC8658483 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -235872,3 +235792,84 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-19T21:52:53Z'
+  - id: epm-pmc8658416-shear-strength-characteristics-of-recycled-c
+    title: Shear Strength Characteristics of Recycled Concrete Aggregate and Recycled
+      Tire Waste Mixtures from Monotonic Triaxial Tests
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658416/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-12-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237400
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a969964432856078416910cdefb29d6cc3f699de69084bd371530197d06b009f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658416 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T22:31:43Z'
+  - id: epm-pmc8658367-transition-zone-enhancement-with-waste-limes
+    title: Transition Zone Enhancement with Waste Limestone Powder as a Reason for Concrete
+      Compressive Strength Increase
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658367/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237254
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=9e460ab6325568a2c4dbd166075fee4bf1d68adf59d78038da154ef4d31f1f16;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658367 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T22:29:42Z'
+  - id: epm-pmc8658395-combined-freeze-thaw-and-chloride-attack-res
+    title: Combined Freeze-Thaw and Chloride Attack Resistance of Concrete Made with
+      Recycled Brick-Concrete Aggregate
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658395/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237267
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7c3c66235ced9f896b5c326cbfed275603d28d6bc0e0e9dd78f2de6c7d78ed2a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658395 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T22:30:24Z'
+  - id: epm-pmc8658483-experimental-investigation-of-moisture-sensi
+    title: Experimental Investigation of Moisture Sensitivity and Damage Evolution of
+      Porous Asphalt Mixtures
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658483/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237151
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=872966e5cd1d507d167776ef77977bc85ee4500be2744863625bd81809b807d8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658483 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T22:33:39Z'
