@@ -150659,22 +150659,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8585296-experimental-investigation-of-flexural-behav
-    title: Experimental Investigation of Flexural Behavior of Ultra-High-Performance
-      Concrete with Coarse Aggregate-Filled Steel Tubes
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585296/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216354
-    license_evidence: 'discovery: Europe PMC search record PMC8585296 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8585305-discrete-element-modeling-and-electron-micro
     title: Discrete Element Modeling and Electron Microscopy Investigation of Fatigue-Induced
       Microstructural Changes in Ultra-High-Performance Concrete
@@ -150688,38 +150672,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14216337
     license_evidence: 'discovery: Europe PMC search record PMC8585305 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8585261-flexural-strength-of-internally-stiffened-tu
-    title: Flexural Strength of Internally Stiffened Tubular Steel Beam Filled with
-      Recycled Concrete Materials
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585261/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-23'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216334
-    license_evidence: 'discovery: Europe PMC search record PMC8585261 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8585269-optimization-of-alkali-activated-municipal-s
-    title: Optimization of Alkali-Activated Municipal Slag Composite Performance by
-      Substituting Varying Ratios of Fly Ash for Fine Aggregate
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585269/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-22'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216299
-    license_evidence: 'discovery: Europe PMC search record PMC8585269 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -177534,22 +177486,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14226784
     license_evidence: 'discovery: Europe PMC search record PMC8623864 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
-  - id: epm-pmc8585302-mechanical-and-electrical-characteristics-of
-    title: Mechanical and Electrical Characteristics of Lightweight Aggregate Concrete
-      Reinforced with Steel Fibers
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585302/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216505
-    license_evidence: 'discovery: Europe PMC search record PMC8585302 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-11'
@@ -236372,3 +236308,43 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-19T12:06:09Z'
+  - id: epm-pmc8585296-experimental-investigation-of-flexural-behav
+    title: Experimental Investigation of Flexural Behavior of Ultra-High-Performance
+      Concrete with Coarse Aggregate-Filled Steel Tubes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585296/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14216354
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b47b7420759fbd9c90c528f66eeb008460182586c19ec556d5a04f04e006b1f4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8585296 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T12:51:26Z'
+  - id: epm-pmc8585302-mechanical-and-electrical-characteristics-of
+    title: Mechanical and Electrical Characteristics of Lightweight Aggregate Concrete
+      Reinforced with Steel Fibers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585302/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14216505
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=988d5aabd42d7c618e0b5efdd856e28712d08086213091591041aca480de1d52;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8585302 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-11"}'
+    rights_verified_at: '2026-12-19T12:53:21Z'

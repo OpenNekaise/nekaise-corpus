@@ -211954,3 +211954,21 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.5194/isprs-archives-l-2-w2-2026-303-2026 openalex:W7251858337
     resolution: 'sim1: openalex location'
+  - id: oas-w2733411424
+    title: Optimization of Building HVAC Systems Using Intelligent Agents A Proof of
+      Concept Study | NIST
+    url: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=908632
+    source: openalex_ai
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2011-10-03'
+    document_type: article
+    persistent_id: https://openalex.org/W2733411424
+    license_evidence: no licence statement for this copy [copy https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=908632;
+      version unstated; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: unstated
+    origin_ids: openalex:W2733411424
+    resolution: 'ai1: openalex location'
