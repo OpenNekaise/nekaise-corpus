@@ -217147,54 +217147,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T12:06:29Z'
-  - id: epm-pmc8003767-built-environment-design-and-people-with-aut
-    title: 'Built Environment Design and People with Autism Spectrum Disorder (ASD):
-      A Scoping Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8003767/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-03-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph18063203
-    license_evidence: 'discovery: Europe PMC search record PMC8003767 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7998392-social-and-built-environments-related-to-cog
-    title: 'Social and Built Environments Related to Cognitive Function of Older Adults:
-      A Multi-Level Analysis Study in Taiwan'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7998392/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-03-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph18062820
-    license_evidence: 'discovery: Europe PMC search record PMC7998392 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc7999297-a-high-accuracy-and-power-efficient-self-opt
-    title: A High-Accuracy and Power-Efficient Self-Optimizing Wireless Water Level
-      Monitoring IoT Device for Smart City
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7999297/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-03-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21061936
-    license_evidence: 'discovery: Europe PMC search record PMC7999297 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc8015371-smart-city-projects-against-covid-19-quantit
     title: 'Smart city projects against COVID-19: Quantitative evidence from China'
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8015371/fullTextXML
@@ -223084,22 +223036,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T02:07:07Z'
-  - id: epm-pmc7990966-younger-north-americans-are-exposed-to-more
-    title: Younger North Americans are exposed to more radon gas due to occupancy biases
-      within the residential built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7990966/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-03-24'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-021-86096-3
-    license_evidence: 'discovery: Europe PMC search record PMC7990966 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc8125721-mixed-assessment-of-virtual-serious-games-ap
     title: Mixed Assessment of Virtual Serious Games Applied in Architectural and Urban
       Design Education
@@ -236519,3 +236455,44 @@ sources:
       Europe PMC search record PMC7934815 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-12-16"}'
     rights_verified_at: '2026-12-19T00:09:41Z'
+  - id: epm-pmc8003767-built-environment-design-and-people-with-aut
+    title: 'Built Environment Design and People with Autism Spectrum Disorder (ASD):
+      A Scoping Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8003767/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-03-19'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18063203
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=2c5949ace9c34c22c08ff81f708d76d3c98d808beaf77719c19c29f8279571ca;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8003767 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-19T00:53:32Z'
+  - id: epm-pmc7999297-a-high-accuracy-and-power-efficient-self-opt
+    title: A High-Accuracy and Power-Efficient Self-Optimizing Wireless Water Level
+      Monitoring IoT Device for Smart City
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7999297/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-03-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21061936
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=b951dd996c1fe3d0743ffb9325ccd595b8fe383a9b682c17cd934cf6e21e5465;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC7999297 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-19T00:52:28Z'

@@ -211766,3 +211766,98 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.3390/buildings12020238 openalex:W4213291818
     resolution: 'sim1: openalex location'
+  - id: ope-a-taxonomy-of-quality-assessment-methods-for-v
+    title: A taxonomy of quality assessment methods for volunteered and crowdsourced
+      geographic information
+    url: https://wrap.warwick.ac.uk/id/eprint/99519/7/WRAP-taxonomy-quality-assessment-methods-geographic-de-Albuquerque-2018.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2018-04-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1111/tgis.12329
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://wrap.warwick.ac.uk/id/eprint/99519/7/WRAP-taxonomy-quality-assessment-methods-geographic-de-Albuquerque-2018.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1111/tgis.12329 openalex:W2801965260
+    resolution: 'legacy: openalex location'
+  - id: ope-geospatial-input-data-for-the-palm-model-syste
+    title: 'Geospatial input data for the PALM model system 6.0: model requirements,
+      data sources and processing'
+    url: https://gmd.copernicus.org/articles/13/5833/2020/gmd-13-5833-2020.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2020-11-27'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/gmd-13-5833-2020
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://gmd.copernicus.org/articles/13/5833/2020/gmd-13-5833-2020.pdf; version
+      publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/gmd-13-5833-2020 openalex:W4231977957
+    resolution: 'legacy: openalex location'
+  - id: ope-spatial-urban-data-system-a-cloud-enabled-big-
+    title: 'Spatial urban data system: A cloud-enabled big data infrastructure for social
+      and economic urban analytics'
+    url: https://eprints.gla.ac.uk/183602/1/183602.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2019-04-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.future.2019.03.052
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.gla.ac.uk/183602/1/183602.pdf; version submittedVersion;
+      rights restricted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.future.2019.03.052 openalex:W2928704020
+    resolution: 'legacy: openalex location'
+  - id: ope-microclimate-vision-multimodal-prediction-of-c
+    title: 'Microclimate Vision: Multimodal prediction of climatic parameters using
+      street-level and satellite imagery'
+    url: https://backend.orbit.dtu.dk/ws/files/377651432/1-s2.0-S2210670724005584-main.pdf
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2024-08-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2024.105733
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://backend.orbit.dtu.dk/ws/files/377651432/1-s2.0-S2210670724005584-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2024.105733 openalex:W4401586081
+    resolution: 'legacy: openalex location'
+  - id: ope-design-of-the-new-structure-and-capabilities-o
+    title: Design of the new structure and capabilities of LADM edition II including
+      3D aspects
+    url: https://repository.tudelft.nl/file/File_c8c4d7a5-4a1b-4740-bdbc-0b1e032c92dc
+    source: openalex
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2023-12-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.landusepol.2023.107003
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_c8c4d7a5-4a1b-4740-bdbc-0b1e032c92dc;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.landusepol.2023.107003 openalex:W4389593329
+    resolution: 'legacy: openalex location'
