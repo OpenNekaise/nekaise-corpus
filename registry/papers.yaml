@@ -211933,3 +211933,56 @@ sources:
     rights_verified_at: '2026-12-19T21:16:18Z'
     origin_ids: doi:10.3389/fnuen.2022.945270 openalex:W4291513530
     resolution: 'sim1: openalex location'
+  - id: oas-w7250156340
+    title: Development of software solutions for advancing GeoBIM integration in digital
+      twins
+    url: https://repository.tudelft.nl/file/File_28e3064c-833a-4c7c-8226-5866310a5be7
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250156340
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_28e3064c-833a-4c7c-8226-5866310a5be7;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250156340
+    resolution: 'sim1: openalex location'
+  - id: oas-w7250164236
+    title: A digital twin based on Land Administration
+    url: https://repository.tudelft.nl/file/File_3aa2e8fe-9db8-44c0-8e48-817e6633f267
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250164236
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_3aa2e8fe-9db8-44c0-8e48-817e6633f267;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250164236
+    resolution: 'sim1: openalex location'
+  - id: oas-w7250308435
+    title: 'Digital Twins & Sustainability: A Pathway to Building Energy Positive Districts'
+    url: https://repository.tudelft.nl/file/File_5b8ca30e-f780-49e5-9877-eec60e1a2db6
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250308435
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_5b8ca30e-f780-49e5-9877-eec60e1a2db6;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250308435
+    resolution: 'sim1: openalex location'

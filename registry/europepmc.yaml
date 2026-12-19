@@ -150880,21 +150880,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658312-reasons-for-reduced-moisture-resistance-of-s
-    title: Reasons for Reduced Moisture Resistance of Sulfur-Extended Asphalt Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658312/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237218
-    license_evidence: 'discovery: Europe PMC search record PMC8658312 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8659728-evaluation-of-the-performance-and-ductility
     title: Evaluation of the Performance and Ductility Index of Concrete Structures
       Using Advanced Composite Material Strengthening Methods
@@ -151004,21 +150989,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14237420
     license_evidence: 'discovery: Europe PMC search record PMC8658840 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658362-nonlinear-abaqus-simulations-for-notched-con
-    title: Nonlinear ABAQUS Simulations for Notched Concrete Beams
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658362/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237349
-    license_evidence: 'discovery: Europe PMC search record PMC8658362 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -235864,3 +235834,41 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-19T20:37:21Z'
+  - id: epm-pmc8658312-reasons-for-reduced-moisture-resistance-of-s
+    title: Reasons for Reduced Moisture Resistance of Sulfur-Extended Asphalt Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658312/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237218
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=babc40fc2a3c4bc845525adf0fc5e1be31f0a916d81fcf2a317f6fd1641170d7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658312 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T21:52:25Z'
+  - id: epm-pmc8658362-nonlinear-abaqus-simulations-for-notched-con
+    title: Nonlinear ABAQUS Simulations for Notched Concrete Beams
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658362/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237349
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7d2a36a32665a0adbe2c95c982752b9acaf7653d3fe4a92b782d3a364cfe6e4a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658362 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T21:52:53Z'
