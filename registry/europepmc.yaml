@@ -150518,38 +150518,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8626654-strength-curve-data-for-slender-geopolymer-c
-    title: Strength curve data for slender geopolymer concrete columns with GFRP, steel
-      and hybrid reinforcement
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8626654/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-18'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.dib.2021.107589
-    license_evidence: 'discovery: Europe PMC search record PMC8626654 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8625589-influence-of-asphalt-emulsion-inclusion-on-f
-    title: Influence of Asphalt Emulsion Inclusion on Fly Ash/Hydrated Lime Alkali-Activated
-      Material
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8625589/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-19'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14227017
-    license_evidence: 'discovery: Europe PMC search record PMC8625589 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8622416-recycled-precast-concrete-kerbs-and-paving-b
     title: Recycled Precast Concrete Kerbs and Paving Blocks, a Technically Viable Option
       for Footways
@@ -235813,3 +235781,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-11"}'
     rights_verified_at: '2026-12-19T17:58:26Z'
+  - id: epm-pmc8626654-strength-curve-data-for-slender-geopolymer-c
+    title: Strength curve data for slender geopolymer concrete columns with GFRP, steel
+      and hybrid reinforcement
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8626654/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-18'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.dib.2021.107589
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fd28c51583460d6a0998b337aec120711a00db69ce7e13aba66f88d47db236b6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8626654 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T19:14:17Z'
