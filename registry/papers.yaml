@@ -211868,3 +211868,63 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-estimating-residential-energy-consumption-in-m
+    title: 'Estimating residential energy consumption in metropolitan areas: A microsimulation
+      approach'
+    url: https://vtechworks.lib.vt.edu/bitstreams/4142de4a-f90b-4519-94ff-e8d6377e36c0/download
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2018-05-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.energy.2018.04.161
+    license_evidence: openalex.license=public-domain; openalex.license_id=https://openalex.org/licenses/public-domain
+      [copy https://vtechworks.lib.vt.edu/bitstreams/4142de4a-f90b-4519-94ff-e8d6377e36c0/download;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.energy.2018.04.161 openalex:W2801500301
+    resolution: 'legacy: openalex location'
+  - id: ope-evaluation-of-ice-thermal-energy-storage-ites-
+    title: Evaluation of ice thermal energy storage (ITES) for commercial buildings
+      in cities in Brazil
+    url: https://discovery.ucl.ac.uk/1535209/1/Spataru_Manuscript_V1.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2016-12-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2016.12.011
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://discovery.ucl.ac.uk/1535209/1/Spataru_Manuscript_V1.pdf; version
+      submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2016.12.011 openalex:W2562947709
+    resolution: 'legacy: openalex location'
+  - id: ope-influences-of-the-optimized-air-curtain-at-sub
+    title: Influences of the optimized air curtain at subway entrance to reduce the
+      ingress of outdoor airborne particles
+    url: https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12148259290002346/13246714610002346
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2021-04-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2021.111028
+    license_evidence: 'redirect: rights of requested copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12148259290002346/13246714610002346
+      do not transfer to https://eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1797705349341/Influences%20of%20the%20optimized%20air%20curtain%20at%20subway_CLEAN.pdf?AccessRightAllowDownload=true&Expires=1797705469&Signature=m7kf0LL7ByFygCpk--z~sP2hLtiANlcaj-rVdF1lFfjDfoY9W9G7vwOFD7JoO2DZIozptDKRs7MjasLu-LcTUFv1merGuwzZ1n8WYeK~ttWVNcDwgCS93GvOdPaatrjQdWxcHvUjNQfqlMXKl3EfIRKwitDvD3ZnxFtayf-vuo0AXs1Snm~t73GQfs8TotDpUH8WcdG2AZaegHuYvHcjUx5qoyWgZo9NTVW-oMyyWZY5CUUYe3OAjIWkC0aBSnO2SAZ0bWHM6L6obiEtO5LcRQJxOAQ~Zwfk6diPXTuZtEJf7-oKt01LSn-InvVKLA3vMhB2NdTzLcds2LBNjxNB9A__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=e2910d621c85e168c8c0321985cca35fdb7c162a1ab2edcc127329a1f2df112f;
+      original evidence: {"license": "cc-by-nc", "license_evidence": "openalex.license=cc-by-nc;
+      openalex.license_id=https://openalex.org/licenses/cc-by-nc [copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12148259290002346/13246714610002346;
+      version submittedVersion; rights restricted]", "rights_verified_at": "2026-12-19",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-19T18:35:50Z'
+    origin_ids: doi:10.1016/j.enbuild.2021.111028 openalex:W3154974417
+    resolution: 'legacy: openalex location'
