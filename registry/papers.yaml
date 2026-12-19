@@ -211880,3 +211880,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.ifacol.2024.09.025 openalex:W4402836933
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-5281-zenodo-25053627-d2b5d9b8
+    title: Optimization of Control Strategies in HVAC Systems
+    url: https://zenodo.org/records/25053628/files/ijrmeet-11277.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2014-08-05'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.25053627
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/25053628/files/ijrmeet-11277.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.25053627 openalex:W7250224643
+    resolution: 'sim1: openalex location'
