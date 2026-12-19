@@ -216052,22 +216052,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T16:31:20Z'
-  - id: epm-pmc8652265-evaluating-urban-greening-scenarios-for-urba
-    title: 'Evaluating urban greening scenarios for urban heat mitigation: a spatially
-      explicit approach'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8652265/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-12-08'
-    document_type: journal-article
-    persistent_id: doi:10.1098/rsos.202174
-    license_evidence: 'discovery: Europe PMC search record PMC8652265 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc8665591-protocol-for-a-meta-narrative-review-on-rese
     title: Protocol for a meta-narrative review on research paradigms addressing the
       urban built environment and human health
@@ -235860,3 +235844,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-19T19:55:58Z'
+  - id: epm-pmc8652265-evaluating-urban-greening-scenarios-for-urba
+    title: 'Evaluating urban greening scenarios for urban heat mitigation: a spatially
+      explicit approach'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8652265/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.1098/rsos.202174
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=4252ab2ab80c55fb7851ccc652fc62a0e3dfbd716676b696877d1082b43d4e3c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8652265 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-19T20:37:21Z'
