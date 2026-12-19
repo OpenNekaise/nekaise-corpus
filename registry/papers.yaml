@@ -211897,3 +211897,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.apenergy.2017.07.081 openalex:W2744417025
     resolution: 'ai1: openalex location'
+  - id: oas-10-1016-j-ifacol-2024-09-025-b556ee35
+    title: Robust MPC with Support Vector Clustering-based Parametric Uncertainty Set
+      for Building Thermal Control
+    url: https://repository.tudelft.nl/file/File_0f3b087e-a805-4346-82dc-2405cb8e0ab0
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ifacol.2024.09.025
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_0f3b087e-a805-4346-82dc-2405cb8e0ab0;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.ifacol.2024.09.025 openalex:W4402836933
+    resolution: 'sim1: openalex+unpaywall location'
