@@ -132283,22 +132283,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-08"}'
     rights_verified_at: '2026-12-08T12:24:57Z'
-  - id: epm-pmc8585337-smart-self-healing-capability-of-asphalt-mat
-    title: Smart Self-Healing Capability of Asphalt Material Using Bionic Microvascular
-      Containing Oily Rejuvenator
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585337/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14216431
-    license_evidence: 'discovery: Europe PMC search record PMC8585337 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-08'
   - id: epm-pmc8617771-study-of-the-interfacial-bond-behavior-betwe
     title: Study of the Interfacial Bond Behavior between CFRP Grid-PCM Reinforcing
       Layer and Concrete via a Simplified Mechanical Model
@@ -150481,22 +150465,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym13213802
     license_evidence: 'discovery: Europe PMC search record PMC8588182 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8587701-evaluation-of-a-concrete-slab-track-with-deb
-    title: Evaluation of a Concrete Slab Track with Debonding at the Interface between
-      Track Concrete Layer and Hydraulically Stabilized Base Course Using Multi-
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8587701/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-10-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21217091
-    license_evidence: 'discovery: Europe PMC search record PMC8587701 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -236199,3 +236167,44 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-08"}'
     rights_verified_at: '2026-12-19T13:31:52Z'
+  - id: epm-pmc8585337-smart-self-healing-capability-of-asphalt-mat
+    title: Smart Self-Healing Capability of Asphalt Material Using Bionic Microvascular
+      Containing Oily Rejuvenator
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8585337/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14216431
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1652073404e85b8cfc5c5ec5365a58c8a4da58d978132103342c853ce0f9e699;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8585337 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-08"}'
+    rights_verified_at: '2026-12-19T14:11:59Z'
+  - id: epm-pmc8587701-evaluation-of-a-concrete-slab-track-with-deb
+    title: Evaluation of a Concrete Slab Track with Debonding at the Interface between
+      Track Concrete Layer and Hydraulically Stabilized Base Course Using Multi-
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8587701/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-10-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21217091
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=47bbf3a78bfa1929049c535ba8384c7ea72e3d9627df818979e8a149e6b3538f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8587701 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-19T14:13:21Z'
