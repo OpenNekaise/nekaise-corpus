@@ -131882,24 +131882,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7145919174
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7146002667
-    title: '中流住宅の平面構成に関する研究 : 第9報 南入り住宅の中廊下型住宅への発展について : 建築計画'
-    url: https://ir.kagoshima-u.ac.jp/record/8521/files/110004154635.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1982-08-20'
-    document_type: article
-    persistent_id: https://openalex.org/W7146002667
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ir.kagoshima-u.ac.jp/record/8521/files/110004154635.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7146002667
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7146004027
     title: '中流住宅の平面構成に関する研究 : 第3報 中流住宅と平面構成原理 : 建築計画'
     url: https://ir.kagoshima-u.ac.jp/record/13049/files/110004154629.pdf
