@@ -211899,3 +211899,39 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.25068675 openalex:W7250215588
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-2139-ssrn-5204818-37076d37
+    title: High-Resolution Thermal Simulation Framework for Extrusion-Based Additive
+      Manufacturing of Complex Geometries
+    url: https://arxiv.org/pdf/2305.07120
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-01-01'
+    document_type: preprint
+    persistent_id: https://doi.org/10.2139/ssrn.5204818
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2305.07120; version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.2139/ssrn.5204818 openalex:W4376632377
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5194-isprs-annals-x-4-w6-2025-225-202-f3395fe4
+    title: Enriching LoD2 Building Models with Façade Openings Using Oblique Imagery
+    url: https://repository.tudelft.nl/file/File_f8d0dcf7-ed6e-4a81-a91b-ed0f0a6bd08c
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-09-18'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/isprs-annals-x-4-w6-2025-225-2025
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_f8d0dcf7-ed6e-4a81-a91b-ed0f0a6bd08c;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/isprs-annals-x-4-w6-2025-225-2025 openalex:W4414317880
+    resolution: 'sim1: openalex location'
