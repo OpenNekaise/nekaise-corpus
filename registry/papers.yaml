@@ -211911,3 +211911,21 @@ sources:
     rights_verified_at: '2026-12-19T18:35:50Z'
     origin_ids: doi:10.1016/j.enbuild.2021.111028 openalex:W3154974417
     resolution: 'legacy: openalex location'
+  - id: oas-10-5334-bc-52-a9cde0d3
+    title: 'Building stock energy modelling in the UK: the 3DStock method and the London
+      Building Stock Model'
+    url: https://discovery.ucl.ac.uk/id/eprint/10098329/1/52-1452-1-PB.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-05-20'
+    document_type: article
+    persistent_id: https://doi.org/10.5334/bc.52
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/id/eprint/10098329/1/52-1452-1-PB.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-19'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5334/bc.52 openalex:W3027857619
+    resolution: 'sim1: openalex+unpaywall location'
