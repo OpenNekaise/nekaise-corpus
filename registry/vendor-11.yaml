@@ -23079,3 +23079,31 @@ sources:
     license_evidence: reproduction or use of all or part of the material in any form
       is prohibited other than for personal non-commercial use; no automation clause
     rights_verified_at: '2026-08-28'
+  - id: vnd-specifiedby-windowmaster-1000n-2a-operations-installation-instructions
+    title: 'SpecifiedBy (UK manufacturer documents): Windowmaster_1000N-2A_Operations_Installation-Instructions.pdf'
+    url: https://www.specifiedby.com/windowmaster/chain-actuator-1000n-2a/Windowmaster_1000N-2A_Operations_Installation-Instructions.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-windowmaster-wml-825-vds-operations-installation-instructions
+    title: 'SpecifiedBy (UK manufacturer documents): Windowmaster_WML-825-VdS_Operations_Installation-Instructions.pdf'
+    url: https://www.specifiedby.com/windowmaster/window-actuator-for-velux/Windowmaster_WML-825-VdS_Operations_Installation-Instructions.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: controls_bas
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'

@@ -206646,22 +206646,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T09:06:54Z'
-  - id: epm-pmc8400100-comparative-study-of-fire-resistance-and-ant
-    title: Comparative Study of Fire Resistance and Anti-Ageing Properties of Intumescent
-      Fire-Retardant Coatings Reinforced with Conch Shell Bio-Filler
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8400100/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2021-08-06'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym13162620
-    license_evidence: 'discovery: Europe PMC search record PMC8400100 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc8587740-effect-of-poly-acrylamide-acrylic-acid-on-th
     title: 'Effect of Poly(acrylamide-acrylic acid) on the Fire Resistance and Anti-Aging
       Properties of Transparent Flame-Retardant Hydrogel Applied in Fireproof '
@@ -213330,21 +213314,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T23:59:54Z'
-  - id: epm-pmc8400306-entitlement-based-access-control-for-smart-c
-    title: Entitlement-Based Access Control for Smart Cities Using Blockchain
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8400306/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-08-04'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21165264
-    license_evidence: 'discovery: Europe PMC search record PMC8400306 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc8493053-blockchain-technology-in-the-smart-city-a-bi
     title: 'Blockchain technology in the smart city: a bibliometric review'
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8493053/fullTextXML
@@ -236828,3 +236797,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-19T06:46:27Z'
+  - id: epm-pmc8400100-comparative-study-of-fire-resistance-and-ant
+    title: Comparative Study of Fire Resistance and Anti-Ageing Properties of Intumescent
+      Fire-Retardant Coatings Reinforced with Conch Shell Bio-Filler
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8400100/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2021-08-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym13162620
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f614e3a7059db61a78ba564dd08be00e7e59cb6b31a0b9e276e0a54378cd4b41;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8400100 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-19T07:32:41Z'
