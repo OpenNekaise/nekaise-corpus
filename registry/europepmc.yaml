@@ -177254,22 +177254,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-11"}'
     rights_verified_at: '2026-12-11T20:03:31Z'
-  - id: epm-pmc8102815-concrete-lessons-policies-and-practices-affe
-    title: 'Concrete Lessons: Policies and Practices Affecting the Impact of COVID-19
-      for Urban Indigenous Communities in the United States and Canada'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8102815/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-04-23'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fsoc.2021.612029
-    license_evidence: 'discovery: Europe PMC search record PMC8102815 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
   - id: epm-pmc11541959-chemical-properties-of-peat-micro-particles
     title: Chemical properties of peat micro particles modified asphalt
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11541959/fullTextXML
@@ -213647,22 +213631,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
-  - id: epm-pmc8125542-impact-of-the-covid-19-lockdown-measures-on
-    title: Impact of the COVID-19 Lockdown Measures on Noise Levels in Urban Areas-A
-      Pre/during Comparison of Long-Term Sound Pressure Measurements in the Ruhr A
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125542/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-04-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph18094653
-    license_evidence: 'discovery: Europe PMC search record PMC8125542 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc8203673-diverse-and-nonlinear-influences-of-built-en
     title: Diverse and nonlinear influences of built environment factors on COVID-19
       spread across townships in China at its initial stage
@@ -217100,22 +217068,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ijerph18094992
     license_evidence: 'discovery: Europe PMC search record PMC8125842 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc8124940-social-inequities-in-urban-heat-and-greenspa
-    title: 'Social Inequities in Urban Heat and Greenspace: Analyzing Climate Justice
-      in Delhi, India'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8124940/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-04-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph18094800
-    license_evidence: 'discovery: Europe PMC search record PMC8124940 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-15'
@@ -222830,22 +222782,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T02:07:07Z'
-  - id: epm-pmc8125721-mixed-assessment-of-virtual-serious-games-ap
-    title: Mixed Assessment of Virtual Serious Games Applied in Architectural and Urban
-      Design Education
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125721/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-04-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s21093102
-    license_evidence: 'discovery: Europe PMC search record PMC8125721 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc9942622-decentralizing-online-food-delivery-services
     title: 'Decentralizing Online Food Delivery Services: A Blockchain and IoT Model
       for Smart Cities'
@@ -236565,3 +236501,84 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-19T02:42:55Z'
+  - id: epm-pmc8102815-concrete-lessons-policies-and-practices-affe
+    title: 'Concrete Lessons: Policies and Practices Affecting the Impact of COVID-19
+      for Urban Indigenous Communities in the United States and Canada'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8102815/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-04-23'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fsoc.2021.612029
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d26d488bd97333ed8a4a42eaf92ee37d47e8d0717e0ec63d448c994851d4f290;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8102815 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-11"}'
+    rights_verified_at: '2026-12-19T03:26:04Z'
+  - id: epm-pmc8125542-impact-of-the-covid-19-lockdown-measures-on
+    title: Impact of the COVID-19 Lockdown Measures on Noise Levels in Urban Areas-A
+      Pre/during Comparison of Long-Term Sound Pressure Measurements in the Ruhr A
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125542/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-04-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18094653
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=fdd45189eeacaa677ee2cae8bb4c4d563be37493d184aab27881b717d56c3c41;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8125542 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-19T03:27:16Z'
+  - id: epm-pmc8124940-social-inequities-in-urban-heat-and-greenspa
+    title: 'Social Inequities in Urban Heat and Greenspace: Analyzing Climate Justice
+      in Delhi, India'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8124940/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-04-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph18094800
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=13d87809b42109ac80a28da0d130ba534d37f17496ebdf882b3b64a47690cd6e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8124940 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-19T03:27:00Z'
+  - id: epm-pmc8125721-mixed-assessment-of-virtual-serious-games-ap
+    title: Mixed Assessment of Virtual Serious Games Applied in Architectural and Urban
+      Design Education
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125721/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-04-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s21093102
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=312721302f03a9acdd600850bdd602cd367148f003b7a1c6543de71f60d4d5c9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8125721 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-19T03:28:59Z'
