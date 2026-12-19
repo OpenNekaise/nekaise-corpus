@@ -202977,23 +202977,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W340484074
     resolution: 'sim1: openalex location'
-  - id: oas-w87525971
-    title: '壁内中空層の自然換気による日射熱排除効果 : 第5報-層内熱伝達率およびそれを使用した動的数値解析'
-    url: https://repo.lib.tut.ac.jp/record/1200/files/k0385275X-0041-61.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1989-10-25'
-    document_type: article
-    persistent_id: https://openalex.org/W87525971
-    license_evidence: no licence statement for this copy [copy https://repo.lib.tut.ac.jp/record/1200/files/k0385275X-0041-61.pdf;
-      version publishedVersion; rights unknown]
-    rights_verified_at: '2026-12-05'
-    selected_version: publishedVersion
-    origin_ids: openalex:W87525971
-    resolution: 'sim1: openalex location'
   - id: ope-the-relationship-between-indoor-and-outdoor-te
     title: The relationship between indoor and outdoor temperature in warm and cool
       seasons in houses in Brisbane, Australia
@@ -211929,3 +211912,24 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.5334/bc.52 openalex:W3027857619
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-3389-fnuen-2022-945270-c3e9193c
+    title: Grand Challenges in Nuclear Engineering
+    url: https://www.frontiersin.org/articles/10.3389/fnuen.2022.945270/pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-07-13'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fnuen.2022.945270
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fnuen.2022.945270/pdf
+      do not transfer to https://www.frontiersin.org/journals/nuclear-engineering/articles/10.3389/fnuen.2022.945270/pdf;
+      payload sha256=47bc3a99e264457e42b214d803a24cb4da674a256cbdc506ab5ee2aacf28f073;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fnuen.2022.945270/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-19",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-19T21:16:18Z'
+    origin_ids: doi:10.3389/fnuen.2022.945270 openalex:W4291513530
+    resolution: 'sim1: openalex location'
