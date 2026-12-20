@@ -174784,22 +174784,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-11'
-  - id: epm-pmc8840252-impact-of-surfactant-and-calcium-sulfate-typ
-    title: Impact of Surfactant and Calcium Sulfate Type on Air-Entraining Effectiveness
-      in Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8840252/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-01-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15030985
-    license_evidence: 'discovery: Europe PMC search record PMC8840252 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
   - id: epm-pmc6105600-discovery-and-biogeochemistry-of-asphalt-see
     title: Discovery and biogeochemistry of asphalt seeps in the North São Paulo Plateau,
       Brazilian Margin
@@ -213939,21 +213923,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T17:21:50Z'
-  - id: epm-pmc8839928-cnn-based-smoker-classification-and-detectio
-    title: CNN-Based Smoker Classification and Detection in Smart City Application
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8839928/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-01-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s22030892
-    license_evidence: 'discovery: Europe PMC search record PMC8839928 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc8849806-smart-city-iot-standardization-application-p
     title: Smart City + IoT Standardization Application Practice Model and Realization
       of Key Technologies
