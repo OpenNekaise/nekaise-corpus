@@ -150880,21 +150880,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8658637-forecasting-strength-of-cfrp-confined-concre
-    title: Forecasting Strength of CFRP Confined Concrete Using Multi Expression Programming
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658637/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237134
-    license_evidence: 'discovery: Europe PMC search record PMC8658637 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8659951-experimental-study-on-vibration-and-noise-ch
     title: Experimental Study on Vibration and Noise Characteristics of Steel-Concrete
       Railway Bridge
@@ -176564,22 +176549,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-11"}'
     rights_verified_at: '2026-12-11T20:46:12Z'
-  - id: epm-pmc8658489-modification-mechanism-and-rheological-prope
-    title: Modification Mechanism and Rheological Properties of Emulsified Asphalt Evaporative
-      Residues Reinforced by Coupling-Modified Fiber
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658489/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-11-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14237363
-    license_evidence: 'discovery: Europe PMC search record PMC8658489 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
   - id: epm-pmc8850594-mechanical-strength-variability-of-deformed
     title: Mechanical strength variability of deformed reinforcing steel bars for concrete
       structures in Ethiopia
@@ -235814,3 +235783,42 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-20T00:15:17Z'
+  - id: epm-pmc8658637-forecasting-strength-of-cfrp-confined-concre
+    title: Forecasting Strength of CFRP Confined Concrete Using Multi Expression Programming
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658637/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237134
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=83adcdbb563b1ee4a2bade64181f618766ad9d3c8fc5465cd8612b8fd2139e12;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658637 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T02:36:19Z'
+  - id: epm-pmc8658489-modification-mechanism-and-rheological-prope
+    title: Modification Mechanism and Rheological Properties of Emulsified Asphalt Evaporative
+      Residues Reinforced by Coupling-Modified Fiber
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8658489/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-11-30'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14237363
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a4d47550f2924ef240cf6c2b45954048421ba083d5cb0c8f2a9b4f54981950ad;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8658489 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-11"}'
+    rights_verified_at: '2026-12-20T02:35:51Z'
