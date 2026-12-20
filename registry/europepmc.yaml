@@ -53850,22 +53850,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-02"}'
     rights_verified_at: '2026-12-02T23:02:08Z'
-  - id: epm-pmc8911690-the-effect-of-lightweight-functional-aggrega
-    title: The Effect of Lightweight Functional Aggregates on the Mitigation of Anode
-      Degradation of Impressed Current Cathodic Protection for Reinforced Concret
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8911690/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-03-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15051977
-    license_evidence: 'discovery: Europe PMC search record PMC8911690 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-02'
   - id: epm-pmc8433953-cost-and-effectiveness-of-fiber-reinforced-p
     title: Cost and Effectiveness of Fiber-Reinforced Polymer Solutions for the Large-Scale
       Mitigation of Seismic Risk in Reinforced Concrete Buildings
@@ -132173,22 +132157,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-08"}'
     rights_verified_at: '2026-12-08T12:24:57Z'
-  - id: epm-pmc8911506-prediction-of-compressive-strength-of-partia
-    title: Prediction of Compressive Strength of Partially Saturated Concrete Using
-      Machine Learning Methods
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8911506/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-02-23'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15051662
-    license_evidence: 'discovery: Europe PMC search record PMC8911506 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-08'
   - id: epm-pmc9102231-prediction-of-compressive-strength-of-sustai
     title: Prediction of Compressive Strength of Sustainable Foam Concrete Using Individual
       and Ensemble Machine Learning Approaches
