@@ -151233,54 +151233,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8704828-evaluating-the-rheological-properties-of-hig
-    title: Evaluating the Rheological Properties of High-Modulus Asphalt Binders Modified
-      with Rubber Polymer Composite Modifier
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8704828/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247727
-    license_evidence: 'discovery: Europe PMC search record PMC8704828 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8704833-experimental-evaluation-of-the-mechanical-st
-    title: Experimental Evaluation of the Mechanical Strengths and the Thermal Conductivity
-      of GGBFS and Silica Fume Based Alkali-Activated Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8704833/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247717
-    license_evidence: 'discovery: Europe PMC search record PMC8704833 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8705691-experimental-and-numerical-studies-on-the-be
-    title: Experimental and Numerical Studies on the Behaviors of Autoclaved Aerated
-      Concrete Panels with Insulation Boards Subjected to Wind Loading
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8705691/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-12'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247651
-    license_evidence: 'discovery: Europe PMC search record PMC8705691 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8706468-compressive-and-tensile-elastic-properties-o
     title: 'Compressive and Tensile Elastic Properties of Concrete: Empirical Factors
       in Span Reinforced Structures Design'
@@ -151422,22 +151374,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8705843-ground-waste-tire-rubber-as-a-total-replacem
-    title: 'Ground Waste Tire Rubber as a Total Replacement of Natural Aggregates in
-      Concrete Mixes: Application for Lightweight Paving Blocks'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8705843/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247493
-    license_evidence: 'discovery: Europe PMC search record PMC8705843 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8707466-alkali-activated-hybrid-cements-based-on-fly
     title: Alkali-Activated Hybrid Cements Based on Fly Ash and Construction and Demolition
       Wastes Using Sodium Sulfate and Sodium Carbonate
@@ -151482,22 +151418,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14247862
     license_evidence: 'discovery: Europe PMC search record PMC8706645 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8705704-determination-of-suitable-imaging-techniques
-    title: Determination of Suitable Imaging Techniques for the Investigation of the
-      Bonding Zones of Asphalt Layers
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8705704/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247556
-    license_evidence: 'discovery: Europe PMC search record PMC8705704 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -206956,21 +206876,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T17:50:27Z'
-  - id: epm-pmc8680468-weather-built-environment-or-personal-factor
-    title: 'Weather, Built Environment, or Personal Factors: Predictors of Walking by
-      Independent Living Residents With Frailty'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8680468/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-01-01'
-    document_type: journal-article
-    license_evidence: 'discovery: Europe PMC search record PMC8680468 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc8756266-scenarios-for-a-post-pandemic-city-urban-pla
     title: 'Scenarios for a Post-Pandemic City: urban planning strategies and challenges
       of making “Milan 15-minutes city”'
@@ -235611,3 +235516,43 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-20T04:01:25Z'
+  - id: epm-pmc8704833-experimental-evaluation-of-the-mechanical-st
+    title: Experimental Evaluation of the Mechanical Strengths and the Thermal Conductivity
+      of GGBFS and Silica Fume Based Alkali-Activated Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8704833/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-12-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247717
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=47d9657bf32733bff1154ef42d60c825646a1fe1757ec0689235f5f92f37981a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8704833 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T05:37:20Z'
+  - id: epm-pmc8680468-weather-built-environment-or-personal-factor
+    title: 'Weather, Built Environment, or Personal Factors: Predictors of Walking by
+      Independent Living Residents With Frailty'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8680468/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-01-01'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d4a5338b1fc3fd17fd24c4bbfd74c2ccaf39d593b76421455c13c663538b571b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8680468 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-20T05:36:25Z'
