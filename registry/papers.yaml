@@ -202906,25 +202906,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W412974423
     resolution: 'sim1: openalex location'
-  - id: oas-10-11501-3164744-30add98e
-    title: Inelastic random earthquake response and reliability of ductile frames mixed
-      with brittle elements
-    url: https://tsukuba.repo.nii.ac.jp/record/8740/files/A2117.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '1999-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.11501/3164744
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://tsukuba.repo.nii.ac.jp/record/8740/files/A2117.pdf; version submittedVersion;
-      rights unknown]
-    rights_verified_at: '2026-12-05'
-    selected_version: submittedVersion
-    origin_ids: doi:10.11501/3164744 openalex:W2257915832
-    resolution: 'sim1: openalex location'
   - id: oas-w2526503340
     title: 'Study on Resident''s Preferences Towards the Land Readjustment Works by
       Visual Simulation Procedures : Case Study : The Kobe City''s Westerm Urban Fring'
