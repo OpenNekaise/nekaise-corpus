@@ -23364,9 +23364,9 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-dop-rfn-t2438mc-a02-6733df50
-    title: 'SpecifiedBy (UK manufacturer documents): dop-rfn-t2438mc-a02_6733df50.pdf'
-    url: https://www.specifiedby.com/rockfon/rockfon-system-t24-x-concealed-ceiling-system/dop-rfn-t2438mc-a02_6733df50.pdf
+  - id: vnd-specifiedby-environmental-product-declaration-epd-1-12250b3a
+    title: 'SpecifiedBy (UK manufacturer documents): environmental-product-declaration-epd-1_12250b3a.pdf'
+    url: https://www.specifiedby.com/rockfon/rockfon-cleanspace-pro-ceiling-tiles-for-humid-environments/environmental-product-declaration-epd-1_12250b3a.pdf
     source: vendor_specifiedby
     license: open
     topic: construction
@@ -23378,12 +23378,26 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-environmental-product-declaration-epd-1-12250b3a
-    title: 'SpecifiedBy (UK manufacturer documents): environmental-product-declaration-epd-1_12250b3a.pdf'
-    url: https://www.specifiedby.com/rockfon/rockfon-cleanspace-pro-ceiling-tiles-for-humid-environments/environmental-product-declaration-epd-1_12250b3a.pdf
+  - id: vnd-specifiedby-dop-rfn-0076-021-2-artic-090-2017-02-15-a7df1de8
+    title: 'SpecifiedBy (UK manufacturer documents): dop-rfn-0076-021-2-artic-090-2017-02-15_a7df1de8.pdf'
+    url: https://www.specifiedby.com/rockfon/rockfon-system-t15-a-e-acoustic-suspended-ceilings/dop-rfn-0076-021-2-artic-090-2017-02-15_a7df1de8.pdf
     source: vendor_specifiedby
     license: open
-    topic: construction
+    topic: architecture
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-dop-rfn-t2438mcecrd-a02-57e3ecc7
+    title: 'SpecifiedBy (UK manufacturer documents): dop-rfn-t2438mcecrd-a02_57e3ecc7.pdf'
+    url: https://www.specifiedby.com/rockfon/rockfon-system-t24-a-e-acoustic-suspended-ceiling-systems/dop-rfn-t2438mcecrd-a02_57e3ecc7.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: architecture
     format: pdf
     language: en
     document_type: product-literature
