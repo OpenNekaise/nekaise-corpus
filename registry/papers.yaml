@@ -212286,3 +212286,59 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-47363-jmsmr-2025-6-194-f46cfa5b
+    title: Opportunities of Air- and Water-to-PCM Batteries in Buildings
+    url: https://repository.tudelft.nl/file/File_0a47b004-149e-4837-b76b-ff4158c82474
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-03-25'
+    document_type: article
+    persistent_id: https://doi.org/10.47363/jmsmr/2025(6)194
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_0a47b004-149e-4837-b76b-ff4158c82474;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.47363/jmsmr/2025(6)194 openalex:W4408548634
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-25371179-13ddaddb
+    title: AquaLoop AI – AI enabled cooling and thermal storage to help reduce freshwater
+      use in AI data centres
+    url: https://zenodo.org/records/25371180/files/AquaLoop_AI_Research_Paper_.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-18'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.25371179
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/25371180/files/AquaLoop_AI_Research_Paper_.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.25371179 openalex:W7252887200
+    resolution: 'sim1: openalex location'
+  - id: oas-10-1038-s41598-026-83296-7-4bda6346
+    title: Fabric retrofit of English housing archetypes reduces heat demand and TM59
+      overheating failures but increases ventilation risk
+    url: https://eprints.whiterose.ac.uk/id/eprint/249007/1/s41598-026-83296-7_reference.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s41598-026-83296-7
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.whiterose.ac.uk/id/eprint/249007/1/s41598-026-83296-7_reference.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1038/s41598-026-83296-7 openalex:W7248851551
+    resolution: 'sim1: openalex location'
