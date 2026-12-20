@@ -212153,3 +212153,21 @@ sources:
     rights_verified_at: '2026-12-19T22:29:37Z'
     origin_ids: doi:10.3389/fmech.2022.753169 openalex:W4220706683
     resolution: 'legacy: openalex location'
+  - id: oas-10-5281-zenodo-25071439-c23295c6
+    title: Use of Digital Twins for Classroom Infrastructure Planning
+    url: https://zenodo.org/records/25071441/files/ijre-8931.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-12-03'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.25071439
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/25071441/files/ijre-8931.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-19'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.25071439 openalex:W7250247925
+    resolution: 'sim1: openalex location'
