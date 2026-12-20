@@ -213827,22 +213827,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-15T17:21:50Z'
-  - id: epm-pmc8849806-smart-city-iot-standardization-application-p
-    title: Smart City + IoT Standardization Application Practice Model and Realization
-      of Key Technologies
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8849806/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-02-09'
-    document_type: journal-article
-    persistent_id: doi:10.1155/2022/8070939
-    license_evidence: 'discovery: Europe PMC search record PMC8849806 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc8885652-the-assessment-of-smart-city-information-sec
     title: The assessment of smart city information security risk in China based on
       zGT2FSs and IAA method
@@ -217556,37 +217540,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T02:48:17Z'
-  - id: epm-pmc8872203-what-is-the-effect-of-cultural-greenway-proj
-    title: What Is the Effect of Cultural Greenway Projects in High-Density Urban Municipalities?
-      Assessing the Public Living Desire near the Cultural Greenway i
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8872203/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-02-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph19042147
-    license_evidence: 'discovery: Europe PMC search record PMC8872203 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc8851404-the-swedish-health-promoting-healthcare-netw
-    title: The Swedish Health Promoting Healthcare network and the built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8851404/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-02-01'
-    document_type: journal-article
-    persistent_id: doi:10.1093/heapro/daab101
-    license_evidence: 'discovery: Europe PMC search record PMC8851404 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc9105453-how-does-the-urban-built-environment-affect
     title: How Does the Urban Built Environment Affect Online Car-Hailing Ridership
       Intensity among Different Scales?
@@ -235711,3 +235664,43 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-20T13:34:36Z'
+  - id: epm-pmc8872203-what-is-the-effect-of-cultural-greenway-proj
+    title: What Is the Effect of Cultural Greenway Projects in High-Density Urban Municipalities?
+      Assessing the Public Living Desire near the Cultural Greenway i
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8872203/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-02-14'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph19042147
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=707c0027fd2afd87da64f01693194d7125fb795a4145d0f31d9f8bc6231176d9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8872203 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-20T14:12:56Z'
+  - id: epm-pmc8851404-the-swedish-health-promoting-healthcare-netw
+    title: The Swedish Health Promoting Healthcare network and the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8851404/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-02-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/heapro/daab101
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=eaf6d4d1c563b1758011417381b81e456bf5779b613114534ef1e09cd660b5cf;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8851404 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-20T14:12:23Z'
