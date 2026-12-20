@@ -212287,3 +212287,39 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1038/s41598-026-83296-7 openalex:W7248851551
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-engstruct-2026-122583-fa542223
+    title: A quantitative assessment framework for the physical vulnerability of building
+      to subaerial landslide-induced impulse wave
+    url: https://livrepository.liverpool.ac.uk/3198216/1/Manuscript.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-04-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2026.122583
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://livrepository.liverpool.ac.uk/3198216/1/Manuscript.pdf; version
+      submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.engstruct.2026.122583 openalex:W7154683021
+    resolution: 'sim1: openalex location'
+  - id: oas-w3083558659
+    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
+    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2018-09-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3083558659
+    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-20'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3083558659
+    resolution: 'sim1: openalex location; resolution retry'

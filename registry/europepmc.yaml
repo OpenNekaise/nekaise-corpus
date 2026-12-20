@@ -97902,22 +97902,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-06'
-  - id: epm-pmc8879878-alkali-activated-red-mud-and-construction-an
-    title: 'Alkali-Activated Red Mud and Construction and Demolition Waste-Based Components:
-      Characterization and Environmental Assessment'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8879878/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-02-21'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15041617
-    license_evidence: 'discovery: Europe PMC search record PMC8879878 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc9287966-coordination-of-leaf-hydraulic-and-economic
     title: Coordination of leaf hydraulic and economic traits in Cinnamomum camphora
       under impervious pavement
@@ -102656,22 +102640,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-06"}'
     rights_verified_at: '2026-12-06T05:09:14Z'
-  - id: epm-pmc8878320-effect-of-ageing-on-self-healing-properties
-    title: Effect of Ageing on Self-Healing Properties of Asphalt Concrete Containing
-      Calcium Alginate/Attapulgite Composite Capsules
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8878320/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-02-14'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15041414
-    license_evidence: 'discovery: Europe PMC search record PMC8878320 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc8950068-concrete-paving-slabs-for-comfort-of-movemen
     title: Concrete Paving Slabs for Comfort of Movement of Mobility-Impaired Pedestrians-A
       Survey
@@ -152058,22 +152026,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T12:35:37Z'
-  - id: epm-pmc8876351-quantitative-and-qualitative-aspects-of-comp
-    title: Quantitative and Qualitative Aspects of Composite Action of Concrete and
-      Dispersion-Reinforcing Fiber
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8876351/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-02-11'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14040682
-    license_evidence: 'discovery: Europe PMC search record PMC8876351 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8880278-the-effect-of-basalt-aggregates-and-mineral
     title: The Effect of Basalt Aggregates and Mineral Admixtures on the Mechanical
       Properties of Concrete Exposed to Sulphate Attacks
@@ -152087,22 +152039,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15041581
     license_evidence: 'discovery: Europe PMC search record PMC8880278 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8880145-characterization-and-comparison-of-corrosion
-    title: Characterization and Comparison of Corrosion Layer Microstructure between
-      Cement Mortar and Alkali-Activated Fly Ash/Slag Mortar Exposed to Sulfuric A
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8880145/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-02-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15041527
-    license_evidence: 'discovery: Europe PMC search record PMC8880145 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -235540,3 +235476,43 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-20T15:21:00Z'
+  - id: epm-pmc8879878-alkali-activated-red-mud-and-construction-an
+    title: 'Alkali-Activated Red Mud and Construction and Demolition Waste-Based Components:
+      Characterization and Environmental Assessment'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8879878/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-02-21'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15041617
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3c6c95a2be52a182e4d88dcf97163c070c6219a66489b5649b870e81a91b359e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8879878 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-20T16:31:04Z'
+  - id: epm-pmc8880145-characterization-and-comparison-of-corrosion
+    title: Characterization and Comparison of Corrosion Layer Microstructure between
+      Cement Mortar and Alkali-Activated Fly Ash/Slag Mortar Exposed to Sulfuric A
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8880145/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-02-18'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15041527
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ca085a49a09eaccd12e25fb55084aabba00af6f4f8b1a0bc366d0c3dfe300c51;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8880145 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T16:31:33Z'
