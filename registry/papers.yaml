@@ -212323,3 +212323,41 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-enbuild-2021-111113-6bc61cd3
+    title: 'Investigating energy performance of large-scale seasonal storage in the
+      district heating system of chifeng city: Measurements and model-based analysis'
+    url: https://repository.tudelft.nl/file/File_f8dbd4e0-aec1-443a-a811-1254e42ec6dd
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-05-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2021.111113
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_f8dbd4e0-aec1-443a-a811-1254e42ec6dd;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2021.111113 openalex:W3162592554
+    resolution: 'sim1: openalex location'
+  - id: oas-10-3390-ijerph19063524-513f04b4
+    title: Numerical Investigations of Urban Pollutant Dispersion and Building Intake
+      Fraction with Various 3D Building Configurations and Tree Plantings
+    url: https://centaur.reading.ac.uk/104129/1/ijerph-19-03524.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-03-16'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/ijerph19063524
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://centaur.reading.ac.uk/104129/1/ijerph-19-03524.pdf; version acceptedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/ijerph19063524 openalex:W4220655614
+    resolution: 'sim1: openalex location'

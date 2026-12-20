@@ -97855,21 +97855,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-06T00:23:44Z'
-  - id: epm-pmc8894420-a-pavement-distresses-identification-method
-    title: A pavement distresses identification method optimized for YOLOv5s
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8894420/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-03-03'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-022-07527-3
-    license_evidence: 'discovery: Europe PMC search record PMC8894420 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc9287966-coordination-of-leaf-hydraulic-and-economic
     title: Coordination of leaf hydraulic and economic traits in Cinnamomum camphora
       under impervious pavement
@@ -205035,37 +205020,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T17:50:27Z'
-  - id: epm-pmc8898698-covid-19-impact-on-teleactivities-role-of-bu
-    title: 'COVID-19 impact on teleactivities: Role of built environment and implications
-      for mobility'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8898698/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-03-07'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.tra.2022.03.007
-    license_evidence: 'discovery: Europe PMC search record PMC8898698 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc8898941-bike-share-usage-and-the-built-environment-a
-    title: 'Bike Share Usage and the Built Environment: A Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8898941/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-02-21'
-    document_type: journal-article
-    persistent_id: doi:10.3389/fpubh.2022.848169
-    license_evidence: 'discovery: Europe PMC search record PMC8898941 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc8904142-computational-decision-support-tools-for-urb
     title: 'Computational decision-support tools for urban design to improve resilience
       against COVID-19 and other infectious diseases: A systematic review'
@@ -235405,3 +235359,24 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-20T16:31:33Z'
+  - id: epm-pmc8894420-a-pavement-distresses-identification-method
+    title: A pavement distresses identification method optimized for YOLOv5s
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8894420/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-03-03'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-022-07527-3
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=a1282625d0efcf3ece09e7629a5e016f7fa10c5f0ea2a16bbefb4f67c85af32a;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8894420 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-20T18:43:23Z'
