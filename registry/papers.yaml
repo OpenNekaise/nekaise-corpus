@@ -212171,3 +212171,154 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.25071439 openalex:W7250247925
     resolution: 'sim1: openalex location'
+  - id: ope-advanced-interactive-facades-critical-elements
+    title: Advanced Interactive Facades - Critical Elements for Future Green Buildings?
+    url: https://digital.library.unt.edu/ark:/67531/metadc902784/m2/1/high_res_d/923333.pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2003-11-01'
+    document_type: article
+    persistent_id: https://openalex.org/W1483989682
+    license_evidence: no licence statement for this copy [copy https://digital.library.unt.edu/ark:/67531/metadc902784/m2/1/high_res_d/923333.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: openalex:W1483989682
+    resolution: 'legacy: openalex location'
+  - id: ope-assessment-of-district-heating-and-cooling-sys
+    title: Assessment of district heating and cooling systems transition with respect
+      to future changes in demand profiles and renewable energy supplies
+    url: https://research.chalmers.se/publication/531486/file/531486_Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-07-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enconman.2022.116038
+    license_evidence: no licence statement for this copy [copy https://research.chalmers.se/publication/531486/file/531486_Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enconman.2022.116038 openalex:W4288901859
+    resolution: 'legacy: openalex location'
+  - id: ope-mapping-the-city-scale-anthropogenic-heat-emis
+    title: Mapping the city scale anthropogenic heat emissions from buildings in Kuala
+      Lumpur through a top-down and a bottom-up approach
+    url: https://discovery.ucl.ac.uk/10136415/1/Wang_1-s2.0-S2210670721007162-main.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2021-10-12'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2021.103443
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://discovery.ucl.ac.uk/10136415/1/Wang_1-s2.0-S2210670721007162-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.scs.2021.103443 openalex:W3205785669
+    resolution: 'legacy: openalex location'
+  - id: ope-retrofitting-post-war-office-buildings-interve
+    title: 'Retrofitting post-war office buildings: Interventions for energy efficiency,
+      improved comfort, productivity and cost reduction'
+    url: https://eprints.lincoln.ac.uk/id/eprint/45905/2/1-s2.0-S2352710221006045-main.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2021-05-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2021.102746
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.lincoln.ac.uk/id/eprint/45905/2/1-s2.0-S2352710221006045-main.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jobe.2021.102746 openalex:W3164768591
+    resolution: 'legacy: openalex location'
+  - id: ope-long-term-evaluation-of-residential-summer-the
+    title: 'Long-term evaluation of residential summer thermal comfort: Measured vs.
+      perceived thermal conditions in nZEB houses in Wallonia'
+    url: https://repository.tudelft.nl/file/File_53b653c2-5dd3-41c9-8a45-b28a97789c1a
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2020-12-24'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2020.107531
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_53b653c2-5dd3-41c9-8a45-b28a97789c1a;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.buildenv.2020.107531 openalex:W3113831132
+    resolution: 'legacy: openalex location'
+  - id: ope-energy-performance-and-cost-analysis-for-the-n
+    title: Energy performance and cost analysis for the nZEB retrofit of a typical UK
+      hotel
+    url: https://repository.uwl.ac.uk/id/eprint/6854/1/Energy%20performance%20and%20cost%20analysis%20for%20the%20nZEB%20retrofit%20of%20a%20typical%20UK%20hotel%20April%202020.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2020-04-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2020.101403
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://repository.uwl.ac.uk/id/eprint/6854/1/Energy%20performance%20and%20cost%20analysis%20for%20the%20nZEB%20retrofit%20of%20a%20typical%20UK%20hotel%20April%202020.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jobe.2020.101403 openalex:W3015620237
+    resolution: 'legacy: openalex location'
+  - id: ope-impact-of-window-films-on-the-overall-energy-c
+    title: Impact of Window Films on the Overall Energy Consumption of Existing UK Hotel
+      Buildings
+    url: https://repository.uwl.ac.uk/id/eprint/3303/1/Ali%20B-Jahromi%20Sustainability-09-00731-v2.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2017-05-02'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su9050731
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.uwl.ac.uk/id/eprint/3303/1/Ali%20B-Jahromi%20Sustainability-09-00731-v2.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-20'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/su9050731 openalex:W2611585959
+    resolution: 'legacy: openalex location'
+  - id: ope-experimental-demonstration-of-buildings-provid
+    title: Experimental demonstration of buildings providing frequency regulation services
+      in the Swiss market
+    url: https://infoscience.epfl.ch/bitstreams/1451d99a-3cd4-46b8-af01-045bcc5a8da8/download
+    source: openalex
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2017-03-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2017.02.050
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/1451d99a-3cd4-46b8-af01-045bcc5a8da8/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/77/90/86/77908630191854798348769917546055208713?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22main.pdf%22%3B+filename*%3DUTF-8%27%27main.pdf&Expires=1797729838&Signature=VrIVRFjcpnAzVhoAncStRLNlovc4zLasBL4AXc2yuadZiRnhDU04cYEW9A7Z0IySjcs0zerUjt83QJyyvaw8yjeVbcGmnZmC9eq1TS51DVyUmtSY~inZyWWQ13A6wLpR4-QXgW1UQxd~a6mqNsro1ujigA9h2Y8ERlxaFfQcLusmhVDcCQrorJLD23kxuF8BlwkTLyypRhDGeMop2FvGXGApaMQBe25lkl5Mil0dG8DmByBGm2GCqQ9rm3llmr8KK3MR-zhkggc6O8Ef7BTAPmEVoWgpA6EKKL2FvZoNH1aXBctu-XryhKgsSMPQjyKc8xdNXgYBZwWgcM6loam9DA__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=9e1f1a210f7e13e284cda0bb677576d6bdaf0ae19313772e804466d635f6f6eb;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://infoscience.epfl.ch/bitstreams/1451d99a-3cd4-46b8-af01-045bcc5a8da8/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-20",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-20T01:21:58Z'
+    origin_ids: doi:10.1016/j.enbuild.2017.02.050 openalex:W2597071829
+    resolution: 'legacy: openalex location'
