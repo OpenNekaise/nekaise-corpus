@@ -212172,25 +212172,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.scs.2021.103443 openalex:W3205785669
     resolution: 'legacy: openalex location'
-  - id: ope-retrofitting-post-war-office-buildings-interve
-    title: 'Retrofitting post-war office buildings: Interventions for energy efficiency,
-      improved comfort, productivity and cost reduction'
-    url: https://eprints.lincoln.ac.uk/id/eprint/45905/2/1-s2.0-S2352710221006045-main.pdf
-    source: openalex
-    license: cc-by-nc-nd
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2021-05-24'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.jobe.2021.102746
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://eprints.lincoln.ac.uk/id/eprint/45905/2/1-s2.0-S2352710221006045-main.pdf;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-20'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.jobe.2021.102746 openalex:W3164768591
-    resolution: 'legacy: openalex location'
   - id: ope-long-term-evaluation-of-residential-summer-the
     title: 'Long-term evaluation of residential summer thermal comfort: Measured vs.
       perceived thermal conditions in nZEB houses in Wallonia'
