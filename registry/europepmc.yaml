@@ -151217,38 +151217,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc8706242-impact-resistance-of-polypropylene-fibre-rei
-    title: Impact Resistance of Polypropylene Fibre-Reinforced Alkali-Activated Copper
-      Slag Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706242/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-15'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247735
-    license_evidence: 'discovery: Europe PMC search record PMC8706242 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8706468-compressive-and-tensile-elastic-properties-o
-    title: 'Compressive and Tensile Elastic Properties of Concrete: Empirical Factors
-      in Span Reinforced Structures Design'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706468/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247578
-    license_evidence: 'discovery: Europe PMC search record PMC8706468 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc7503920-a-simple-approach-for-generating-random-aggr
     title: A Simple Approach for Generating Random Aggregate Model of Concrete Based
       on Laguerre Tessellation and Its Application Analyses
@@ -151310,22 +151278,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T10:19:34Z'
-  - id: epm-pmc8705875-experimental-investigation-on-the-effect-of
-    title: Experimental Investigation on the Effect of Converter Slag Aggregate for
-      Blended Mortar Based on CT Scanning
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8705875/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247570
-    license_evidence: 'discovery: Europe PMC search record PMC8705875 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8708132-effect-of-different-environments-conditionin
     title: Effect of Different Environments' Conditioning on the Debonding Phenomenon
       in Fiber-Reinforced Cementitious Matrix-Concrete Joints
@@ -151339,22 +151291,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma14247566
     license_evidence: 'discovery: Europe PMC search record PMC8708132 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8706118-evaluation-of-eco-efficient-concretes-produc
-    title: Evaluation of Eco-Efficient Concretes Produced with Fly Ash and Uncarbonated
-      Recycled Aggregates
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706118/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2021-12-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma14247499
-    license_evidence: 'discovery: Europe PMC search record PMC8706118 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -235556,3 +235492,85 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-20T05:36:25Z'
+  - id: epm-pmc8706242-impact-resistance-of-polypropylene-fibre-rei
+    title: Impact Resistance of Polypropylene Fibre-Reinforced Alkali-Activated Copper
+      Slag Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706242/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-12-15'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247735
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=a92c3c3fc458abb5b2b4df341f7fe50f067a28061810306fdf6ede26e44e54e4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8706242 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T06:21:05Z'
+  - id: epm-pmc8706468-compressive-and-tensile-elastic-properties-o
+    title: 'Compressive and Tensile Elastic Properties of Concrete: Empirical Factors
+      in Span Reinforced Structures Design'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706468/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-12-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247578
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=3e8449cc4e847f1bb435df2c9fa1c00f86df53baf40fa2272c7208674b8fd0a9;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8706468 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T06:21:33Z'
+  - id: epm-pmc8705875-experimental-investigation-on-the-effect-of
+    title: Experimental Investigation on the Effect of Converter Slag Aggregate for
+      Blended Mortar Based on CT Scanning
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8705875/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-12-09'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247570
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=edefa9e16771b55f7dbcb99c2afb6217fad0ac21a72ea61f4a83d9013c5f5d23;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8705875 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T06:20:41Z'
+  - id: epm-pmc8706118-evaluation-of-eco-efficient-concretes-produc
+    title: Evaluation of Eco-Efficient Concretes Produced with Fly Ash and Uncarbonated
+      Recycled Aggregates
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8706118/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2021-12-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma14247499
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=bcb2dfbc1fc046f61c9ee4fa1c94f9c89f25432d0f65bd842f04f16bf79df83e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8706118 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T06:20:49Z'
