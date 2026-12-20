@@ -151635,22 +151635,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-10T11:41:25Z'
-  - id: epm-pmc8840077-mechanical-thermal-and-fire-properties-of-co
-    title: Mechanical, Thermal, and Fire Properties of Composite Materials Based on
-      Gypsum and PCM
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8840077/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-02-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15031253
-    license_evidence: 'discovery: Europe PMC search record PMC8840077 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8840728-prediction-of-concrete-fragments-amount-and
     title: Prediction of Concrete Fragments Amount and Travel Distance under Impact
       Loading Using Deep Neural Network and Gradient Boosting Method
@@ -151664,22 +151648,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15031045
     license_evidence: 'discovery: Europe PMC search record PMC8840728 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8840230-the-effect-of-active-additives-and-coarse-ag
-    title: The Effect of Active Additives and Coarse Aggregate Granulometric Composition
-      on the Properties and Durability of Pervious Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8840230/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-01-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15031035
-    license_evidence: 'discovery: Europe PMC search record PMC8840230 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -152168,21 +152136,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T12:35:37Z'
-  - id: epm-pmc8840216-flexural-strength-of-concrete-beam-reinforce
-    title: 'Flexural Strength of Concrete Beam Reinforced with CFRP Bars: A Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8840216/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-02-01'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15031144
-    license_evidence: 'discovery: Europe PMC search record PMC8840216 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8840511-fresh-properties-and-sulfuric-acid-resistanc
     title: Fresh Properties and Sulfuric Acid Resistance of Sustainable Mortar Using
       Alkali-Activated GGBS/Fly Ash Binder
@@ -170558,21 +170511,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-11"}'
     rights_verified_at: '2026-12-11T12:34:22Z'
-  - id: epm-pmc8839340-the-durability-of-recycled-fine-aggregate-co
-    title: 'The Durability of Recycled Fine Aggregate Concrete: A Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8839340/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-01-31'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15031110
-    license_evidence: 'discovery: Europe PMC search record PMC8839340 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
   - id: epm-pmc8876134-influence-of-cement-replacement-with-sewage
     title: Influence of Cement Replacement with Sewage Sludge Ash (SSA) on the Heat
       of Hydration of Cement Mortar
@@ -174843,22 +174781,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1038/s41598-022-06654-1
     license_evidence: 'discovery: Europe PMC search record PMC8850594 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-11'
-  - id: epm-pmc8839665-numerical-simulation-of-the-response-of-conc
-    title: Numerical Simulation of the Response of Concrete Structural Elements Containing
-      a Self-Healing Agent
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8839665/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-02-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15031233
-    license_evidence: 'discovery: Europe PMC search record PMC8839665 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-11'
@@ -235867,3 +235789,63 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-20T09:44:40Z'
+  - id: epm-pmc8840230-the-effect-of-active-additives-and-coarse-ag
+    title: The Effect of Active Additives and Coarse Aggregate Granulometric Composition
+      on the Properties and Durability of Pervious Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8840230/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-01-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15031035
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=7af57bd3d29f713ebfa515ac55c027899256ab0a14c5d33be53250411307673b;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8840230 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T10:54:31Z'
+  - id: epm-pmc8840216-flexural-strength-of-concrete-beam-reinforce
+    title: 'Flexural Strength of Concrete Beam Reinforced with CFRP Bars: A Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8840216/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-02-01'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15031144
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=88a46bc54742a5c6e1b0d2bba92a7790744c39b55bc30f080efac7114aa1faa5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8840216 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-20T10:53:59Z'
+  - id: epm-pmc8839665-numerical-simulation-of-the-response-of-conc
+    title: Numerical Simulation of the Response of Concrete Structural Elements Containing
+      a Self-Healing Agent
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8839665/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-02-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15031233
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=319c6d2fe5b84c6f4b74096f8857bad9e536ba727b20554c167389998e0a5115;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8839665 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-11"}'
+    rights_verified_at: '2026-12-20T10:52:30Z'
