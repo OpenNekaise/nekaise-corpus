@@ -212344,25 +212344,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.erss.2017.03.009 openalex:W2603164500
     resolution: 'sim1: openalex location'
-  - id: oas-10-13028-e9xc-n827-a4bde1bf
-    title: 'Addressing Gaps to Promote Co-learning and Bidirectional Capacity Building
-      in Community Engaged Research: Challenges and Untapped Opportunities'
-    url: https://escholarship.umassmed.edu/cgi/viewcontent.cgi?article=1067&context=chr_symposium
-    source: openalex_sim
-    license: cc-by-nc-sa
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2016-01-01'
-    document_type: article
-    persistent_id: https://doi.org/10.13028/e9xc-n827
-    license_evidence: openalex.license=cc-by-nc-sa; openalex.license_id=https://openalex.org/licenses/cc-by-nc-sa
-      [copy https://escholarship.umassmed.edu/cgi/viewcontent.cgi?article=1067&context=chr_symposium;
-      version submittedVersion; rights restricted]
-    rights_verified_at: '2026-12-21'
-    selected_version: submittedVersion
-    origin_ids: doi:10.13028/e9xc-n827 openalex:W2345938113
-    resolution: 'sim1: openalex location'
   - id: oas-w2577324473
     title: Analysis of Bremsstrahlung from RO Concentrated Water Storage Tank in Fukushima
       Daiichi Nuclear Power Station
@@ -212488,4 +212469,93 @@ sources:
     rights_verified_at: '2026-12-21'
     selected_version: submittedVersion
     origin_ids: doi:10.1080/17486025.2025.2502029 openalex:W4410601730
+    resolution: 'legacy: openalex location'
+  - id: ope-what-affects-organization-and-collective-actio
+    title: What Affects Organization and Collective Action for Managing Resources? Evidence
+      from Canal Irrigation Systems in India
+    url: https://ageconsearch.umn.edu/record/16048/files/ep000061.pdf
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2002-04-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/s0305-750x(01)00130-9
+    license_evidence: no licence statement for this copy [copy https://ageconsearch.umn.edu/record/16048/files/ep000061.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-21'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/s0305-750x(01)00130-9 openalex:W2077844534
+    resolution: 'legacy: openalex location'
+  - id: ope-ten-questions-concerning-well-being-in-the-bui
+    title: Ten questions concerning well-being in the built environment
+    url: https://repository.tudelft.nl/file/File_72fcfc66-d271-4837-841a-45dd3b8849aa
+    source: openalex
+    license: cc-by-nc-nd
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2020-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2020.106949
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://repository.tudelft.nl/file/File_72fcfc66-d271-4837-841a-45dd3b8849aa;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-21'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.buildenv.2020.106949 openalex:W3025064378
+    resolution: 'legacy: openalex location'
+  - id: ope-collaborative-knowledge-management-a-construct
+    title: Collaborative knowledge management—A construction case study
+    url: https://eprints.hud.ac.uk/id/eprint/25837/1/Collaborative_KM_Paper_As_Submitted_0402.docx.pdf
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2009-05-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.autcon.2009.03.015
+    license_evidence: no licence statement for this copy [copy https://eprints.hud.ac.uk/id/eprint/25837/1/Collaborative_KM_Paper_As_Submitted_0402.docx.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-21'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.autcon.2009.03.015 openalex:W2165762026
+    resolution: 'legacy: openalex location'
+  - id: ope-rethinking-sustainable-urban-development-towar
+    title: 'Rethinking sustainable urban development: towards an integrated planning
+      and development process'
+    url: https://eprints.qut.edu.au/65971/1/Maintext_IJEST_revision2_20131208.pdf
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2014-01-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s13762-013-0491-x
+    license_evidence: no licence statement for this copy [copy https://eprints.qut.edu.au/65971/1/Maintext_IJEST_revision2_20131208.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-21'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s13762-013-0491-x openalex:W1994451985
+    resolution: 'legacy: openalex location'
+  - id: ope-no-x-emissions-in-china-historical-trends-and-
+    title: 'NO x emissions in China: historical trends and future perspectives'
+    url: https://acp.copernicus.org/articles/13/9869/2013/acp-13-9869-2013.pdf
+    source: openalex
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2013-10-08'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/acp-13-9869-2013
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://acp.copernicus.org/articles/13/9869/2013/acp-13-9869-2013.pdf; version
+      publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-21'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5194/acp-13-9869-2013 openalex:W2103798415
     resolution: 'legacy: openalex location'
