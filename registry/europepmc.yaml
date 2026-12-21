@@ -113942,22 +113942,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T03:21:19Z'
-  - id: epm-pmc9002829-cement-based-repair-materials-and-the-interf
-    title: 'Cement-Based Repair Materials and the Interface with Concrete Substrates:
-      Characterization, Evaluation and Improvement'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9002829/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-04-06'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14071485
-    license_evidence: 'discovery: Europe PMC search record PMC9002829 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc9025364-machine-learning-prediction-models-to-evalua
     title: Machine Learning Prediction Models to Evaluate the Strength of Recycled Aggregate
       Concrete
@@ -151924,22 +151908,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc9002928-interfacial-shear-performance-of-epoxy-adhes
-    title: Interfacial Shear Performance of Epoxy Adhesive Joints of Prefabricated Elements
-      Made of Ultra-High-Performance Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9002928/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-03-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14071364
-    license_evidence: 'discovery: Europe PMC search record PMC9002928 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc9025622-influence-of-rock-dust-additives-as-fine-agg
     title: Influence of Rock Dust Additives as Fine Aggregate Replacement on Properties
       of Cement Composites-A Review
@@ -151969,22 +151937,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym14071472
     license_evidence: 'discovery: Europe PMC search record PMC9003417 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9003300-flexural-performance-of-concrete-beams-reinf
-    title: Flexural Performance of Concrete Beams Reinforced with Continuous FRP Bars
-      and Discrete Steel Fibers under Cyclic Loads
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9003300/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-03-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14071399
-    license_evidence: 'discovery: Europe PMC search record PMC9003300 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -201772,38 +201724,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T10:38:59Z'
-  - id: epm-pmc9003275-fire-resistance-performance-of-steel-polymer
-    title: Fire Resistance Performance of Steel-Polymer Prefabricated Composite Floors
-      Using Standard Fire Tests
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9003275/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-04-06'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14071488
-    license_evidence: 'discovery: Europe PMC search record PMC9003275 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
-  - id: epm-pmc9003114-industrial-implementation-of-aluminum-trihyd
-    title: Industrial Implementation of Aluminum Trihydrate-Fiber Composition for Fire
-      Resistance and Mechanical Properties in Glass-Fiber-Reinforced Polymer Roo
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9003114/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-03-22'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14071273
-    license_evidence: 'discovery: Europe PMC search record PMC9003114 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc9100970-interventions-for-preventing-residential-fir
     title: 'Interventions for Preventing Residential Fires in Vulnerable Neighbourhoods
       and Indigenous Communities: A Systematic Review of the Literature'
@@ -234138,3 +234058,43 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-21T07:21:15Z'
+  - id: epm-pmc9002829-cement-based-repair-materials-and-the-interf
+    title: 'Cement-Based Repair Materials and the Interface with Concrete Substrates:
+      Characterization, Evaluation and Improvement'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9002829/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-04-06'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14071485
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=cfade9af8ecfea93c7450f60a71e7aeefbe4e251927c9a5d9607c6dd7f5b043d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9002829 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-21T07:57:06Z'
+  - id: epm-pmc9003114-industrial-implementation-of-aluminum-trihyd
+    title: Industrial Implementation of Aluminum Trihydrate-Fiber Composition for Fire
+      Resistance and Mechanical Properties in Glass-Fiber-Reinforced Polymer Roo
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9003114/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-03-22'
+    document_type: journal-article
+    persistent_id: doi:10.3390/polym14071273
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=79ae1efd2bff5264032557aa7aadc115a729fe889967be74d4e9ce1eba63f423;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9003114 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-21T07:58:52Z'
