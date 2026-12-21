@@ -54354,22 +54354,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-03'
-  - id: epm-pmc9000473-reliability-analysis-of-reinforced-concrete
-    title: Reliability Analysis of Reinforced Concrete Structure with Shock Absorber
-      Damper under Pseudo-Dynamic Loads
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9000473/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-04-06'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15072688
-    license_evidence: 'discovery: Europe PMC search record PMC9000473 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
   - id: epm-pmc9029556-a-transformer-based-bridge-structural-respon
     title: A Transformer-Based Bridge Structural Response Prediction Framework
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9029556/fullTextXML
