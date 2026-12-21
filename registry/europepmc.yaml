@@ -28648,22 +28648,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T00:13:58Z'
-  - id: epm-pmc9217168-public-health-issue-of-indoor-dilution-venti
-    title: 'Public Health Issue of Indoor Dilution Ventilation for Disease Prevention
-      Versus PM2.5 in Intake Air in Auditoriums of Premier Engineering Institutes '
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9217168/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-05-23'
-    document_type: journal-article
-    persistent_id: doi:10.7759/cureus.25258
-    license_evidence: 'discovery: Europe PMC search record PMC9217168 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc9266129-the-built-environment-assessment-of-resident
     title: The Built Environment Assessment of Residential Areas in Wuhan during the
       Coronavirus Disease (COVID-19) Outbreak
@@ -84135,22 +84119,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-05T05:20:09Z'
-  - id: epm-pmc9209001-ahp-fse-based-risk-assessment-and-mitigation
-    title: AHP-FSE-Based Risk Assessment and Mitigation for Slurry Balancing Shield
-      Tunnel Construction
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9209001/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-06-13'
-    document_type: journal-article
-    persistent_id: doi:10.1155/2022/1666950
-    license_evidence: 'discovery: Europe PMC search record PMC9209001 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-05'
   - id: epm-pmc9227812-reliability-of-calculation-of-dynamic-modulu
     title: Reliability of Calculation of Dynamic Modulus for Asphalt Mixtures Using
       Different Master Curve Models and Shift Factor Equations
@@ -207800,22 +207768,6 @@ sources:
       record PMC3613573 (open-access subset), licence field ''cc by''; the loader verifies
       the fetched article''s own <license> statement", "rights_verified_at": "2026-12-15"}'
     rights_verified_at: '2026-12-15T19:54:51Z'
-  - id: epm-pmc9206106-urban-planning-in-swiss-cities-has-been-slow
-    title: 'Urban planning in Swiss cities has been slow to think about climate change:
-      why and what to do?'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9206106/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-06-18'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s13412-022-00767-9
-    license_evidence: 'discovery: Europe PMC search record PMC9206106 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc9228834-making-cities-smarter-optimization-problems
     title: 'Making Cities Smarter-Optimization Problems for the IoT Enabled Smart City
       Development: A Mapping of Applications, Objectives, Constraints'
@@ -211572,22 +211524,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1016/s2214-109x(22)00068-7
     license_evidence: 'discovery: Europe PMC search record PMC9731787 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc9205874-charge-balance-calculations-for-mixed-salt-s
-    title: Charge balance calculations for mixed salt systems applied to a large dataset
-      from the built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9205874/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-06-17'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41597-022-01445-9
-    license_evidence: 'discovery: Europe PMC search record PMC9205874 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
@@ -231503,3 +231439,43 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-21T18:56:58Z'
+  - id: epm-pmc9206106-urban-planning-in-swiss-cities-has-been-slow
+    title: 'Urban planning in Swiss cities has been slow to think about climate change:
+      why and what to do?'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9206106/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-06-18'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s13412-022-00767-9
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b7d79dc761fee0949944ac6878e4d0b2891c3599e12bf307385bbd5541b58cd6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9206106 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-21T19:32:06Z'
+  - id: epm-pmc9205874-charge-balance-calculations-for-mixed-salt-s
+    title: Charge balance calculations for mixed salt systems applied to a large dataset
+      from the built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9205874/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-06-17'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41597-022-01445-9
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=85119f3cae6aac7dd13947d24c2be07a576de7debe143f2e6eac1427da23b5c5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9205874 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-21T19:31:29Z'
