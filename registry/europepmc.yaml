@@ -98254,21 +98254,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-06T01:04:30Z'
-  - id: epm-pmc8963058-pavement-properties-and-predictive-durabilit
-    title: Pavement Properties and Predictive Durability Analysis of Asphalt Mixtures
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963058/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-02-18'
-    document_type: journal-article
-    persistent_id: doi:10.3390/polym14040803
-    license_evidence: 'discovery: Europe PMC search record PMC8963058 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc8955553-optimization-of-embedded-sensor-packaging-us
     title: Optimization of Embedded Sensor Packaging Used in Rollpave Pavement Based
       on Test and Simulation
@@ -152138,22 +152123,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC8956880 (open-access subset),
       licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
       <license> statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8953365-feasibility-of-using-shear-wave-ultrasonic-p
-    title: Feasibility of Using Shear Wave Ultrasonic Probes as Pump-Wave Sources in
-      Concrete Microcrack Detection and Monitoring by Nonlinear Ultrasonic Coda Wa
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8953365/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-03-09'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s22062105
-    license_evidence: 'discovery: Europe PMC search record PMC8953365 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
     rights_verified_at: '2026-12-10'
   - id: epm-pmc7582379-measuring-three-dimensional-temperature-dist
     title: Measuring Three-Dimensional Temperature Distributions in Steel-Concrete Composite
@@ -208933,22 +208902,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-15T00:49:01Z'
-  - id: epm-pmc8942273-the-spatially-heterogeneous-and-double-edged
-    title: 'The spatially heterogeneous and double-edged effect of the built environment
-      on commuting distance: Home-based and work-based perspectives'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8942273/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-03-23'
-    document_type: journal-article
-    persistent_id: doi:10.1371/journal.pone.0262727
-    license_evidence: 'discovery: Europe PMC search record PMC8942273 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc9027732-exploring-the-relationship-between-urban-you
     title: Exploring the Relationship between Urban Youth Sentiment and the Built Environment
       Using Machine Learning and Weibo Comments
