@@ -98145,22 +98145,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-06'
-  - id: epm-pmc8999624-preliminary-exploration-of-economic-polyprop
-    title: Preliminary Exploration of Economic Polypropylene-Fiber-Reinforced ECC with
-      Superfine River Sand (SSPP-ECC) Applied to a Bridge Pavement Leveling Over
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999624/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-03-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15072474
-    license_evidence: 'discovery: Europe PMC search record PMC8999624 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc9002818-an-eco-friendly-polymer-composite-fertilizer
     title: An Eco-Friendly Polymer Composite Fertilizer for Soil Fixation, Slope Stability,
       and Erosion Control
@@ -152064,22 +152048,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15072458
     license_evidence: 'discovery: Europe PMC search record PMC8999656 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc8999623-mechanical-properties-crack-width-and-propag
-    title: 'Mechanical Properties, Crack Width, and Propagation of Waste Ceramic Concrete
-      Subjected to Elevated Temperatures: A Comprehensive Study'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999623/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-03-23'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15072371
-    license_evidence: 'discovery: Europe PMC search record PMC8999623 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -234394,3 +234362,23 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-21T04:30:39Z'
+  - id: epm-pmc8999624-preliminary-exploration-of-economic-polyprop
+    title: Preliminary Exploration of Economic Polypropylene-Fiber-Reinforced ECC with
+      Superfine River Sand (SSPP-ECC) Applied to a Bridge Pavement Leveling Over
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999624/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-03-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15072474
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1bb3ed813a93fe0ece18725832960c427d853af0cbdc16809f26ed5dba70f7f0;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8999624 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-21T05:07:17Z'
