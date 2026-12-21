@@ -212470,3 +212470,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.48550/arxiv.2503.20544 openalex:W4409045947
     resolution: 'legacy: openalex location'
+  - id: ope-physics-informed-machine-learning-in-geotechni
+    title: 'Physics-informed machine learning in geotechnical engineering: a direction
+      paper'
+    url: https://strathprints.strath.ac.uk/92992/7/Yuan-etal-GG-2025-Physics-informed-machine-learning-in-geotechnical-engineering.pdf
+    source: openalex
+    license: cc-by
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2025-05-22'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/17486025.2025.2502029
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://strathprints.strath.ac.uk/92992/7/Yuan-etal-GG-2025-Physics-informed-machine-learning-in-geotechnical-engineering.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-21'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/17486025.2025.2502029 openalex:W4410601730
+    resolution: 'legacy: openalex location'
