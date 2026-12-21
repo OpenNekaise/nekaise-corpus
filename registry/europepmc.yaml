@@ -98129,22 +98129,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-06T01:04:30Z'
-  - id: epm-pmc8998660-an-efficient-method-for-testing-the-quality
-    title: An Efficient Method for Testing the Quality of Drinking-Water Filters Used
-      for Home Necessities
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8998660/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-03-30'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph19074085
-    license_evidence: 'discovery: Europe PMC search record PMC8998660 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc9002920-detection-of-highway-pavement-damage-based-o
     title: Detection of Highway Pavement Damage Based on a CNN Using Grayscale and HOG
       Features
@@ -114038,38 +114022,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-07"}'
     rights_verified_at: '2026-12-07T03:21:19Z'
-  - id: epm-pmc8999160-application-of-machine-learning-approaches-t
-    title: Application of Machine Learning Approaches to Predict the Strength Property
-      of Geopolymer Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999160/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-03-24'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15072400
-    license_evidence: 'discovery: Europe PMC search record PMC8999160 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc8999489-eco-friendly-incorporation-of-crumb-rubber-a
-    title: Eco-Friendly Incorporation of Crumb Rubber and Waste Bagasse Ash in Bituminous
-      Concrete Mix
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999489/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-03-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15072509
-    license_evidence: 'discovery: Europe PMC search record PMC8999489 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc9000272-mechanical-microstructural-and-drying-shrink
     title: 'Mechanical, Microstructural and Drying Shrinkage Properties of NaOH-Pretreated
       Crumb Rubber Concrete: RSM-Based Modeling and Optimization'
@@ -234401,3 +234353,44 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-21T03:24:26Z'
+  - id: epm-pmc8999160-application-of-machine-learning-approaches-t
+    title: Application of Machine Learning Approaches to Predict the Strength Property
+      of Geopolymer Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999160/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-03-24'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15072400
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=6c23104b2f3fd583af7e6caba5ae17a486916e4e0567e81088ddae4a1b5fdb90;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8999160 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-21T04:30:20Z'
+  - id: epm-pmc8999489-eco-friendly-incorporation-of-crumb-rubber-a
+    title: Eco-Friendly Incorporation of Crumb Rubber and Waste Bagasse Ash in Bituminous
+      Concrete Mix
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8999489/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-03-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15072509
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=38ffa1b0a16a842cfeaeb677305778ceb09593443ed78eec1bc8978a941fa7a3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC8999489 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-21T04:30:39Z'
