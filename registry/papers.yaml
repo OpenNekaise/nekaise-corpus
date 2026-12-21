@@ -212575,3 +212575,21 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W7145977953
     resolution: 'sim1: openalex location'
+  - id: oas-w7208157857
+    title: Landscape Simulation by Using Augmented Reality Techniques ─Example of New
+      Building in Setagaya Campus of TUA─
+    url: https://nodai.repo.nii.ac.jp/record/713/files/621_040.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2017-06-22'
+    document_type: article
+    persistent_id: https://openalex.org/W7208157857
+    license_evidence: no licence statement for this copy [copy https://nodai.repo.nii.ac.jp/record/713/files/621_040.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-21'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7208157857
+    resolution: 'sim1: openalex location'
