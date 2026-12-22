@@ -212647,3 +212647,86 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W7145583595
     resolution: 'sim1: openalex location'
+  - id: arx-neuro-symbolic-ai-augmented-bim-framework-for-
+    title: Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection
+    url: https://arxiv.org/pdf/2612.29801v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-12-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.29801
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.29801 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-22'
+  - id: arx-forgelm-a-solver-grounded-language-model-for-s
+    title: 'ForgeLM: a solver-grounded language model for steel frame design'
+    url: https://arxiv.org/pdf/2612.29850v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.29850
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.29850 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-22'
+  - id: arx-pics-a-billion-scale-3d-point-cloud-dataset-of
+    title: 'PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments'
+    url: https://arxiv.org/pdf/2612.30678v1
+    source: arxiv
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.30678
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.30678 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-22'
+  - id: arx-rectifying-class-agnostic-supervision-for-open
+    title: Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction
+    url: https://arxiv.org/pdf/2612.30791v1
+    source: arxiv
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-12-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.30791
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.30791 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-22'
+  - id: arx-a-residential-heat-pump-virtual-power-plant-sc
+    title: 'A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation
+      and Dispatch for Wholesale Markets'
+    url: https://arxiv.org/pdf/2612.31039v1
+    source: arxiv
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-12-18'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.31039
+    license_url: http://creativecommons.org/licenses/by-nc-nd/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.31039 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by-nc-nd/4.0/
+      -> cc-by-nc-nd (NC/ND Creative Commons licence)'
+    rights_verified_at: '2026-12-22'
