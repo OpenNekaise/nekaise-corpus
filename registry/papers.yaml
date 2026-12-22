@@ -212805,3 +212805,58 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W2580439663
     resolution: 'sim1: openalex location'
+  - id: ope-beyond-control-enabling-smart-thermostats-for-
+    title: 'Beyond Control: Enabling Smart Thermostats for Leakage Detection'
+    url: https://arxiv.org/pdf/1901.10580
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2019-03-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1145/3314401
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/1901.10580;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-22'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1145/3314401 openalex:W2918916311
+    resolution: 'legacy: openalex location'
+  - id: oas-w3083558659
+    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
+    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2018-09-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3083558659
+    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-22'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3083558659
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-wave-powered-desalination
+    title: Wave powered desalination
+    url: https://era.ed.ac.uk/bitstream/1842/14741/1/Crerar1989.Pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '1987-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/0011-9164(87)90238-4
+    license_evidence: 'redirect: rights of requested copy https://era.ed.ac.uk/bitstream/1842/14741/1/Crerar1989.Pdf
+      do not transfer to https://era.ed.ac.uk/server/api/core/bitstreams/1dc32bff-1136-49a2-8f79-18735c81a54e/content;
+      payload sha256=28843f317c7ff4b994e64e497b6ed2ba8944acb69a2198113a4a011700f57d6e;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://era.ed.ac.uk/bitstream/1842/14741/1/Crerar1989.Pdf;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-22",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-22T16:49:02Z'
+    origin_ids: doi:10.1016/0011-9164(87)90238-4 openalex:W2026788757
+    resolution: 'legacy: openalex location'
