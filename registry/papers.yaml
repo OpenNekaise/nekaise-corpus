@@ -212800,3 +212800,43 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-100-unintended-consequences-of-policies-to-imp
+    title: 100 Unintended consequences of policies to improve the energy efficiency
+      of the UK housing stock
+    url: https://discovery.ucl.ac.uk/1432987/3/Shrubsole%20at%20al.%20Manuscript%20100%20unintended%20consequences%20.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2014-03-12'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/1420326x14524586
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/1432987/3/Shrubsole%20at%20al.%20Manuscript%20100%20unintended%20consequences%20.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-22'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/1420326x14524586 openalex:W2105687506
+    resolution: 'legacy: openalex location'
+  - id: ope-application-of-super-absorbent-polymers-sap-in
+    title: Application of super absorbent polymers (SAP) in concrete construction—update
+      of RILEM state-of-the-art report
+    url: https://biblio.ugent.be/publication/8704354/file/8704358.pdf
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2021-03-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1617/s11527-021-01668-z
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/8704354/file/8704358.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/8704354/8704358;
+      payload sha256=e381b9552aa26159dd3baa2de2ab81a662be8ae64e04c640b39083b34ff205af;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://biblio.ugent.be/publication/8704354/file/8704358.pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-22",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-22T05:02:37Z'
+    origin_ids: doi:10.1617/s11527-021-01668-z openalex:W3136363410
+    resolution: 'legacy: openalex location'
