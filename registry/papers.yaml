@@ -131720,24 +131720,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7144668031
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w7144675374
-    title: '517 共同利用型病院計画のための基礎的研究 : 需要予測とネットワーク計画(建築計画)'
-    url: https://ir.kagoshima-u.ac.jp/record/2732/files/110007599538.pdf
-    source: openalex_sim
-    license: cc-by-nc-nd
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '1982-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W7144675374
-    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
-      [copy https://ir.kagoshima-u.ac.jp/record/2732/files/110007599538.pdf; version
-      submittedVersion; rights restricted]
-    rights_verified_at: '2026-10-10'
-    selected_version: submittedVersion
-    origin_ids: openalex:W7144675374
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w7144931933
     title: '中流住宅の平面構成に関する研究 : 第1報 序文.接客空間要求と近代住宅理論 : 建築計画'
     url: https://ir.kagoshima-u.ac.jp/record/11472/files/110004154627.pdf
