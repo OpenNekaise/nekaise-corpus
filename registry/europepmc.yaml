@@ -29037,21 +29037,6 @@ sources:
       licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
       <license> statement'
     rights_verified_at: '2026-12-01'
-  - id: epm-pmc9339165-pursuing-occupants-health-and-well-being-in
-    title: 'Pursuing occupants'' health and well-being in building management: Definition
-      of new metrics based on indoor air parameters'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9339165/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: building_energy
-    format: jats
-    language: en
-    published_at: '2022-07-31'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.buildenv.2022.109447
-    license_evidence: 'discovery: Europe PMC search record PMC9339165 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc9779557-effects-of-radiant-floor-heating-integrated
     title: Effects of Radiant Floor Heating Integrated with Natural Ventilation on Flow
       and Dispersion in a Newly Decorated Residence
@@ -36011,38 +35996,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15155138
     license_evidence: 'discovery: Europe PMC search record PMC9332741 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc9332776-flexural-strength-prediction-of-steel-fiber
-    title: Flexural Strength Prediction of Steel Fiber-Reinforced Concrete Using Artificial
-      Intelligence
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9332776/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-07-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155194
-    license_evidence: 'discovery: Europe PMC search record PMC9332776 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
-  - id: epm-pmc9334096-integral-fire-protection-analysis-of-complex
-    title: Integral Fire Protection Analysis of Complex Spatial Steel Structure Based
-      on Optimized Gaussian Transformation Model
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9334096/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-07-21'
-    document_type: journal-article
-    persistent_id: doi:10.1155/2022/6127225
-    license_evidence: 'discovery: Europe PMC search record PMC9334096 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-01'
@@ -54258,22 +54211,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15155293
     license_evidence: 'discovery: Europe PMC search record PMC9369911 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
-  - id: epm-pmc9365840-research-on-collapse-ultimate-load-of-fabric
-    title: Research on collapse ultimate load of fabricated reinforced concrete column
-      and steel beam composite frame structure
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9365840/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-08-10'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-022-17936-z
-    license_evidence: 'discovery: Europe PMC search record PMC9365840 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-03'
@@ -83634,37 +83571,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-05T05:58:48Z'
-  - id: epm-pmc9342910-optimal-allocation-and-operation-of-sewer-mo
-    title: 'Optimal allocation and operation of sewer monitoring sites for wastewater-based
-      disease surveillance: A methodological proposal'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9342910/fullTextXML
-    source: europepmc
-    license: unverified
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.jenvman.2022.115806
-    license_evidence: 'discovery: Europe PMC search record PMC9342910 is in the open-access
-      subset but states no licence'
-    rights_verified_at: '2026-12-05'
-  - id: epm-pmc9350404-year-long-wastewater-monitoring-for-sars-cov
-    title: Year-long wastewater monitoring for SARS-CoV-2 signals in combined and separate
-      sanitary sewers
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9350404/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.1002/wer.10768
-    license_evidence: 'discovery: Europe PMC search record PMC9350404 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-05'
   - id: epm-pmc9369875-cementitious-grouts-for-semi-flexible-paveme
     title: Cementitious Grouts for Semi-Flexible Pavement Surfaces-A Review
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369875/fullTextXML
@@ -95708,38 +95614,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-06T01:43:37Z'
-  - id: epm-pmc9334397-geotechnical-characterization-and-stability
-    title: Geotechnical characterization and stability analysis of subaqueous slopes
-      in Lake Lucerne (Switzerland)
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9334397/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-03-29'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s11069-022-05310-1
-    license_evidence: 'discovery: Europe PMC search record PMC9334397 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-06'
-  - id: epm-pmc9366961-study-of-the-diffusion-law-of-harmful-gases
-    title: Study of the Diffusion Law of Harmful Gases in Tunnel Construction on Plateaus
-      and Optimization of Ventilation Parameters
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9366961/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-07-25'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsomega.2c01397
-    license_evidence: 'discovery: Europe PMC search record PMC9366961 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-06'
   - id: epm-pmc9401204-recycling-of-crushed-concrete-and-steel-slag
     title: Recycling of crushed concrete and steel slag in drainage structures of geotechnical
       works and road pavements
@@ -112870,38 +112744,6 @@ sources:
       Europe PMC search record PMC8610560 is in the open-access subset but states no
       licence", "rights_verified_at": "2026-12-06"}'
     rights_verified_at: '2026-12-07T06:59:05Z'
-  - id: epm-pmc9369487-modelling-compression-strength-of-waste-pet
-    title: Modelling Compression Strength of Waste PET and SCM Blended Cementitious
-      Grout Using Hybrid of LSSVM Models
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369487/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155242
-    license_evidence: 'discovery: Europe PMC search record PMC9369487 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc9369496-performance-of-building-solid-waste-powder-i
-    title: 'Performance of Building Solid Waste Powder in Cement Cementitious Material:
-      A Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369496/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-05'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155408
-    license_evidence: 'discovery: Europe PMC search record PMC9369496 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc9369566-recycled-aggregate-a-viable-solution-for-sus
     title: 'Recycled Aggregate: A Viable Solution for Sustainable Concrete Production'
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369566/fullTextXML
@@ -148099,22 +147941,6 @@ sources:
     license_evidence: 'discovery: Europe PMC search record PMC9369809 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9352161-study-of-the-mechanical-properties-of-alkali
-    title: Study of the Mechanical Properties of Alkali-Activated Solid Waste Cementitious
-      Materials at the Interface
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9352161/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-19'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsomega.2c02622
-    license_evidence: 'discovery: Europe PMC search record PMC9352161 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
     rights_verified_at: '2026-12-10'
   - id: epm-pmc9370901-the-study-of-manufacturing-thermal-insulatio
     title: The Study of Manufacturing Thermal Insulation Materials Based on Inorganic
@@ -196362,21 +196188,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-14"}'
     rights_verified_at: '2026-12-14T18:39:24Z'
-  - id: epm-pmc9366970-land-use-diversity-and-park-use-in-new-york
-    title: Land use diversity and park use in New York City
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9366970/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2021-02-04'
-    document_type: journal-article
-    persistent_id: doi:10.1016/j.pmedr.2021.101321
-    license_evidence: 'discovery: Europe PMC search record PMC9366970 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-14'
   - id: epm-pmc13521573-insights-into-thermo-oxidative-aging-propert
     title: 'Insights into thermo-oxidative aging properties and mechanisms of high-content
       desulfurized rubber modified asphalt: A macro-rheological and micro-che'
@@ -204358,38 +204169,6 @@ sources:
       record PMC3613573 (open-access subset), licence field ''cc by''; the loader verifies
       the fetched article''s own <license> statement", "rights_verified_at": "2026-12-15"}'
     rights_verified_at: '2026-12-15T19:54:51Z'
-  - id: epm-pmc9351166-homicide-rates-are-spatially-associated-with
-    title: 'Homicide rates are spatially associated with built environment and socio-economic
-      factors: a study in the neighbourhoods of Toronto, Canada'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9351166/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-08-04'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-022-13807-4
-    license_evidence: 'discovery: Europe PMC search record PMC9351166 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
-  - id: epm-pmc9336517-recent-advances-in-modeling-turbulent-wind-f
-    title: Recent advances in modeling turbulent wind flow at pedestrian-level in the
-      built environment
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9336517/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-07-18'
-    document_type: journal-article
-    persistent_id: doi:10.1007/s44223-022-00008-7
-    license_evidence: 'discovery: Europe PMC search record PMC9336517 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-15'
   - id: epm-pmc9384542-pandemic-management-citizens-and-the-indian
     title: 'Pandemic management, citizens and the Indian Smart cities: Reflections from
       the right to the smart city and the digital divide'
@@ -207134,22 +206913,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-16T02:48:17Z'
-  - id: epm-pmc9344230-the-trolley-study-assessing-travel-health-an
-    title: 'The TROLLEY Study: assessing travel, health, and equity impacts of a new
-      light rail transit investment during the COVID-19 pandemic'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9344230/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-08-02'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s12889-022-13834-1
-    license_evidence: 'discovery: Europe PMC search record PMC9344230 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc10898015-effects-of-neighborhood-built-environment-on
     title: 'Effects of neighborhood built environment on cognitive function in older
       adults: a systematic review'
@@ -232476,3 +232239,271 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-15"}'
     rights_verified_at: '2026-12-22T02:13:35Z'
+  - id: epm-pmc9339165-pursuing-occupants-health-and-well-being-in
+    title: 'Pursuing occupants'' health and well-being in building management: Definition
+      of new metrics based on indoor air parameters'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9339165/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2022-07-31'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.buildenv.2022.109447
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=53c83752e26527058318dbac9aea773369d6d0541489b3eee6b65642fda0da58;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9339165 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-01"}'
+    rights_verified_at: '2026-12-22T02:53:53Z'
+  - id: epm-pmc9332776-flexural-strength-prediction-of-steel-fiber
+    title: Flexural Strength Prediction of Steel Fiber-Reinforced Concrete Using Artificial
+      Intelligence
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9332776/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-07-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155194
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=e47af89694e05d8081ae84eb0dc5284d9d1ce8d04a0db935a69635e98b269239;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9332776 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-22T02:50:51Z'
+  - id: epm-pmc9365840-research-on-collapse-ultimate-load-of-fabric
+    title: Research on collapse ultimate load of fabricated reinforced concrete column
+      and steel beam composite frame structure
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9365840/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-08-10'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-022-17936-z
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=ac441f6b90b39f71a87ae9b9ef0a76e286845d58ad23033a59890e18840c00a4;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9365840 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-03"}'
+    rights_verified_at: '2026-12-22T02:59:34Z'
+  - id: epm-pmc9342910-optimal-allocation-and-operation-of-sewer-mo
+    title: 'Optimal allocation and operation of sewer monitoring sites for wastewater-based
+      disease surveillance: A methodological proposal'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9342910/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.jenvman.2022.115806
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c10436fc29b6f9268b5c3434d2ca677f095e309178d702364557460f2bc2dd17;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC9342910 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-05"}'
+    rights_verified_at: '2026-12-22T02:55:07Z'
+  - id: epm-pmc9350404-year-long-wastewater-monitoring-for-sars-cov
+    title: Year-long wastewater monitoring for SARS-CoV-2 signals in combined and separate
+      sanitary sewers
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9350404/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1002/wer.10768
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=190d0c1d5c765ea1ec8c72b174a7441940ff84e0ae14274d61336ea7d220931c;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9350404 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-22T02:55:35Z'
+  - id: epm-pmc9366961-study-of-the-diffusion-law-of-harmful-gases
+    title: Study of the Diffusion Law of Harmful Gases in Tunnel Construction on Plateaus
+      and Optimization of Ventilation Parameters
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9366961/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-07-25'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.2c01397
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Permits non-commercial access
+      and re-use, provided that author attribution and integrity are maintained; but
+      does not permit creation of adaptations or other derivative works (https://creativecommons.;
+      payload sha256=1727e28118dbe815aedab1845ae375c3a0dd7d3fd656be660276ed81e8fafbb5;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9366961 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-06"}'
+    rights_verified_at: '2026-12-22T02:59:54Z'
+  - id: epm-pmc9369487-modelling-compression-strength-of-waste-pet
+    title: Modelling Compression Strength of Waste PET and SCM Blended Cementitious
+      Grout Using Hybrid of LSSVM Models
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369487/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155242
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=3f29bf182a38220b509bb7a43b7da611241fe1880fd544b97cd0d3260faf8284;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369487 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-22T03:01:56Z'
+  - id: epm-pmc9369496-performance-of-building-solid-waste-powder-i
+    title: 'Performance of Building Solid Waste Powder in Cement Cementitious Material:
+      A Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369496/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155408
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=1b57b371428d6741bc5b81fa92bc8ae52b7ea284ad7a0dade892414392a446ca;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369496 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-22T03:02:03Z'
+  - id: epm-pmc9352161-study-of-the-mechanical-properties-of-alkali
+    title: Study of the Mechanical Properties of Alkali-Activated Solid Waste Cementitious
+      Materials at the Interface
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9352161/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-19'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.2c02622
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f69dcd2c04a67c6e30a9c3c341de24950f247bd6a04d100519e42e55e09fb580;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9352161 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T02:57:02Z'
+  - id: epm-pmc9366970-land-use-diversity-and-park-use-in-new-york
+    title: Land use diversity and park use in New York City
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9366970/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2021-02-04'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.pmedr.2021.101321
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=c3e4bac08c8ad1843c04c5ba1af8816755fe4b9506194151c14f36535d5bf975;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9366970 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-14"}'
+    rights_verified_at: '2026-12-22T03:00:27Z'
+  - id: epm-pmc9351166-homicide-rates-are-spatially-associated-with
+    title: 'Homicide rates are spatially associated with built environment and socio-economic
+      factors: a study in the neighbourhoods of Toronto, Canada'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9351166/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-04'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-022-13807-4
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=eaa3b909095d792966367c9916fa784875a588ffd452f2d663d243cad1ba6851;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9351166 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-22T02:56:00Z'
+  - id: epm-pmc9336517-recent-advances-in-modeling-turbulent-wind-f
+    title: Recent advances in modeling turbulent wind flow at pedestrian-level in the
+      built environment
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9336517/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-07-18'
+    document_type: journal-article
+    persistent_id: doi:10.1007/s44223-022-00008-7
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open AccessThis article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as lo; payload sha256=f107d18de19cefacc7f875f6564227b5cb9535a0dc5fdbf4fb79af5a3b289e13;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9336517 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-15"}'
+    rights_verified_at: '2026-12-22T02:53:47Z'
+  - id: epm-pmc9344230-the-trolley-study-assessing-travel-health-an
+    title: 'The TROLLEY Study: assessing travel, health, and equity impacts of a new
+      light rail transit investment during the COVID-19 pandemic'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9344230/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-08-02'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-022-13834-1
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=43de64d553226fcb36ff92e350b76d16af6cbfcf444aabe4894b4b14403accd1;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9344230 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-22T02:55:23Z'
