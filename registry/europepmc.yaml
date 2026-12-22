@@ -54103,22 +54103,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-02"}'
     rights_verified_at: '2026-12-03T01:18:00Z'
-  - id: epm-pmc9334606-experimental-study-of-impact-mechanical-and
-    title: Experimental study of impact mechanical and microstructural properties of
-      modified carbon fiber reinforced concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9334606/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-07-28'
-    document_type: journal-article
-    persistent_id: doi:10.1038/s41598-022-17092-4
-    license_evidence: 'discovery: Europe PMC search record PMC9334606 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
   - id: epm-pmc9370873-active-ultrasonic-structural-health-monitori
     title: Active Ultrasonic Structural Health Monitoring Enabled by Piezoelectric Direct-Write
       Transducers and Edge Computing Process
@@ -54227,22 +54211,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1016/j.heliyon.2022.e10059
     license_evidence: 'discovery: Europe PMC search record PMC9389186 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
-  - id: epm-pmc9369535-analysis-of-the-working-performance-of-large
-    title: Analysis of The Working Performance of Large Curvature Prestressed Concrete
-      Box Girder Bridges
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369535/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-08-05'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155414
-    license_evidence: 'discovery: Europe PMC search record PMC9369535 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-03'
@@ -58113,22 +58081,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.1098/rsta.2022.0033
     license_evidence: 'discovery: Europe PMC search record PMC9922551 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-03'
-  - id: epm-pmc9352253-investigation-of-fire-effects-on-reinforced
-    title: Investigation of Fire Effects on Reinforced Concrete Members via Finite Element
-      Analysis
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9352253/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2022-07-20'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsomega.2c03414
-    license_evidence: 'discovery: Europe PMC search record PMC9352253 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-03'
@@ -83571,21 +83523,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-05"}'
     rights_verified_at: '2026-12-05T05:58:48Z'
-  - id: epm-pmc9369875-cementitious-grouts-for-semi-flexible-paveme
-    title: Cementitious Grouts for Semi-Flexible Pavement Surfaces-A Review
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369875/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: infrastructure
-    format: jats
-    language: en
-    published_at: '2022-08-08'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155466
-    license_evidence: 'discovery: Europe PMC search record PMC9369875 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-05'
   - id: epm-pmc9409924-analysis-of-the-behavior-of-low-noise-asphal
     title: Analysis of the Behavior of Low-Noise Asphalt Mixtures with Modified Binders
       under Sinusoidal Loading
@@ -112759,22 +112696,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-07'
-  - id: epm-pmc9369711-experimental-research-on-flexural-mechanical
-    title: Experimental Research on Flexural Mechanical Properties of Ultrahigh Strength
-      Concrete Filled Steel Tubes
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369711/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155262
-    license_evidence: 'discovery: Europe PMC search record PMC9369711 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
   - id: epm-pmc9369833-the-present-state-of-the-use-of-waste-wood-a
     title: 'The Present State of the Use of Waste Wood Ash as an Eco-Efficient Construction
       Material: A Review'
@@ -112788,22 +112709,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15155349
     license_evidence: 'discovery: Europe PMC search record PMC9369833 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-07'
-  - id: epm-pmc9369888-effect-of-the-internal-humidity-of-concrete
-    title: Effect of the Internal Humidity of Concrete on Frost Resistance and Air Void
-      Structure under Different Low Temperature Conditions
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369888/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155225
-    license_evidence: 'discovery: Europe PMC search record PMC9369888 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-07'
@@ -147830,38 +147735,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T17:49:54Z'
-  - id: epm-pmc9332786-tracing-the-status-of-silica-fume-in-cementi
-    title: Tracing the Status of Silica Fume in Cementitious Materials Subjected to
-      Deterioration Mechanisms with Raman Microscope
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9332786/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-27'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155195
-    license_evidence: 'discovery: Europe PMC search record PMC9332786 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9359848-jellyfish-search-optimized-deep-learning-for
-    title: Jellyfish Search-Optimized Deep Learning for Compressive Strength Prediction
-      in Images of Ready-Mixed Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9359848/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-01'
-    document_type: journal-article
-    persistent_id: doi:10.1155/2022/9541115
-    license_evidence: 'discovery: Europe PMC search record PMC9359848 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc9370235-numerical-simulation-of-the-bearing-capacity
     title: Numerical Simulation of the Bearing Capacity of Variotropic Short Concrete
       Beams Reinforced with Polymer Composite Reinforcing Bars
@@ -147875,22 +147748,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym14153051
     license_evidence: 'discovery: Europe PMC search record PMC9370235 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9369534-predicting-compressive-and-splitting-tensile
-    title: Predicting Compressive and Splitting Tensile Strengths of Silica Fume Concrete
-      Using M5P Model Tree Algorithm
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369534/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155436
-    license_evidence: 'discovery: Europe PMC search record PMC9369534 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -147923,22 +147780,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15155352
     license_evidence: 'discovery: Europe PMC search record PMC9369516 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9369809-predicting-the-compressive-strength-of-concr
-    title: Predicting the Compressive Strength of Concrete Containing Binary Supplementary
-      Cementitious Material Using Machine Learning Approach
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369809/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-03'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155336
-    license_evidence: 'discovery: Europe PMC search record PMC9369809 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -148006,38 +147847,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
-  - id: epm-pmc9369814-green-conversion-of-the-hazardous-cathode-ra
-    title: Green Conversion of the Hazardous Cathode Ray Tube and Red Mud into Radiation
-      Shielding Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369814/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155316
-    license_evidence: 'discovery: Europe PMC search record PMC9369814 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9369673-influence-of-the-addition-of-dispersible-col
-    title: Influence of the Addition of Dispersible Color Powder and Polyacrylic Emulsion
-      on the Durability of Cement Mortar
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369673/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-02'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155305
-    license_evidence: 'discovery: Europe PMC search record PMC9369673 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc9370038-repeated-impact-response-of-normal-and-high
     title: Repeated Impact Response of Normal- and High-Strength Concrete Subjected
       to Temperatures up to 600 °C
@@ -148051,22 +147860,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/ma15155283
     license_evidence: 'discovery: Europe PMC search record PMC9370038 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9369750-impact-strength-of-preplaced-aggregate-concr
-    title: 'Impact Strength of Preplaced Aggregate Concrete Comprising Glass Fibre Mesh
-      and Steel Fibres: Experiments and Modeling'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369750/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-29'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155259
-    license_evidence: 'discovery: Europe PMC search record PMC9369750 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -148558,22 +148351,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-09"}'
     rights_verified_at: '2026-12-10T18:31:57Z'
-  - id: epm-pmc9369703-study-on-impermeability-of-foamed-concrete-c
-    title: Study on Impermeability of Foamed Concrete Containing Municipal Solid Waste
-      Incineration Powder
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369703/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-07-26'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155176
-    license_evidence: 'discovery: Europe PMC search record PMC9369703 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc9388252-concrete-surface-crack-recognition-based-on
     title: Concrete Surface Crack Recognition Based on Coordinate Attention Neural Networks
     url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9388252/fullTextXML
@@ -148618,22 +148395,6 @@ sources:
     document_type: journal-article
     persistent_id: doi:10.3390/polym14153105
     license_evidence: 'discovery: Europe PMC search record PMC9370356 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9369826-application-of-machine-learning-techniques-f
-    title: Application of Machine Learning Techniques for Predicting Compressive, Splitting
-      Tensile, and Flexural Strengths of Concrete with Metakaolin
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369826/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2022-08-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma15155435
-    license_evidence: 'discovery: Europe PMC search record PMC9369826 (open-access subset),
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-10'
@@ -207650,22 +207411,6 @@ sources:
       licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
-  - id: epm-pmc9354229-the-role-of-the-built-environment-on-the-qua
-    title: 'The Role of the Built Environment on the Quality of Life for Residents in
-      Long-Term Care Facilities in Asia: A Scoping Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9354229/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-07-01'
-    document_type: journal-article
-    persistent_id: doi:10.1093/geroni/igac045
-    license_evidence: 'discovery: Europe PMC search record PMC9354229 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
   - id: epm-pmc9340017-child-pedestrian-and-cyclist-injuries-and-th
     title: 'Child pedestrian and cyclist injuries, and the built and social environment
       across Canadian cities: the Child Active Transportation Safety and the Env'
@@ -207680,22 +207425,6 @@ sources:
     persistent_id: doi:10.1136/injuryprev-2021-044459
     license_evidence: 'discovery: Europe PMC search record PMC9340017 (open-access subset),
       licence field ''cc by-nc''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-16'
-  - id: epm-pmc9367775-influence-and-mechanism-of-a-multi-scale-bui
-    title: 'Influence and Mechanism of a Multi-Scale Built Environment on the Leisure
-      Activities of the Elderly: Evidence from Hefei City in China'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9367775/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: urban
-    format: jats
-    language: en
-    published_at: '2022-07-28'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ijerph19159237
-    license_evidence: 'discovery: Europe PMC search record PMC9367775 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
       statement'
     rights_verified_at: '2026-12-16'
   - id: epm-pmc9435958-association-between-structural-housing-repai
@@ -232507,3 +232236,355 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-22T02:55:23Z'
+  - id: epm-pmc9334606-experimental-study-of-impact-mechanical-and
+    title: Experimental study of impact mechanical and microstructural properties of
+      modified carbon fiber reinforced concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9334606/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-07-28'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41598-022-17092-4
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by: Open Access This article is licensed
+      under a Creative Commons Attribution 4.0 International License, which permits
+      use, sharing, adaptation, distribution and reproduction in any medium or format,
+      as l; payload sha256=eba686ef72e37ea4caf811012cfd0161c151dc88ea8d705f0638ba9b4812fbdc;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9334606 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-03"}'
+    rights_verified_at: '2026-12-22T03:37:37Z'
+  - id: epm-pmc9369535-analysis-of-the-working-performance-of-large
+    title: Analysis of The Working Performance of Large Curvature Prestressed Concrete
+      Box Girder Bridges
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369535/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-08-05'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155414
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=fd9f60ef1b78ad810e7cb180c627b86d6075b0a8300c2d448534cb582e787b24;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369535 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-03"}'
+    rights_verified_at: '2026-12-22T03:43:01Z'
+  - id: epm-pmc9352253-investigation-of-fire-effects-on-reinforced
+    title: Investigation of Fire Effects on Reinforced Concrete Members via Finite Element
+      Analysis
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9352253/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2022-07-20'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.2c03414
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=8fe0868f0c8e91571404ebbc568d900319b5e19fada739ca5f97003af53977a5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9352253 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-03"}'
+    rights_verified_at: '2026-12-22T03:39:46Z'
+  - id: epm-pmc9369875-cementitious-grouts-for-semi-flexible-paveme
+    title: Cementitious Grouts for Semi-Flexible Pavement Surfaces-A Review
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369875/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2022-08-08'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155466
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=0ed6bdc033ebd45f02e48e0018fcf5421e66f3be364d9d6251d7ef50869e5e0c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369875 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-05"}'
+    rights_verified_at: '2026-12-22T03:48:21Z'
+  - id: epm-pmc9369711-experimental-research-on-flexural-mechanical
+    title: Experimental Research on Flexural Mechanical Properties of Ultrahigh Strength
+      Concrete Filled Steel Tubes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369711/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155262
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=1876164a87c425499b028b92ea8006f084f7082fed3985d1367f3858b270061c;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369711 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-22T03:45:20Z'
+  - id: epm-pmc9369888-effect-of-the-internal-humidity-of-concrete
+    title: Effect of the Internal Humidity of Concrete on Frost Resistance and Air Void
+      Structure under Different Low Temperature Conditions
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369888/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155225
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=1e528e55e2d2650762dab843401fa5de0323a9096919582e283d90bca07c6106;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369888 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-07"}'
+    rights_verified_at: '2026-12-22T03:48:44Z'
+  - id: epm-pmc9332786-tracing-the-status-of-silica-fume-in-cementi
+    title: Tracing the Status of Silica Fume in Cementitious Materials Subjected to
+      Deterioration Mechanisms with Raman Microscope
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9332786/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-27'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155195
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=f44f99018bc4d3523ad04b4e7dd9cd4ce40efa61d955a3d049220bc35daacaad;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9332786 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:37:30Z'
+  - id: epm-pmc9359848-jellyfish-search-optimized-deep-learning-for
+    title: Jellyfish Search-Optimized Deep Learning for Compressive Strength Prediction
+      in Images of Ready-Mixed Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9359848/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-01'
+    document_type: journal-article
+    persistent_id: doi:10.1155/2022/9541115
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=b4ea6c3f17edb99e2c3ec046dffce8ae15989647fcadff828266d0f111de783e;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9359848 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:40:19Z'
+  - id: epm-pmc9369534-predicting-compressive-and-splitting-tensile
+    title: Predicting Compressive and Splitting Tensile Strengths of Silica Fume Concrete
+      Using M5P Model Tree Algorithm
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369534/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155436
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=9234d51b0e4aa810afc5df53997eeb660b0511e4e478f3d724962c644e108ba3;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369534 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:42:20Z'
+  - id: epm-pmc9369809-predicting-the-compressive-strength-of-concr
+    title: Predicting the Compressive Strength of Concrete Containing Binary Supplementary
+      Cementitious Material Using Machine Learning Approach
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369809/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-03'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155336
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=d39fc9055a30c7a94e155bb37fb107ce095645918fd69c9c0054c758f92ced61;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369809 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:46:16Z'
+  - id: epm-pmc9369814-green-conversion-of-the-hazardous-cathode-ra
+    title: Green Conversion of the Hazardous Cathode Ray Tube and Red Mud into Radiation
+      Shielding Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369814/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155316
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=b6831cb2f0fdd28b1152f71193595fde9330792fdf6fb80e9090faa7b92435b8;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369814 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:46:48Z'
+  - id: epm-pmc9369673-influence-of-the-addition-of-dispersible-col
+    title: Influence of the Addition of Dispersible Color Powder and Polyacrylic Emulsion
+      on the Durability of Cement Mortar
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369673/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-02'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155305
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=6de7c4d2b098c35003cdfc7cce95be52870522edcc55c9abc3c57b7deda62bb6;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369673 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:45:04Z'
+  - id: epm-pmc9369750-impact-strength-of-preplaced-aggregate-concr
+    title: 'Impact Strength of Preplaced Aggregate Concrete Comprising Glass Fibre Mesh
+      and Steel Fibres: Experiments and Modeling'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369750/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-29'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155259
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=70b025d4caaa6be11eff9a3ca35edf0036e0bebefb8db84bdd9ca8204ab1391d;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369750 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:45:40Z'
+  - id: epm-pmc9369703-study-on-impermeability-of-foamed-concrete-c
+    title: Study on Impermeability of Foamed Concrete Containing Municipal Solid Waste
+      Incineration Powder
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369703/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-07-26'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155176
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=1397121cfe42ce0b1990a8c7b9fa10630f3a4ab73750d8aadeb4a0a5ec875269;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369703 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:45:06Z'
+  - id: epm-pmc9369826-application-of-machine-learning-techniques-f
+    title: Application of Machine Learning Techniques for Predicting Compressive, Splitting
+      Tensile, and Flexural Strengths of Concrete with Metakaolin
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9369826/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2022-08-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma15155435
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=0a22604d2fb79d5ed868842fb2c9d186a2bcdeb2bc9efb924d70703e4b721bbe;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9369826 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-22T03:47:22Z'
+  - id: epm-pmc9354229-the-role-of-the-built-environment-on-the-qua
+    title: 'The Role of the Built Environment on the Quality of Life for Residents in
+      Long-Term Care Facilities in Asia: A Scoping Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9354229/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-07-01'
+    document_type: journal-article
+    persistent_id: doi:10.1093/geroni/igac045
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=19b16f4cb3d72705b281ea6bc85e9771d804e1d7d94d18ab8c2de218fdb4b462;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9354229 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-22T03:39:57Z'
+  - id: epm-pmc9367775-influence-and-mechanism-of-a-multi-scale-bui
+    title: 'Influence and Mechanism of a Multi-Scale Built Environment on the Leisure
+      Activities of the Elderly: Evidence from Hefei City in China'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9367775/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: urban
+    format: jats
+    language: en
+    published_at: '2022-07-28'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ijerph19159237
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=8b70fb87ba5cb9762e49ba47a6ca6e5e65ddb3296adcf5a7637e62fbc53658eb;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9367775 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-16"}'
+    rights_verified_at: '2026-12-22T03:41:01Z'
