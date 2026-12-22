@@ -212843,3 +212843,24 @@ sources:
     rights_verified_at: '2026-12-22T16:49:02Z'
     origin_ids: doi:10.1016/0011-9164(87)90238-4 openalex:W2026788757
     resolution: 'legacy: openalex location'
+  - id: oas-w2182776226
+    title: Building performance simulation for sustainable building design and operation
+    url: https://research.tue.nl/p/file/document/3578087/727421556883814.pdf
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2011-01-01'
+    document_type: conference-paper
+    persistent_id: https://openalex.org/W2182776226
+    license_evidence: 'redirect: rights of requested copy https://research.tue.nl/p/file/document/3578087/727421556883814.pdf
+      do not transfer to https://pure.tue.nl/ws/files/3578087/727421556883814.pdf; payload
+      sha256=82a2132b2c4e43a398f42fe708b0520e319fb2e6357d5ffa96c7e82e71207a0c; original
+      evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://research.tue.nl/p/file/document/3578087/727421556883814.pdf;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-22",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-22T21:46:50Z'
+    origin_ids: openalex:W2182776226
+    resolution: 'sim1: openalex location; resolution retry'
