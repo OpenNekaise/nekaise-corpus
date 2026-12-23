@@ -213152,3 +213152,22 @@ sources:
     rights_verified_at: '2026-12-23T18:18:24Z'
     origin_ids: doi:10.1016/j.apenergy.2018.11.066 openalex:W2902128057
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-apenergy-2020-114544-a68e49ae
+    title: 'Plant factories: Reducing energy demand at high internal heat loads through
+      façade design'
+    url: https://repository.tudelft.nl/file/File_cc713d9f-b99b-41d0-a8aa-474bf12c3589
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-02-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2020.114544
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_cc713d9f-b99b-41d0-a8aa-474bf12c3589;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2020.114544 openalex:W3007343558
+    resolution: 'sim1: openalex+unpaywall location'
