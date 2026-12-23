@@ -213209,3 +213209,41 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.1109/access.2023.3262934 openalex:W4361801809
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-2478-rtuect-2020-0091-260a574f
+    title: Assessing the Performance Gap of Climate Change on Buildings Design Analytical
+      Stages Using Future Weather Projections
+    url: https://westminsterresearch.westminster.ac.uk/id/eprint/31950/1/Assessing-the-Performance-Gap-of-Climate-Change-on-Buildings-Design-Analytical-Stages-Using-Future-Weather-Projections.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.2478/rtuect-2020-0091
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://westminsterresearch.westminster.ac.uk/id/eprint/31950/1/Assessing-the-Performance-Gap-of-Climate-Change-on-Buildings-Design-Analytical-Stages-Using-Future-Weather-Projections.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.2478/rtuect-2020-0091 openalex:W3116512390
+    resolution: 'sim1: openalex location'
+  - id: oas-10-13044-j-sdewes-d10-0419-01755df3
+    title: Computational Approach to Predict Thermal Comfort Levels at Summer Peak Conditions
+      in Passive House Based on Natural Ventilation
+    url: https://westminsterresearch.westminster.ac.uk/id/eprint/31946/1/JSDEWES_d10.0419.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.13044/j.sdewes.d10.0419
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://westminsterresearch.westminster.ac.uk/id/eprint/31946/1/JSDEWES_d10.0419.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.13044/j.sdewes.d10.0419 openalex:W4281860955
+    resolution: 'sim1: openalex location'
