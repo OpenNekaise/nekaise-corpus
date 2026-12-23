@@ -212864,3 +212864,22 @@ sources:
     rights_verified_at: '2026-12-22T21:46:50Z'
     origin_ids: openalex:W2182776226
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1093-ijlct-ctx016-be36a508
+    title: 'An investigation into the energy performance gap between the predicted and
+      measured output of photovoltaic systems using dynamic simulation modelling '
+    url: https://knowledge.lancashire.ac.uk/id/eprint/20839/1/__lha-032_pers-J_0005124F_My%20Documents_2008-Liben--UClan_0%20-%20Academic%20in%20UCLan_00%20-Research_Publication_1%20-%20Papers%20Published%20in%20UK_20%20-%20SET2017%20%28IJLCT-%20Special%20Issue%29_IJLCT%20-%20Special%20Issue_CTX016%20-%20final%20%28published%20on%2023-11-2017%29.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-11-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1093/ijlct/ctx016
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://knowledge.lancashire.ac.uk/id/eprint/20839/1/__lha-032_pers-J_0005124F_My%20Documents_2008-Liben--UClan_0%20-%20Academic%20in%20UCLan_00%20-Research_Publication_1%20-%20Papers%20Published%20in%20UK_20%20-%20SET2017%20%28IJLCT-%20Special%20Issue%29_IJLCT%20-%20Special%20Issue_CTX016%20-%20final%20%28published%20on%2023-11-2017%29.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1093/ijlct/ctx016 openalex:W2757036304
+    resolution: 'sim1: openalex location; resolution retry'
