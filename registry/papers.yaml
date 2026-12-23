@@ -213171,3 +213171,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.apenergy.2020.114544 openalex:W3007343558
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-clet-2022-100534-e081d0d9
+    title: Examining the regulating impact of thermal mass on overheating, and the role
+      of night ventilation, within different climates and future scenarios acro
+    url: https://westminsterresearch.westminster.ac.uk/id/eprint/31936/1/1-s2.0-S2666790822001392-main.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-07-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.clet.2022.100534
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://westminsterresearch.westminster.ac.uk/id/eprint/31936/1/1-s2.0-S2666790822001392-main.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.clet.2022.100534 openalex:W4285403957
+    resolution: 'sim1: openalex location'
