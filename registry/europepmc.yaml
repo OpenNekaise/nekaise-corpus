@@ -8498,22 +8498,6 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-11-29"}'
     rights_verified_at: '2026-11-29T06:29:29Z'
-  - id: epm-pmc9988203-fsplo-a-fast-sensor-placement-location-optim
-    title: 'FSPLO: a fast sensor placement location optimization method for cloud-aided
-      inspection of smart buildings'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9988203/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: controls_bas
-    format: jats
-    language: en
-    published_at: '2023-03-06'
-    document_type: journal-article
-    persistent_id: doi:10.1186/s13677-023-00410-0
-    license_evidence: 'discovery: Europe PMC search record PMC9988203 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-11-29'
   - id: epm-pmc9760276-does-historical-data-still-count-exploring-t
     title: Does historical data still count? Exploring the applicability of smart building
       applications in the post-pandemic period
@@ -34801,21 +34785,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-01"}'
     rights_verified_at: '2026-12-01T19:39:16Z'
-  - id: epm-pmc9967336-marine-structural-health-monitoring-with-opt
-    title: 'Marine Structural Health Monitoring with Optical Fiber Sensors: A Review'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9967336/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: structures_civil
-    format: jats
-    language: en
-    published_at: '2023-02-07'
-    document_type: journal-article
-    persistent_id: doi:10.3390/s23041877
-    license_evidence: 'discovery: Europe PMC search record PMC9967336 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-01'
   - id: epm-pmc8974682-implementation-of-maldi-tof-mass-spectrometr
     title: Implementation of MALDI-TOF Mass Spectrometry to Identify Fungi From the
       Indoor Environment as an Added Value to the Classical Morphology-Based Identi
@@ -138379,38 +138348,6 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-10T22:18:02Z'
-  - id: epm-pmc9965383-influence-of-mechanical-screened-recycled-co
-    title: Influence of Mechanical Screened Recycled Coarse Aggregates on Properties
-      of Self-Compacting Concrete
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9965383/fullTextXML
-    source: europepmc
-    license: cc-by
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-02-10'
-    document_type: journal-article
-    persistent_id: doi:10.3390/ma16041483
-    license_evidence: 'discovery: Europe PMC search record PMC9965383 (open-access subset),
-      licence field ''cc by''; the loader verifies the fetched article''s own <license>
-      statement'
-    rights_verified_at: '2026-12-10'
-  - id: epm-pmc9996591-environmentally-friendly-polymer-concrete-po
-    title: 'Environmentally Friendly Polymer Concrete: Polymer Treatment, Processing,
-      and Investigating Carbon Footprint with Climate Change'
-    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9996591/fullTextXML
-    source: europepmc
-    license: cc-by-nc-nd
-    topic: materials
-    format: jats
-    language: en
-    published_at: '2023-02-25'
-    document_type: journal-article
-    persistent_id: doi:10.1021/acsomega.3c00086
-    license_evidence: 'discovery: Europe PMC search record PMC9996591 (open-access subset),
-      licence field ''cc by-nc-nd''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-10'
   - id: epm-pmc8118311-deterioration-of-modern-concrete-structures
     title: Deterioration of modern concrete structures and asphalt pavements by respiratory
       action and trace quantities of organic matter
@@ -234644,3 +234581,84 @@ sources:
       loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-16"}'
     rights_verified_at: '2026-12-23T15:59:54Z'
+  - id: epm-pmc9988203-fsplo-a-fast-sensor-placement-location-optim
+    title: 'FSPLO: a fast sensor placement location optimization method for cloud-aided
+      inspection of smart buildings'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9988203/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: controls_bas
+    format: jats
+    language: en
+    published_at: '2023-03-06'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s13677-023-00410-0
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=374babd4a504eddebf9c505deab3417404cd71e4b4ef0caec5ff3595709315c7;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9988203 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-11-29"}'
+    rights_verified_at: '2026-12-23T17:09:06Z'
+  - id: epm-pmc9967336-marine-structural-health-monitoring-with-opt
+    title: 'Marine Structural Health Monitoring with Optical Fiber Sensors: A Review'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9967336/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2023-02-07'
+    document_type: journal-article
+    persistent_id: doi:10.3390/s23041877
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d8e6e6d4ccb0073f6a3308605262139c68265c7ef5958da977842d7b16fdead5;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9967336 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-01"}'
+    rights_verified_at: '2026-12-23T17:08:57Z'
+  - id: epm-pmc9965383-influence-of-mechanical-screened-recycled-co
+    title: Influence of Mechanical Screened Recycled Coarse Aggregates on Properties
+      of Self-Compacting Concrete
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9965383/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-02-10'
+    document_type: journal-article
+    persistent_id: doi:10.3390/ma16041483
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=44f6a43206b352b5e9732812bfbb8d4676a172d5a3abad7bd833fbb609014287;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC9965383 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-23T17:08:44Z'
+  - id: epm-pmc9996591-environmentally-friendly-polymer-concrete-po
+    title: 'Environmentally Friendly Polymer Concrete: Polymer Treatment, Processing,
+      and Investigating Carbon Footprint with Climate Change'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9996591/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: materials
+    format: jats
+    language: en
+    published_at: '2023-02-25'
+    document_type: journal-article
+    persistent_id: doi:10.1021/acsomega.3c00086
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Permits non-commercial access
+      and re-use, provided that author attribution and integrity are maintained; but
+      does not permit creation of adaptations or other derivative works (https://creativecommons.;
+      payload sha256=b7059fd1e0f37bc67cd19b90344237cea36b45c875e3fba207513ce0f18b6409;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC9996591 (open-access subset), licence field ''cc by-nc-nd'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-10"}'
+    rights_verified_at: '2026-12-23T17:09:14Z'
