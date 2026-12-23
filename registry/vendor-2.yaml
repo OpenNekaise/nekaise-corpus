@@ -24201,12 +24201,56 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-aalco-stainless-steel-handrail-certifications-iso9001
-    title: 'SpecifiedBy (UK manufacturer documents): Aalco_Stainless-Steel-Handrail_Certifications_ISO9001.pdf'
-    url: https://www.specifiedby.com/aalco/stainless-steel-handrail-tube-fittings/Aalco_Stainless-Steel-Handrail_Certifications_ISO9001.pdf
+  - id: vnd-specifiedby-aalco-aluminium-extrusions-brochures-product-guide-aluminium
+    title: 'SpecifiedBy (UK manufacturer documents): Aalco_Aluminium-Extrusions_Brochures_Product-Guide_Aluminium.pdf'
+    url: https://www.specifiedby.com/aalco/aluminium-extrusions/Aalco_Aluminium-Extrusions_Brochures_Product-Guide_Aluminium.pdf
     source: vendor_specifiedby
     license: open
-    topic: materials
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-aalco-aalcopanel-brochures-aalcopanel
+    title: 'SpecifiedBy (UK manufacturer documents): Aalco_Aalcopanel_Brochures_Aalcopanel.pdf
+      (aalcopanel — Aalco Aalcopanel Brochures Aalcopanel)'
+    url: https://www.specifiedby.com/aalco/aalcopanel/Aalco_Aalcopanel_Brochures_Aalcopanel.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-aalco-aalcopanel-certifications-drinking-water-inspectorate
+    title: 'SpecifiedBy (UK manufacturer documents): Aalco_Aalcopanel_Certifications_Drinking-Water-Inspectorate.pdf'
+    url: https://www.specifiedby.com/aalco/aalcopanel/Aalco_Aalcopanel_Certifications_Drinking-Water-Inspectorate.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-aalco-innosoft-technical-msds
+    title: 'SpecifiedBy (UK manufacturer documents): Aalco_Innosoft_Technical_MSDS.pdf
+      (innosoft b570 — Aalco Innosoft Technical MSDS)'
+    url: https://www.specifiedby.com/aalco/innosoft-b570/Aalco_Innosoft_Technical_MSDS.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
     format: pdf
     language: en
     document_type: product-literature
