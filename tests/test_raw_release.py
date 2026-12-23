@@ -225,13 +225,14 @@ def test_a_refresh_that_never_committed_is_not_released_on_the_strength_of_the_o
     """A refresh writes new raw and text bytes and its intent, then its checkpoint fails. The
     manifest still holds the PREVIOUS row. That row is ok and — being a legacy row without a
     text hash — the new text would pass every check against it. The intent names another
-    revision, so the next load must leave the raw file alone."""
+    revision, so only a new successful checkpoint may release the raw file."""
     import store
+    old_body = b"An older body.\n"
     old_text = ("# Doc ost-r-0\n\nsource: " + lentry("ost-r-0")["url"]
-                + "\nlicense: public-domain\ntopic: building_energy\n\n---\n\nAn older body.\n")
-    legacy = {**lentry("ost-r-0"), "status": "ok", "http_status": 200, "sha256": "0" * 64,
-              "bytes": 5, "raw_path": "raw/osti/ost-r-0.md", "text_path": "text/ost-r-0.md",
-              "text_chars": 14, "error": None}                       # no text_sha256
+                + "\nlicense: public-domain\ntopic: building_energy\n\n---\n\n" + old_body.decode())
+    legacy = {**lentry("ost-r-0"), "status": "ok", "http_status": 200, "sha256": sha(old_body),
+              "bytes": len(old_body), "raw_path": "raw/osti/ost-r-0.md",
+              "text_path": "text/ost-r-0.md", "text_chars": 14, "error": None}  # no text_sha256
     root = write_repo(tmp_path / "repo", entries=entries(1, blank=False), manifest=[legacy],
                       policy={})
     (root / "text").mkdir()
@@ -246,13 +247,51 @@ def test_a_refresh_that_never_committed_is_not_released_on_the_strength_of_the_o
     raw = root / "raw" / "osti" / "ost-r-0.md"
     assert raw.read_bytes() == body_for("ost-r-0")             # the new, unrecorded download
     assert manifest_rows(root)["ost-r-0"] == legacy            # the previous row stands
-    assert (root / "workspace" / "raw-release-pending.jsonl").exists()
+    intents = root / "workspace" / "raw-release-pending.jsonl"
+    assert intents.exists()
     capsys.readouterr()
-    assert load(monkeypatch, root, get=no_network) == []       # the text is held: no fetch
+    # Neither a filtered load nor a local re-extraction may adopt the new files, release
+    # them against the legacy row or forget the conflict before a normal retry.
+    assert load(monkeypatch, root, "--only", "other", get=no_network) == []
+    assert load(monkeypatch, root, "--reextract", get=no_network) == []
     out = capsys.readouterr().out
     assert "1 release intents name a revision that was never committed" in out
-    assert raw.read_bytes() == body_for("ost-r-0")             # not deleted
-    assert not (root / "workspace" / "raw-release-pending.jsonl").exists()   # retired
+    assert raw.read_bytes() == body_for("ost-r-0")
+    assert manifest_rows(root)["ost-r-0"] == legacy and intents.exists()
+
+    with pytest.raises(RuntimeError, match="interrupted fetch of ost-r-0"):
+        load(monkeypatch, root, get=lambda *a, **kw: Resp(404))
+    assert raw.read_bytes() == body_for("ost-r-0")
+    assert manifest_rows(root)["ost-r-0"] == legacy and intents.exists()
+
+    # The server now returns the OLD digest. Reusing the uncommitted text as its
+    # extraction template would silently attach the wrong body to this digest.
+    assert load(monkeypatch, root, get=lambda *a, **kw: Resp(200, old_body)) == [legacy["url"]]
+    restored = manifest_rows(root)["ost-r-0"]
+    text = (root / restored["text_path"]).read_bytes()
+    assert restored["sha256"] == sha(old_body) and restored["text_sha256"] == sha(text)
+    assert text.rstrip() == old_text.encode().rstrip()
+    assert not raw.exists() and not intents.exists()
+
+
+def test_suspension_blocks_a_conflicting_retry_without_repairing_from_its_spool(
+        tmp_path, monkeypatch):
+    row = {**lentry("ost-r-0"), "status": "ok", "sha256": "0" * 64,
+           "raw_path": "raw/osti/ost-r-0.md", "text_path": "text/ost-r-0.md", "text_chars": 14}
+    root = write_repo(tmp_path / "repo", entries=entries(1, blank=False), manifest=[row], policy={})
+    pipeline_repo.point(monkeypatch, root)
+    raw = root / row["raw_path"]
+    raw.parent.mkdir(parents=True)
+    raw.write_bytes(body_for(row["id"]))
+    build_corpus.note_release([{**row, "sha256": sha(raw.read_bytes()), "text_sha256": "1" * 64}])
+    with monkeypatch.context() as m:
+        m.setattr(build_corpus.host_policy, "suspended", lambda *args: True)
+        with pytest.raises(RuntimeError, match="unresolved interrupted fetches.*ost-r-0"):
+            load(m, root, get=no_network)
+    assert manifest_rows(root)[row["id"]] == row
+    assert raw.exists() and not (root / row["text_path"]).exists()
+    assert load(monkeypatch, root) == [row["url"]]
+    assert not raw.exists() and not build_corpus.release_intents().exists()
 
 
 def test_a_text_that_cannot_be_made_durable_stops_the_release(held, monkeypatch):

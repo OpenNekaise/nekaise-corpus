@@ -659,13 +659,31 @@ def test_verify_reads_only(tmp_path, monkeypatch, clock, capsys):
     assert artifacts(root) == files   # read-only: a held raw original is not released either
 
 
+@pytest.mark.parametrize("drift_at", [None, 25, 26, 27, 35])
 def test_a_failed_checkpoint_leaves_committed_checkpoints_and_the_rerun_completes(
-        tmp_path, monkeypatch, clock):
+        tmp_path, monkeypatch, clock, capsys, drift_at):
     monkeypatch.setenv("NEKAISE_RUN_ID", rid("rnd-l"))
     a, b = twins(tmp_path, lambda root: build_load_repo(root, failures=False))
     run_load(monkeypatch, a)
+    capsys.readouterr()
     real = store.FileStore._commit
     calls = {"n": 0}
+
+    def schedule(futures, *, return_when):
+        # Deliver all downloads together. Template hits finish immediately, then each
+        # outstanding extraction yields one result. Hold just the drifted extraction
+        # until the requested slot, leaving the other completions unordered.
+        from concurrent.futures import wait
+        ready, _ = wait(futures)
+        drift = {f for f in ready if f.result()["id"] == "ost-l-drift"
+                 and f.result().get("text_path")}
+        if not drift:
+            return ready, set()
+        already_finished = 35 - len(ready)
+        before = drift_at - already_finished - 1
+        assert 0 <= before < len(ready)
+        take = set(list(ready - drift)[:before]) if before else drift
+        return take, ready - take
 
     def second_fails(self, view, digest):
         calls["n"] += 1
@@ -674,16 +692,31 @@ def test_a_failed_checkpoint_leaves_committed_checkpoints_and_the_rerun_complete
         return real(self, view, digest)
     with monkeypatch.context() as m:
         m.setattr(store.FileStore, "_commit", second_fails)
-        with pytest.raises(OSError):
+        if drift_at is not None:
+            m.setattr(build_corpus, "wait", schedule)
+        with pytest.raises(OSError, match="disk full"):
             run_load(m, b)
+    failed = capsys.readouterr().out
+    if drift_at is not None:
+        assert f"[{drift_at}/35] ost-l-drift " in failed
+        assert (b / "raw/osti/ost-l-drift.md").exists() == (drift_at > 25)
     st = store.FileStore(b)
     assert not st.pending_transactions()
     assert len(journal_runs(b)) == 1  # the first checkpoint stands: its 25 results
     with st.read() as v:
         [receipt] = v.scan(store.Table.EVENTS).rows
         assert receipt["counts"] == {"manifest": {"upsert": 25}}
-    run_load(monkeypatch, b)  # fetches only what the failed run did not record
-    assert tracked(b) == tracked(a) and artifacts(b) == artifacts(a)
+    pending = b / "workspace/raw-release-pending.jsonl"
+    uncommitted = {json.loads(line)["id"] for line in pending.read_text().splitlines()}
+    assert len(uncommitted) == 10
+    run_load(monkeypatch, b)  # all ten are eligible and none are deferred in this fixture
+    retried = [line.split()[1] for line in capsys.readouterr().out.splitlines()
+               if line.startswith("[")]
+    assert len(retried) == 10 and set(retried) == uncommitted
+    assert manifest_rows(b)["ost-l-drift"] == manifest_rows(a)["ost-l-drift"]
+    assert tracked(b) == tracked(a)
+    assert artifacts(b) == artifacts(a)
+    assert not pending.exists()
 
 
 def test_host_caps_now_pick_in_entry_id_order(monkeypatch):

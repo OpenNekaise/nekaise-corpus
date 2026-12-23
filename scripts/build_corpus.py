@@ -1424,9 +1424,12 @@ def retire_intents(ids) -> None:
     with its reason). Intents of other documents stay for the load that settles them."""
     if ACCESS is not None:
         return
-    path = release_intents()
     ids = set(ids)
-    keep = [i for i in _read_intents() if i["id"] not in ids]
+    _replace_intents([i for i in _read_intents() if i["id"] not in ids])
+
+
+def _replace_intents(keep: list[dict]) -> None:
+    path = release_intents()
     if keep:
         ops.atomic_write_text(path, "".join(json.dumps(i, ensure_ascii=False, sort_keys=True)
                                             + "\n" for i in keep))
@@ -1446,26 +1449,32 @@ def released_after_commit(rows) -> int:
 SPOOL_REPORT_MAX = 5000
 
 
-def settle_spool(manifest: dict) -> None:
+def settle_spool(manifest: dict) -> set[str]:
     """Complete what an interrupted load could not: release the raw original of every surviving
     release intent (note_release) whose transaction demonstrably committed — the manifest row of
     that document IS the intended revision (same raw path and sha256, same text path and
     sha256) — and whose text verifies. An intent whose row is absent or is another revision (a
     refresh whose checkpoint failed leaves the PREVIOUS row) releases nothing: its raw file
-    stays and is reported. Every intent read is retired. Nothing else under raw/ is ever
-    deleted by a load; what stays is counted and reported (documents without extracted text,
-    leftovers no row claims, originals of an earlier policy). File authority only."""
+    stays and is reported. Return the ids whose PREVIOUS ok row could mistake these files for
+    its own. Keep their intents until a replacement commits, including across filtered loads
+    and interrupted retries. Absent and failed rows already retry without a marker.
+    Nothing else under raw/ is deleted here. File authority only."""
+    retry = set()
     if ACCESS is not None:
-        return
-    intents = _read_intents()
+        return retry
+    # A retry interrupted after note_release can leave two revisions for one id. Only
+    # the last write can describe the files now at its paths.
+    intents = {i["id"]: i for i in _read_intents()}
     if intents or release_intents().exists():
         rows = []
-        for intent in intents:
-            row = manifest.get(intent["id"])
+        for sid, intent in intents.items():
+            row = manifest.get(sid)
             if row is not None and _intent_of(row) == intent:
                 rows.append(row)
+            elif row is not None and row.get("status") == "ok":
+                retry.add(sid)
         released = release_raw(rows, root=RAW.parent)
-        release_intents().unlink(missing_ok=True)  # every intent was decided, one by one
+        _replace_intents([i for sid, i in intents.items() if sid in retry])
         if released:
             print(f"raw spool: released {released} raw originals an interrupted load left "
                   "behind (their rows are committed and their text is held)")
@@ -1473,7 +1482,7 @@ def settle_spool(manifest: dict) -> None:
             print(f"raw spool: {len(intents) - len(rows)} release intents name a revision "
                   "that was never committed; their raw files stay")
     if not RAW.is_dir():
-        return
+        return retry
     count = 0
     for _dirpath, _dirs, files in os.walk(RAW):
         count += len(files)
@@ -1485,6 +1494,7 @@ def settle_spool(manifest: dict) -> None:
               "(documents without extracted text, leftovers no row claims, or originals of an "
               "earlier policy); a load never deletes them — scripts/purge_raw.py lists and "
               "settles them")
+    return retry
 
 
 def drop_empty_spool() -> None:
@@ -2479,7 +2489,9 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     manifest = load_manifest(view)
 
     if args.reextract:
-        settle_spool(manifest)  # earlier intents are decided before this run records its own
+        # A failed checkpoint's raw bytes do not belong to the old manifest revision.
+        for sid in settle_spool(manifest):
+            del manifest[sid]  # exclude from this in-memory re-extraction selection only
         touched: list[dict] = []
         fresh: list[dict] = []
         done, tot = reextract(manifest, restrictions, selection, only, touched, fresh)
@@ -2510,17 +2522,18 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
             raise SystemExit(1)  # an integrity failure is never a successful check
         return
 
-    settle_spool(manifest)  # complete an interrupted load's release, before any decision
-    # the ok rows whose extracted text this machine holds (one stat per row, reused below)
+    retry = settle_spool(manifest)
+    # A failed refresh can overwrite BOTH paths before its manifest transaction commits.
+    # Neither local repair nor template reuse may trust those files for the old revision.
     held_text = {sid for sid, r in manifest.items()
-                 if r.get("status") == "ok" and _have(r, "text")}
+                 if r.get("status") == "ok" and sid not in retry and _have(r, "text")}
     todo = []
     suspended: dict[str, int] = defaultdict(int)
     for s in srcs:
         if only and s.get("topic") not in only:
             continue
         cur = manifest.get(s["id"])
-        if cur and cur.get("status") == "ok" and not args.force:
+        if cur and cur.get("status") == "ok" and cur["id"] not in retry and not args.force:
             # held: its text or, failing that, its raw original. Raw originals are released once
             # their text is held, so a missing raw file alone never means "fetch again"; a row
             # holding neither (a fresh clone) is fetched. Raw without text is repaired below.
@@ -2540,7 +2553,7 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     # row (never "unavailable"), and any other row that claims a text payload. A row with no
     # text claim yielded no text; its raw original just stays.
     repair = sorted(r["id"] for r in manifest.values()
-                    if r.get("status") == "ok" and r["id"] not in held_text
+                    if r.get("status") == "ok" and r["id"] not in held_text and r["id"] not in retry
                     and (is_programme_row(r["id"]) or r.get("text_path"))
                     and registry.is_collection_eligible(r, restrictions)
                     and _have(r, "raw"))
@@ -2610,6 +2623,11 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
 
     def record_result(rec: dict) -> None:
         nonlocal done, repro, drift, new
+        if rec["id"] in retry and _intent_of(rec) is None:
+            # A failure row would erase the previous provenance and retire the only
+            # evidence that the files at its paths belong to a different revision.
+            raise RuntimeError(f"could not reconcile interrupted fetch of {rec['id']}: "
+                               f"{rec.get('error') or 'no extracted text'}")
         done += 1
         note_retry(rec, manifest.get(rec["id"]))
         manifest[rec["id"]] = rec
@@ -2737,6 +2755,12 @@ def _run(view, session, args, only: set[str], selection: dict) -> None:
     checkpoints.flush()
     rights_rows.flush()
     kept_rows.flush()
+    if retry and not only:
+        # A suspension or deferral can prevent even a scheduled retry. A full load must
+        # stop before prune/clean can use the conflicting text under the old provenance.
+        unresolved = retry.intersection(i["id"] for i in _read_intents())
+        if unresolved:
+            raise RuntimeError(f"unresolved interrupted fetches: {sorted(unresolved)}")
     drop_empty_spool()  # both pools are done: nothing is being downloaded into raw/ any more
     if budget_deferred:
         write_deferred(sorted(set(deferred_ids) | set(budget_deferred)))
