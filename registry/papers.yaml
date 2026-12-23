@@ -212925,3 +212925,58 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.25325877 openalex:W7252733146
     resolution: 'sim1: openalex location'
+  - id: ope-recent-trends-in-ai-driven-energy-efficiency-f
+    title: 'Recent Trends in AI‐Driven Energy Efficiency for Residential Buildings:
+      A Comprehensive Bibliometric Review With a Latent Dirichlet Allocation Topic M'
+    url: https://discovery.ucl.ac.uk/id/eprint/10231417/7/Atik_Recent%20Trends%20in%20AI%E2%80%90Driven%20Energy%20Efficiency%20for%20Residential%20Buildings_VoR.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1155/er/8515168
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://discovery.ucl.ac.uk/id/eprint/10231417/7/Atik_Recent%20Trends%20in%20AI%E2%80%90Driven%20Energy%20Efficiency%20for%20Residential%20Buildings_VoR.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1155/er/8515168 openalex:W7214742175
+    resolution: 'legacy: openalex location'
+  - id: ope-high-resolution-hierarchical-pv-system-perform
+    title: High-resolution hierarchical PV system performance modeling in urban environments
+    url: https://arxiv.org/pdf/2511.13424
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-11-17'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2511.13424
+    license_evidence: no licence statement for this copy [copy https://arxiv.org/pdf/2511.13424;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2511.13424 openalex:W4417208820
+    resolution: 'legacy: openalex location'
+  - id: ope-a-design-to-fabrication-workflow-for-3d-printi
+    title: A Design-To-Fabrication Workflow for 3D Printing Reinforced Architectural
+      Beams and Façade Panels
+    url: https://zenodo.org/records/16792591/files/11.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-08-21'
+    document_type: article
+    persistent_id: https://doi.org/10.47191/etj/v10i08.11
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/16792591/files/11.pdf; version unstated; rights
+      accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: unstated
+    origin_ids: doi:10.47191/etj/v10i08.11 openalex:W4413409329
+    resolution: 'legacy: openalex location'
