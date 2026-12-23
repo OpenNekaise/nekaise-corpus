@@ -23551,10 +23551,81 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-parex-tecgrip-v-technical-material-safety
-    title: 'SpecifiedBy (UK manufacturer documents): Parex_Tecgrip-V_Technical_Material-Safety.pdf
-      (tecgrip v mortars — Parex Tecgrip V Technical Material Safety)'
-    url: https://www.specifiedby.com/parex/tecgrip-v-mortars/Parex_Tecgrip-V_Technical_Material-Safety.pdf
+  - id: vnd-specifiedby-parex-bond-plus-technical-material-safety
+    title: 'SpecifiedBy (UK manufacturer documents): Parex_Bond-Plus_Technical_Material-Safety.pdf'
+    url: https://www.specifiedby.com/parex/parex-bond-plus-priming-mortar/Parex_Bond-Plus_Technical_Material-Safety.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-parex-speedcrete-s-acrylic-technical-datasheet
+    title: 'SpecifiedBy (UK manufacturer documents): Parex_Speedcrete-S-Acrylic_Technical_Datasheet.pdf'
+    url: https://www.specifiedby.com/parex/speedcrete-s-acrylic/Parex_Speedcrete-S-Acrylic_Technical_Datasheet.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-parex-highway-fast-patch-technical-material-safety
+    title: 'SpecifiedBy (UK manufacturer documents): Parex_Highway-Fast-Patch_Technical_Material-Safety.pdf'
+    url: https://www.specifiedby.com/parex/highway-fast-patch/Parex_Highway-Fast-Patch_Technical_Material-Safety.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-parex-acrylic-latex-technical-datasheet
+    title: 'SpecifiedBy (UK manufacturer documents): Parex_Acrylic-Latex_Technical_Datasheet.pdf
+      (acrylic latex — Parex Acrylic Latex Technical Datasheet)'
+    url: https://www.specifiedby.com/parex/acrylic-latex/Parex_Acrylic-Latex_Technical_Datasheet.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-parex-e33-epoxy-grout-technical-datasheet
+    title: 'SpecifiedBy (UK manufacturer documents): Parex_E33-Epoxy-Grout_Technical_Datasheet.pdf
+      (e33 epoxy grout — Parex E33 Epoxy Grout Technical Datasheet)'
+    url: https://www.specifiedby.com/parex/e33-epoxy-grout/Parex_E33-Epoxy-Grout_Technical_Datasheet.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-aberdare-case-study-lres-nov15-1b13c298
+    title: 'SpecifiedBy (UK manufacturer documents): aberdare-case-study-lres-nov15_1b13c298.pdf'
+    url: https://www.specifiedby.com/kingspan-technical-insulation-ltd/kingspan-kooltherm-pipe-insulation/aberdare-case-study-lres-nov15_1b13c298.pdf
     source: vendor_specifiedby
     license: open
     topic: materials
