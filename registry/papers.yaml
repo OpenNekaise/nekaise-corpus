@@ -212980,3 +212980,175 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-h-bim-and-the-domains-of-data-investigations-o
+    title: H-BIM AND THE DOMAINS OF DATA INVESTIGATIONS OF HERITAGE BUILDINGS CURRENT
+      STATE OF THE ART
+    url: https://livrepository.liverpool.ac.uk/3107645/1/isprs-archives-XLII-2-W11-661-2019.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-05-04'
+    document_type: article
+    persistent_id: https://doi.org/10.5194/isprs-archives-xlii-2-w11-661-2019
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://livrepository.liverpool.ac.uk/3107645/1/isprs-archives-XLII-2-W11-661-2019.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/isprs-archives-xlii-2-w11-661-2019 openalex:W2944259975
+    resolution: 'legacy: openalex location'
+  - id: ope-integrated-approach-for-school-buildings-rehab
+    title: Integrated approach for school buildings rehabilitation in a Portuguese city
+      and analysis of suitable third party financing solutions in EU
+    url: https://researchonline.ljmu.ac.uk/id/eprint/11641/1/JOBE-AB.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2015-06-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2015.05.003
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://researchonline.ljmu.ac.uk/id/eprint/11641/1/JOBE-AB.pdf; version
+      acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-23'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.jobe.2015.05.003 openalex:W1174157475
+    resolution: 'legacy: openalex location'
+  - id: ope-evaluating-savings-potentials-using-energy-ret
+    title: Evaluating Savings Potentials Using Energy Retrofitting Measures for a Residential
+      Building in Jeddah, KSA
+    url: https://repository.tudelft.nl/file/File_cea07603-8514-4c09-8502-ecf27d57bd03
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-06-28'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings13071645
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_cea07603-8514-4c09-8502-ecf27d57bd03;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.3390/buildings13071645 openalex:W4382722608
+    resolution: 'legacy: openalex location'
+  - id: ope-process-perspective-on-homeowner-energy-retrof
+    title: 'Process perspective on homeowner energy retrofits: A qualitative metasynthesis'
+    url: https://ora.ox.ac.uk/objects/uuid:0f1471cc-0e96-4f5b-83e1-38a82e344601/files/scf95jc805
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-11-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enpol.2021.112669
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://ora.ox.ac.uk/objects/uuid:0f1471cc-0e96-4f5b-83e1-38a82e344601/files/scf95jc805;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-23'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.enpol.2021.112669 openalex:W3211148314
+    resolution: 'legacy: openalex location'
+  - id: ope-quantifying-stakeholders-influence-on-energy-e
+    title: 'Quantifying stakeholders’ influence on energy efficiency of housing: development
+      and application of a four-step methodology'
+    url: https://eprints.qut.edu.au/115107/2/115059.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-12-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/01446193.2017.1411599
+    license_evidence: no licence statement for this copy [copy https://eprints.qut.edu.au/115107/2/115059.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/01446193.2017.1411599 openalex:W2773947380
+    resolution: 'legacy: openalex location'
+  - id: ope-the-influence-of-hospital-ward-design-on-resil
+    title: 'The influence of hospital ward design on resilience to heat waves: An exploration
+      using distributed lag models'
+    url: https://kar.kent.ac.uk/51309/1/Energy.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2014-10-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2014.09.053
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://kar.kent.ac.uk/51309/1/Energy.pdf; version acceptedVersion; rights
+      restricted]
+    rights_verified_at: '2026-12-23'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.enbuild.2014.09.053 openalex:W2065180182
+    resolution: 'legacy: openalex location'
+  - id: ope-energetic-refurbishment-of-historic-brick-buil
+    title: 'Energetic Refurbishment of Historic Brick Buildings: Problems and Opportunities'
+    url: https://vbn.aau.dk/ws/files/179713577/Energetic_Refurbishment_of_Historic_Brick_Buildings_Problems_and_Opportunities.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2013-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.2478/rtuect-2013-0012
+    license_evidence: no licence statement for this copy [copy https://vbn.aau.dk/ws/files/179713577/Energetic_Refurbishment_of_Historic_Brick_Buildings_Problems_and_Opportunities.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-23'
+    selected_version: publishedVersion
+    origin_ids: doi:10.2478/rtuect-2013-0012 openalex:W2023767547
+    resolution: 'legacy: openalex location'
+  - id: ope-does-historic-construction-suffer-or-benefit-f
+    title: Does historic construction suffer or benefit from the urban heat island effect
+      in Ghent and global warming across Europe?
+    url: https://biblio.ugent.be/publication/8610791/file/01HETBKF5QX5H9N5DYVT1R246X.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-02-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1139/cjce-2018-0594
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/8610791/file/01HETBKF5QX5H9N5DYVT1R246X.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/8610791/01HETBKF5QX5H9N5DYVT1R246X;
+      payload sha256=7b0a181925c5f25f65522aa63f2d522c4945d4f994b67b22051b6fc2d9f3e02c;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://biblio.ugent.be/publication/8610791/file/01HETBKF5QX5H9N5DYVT1R246X.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-12-23",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-23T18:18:24Z'
+    origin_ids: doi:10.1139/cjce-2018-0594 openalex:W2913782355
+    resolution: 'legacy: openalex location'
+  - id: ope-an-inverse-modeling-approach-for-the-thermal-r
+    title: An inverse modeling approach for the thermal response modeling of green façades
+    url: https://research.tue.nl/p/file/document/113451315/1_s2.0_S0306261918317720_main.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-11-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2018.11.066
+    license_evidence: 'redirect: rights of requested copy https://research.tue.nl/p/file/document/113451315/1_s2.0_S0306261918317720_main.pdf
+      do not transfer to https://pure.tue.nl/ws/files/113451315/1_s2.0_S0306261918317720_main.pdf;
+      payload sha256=bcc229f17e77b2ebbb298bb94f3974cced7210316de1d568804957e98d059498;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://research.tue.nl/p/file/document/113451315/1_s2.0_S0306261918317720_main.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-12-23",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-23T18:18:24Z'
+    origin_ids: doi:10.1016/j.apenergy.2018.11.066 openalex:W2902128057
+    resolution: 'legacy: openalex location'
