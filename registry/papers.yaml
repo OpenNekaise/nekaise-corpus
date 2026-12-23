@@ -212887,3 +212887,41 @@ sources:
     rights_verified_at: '2026-12-23T03:38:20Z'
     origin_ids: doi:10.1016/j.engappai.2026.113846 openalex:W7124443082
     resolution: 'sim1: openalex location'
+  - id: oas-10-5194-egusphere-2026-7060-70fbb33a
+    title: 'Building energy modelling for urban weather and climate studies: STEBBS
+      v2.0'
+    url: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7060/egusphere-2026-7060.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-16'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5194/egusphere-2026-7060
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7060/egusphere-2026-7060.pdf;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: submittedVersion
+    origin_ids: doi:10.5194/egusphere-2026-7060 openalex:W7252630198
+    resolution: 'sim1: openalex location'
+  - id: oas-10-5281-zenodo-25325877-b3b8e0ab
+    title: 'MAPPING FIFTY RESEARCH GAPS IN DESIGNBUILDER-BASED BUILDING ENERGY MODELLING:
+      A LITERATURE-VALIDATED, DIFFICULTY-GRADED RESEARCH AGENDA'
+    url: https://zenodo.org/records/25325878/files/7.25325878.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-10'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.25325877
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/25325878/files/7.25325878.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-23'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.25325877 openalex:W7252733146
+    resolution: 'sim1: openalex location'
