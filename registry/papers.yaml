@@ -212770,24 +212770,6 @@ sources:
     rights_verified_at: '2026-12-22T05:02:37Z'
     origin_ids: doi:10.1617/s11527-021-01668-z openalex:W3136363410
     resolution: 'legacy: openalex location'
-  - id: oas-w2580439663
-    title: Modeling of a Novel Low-Exergy System for Office Buildings with Modelica
-    url: https://vbn.aau.dk/files/233778812/paper_144.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2016-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2580439663
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://vbn.aau.dk/files/233778812/paper_144.pdf; version publishedVersion;
-      rights unknown]
-    rights_verified_at: '2026-12-22'
-    selected_version: publishedVersion
-    origin_ids: openalex:W2580439663
-    resolution: 'sim1: openalex location'
   - id: ope-beyond-control-enabling-smart-thermostats-for-
     title: 'Beyond Control: Enabling Smart Thermostats for Leakage Detection'
     url: https://arxiv.org/pdf/1901.10580
