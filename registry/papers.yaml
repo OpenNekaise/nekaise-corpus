@@ -213268,24 +213268,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1080/15472450.2023.2245750 openalex:W4385791027
     resolution: 'legacy: openalex location'
-  - id: ope-double-energy-vulnerability-in-the-norwegian-l
-    title: Double energy vulnerability in the Norwegian low-carbon urban transport transition
-    url: https://extra.shu.ac.uk/ppp-online/wp-content/uploads/2022/01/energy-vulnerability-norwegian-low-carbon-urban-transport.pdf
-    source: openalex
-    license: cc-by
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2022-10-06'
-    document_type: article
-    persistent_id: https://doi.org/10.3351/ppp.2022.3953567323
-    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
-      [copy https://extra.shu.ac.uk/ppp-online/wp-content/uploads/2022/01/energy-vulnerability-norwegian-low-carbon-urban-transport.pdf;
-      version publishedVersion; rights accepted]
-    rights_verified_at: '2026-12-24'
-    selected_version: publishedVersion
-    origin_ids: doi:10.3351/ppp.2022.3953567323 openalex:W4205466508
-    resolution: 'legacy: openalex location'
   - id: ope-roadmaps-for-heating-and-cooling-system-transi
     title: Roadmaps for heating and cooling system transitions seen through uncertainty
       and sensitivity analysis
@@ -213589,4 +213571,60 @@ sources:
     rights_verified_at: '2026-12-24'
     selected_version: acceptedVersion
     origin_ids: doi:10.1080/09613218.2017.1241472 openalex:W2554424724
+    resolution: 'legacy: openalex location'
+  - id: ope-a-comparative-study-of-food-waste-management-i
+    title: A comparative study of food waste management in full service restaurants
+      of the United Kingdom and the Netherlands
+    url: https://eprints.bournemouth.ac.uk/33739/1/Filimonau%20et%20al.%202020%20JCLEP%20UK%20and%20NL.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-02-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jclepro.2020.120775
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://eprints.bournemouth.ac.uk/33739/1/Filimonau%20et%20al.%202020%20JCLEP%20UK%20and%20NL.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-24'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.jclepro.2020.120775 openalex:W3008107228
+    resolution: 'legacy: openalex location'
+  - id: ope-current-challenges-and-future-trends-in-analyt
+    title: Current Challenges and Future Trends in Analytical Fragility and Vulnerability
+      Modeling
+    url: https://discovery.ucl.ac.uk/id/eprint/10072810/1/042418eqs101o.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1193/042418eqs101o
+    license_evidence: no licence statement for this copy [copy https://discovery.ucl.ac.uk/id/eprint/10072810/1/042418eqs101o.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1193/042418eqs101o openalex:W2941345678
+    resolution: 'legacy: openalex location'
+  - id: ope-an-exploration-of-concepts-and-polices-on-affo
+    title: An exploration of concepts and polices on ‘affordable housing’ in England,
+      Italy, Poland and The Netherlands
+    url: https://repository.tudelft.nl/file/File_4219bcec-3593-4f37-922e-c5c02d3ebba3
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-02-22'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10901-018-9598-1
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_4219bcec-3593-4f37-922e-c5c02d3ebba3;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s10901-018-9598-1 openalex:W2789341406
     resolution: 'legacy: openalex location'
