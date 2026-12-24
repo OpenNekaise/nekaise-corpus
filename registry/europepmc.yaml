@@ -234673,7 +234673,118 @@ sources:
     published_at: '2026-12-02'
     document_type: journal-article
     persistent_id: doi:10.3389/fpubh.2026.2016801
-    license_evidence: 'discovery: Europe PMC search record PMC13875647 (open-access
-      subset), licence field ''cc by''; the loader verifies the fetched article''s own
-      <license> statement'
-    rights_verified_at: '2026-12-24'
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=f25b1d625d831a8b9c59c87257d1b95bc3bd61000c88b6f8a7be0530d2786080;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13875647 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-24"}'
+    rights_verified_at: '2026-12-24T00:55:04Z'
+  - id: epm-pmc13875032-can-in-home-air-quality-monitors-prompt-beha
+    title: Can In-Home Air Quality Monitors Prompt Behaviour Change to Improve Temperature
+      and Air Quality? A Pilot Study Carried Out in Damp Homes
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13875032/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2027-01-01'
+    document_type: journal-article
+    persistent_id: doi:10.1002/hpja.70298
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: This is an open access article
+      under the terms of the http://creativecommons.org/licenses/by-nc-nd/4.0/ License,
+      which permits use and distribution in any medium, provided the original work is
+      properl; payload sha256=cde89f16bef919b7513bc4f30fa9c71909f00a871ccbf8a862c9cab58a89a8f9;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13875032 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-24"}'
+    rights_verified_at: '2026-12-24T00:54:54Z'
+  - id: epm-pmc13880739-association-between-room-environmental-condi
+    title: Association between room environmental conditions, sleep patterns, and home
+      blood pressure at wake-up and bedtime among community-dwelling older adult
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13880739/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2026-12-16'
+    document_type: journal-article
+    persistent_id: doi:10.1097/ee9.0000000000000551
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: This is an open-access article
+      distributed under the terms of the Creative Commons Attribution-Non Commercial-No
+      Derivatives License 4.0 (CCBY-NC-ND) (https://creativecommons.org/licenses/by-nc-nd/4.0;
+      payload sha256=2c638eec3d9dd6333cc73a5c97b6e7cf7d91379fb1ccc6e97c650bfbbdbe9706;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13880739 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-24"}'
+    rights_verified_at: '2026-12-24T00:55:32Z'
+  - id: epm-pmc13889788-synchronized-multimodal-characterization-of
+    title: Synchronized Multimodal Characterization of Physiological, Environmental,
+      and Behavioral Responses During Controlled Indoor Thermal Exposure
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13889788/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2026-09-12'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s41597-026-08275-z
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=b688819c9cd6f0ab69e7d6767655233894ef9e502a6859c6629877d45c840312;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13889788 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-24"}'
+    rights_verified_at: '2026-12-24T00:55:43Z'
+  - id: epm-pmc13891412-heats-exposure-protocol-for-wearable-and-in
+    title: 'HEATS exposure: protocol for wearable and in-home monitoring of indoor environment,
+      sleep, and activity in Singapore'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13891412/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2026-09-30'
+    document_type: journal-article
+    persistent_id: doi:10.1186/s12889-026-29597-y
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=beeddd31b94a05e93a923297ceb6898bbe85f61e0f2dd69637b4750825806c61;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13891412 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-24"}'
+    rights_verified_at: '2026-12-24T00:55:53Z'
+  - id: epm-pmc13877901-understanding-masonry-arch-bridges-as-a-path
+    title: Understanding masonry arch bridges as a pathway to infrastructure decarbonisation
+      and resilience
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13877901/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: structures_civil
+    format: jats
+    language: en
+    published_at: '2026-12-17'
+    document_type: journal-article
+    persistent_id: doi:10.1038/s44172-026-00835-w
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc-nd: Open Access This article is
+      licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+      International License, which permits any non-commercial use, sharing, distribution
+      and reprodu; payload sha256=432ffffe0f3a2dc2328f2627ffbc99a88e7a21747e1c1298e5dd40b52173b410;
+      discovery evidence: {"license": "cc-by-nc-nd", "license_evidence": "discovery:
+      Europe PMC search record PMC13877901 (open-access subset), licence field ''cc
+      by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
+      "rights_verified_at": "2026-12-24"}'
+    rights_verified_at: '2026-12-24T00:55:32Z'
