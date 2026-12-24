@@ -234662,3 +234662,18 @@ sources:
       the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
       "2026-12-10"}'
     rights_verified_at: '2026-12-23T17:09:14Z'
+  - id: epm-pmc13875647-impact-of-energy-retrofits-on-indoor-radon-i
+    title: Impact of energy retrofits on indoor radon in Canadian townhouses
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13875647/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: building_energy
+    format: jats
+    language: en
+    published_at: '2026-12-02'
+    document_type: journal-article
+    persistent_id: doi:10.3389/fpubh.2026.2016801
+    license_evidence: 'discovery: Europe PMC search record PMC13875647 (open-access
+      subset), licence field ''cc by''; the loader verifies the fetched article''s own
+      <license> statement'
+    rights_verified_at: '2026-12-24'
