@@ -213502,3 +213502,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-46855-energy-proceedings-8409-a79533a7
+    title: An Evaluation on the Effect of Thermal Mass to Modulate Overheating in the
+      Cold Climate in China and the Role of Shading Devices and Night Ventilation
+    url: https://westminsterresearch.westminster.ac.uk/id/eprint/31984/1/CUE2021_paper_46.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-11-14'
+    document_type: preprint
+    persistent_id: https://doi.org/10.46855/energy-proceedings-8409
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://westminsterresearch.westminster.ac.uk/id/eprint/31984/1/CUE2021_paper_46.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.46855/energy-proceedings-8409 openalex:W4285332352
+    resolution: 'sim1: openalex+unpaywall location'
