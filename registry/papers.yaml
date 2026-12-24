@@ -213629,3 +213629,21 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W7163090726
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-48550-arxiv-2612-33173-8bc8a5b5
+    title: Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing
+      Demand Response
+    url: https://arxiv.org/pdf/2612.33173
+    source: openalex_ai
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-12-20'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2612.33173
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://arxiv.org/pdf/2612.33173; version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2612.33173 openalex:W7253986409
+    resolution: 'ai1: openalex location'
