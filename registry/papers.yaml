@@ -213284,23 +213284,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.jclepro.2019.119213 openalex:W2988604705
     resolution: 'legacy: openalex location'
-  - id: ope-climate-change-and-water-resources-in-lebanon-
-    title: Climate Change and Water Resources in Lebanon and the Middle East
-    url: https://infoscience.epfl.ch/record/91091/files/Bou-Zeid%20and%20El-Fadel%20-%202002%20-%20JWRPM%20-%20improved%20graphics.pdf
-    source: openalex
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2002-09-01'
-    document_type: article
-    persistent_id: https://doi.org/10.1061/(asce)0733-9496(2002)128:5(343)
-    license_evidence: no licence statement for this copy [copy https://infoscience.epfl.ch/record/91091/files/Bou-Zeid%20and%20El-Fadel%20-%202002%20-%20JWRPM%20-%20improved%20graphics.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-23'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1061/(asce)0733-9496(2002)128:5(343) openalex:W2088920325
-    resolution: 'legacy: openalex location'
   - id: ope-embodied-carbon-emissions-in-buildings-explana
     title: 'Embodied carbon emissions in buildings: explanations, interpretations, recommendations'
     url: https://publikationen.bibliothek.kit.edu/1000183305/162791591
@@ -213319,3 +213302,25 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.5334/bc.257 openalex:W4312601544
     resolution: 'legacy: openalex location'
+  - id: oas-10-3390-land12122105-04a65282
+    title: Simulation-Based Study on the Effect of Green Roofs on Summer Energy Performance
+      in Melbourne
+    url: https://research.usc.edu.au/view/delivery/61USC_INST/12271029580002621/13271029570002621
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-11-25'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/land12122105
+    license_evidence: 'redirect: rights of requested copy https://research.usc.edu.au/view/delivery/61USC_INST/12271029580002621/13271029570002621
+      do not transfer to https://ap-st01.ext.exlibrisgroup.com/61USC_INST/upload/1798069755923/land-12-02105-v2.pdf?AccessRightAllowDownload=true&Expires=1798069876&Signature=CBCuy1Hbaz2-6oReqfGZ3u3B1AdJM77ERAJIfsjMsmtiU~qDZv-UGyiftSY3XClmGYJBq~FYRIysYp8bkUn9HFnUA~1uT02MWP4AKazBrRPwm8h9knPyqTKtYOTPhGYHY~iN79pWf7FADfwLe3LUSyuu1TwI~WDfUF2Z0quPvAXYnaNtNV8L0t0a6evFdkSglYwj0jk29D8UCW1s-cRuK7J8yrOMw1ZaEZ3s4GJCF9UgPm3q6q3zEepYD-98GhdfkZ6PMzsEB69Y-wBzTLUdZngTEGK5LlDDY5UUU31vzfR0z5QgrTa8WcJAcOWv8I~0Fkcr2HFhRXAkBEbNrFWCIg__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=569463ad777c1f948e5dd22bef56a07d87d642164b013066b71612500121271b;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://research.usc.edu.au/view/delivery/61USC_INST/12271029580002621/13271029570002621;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-23",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-23T23:49:17Z'
+    origin_ids: doi:10.3390/land12122105 openalex:W4389051335
+    resolution: 'sim1: openalex location'
