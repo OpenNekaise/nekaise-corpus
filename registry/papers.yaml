@@ -213466,24 +213466,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1007/s12053-013-9241-7 openalex:W2072267121
     resolution: 'legacy: openalex location'
-  - id: ope-determination-of-particle-concentration-in-the
-    title: Determination of particle concentration in the breathing zone for four different
-      types of office ventilation systems
-    url: https://eprints.qut.edu.au/25830/1/c25830.pdf
-    source: openalex
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2008-07-28'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.buildenv.2008.06.006
-    license_evidence: no licence statement for this copy [copy https://eprints.qut.edu.au/25830/1/c25830.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-24'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.buildenv.2008.06.006 openalex:W1980777436
-    resolution: 'legacy: openalex location'
   - id: ope-cooling-the-uk-housing-stock-post-2050s
     title: Cooling the UK housing stock post-2050s
     url: https://radar.brookes.ac.uk/radar/file/8e242fd0-0d30-44a8-a89f-276a46f3c8ea/1/gupta2015cooling.pdf
@@ -213519,24 +213501,6 @@ sources:
     rights_verified_at: '2026-12-24'
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.enbuild.2022.111936 openalex:W4213311374
-    resolution: 'legacy: openalex location'
-  - id: ope-dynamic-economic-dispatch-of-islanded-water-en
-    title: Dynamic economic dispatch of islanded water-energy microgrids with smart
-      building thermal energy management system
-    url: https://scholarsphere.psu.edu/resources/f1208e3c-ccd7-47cc-bc35-ae904fde7360/downloads/13745
-    source: openalex
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2020-07-14'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.apenergy.2020.115422
-    license_evidence: no licence statement for this copy [copy https://scholarsphere.psu.edu/resources/f1208e3c-ccd7-47cc-bc35-ae904fde7360/downloads/13745;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-24'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1016/j.apenergy.2020.115422 openalex:W3042490187
     resolution: 'legacy: openalex location'
   - id: ope-overheating-in-scotland-contributing-factors-i
     title: 'Overheating in Scotland: contributing factors in occupied homes'
