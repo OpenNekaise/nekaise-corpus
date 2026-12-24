@@ -213628,3 +213628,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1007/s10901-018-9598-1 openalex:W2789341406
     resolution: 'legacy: openalex location'
+  - id: oas-w7163090726
+    title: Preservation Projects for Traditional Buildings Utilized as Traditional Chinese
+      Medicine Museums in the West Lake Scenic Area of Hangzhou, China
+    url: https://niu.repo.nii.ac.jp/record/2000613/files/KGR021-033.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2026-03-31'
+    document_type: article
+    persistent_id: https://openalex.org/W7163090726
+    license_evidence: no licence statement for this copy [copy https://niu.repo.nii.ac.jp/record/2000613/files/KGR021-033.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: publishedVersion
+    origin_ids: openalex:W7163090726
+    resolution: 'sim1: openalex location; resolution retry'
