@@ -234788,3 +234788,100 @@ sources:
       by-nc-nd''; the loader verifies the fetched article''s own <license> statement",
       "rights_verified_at": "2026-12-24"}'
     rights_verified_at: '2026-12-24T00:55:32Z'
+  - id: epm-pmc13880762-dynamic-bim-based-cost-effectiveness-analyse
+    title: Dynamic BIM-based cost-effectiveness analyses for classifying reusability
+      of damaged precast building components
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13880762/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-12-17'
+    document_type: journal-article
+    persistent_id: doi:10.1371/journal.pone.0364489
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=d08c233edc832a464770207e19bbf8e1e1abcde9f4033a7dfa22e88c99a93516;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13880762 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-24"}'
+    rights_verified_at: '2026-12-24T01:33:47Z'
+  - id: epm-pmc13880850-coccidioidomycosis-valley-fever-outbreak-amo
+    title: Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at
+      a Solar Farm Construction Site - California, August 2024-April 2025
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13880850/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-12-17'
+    document_type: journal-article
+    persistent_id: doi:10.15585/mmwr.mm7549a2
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=ae8f13ee2112090cd93db742cbfde5ff5d4900d4a6dd77d6ae7794046a2259fc;
+      discovery evidence: {"license": "unverified", "license_evidence": "discovery:
+      Europe PMC search record PMC13880850 is in the open-access subset but states no
+      licence", "rights_verified_at": "2026-12-24"}'
+    rights_verified_at: '2026-12-24T01:33:57Z'
+  - id: epm-pmc13878179-associations-of-work-family-conflict-and-org
+    title: 'Associations of Work-Family Conflict and Organizational Trust with Psychological
+      Well-Being Among Construction Workers: The Roles of Sleep-Related Pro'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13878179/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: construction
+    format: jats
+    language: en
+    published_at: '2026-01-01'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: a licence paragraph sentence
+      is not a reviewed publisher text for cc-by-nc: This work is published and licensed
+      by Dove Medical Press Limited.; payload sha256=5031fba64b51d9bf62456eae73592c84ce8facf66f2d1f81872a0ea8d25d4da0;
+      discovery evidence: {"license": "cc-by-nc", "license_evidence": "discovery: Europe
+      PMC search record PMC13878179 (open-access subset), licence field ''cc by-nc'';
+      the loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-24"}'
+    rights_verified_at: '2026-12-24T01:33:24Z'
+  - id: epm-pmc13883033-beyond-behaviour-the-uneven-geography-of-wip
+    title: 'Beyond behaviour: The uneven geography of wipe-related sewer incidents'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13883033/fullTextXML
+    source: europepmc
+    license: cc-by
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2026-12-08'
+    document_type: journal-article
+    persistent_id: doi:10.1016/j.wroa.2026.100654
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'payload: the <license> element''s machine-readable URL; every
+      sentence of the licence paragraphs is a reviewed publisher text for it states
+      https://creativecommons.org/licenses/by/4.0/; payload sha256=489e2ee318eeac54e71d608a10fa299ad0446bbd1168efcb5092865d449a4e0f;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13883033 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-24"}'
+    rights_verified_at: '2026-12-24T01:34:33Z'
+  - id: epm-pmc13894990-a-fluorescence-image-based-model-for-in-sewe
+    title: 'A fluorescence image-based model for in-sewer source flow apportionment:
+      machine learning vs. end-member mixing model'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13894990/fullTextXML
+    source: europepmc
+    license: unverified
+    topic: infrastructure
+    format: jats
+    language: en
+    published_at: '2026-11-04'
+    document_type: journal-article
+    license_evidence: 'payload: no verifiable licence: the article states no machine-readable
+      licence (no xlink:href on <license>, no <license_ref>); a licence paragraph alone
+      is not evidence; payload sha256=c851c8381883199ee822ddd954d918f08114e600eeb1c03ab43e8331d9eba571;
+      discovery evidence: {"license": "cc-by", "license_evidence": "discovery: Europe
+      PMC search record PMC13894990 (open-access subset), licence field ''cc by''; the
+      loader verifies the fetched article''s own <license> statement", "rights_verified_at":
+      "2026-12-24"}'
+    rights_verified_at: '2026-12-24T01:34:34Z'
