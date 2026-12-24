@@ -213502,3 +213502,110 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.46855/energy-proceedings-8409 openalex:W4285332352
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-looking-for-free-riding-energy-efficiency-ince
+    title: 'Looking for free riding: energy efficiency incentives and Italian homeowners'
+    url: https://pureadmin.qub.ac.uk/ws/files/13123294/Free_Riding_In_Italy_for_ENEEF_blinded_manuscript_revised_August_2013_AB_1.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2013-12-12'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s12053-013-9241-7
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pureadmin.qub.ac.uk/ws/files/13123294/Free_Riding_In_Italy_for_ENEEF_blinded_manuscript_revised_August_2013_AB_1.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1007/s12053-013-9241-7 openalex:W2072267121
+    resolution: 'legacy: openalex location'
+  - id: ope-determination-of-particle-concentration-in-the
+    title: Determination of particle concentration in the breathing zone for four different
+      types of office ventilation systems
+    url: https://eprints.qut.edu.au/25830/1/c25830.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2008-07-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2008.06.006
+    license_evidence: no licence statement for this copy [copy https://eprints.qut.edu.au/25830/1/c25830.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.buildenv.2008.06.006 openalex:W1980777436
+    resolution: 'legacy: openalex location'
+  - id: ope-cooling-the-uk-housing-stock-post-2050s
+    title: Cooling the UK housing stock post-2050s
+    url: https://radar.brookes.ac.uk/radar/file/8e242fd0-0d30-44a8-a89f-276a46f3c8ea/1/gupta2015cooling.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2015-01-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/0143624414566242
+    license_evidence: no licence statement for this copy [copy https://radar.brookes.ac.uk/radar/file/8e242fd0-0d30-44a8-a89f-276a46f3c8ea/1/gupta2015cooling.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/0143624414566242 openalex:W2105680637
+    resolution: 'legacy: openalex location'
+  - id: ope-low-energy-buildings-in-combination-with-grid-
+    title: Low-energy buildings in combination with grid decarbonization, life cycle
+      assessment of passive house buildings in Northern Ireland
+    url: https://pure.ulster.ac.uk/ws/files/101657915/1_s2.0_S0378778822001074_main.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2022-02-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2022.111936
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://pure.ulster.ac.uk/ws/files/101657915/1_s2.0_S0378778822001074_main.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-24'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2022.111936 openalex:W4213311374
+    resolution: 'legacy: openalex location'
+  - id: ope-dynamic-economic-dispatch-of-islanded-water-en
+    title: Dynamic economic dispatch of islanded water-energy microgrids with smart
+      building thermal energy management system
+    url: https://scholarsphere.psu.edu/resources/f1208e3c-ccd7-47cc-bc35-ae904fde7360/downloads/13745
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-07-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.apenergy.2020.115422
+    license_evidence: no licence statement for this copy [copy https://scholarsphere.psu.edu/resources/f1208e3c-ccd7-47cc-bc35-ae904fde7360/downloads/13745;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.apenergy.2020.115422 openalex:W3042490187
+    resolution: 'legacy: openalex location'
+  - id: ope-overheating-in-scotland-contributing-factors-i
+    title: 'Overheating in Scotland: contributing factors in occupied homes'
+    url: https://strathprints.strath.ac.uk/71624/1/Morgan_etal_BRI_2016_Overheating_in_Scotland_contributing_factors_in_occupied_homes.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-11-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/09613218.2017.1241472
+    license_evidence: no licence statement for this copy [copy https://strathprints.strath.ac.uk/71624/1/Morgan_etal_BRI_2016_Overheating_in_Scotland_contributing_factors_in_occupied_homes.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-12-24'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1080/09613218.2017.1241472 openalex:W2554424724
+    resolution: 'legacy: openalex location'
