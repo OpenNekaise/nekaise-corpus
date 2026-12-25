@@ -213798,3 +213798,22 @@ sources:
     rights_verified_at: '2026-12-24T20:23:32Z'
     origin_ids: doi:10.3389/fbuil.2024.1368918 openalex:W4394890377
     resolution: 'legacy: openalex location'
+  - id: oas-10-1080-19401493-2020-1729862-963e4f92
+    title: 'Bayesian calibration at the urban scale: a case study on a large residential
+      heating demand application in Amsterdam'
+    url: https://repository.tudelft.nl/file/File_b2f0d869-4f92-4d83-85b3-013e9665c108
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2020-02-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/19401493.2020.1729862
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://repository.tudelft.nl/file/File_b2f0d869-4f92-4d83-85b3-013e9665c108;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-25'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/19401493.2020.1729862 openalex:W3007355952
+    resolution: 'sim1: openalex+unpaywall location'
