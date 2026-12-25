@@ -213951,3 +213951,20 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.cirp.2018.05.008 openalex:W2808997124
     resolution: 'legacy: openalex location'
+  - id: oas-w3083558659
+    title: ガージャール朝期(1796-1925)における都市化と文化的変化がテヘランの住宅設計と建築様式に与えた影響
+    url: http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2018-09-01'
+    document_type: article
+    persistent_id: https://openalex.org/W3083558659
+    license_evidence: no licence statement for this copy [copy http://opac.daito.ac.jp/repo/repository/daito/55540/AN00169938-20180925-004.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-25'
+    selected_version: publishedVersion
+    origin_ids: openalex:W3083558659
+    resolution: 'sim1: openalex location; resolution retry'
