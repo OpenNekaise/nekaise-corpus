@@ -213949,3 +213949,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.15099/00017900 openalex:W3000806329
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-enbuild-2019-04-037-36c59937
+    title: 'A methodology to create prototypical building energy models for existing
+      buildings: A case study on U.S. religious worship buildings'
+    url: https://scholar.colorado.edu/downloads/kk91fn043
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2019-04-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2019.04.037
+    license_evidence: no licence statement for this copy [copy https://scholar.colorado.edu/downloads/kk91fn043;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-25'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.enbuild.2019.04.037 openalex:W2943256672
+    resolution: 'sim1: openalex+unpaywall location'
