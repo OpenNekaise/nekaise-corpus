@@ -214182,3 +214182,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.34382/00008995 openalex:W652047849
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-selection-criteria-for-building-performance-si
+    title: 'Selection criteria for building performance simulation tools: contrasting
+      architects'' and engineers'' needs'
+    url: https://pure.tue.nl/ws/files/3534051/671360689452802.pdf
+    source: openalex
+    license: unverified
+    topic: commissioning_fdd
+    format: pdf
+    language: en
+    published_at: '2011-04-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/19401493.2010.549573
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.tue.nl/ws/files/3534051/671360689452802.pdf; version publishedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-26'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1080/19401493.2010.549573 openalex:W2152518532
+    resolution: 'legacy: openalex location'
