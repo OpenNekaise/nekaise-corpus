@@ -213968,3 +213968,55 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: arx-continuous-bilevel-optimization-for-optimal-se
+    title: Continuous bilevel optimization for optimal sensor placement in structural
+      health monitoring via adjoint-based sensitivity analysis
+    url: https://arxiv.org/pdf/2612.39245v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-12-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.39245
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.39245 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2026-12-26'
+  - id: arx-physics-hybrid-emulation-preserves-street-scal
+    title: Physics-hybrid emulation preserves street-scale thermal responses to urban
+      design interventions
+    url: https://arxiv.org/pdf/2612.39414v1
+    source: arxiv
+    license: cc-by
+    topic: urban
+    format: pdf
+    language: en
+    published_at: '2026-12-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.39414
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.39414 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-26'
+  - id: arx-raymrt-a-gpu-accelerated-model-for-city-scale-
+    title: 'RayMRT: A GPU-accelerated model for city-scale pedestrian mean radiant temperature
+      mapping'
+    url: https://arxiv.org/pdf/2612.39453v1
+    source: arxiv
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2026-12-23'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.39453
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.39453 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2026-12-26'
