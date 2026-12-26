@@ -214164,3 +214164,21 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.3390/s22218523 openalex:W4308719923
     resolution: 'legacy: openalex location'
+  - id: oas-10-34382-00008995-fbf42248
+    title: 住宅用火災警報器を活用した地域防災情報ネットワークの構築に向けた実証研究--篠山市篠山重伝建地区を対象として (木造文化都市の災害脆弱性と防災)
+    url: https://ritsumei.repo.nii.ac.jp/record/9002/files/dmuch4_A1_2.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '2010-07-03'
+    document_type: article
+    persistent_id: https://doi.org/10.34382/00008995
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://ritsumei.repo.nii.ac.jp/record/9002/files/dmuch4_A1_2.pdf; version
+      submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-26'
+    selected_version: submittedVersion
+    origin_ids: doi:10.34382/00008995 openalex:W652047849
+    resolution: 'sim1: openalex location; resolution retry'
