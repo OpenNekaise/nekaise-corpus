@@ -214107,3 +214107,60 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-investigating-the-relationship-between-indoor-
+    title: Investigating the relationship between indoor environment and workplace productivity
+      in naturally and mechanically ventilated office environments
+    url: https://radar.brookes.ac.uk/radar/file/12b22f27-e558-42c9-aeac-ab5cea9ebd2c/1/Naturally
+      and mechanically ventilated office environments - 2019 - Gupta Howard Zahiri.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2019-11-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/0143624419891568
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://radar.brookes.ac.uk/radar/file/12b22f27-e558-42c9-aeac-ab5cea9ebd2c/1/Naturally
+      and mechanically ventilated office environments - 2019 - Gupta Howard Zahiri.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-26'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/0143624419891568 openalex:W2991502438
+    resolution: 'legacy: openalex location'
+  - id: ope-the-role-of-algae-based-wastewater-treatment-s
+    title: 'The role of algae-based wastewater treatment systems: A comprehensive review'
+    url: https://zenodo.org/records/14009483/files/WJARR-2024-0521.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2024-02-28'
+    document_type: article
+    persistent_id: https://doi.org/10.30574/wjarr.2024.21.2.0521
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/14009483/files/WJARR-2024-0521.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-26'
+    selected_version: unstated
+    origin_ids: doi:10.30574/wjarr.2024.21.2.0521 openalex:W4391906022
+    resolution: 'legacy: openalex location'
+  - id: ope-smart-dimmable-led-lighting-systems
+    title: Smart Dimmable LED Lighting Systems
+    url: https://strathprints.strath.ac.uk/83076/7/Petkovic-etal-Sensors-2022-Smart-dimmable-LED-lighting.pdf
+    source: openalex
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2022-11-05'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/s22218523
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://strathprints.strath.ac.uk/83076/7/Petkovic-etal-Sensors-2022-Smart-dimmable-LED-lighting.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-26'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/s22218523 openalex:W4308719923
+    resolution: 'legacy: openalex location'
