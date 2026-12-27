@@ -214318,3 +214318,153 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.18854193 openalex:W7133325688
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-climate-change-impact-on-natural-ventilation-c
+    title: Climate Change Impact on Natural Ventilation Cooling Effectiveness Using
+      CFD Simulations in Low Thermal Mass Historic Buildings
+    url: https://eprints.lancs.ac.uk/id/eprint/228380/1/document.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-03-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/15583058.2025.2471980
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.lancs.ac.uk/id/eprint/228380/1/document.pdf; version acceptedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-27'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1080/15583058.2025.2471980 openalex:W4408584797
+    resolution: 'legacy: openalex location'
+  - id: ope-a-study-of-phase-change-materials-for-energy-c
+    title: 'A study of phase change materials for energy conservation in classic multi-layered
+      Victorian-era buildings: A practical approach for balancing heritag'
+    url: https://uhra.herts.ac.uk/id/eprint/11708/1/CBM_Paper1_Revision_accepted.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-01-27'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2025.140075
+    license_evidence: no licence statement for this copy [copy https://uhra.herts.ac.uk/id/eprint/11708/1/CBM_Paper1_Revision_accepted.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2025.140075 openalex:W4406872192
+    resolution: 'legacy: openalex location'
+  - id: ope-a-study-on-occupants-behaviour-satisfaction-an
+    title: A study on occupants’ behaviour, satisfaction, and experiences in a zero-energy
+      renovation social housing project in the Netherlands
+    url: https://repository.tudelft.nl/file/File_fc9bc662-7384-45f6-a6a9-164aadbfb45a
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-12-02'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10901-024-10169-8
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_fc9bc662-7384-45f6-a6a9-164aadbfb45a;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s10901-024-10169-8 openalex:W4404897478
+    resolution: 'legacy: openalex location'
+  - id: ope-revitalizing-subterranean-spaces-a-comprehensi
+    title: 'Revitalizing subterranean spaces: a comprehensive study on enhancing air
+      quality in underground shopping malls for sustainable urban living'
+    url: https://sustainenvironres.biomedcentral.com/counter/pdf/10.1186/s42834-024-00231-z
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-10-07'
+    document_type: article
+    persistent_id: https://doi.org/10.1186/s42834-024-00231-z
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://sustainenvironres.biomedcentral.com/counter/pdf/10.1186/s42834-024-00231-z;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2026-12-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1186/s42834-024-00231-z openalex:W4403197110
+    resolution: 'legacy: openalex location'
+  - id: ope-a-heat-loss-sensitivity-index-to-inform-housin
+    title: A Heat Loss Sensitivity Index to Inform Housing Retrofit Policy in the UK
+    url: https://eprints.leedsbeckett.ac.uk/id/eprint/10692/1/AHeatLossSensitivityIndexToInformHousingRetrofitPolicyInTheUkPV-GLEW.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-03-20'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings14030834
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.leedsbeckett.ac.uk/id/eprint/10692/1/AHeatLossSensitivityIndexToInformHousingRetrofitPolicyInTheUkPV-GLEW.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-27'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/buildings14030834 openalex:W4392988226
+    resolution: 'legacy: openalex location'
+  - id: ope-regional-persistence-of-the-energy-efficiency-
+    title: 'Regional persistence of the energy efficiency gap: Evidence from England
+      and Wales'
+    url: https://eprints.whiterose.ac.uk/203806/7/1-s2.0-S0140988323005406-main.pdf
+    source: openalex
+    license: cc-by-nc
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-09-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.eneco.2023.107042
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc
+      [copy https://eprints.whiterose.ac.uk/203806/7/1-s2.0-S0140988323005406-main.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.eneco.2023.107042 openalex:W4387159415
+    resolution: 'legacy: openalex location'
+  - id: ope-time-averaged-single-sided-ventilation-rates-a
+    title: Time-averaged Single Sided Ventilation Rates and Thermal Environment in Cooling
+      Mode for a Low Energy Retrofit Envelope
+    url: http://bura.brunel.ac.uk/bitstream/2438/11006/1/Fulltext.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2014-09-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14733315.2014.11684045
+    license_evidence: no licence statement for this copy [copy http://bura.brunel.ac.uk/bitstream/2438/11006/1/Fulltext.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14733315.2014.11684045 openalex:W1562231141
+    resolution: 'legacy: openalex location'
+  - id: ope-towards-an-australian-social-housing-best-prac
+    title: Towards an Australian social housing best practice asset management framework
+    url: https://osf.io/48a2r/download
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-10-14'
+    document_type: article
+    persistent_id: https://doi.org/10.18408/ahuri5324001
+    license_evidence: 'redirect: rights of requested copy https://osf.io/48a2r/download
+      do not transfer to https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/7ade2ff84bd1bd35484b44a2972e0833804c34ebc8178ee783a07dd10bc43eb3?response-content-disposition=attachment%3B+filename%3D%22AHURI-Final-Report-367a-Towards-an-Australian-social-housing-best-practice-asset-management-framework.pdf%22%3B+filename%2A%3DUTF-8%27%27AHURI-Final-Report-367a-Towards-an-Australian-social-housing-best-practice-asset-management-framework.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261227%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261227T112731Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=fb435025df6d76cb8673c79f91502fb7e0a40c6a7c71b7045866a6d6c755368c;
+      payload sha256=7ade2ff84bd1bd35484b44a2972e0833804c34ebc8178ee783a07dd10bc43eb3;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://osf.io/48a2r/download;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-27T11:27:33Z'
+    origin_ids: doi:10.18408/ahuri5324001 openalex:W3203789806
+    resolution: 'legacy: openalex location'
