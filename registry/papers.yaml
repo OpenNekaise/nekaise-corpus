@@ -214337,25 +214337,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1007/s10901-024-10169-8 openalex:W4404897478
     resolution: 'legacy: openalex location'
-  - id: ope-revitalizing-subterranean-spaces-a-comprehensi
-    title: 'Revitalizing subterranean spaces: a comprehensive study on enhancing air
-      quality in underground shopping malls for sustainable urban living'
-    url: https://sustainenvironres.biomedcentral.com/counter/pdf/10.1186/s42834-024-00231-z
-    source: openalex
-    license: cc-by
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2024-10-07'
-    document_type: article
-    persistent_id: https://doi.org/10.1186/s42834-024-00231-z
-    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
-      [copy https://sustainenvironres.biomedcentral.com/counter/pdf/10.1186/s42834-024-00231-z;
-      version publishedVersion; rights accepted]
-    rights_verified_at: '2026-12-27'
-    selected_version: publishedVersion
-    origin_ids: doi:10.1186/s42834-024-00231-z openalex:W4403197110
-    resolution: 'legacy: openalex location'
   - id: ope-a-heat-loss-sensitivity-index-to-inform-housin
     title: A Heat Loss Sensitivity Index to Inform Housing Retrofit Policy in the UK
     url: https://eprints.leedsbeckett.ac.uk/id/eprint/10692/1/AHeatLossSensitivityIndexToInformHousingRetrofitPolicyInTheUkPV-GLEW.pdf
