@@ -214468,3 +214468,80 @@ sources:
     rights_verified_at: '2026-12-27T11:27:33Z'
     origin_ids: doi:10.18408/ahuri5324001 openalex:W3203789806
     resolution: 'legacy: openalex location'
+  - id: ope-integrating-bim-and-new-rules-of-measurement-f
+    title: Integrating BIM and new rules of measurement for embodied energy and CO 2
+      assessment
+    url: https://radar.brookes.ac.uk/radar/file/8856c31d-6836-4281-b10d-d4ccedf4408d/1/abanda2017integrating.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-06-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2017.06.017
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://radar.brookes.ac.uk/radar/file/8856c31d-6836-4281-b10d-d4ccedf4408d/1/abanda2017integrating.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jobe.2017.06.017 openalex:W2725320208
+    resolution: 'legacy: openalex location'
+  - id: ope-an-investigation-into-recent-proposals-for-a-r
+    title: An investigation into recent proposals for a revised definition of zero carbon
+      homes in the UK
+    url: https://cris.brighton.ac.uk/ws/files/389232/InvestigationRevisedDefinitionZeroCarbonUK_120227_RM_(Converis).pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2012-04-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enpol.2012.02.066
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://cris.brighton.ac.uk/ws/files/389232/InvestigationRevisedDefinitionZeroCarbonUK_120227_RM_(Converis).pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enpol.2012.02.066 openalex:W2137626705
+    resolution: 'legacy: openalex location'
+  - id: oas-w373066627
+    title: 木造プレハブ住宅の室内気候に関する研究(B. 生活科学)
+    url: https://kpu.repo.nii.ac.jp/record/5252/files/KJ00000079378.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1972-10-31'
+    document_type: article
+    persistent_id: https://openalex.org/W373066627
+    license_evidence: no licence statement for this copy [copy https://kpu.repo.nii.ac.jp/record/5252/files/KJ00000079378.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: openalex:W373066627
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-environmental-impact-evaluation-of-low-carbon-
+    title: Environmental impact evaluation of low-carbon concrete incorporating fly
+      ash and limestone
+    url: https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12204220590002346/13204220580002346
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-03-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.clema.2024.100242
+    license_evidence: 'redirect: rights of requested copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12204220590002346/13204220580002346
+      do not transfer to https://eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1798373013691/1-s2.0-S2772397624000261-main.pdf?AccessRightAllowDownload=true&Expires=1798373134&Signature=FpmIW-CteL-Ex~M4uMLBMP~NDV4N05dL91DXhzuOgh8tiRd5nQqKLSCc1OiiW-YyNq9~-AbPAs7nJsRHuJk0DPlil4uvqG4ArdNAmA11-2m5lhrk2A-SSuj592dfrZwwFzkqmrc0jBI5upajr7cHvNh2i4qG7cG8VHjlkLcPVwQVgptq~IEX64JHZpRMcEYdg2PxKgQwn35VGyx~e-KYGSQL8UsXn~yKRom9oMpj5fN~MtvzQITgQKDKevOFaLPkHOwy8JtTilcWgj0Kp03ANRw1yrKVvGjnydlyOB9yIlu0SRm~Of~qlUHK-u5Wdpkb~zrjejMz0DszvEgyo~DsJQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=8b1bb0f6f58ac2999cdf11c46948661d697a0470c517c800a79c73d412a2b6af;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12204220590002346/13204220580002346;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-27",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-27T12:03:34Z'
+    origin_ids: doi:10.1016/j.clema.2024.100242 openalex:W4393204619
+    resolution: 'legacy: openalex location'
