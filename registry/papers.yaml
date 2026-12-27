@@ -214264,3 +214264,38 @@ sources:
     selected_version: acceptedVersion
     origin_ids: doi:10.1088/1748-9326/aa889b openalex:W2746099957
     resolution: 'legacy: openalex location'
+  - id: oas-w651024284
+    title: 欠陥住宅における被害の実態(B. 生活科学)
+    url: https://kpu.repo.nii.ac.jp/record/5394/files/KJ00000079520.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1984-11-15'
+    document_type: article
+    persistent_id: https://openalex.org/W651024284
+    license_evidence: no licence statement for this copy [copy https://kpu.repo.nii.ac.jp/record/5394/files/KJ00000079520.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: openalex:W651024284
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w152970508
+    title: '家事労働の共同化の変遷 : 関東大震災以後昭和戦前まで(B. 生活科学)'
+    url: https://kanazawa-u.repo.nii.ac.jp/record/1233/files/AN00062300-36-machida.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1985-11-15'
+    document_type: article
+    persistent_id: https://openalex.org/W152970508
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://kanazawa-u.repo.nii.ac.jp/record/1233/files/AN00062300-36-machida.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2026-12-27'
+    selected_version: submittedVersion
+    origin_ids: openalex:W152970508
+    resolution: 'sim1: openalex location; resolution retry'
