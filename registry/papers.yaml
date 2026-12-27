@@ -214299,3 +214299,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W152970508
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-18854193-06556abb
+    title: 'FRADS-GYM: A Reinforcement Learning Framework for Holistic Building Automation
+      with Energy and Daylight Simulation'
+    url: https://zenodo.org/records/18854194/files/2026-03-03_FRADS-GYM_deRSE26.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-03-03'
+    document_type: other
+    persistent_id: https://doi.org/10.5281/zenodo.18854193
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/18854194/files/2026-03-03_FRADS-GYM_deRSE26.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-27'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.18854193 openalex:W7133325688
+    resolution: 'sim1: openalex location; resolution retry'
