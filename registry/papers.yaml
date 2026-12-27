@@ -214176,3 +214176,20 @@ sources:
     selected_version: submittedVersion
     origin_ids: openalex:W7144638644
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w359718646
+    title: '40457 都市階級によるCO_2排出特性に関する研究 : 家計消費支出にもとづくCO_2排出量の算定'
+    url: https://sucra.repo.nii.ac.jp/record/12472/files/A1004099.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1999-07-30'
+    document_type: article
+    persistent_id: https://openalex.org/W359718646
+    license_evidence: no licence statement for this copy [copy https://sucra.repo.nii.ac.jp/record/12472/files/A1004099.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-27'
+    selected_version: publishedVersion
+    origin_ids: openalex:W359718646
+    resolution: 'sim1: openalex location; resolution retry'
