@@ -214245,3 +214245,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.engstruct.2026.122583 openalex:W7154683021
     resolution: 'sim1: openalex location'
+  - id: ope-considerations-for-reducing-food-system-energy
+    title: Considerations for reducing food system energy demand while scaling up urban
+      agriculture
+    url: https://centaur.reading.ac.uk/74000/1/2017%20Mohareb%20-%20Considerations%20for%20reducing%20food%20system%20energy%20demand%20while%20scaling%20up%20urban%20agriculture.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2017-12-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1088/1748-9326/aa889b
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://centaur.reading.ac.uk/74000/1/2017%20Mohareb%20-%20Considerations%20for%20reducing%20food%20system%20energy%20demand%20while%20scaling%20up%20urban%20agriculture.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-27'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1088/1748-9326/aa889b openalex:W2746099957
+    resolution: 'legacy: openalex location'
