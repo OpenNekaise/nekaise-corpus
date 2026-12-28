@@ -214544,3 +214544,25 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.engfailanal.2017.08.025 openalex:W2753846961
     resolution: 'legacy: openalex location'
+  - id: ope-wave-powered-and-zero-discharging-membrane-dis
+    title: 'Wave-Powered and Zero-Discharging Membrane-Distillation Desalination System:
+      Conceptual Design and Analysis'
+    url: https://drum.lib.umd.edu/bitstreams/682399b5-e082-46ac-9dc4-a94cfbcb2433/download
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2022-06-13'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/w14121897
+    license_evidence: 'redirect: rights of requested copy https://drum.lib.umd.edu/bitstreams/682399b5-e082-46ac-9dc4-a94cfbcb2433/download
+      do not transfer to https://api.drum.lib.umd.edu/server/api/core/bitstreams/682399b5-e082-46ac-9dc4-a94cfbcb2433/content;
+      payload sha256=8b3629f0aa3e98f825224d64a0045b2a36f7a2e585f30e9fddf648d6e00b6d68;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://drum.lib.umd.edu/bitstreams/682399b5-e082-46ac-9dc4-a94cfbcb2433/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-28",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-28T14:45:36Z'
+    origin_ids: doi:10.3390/w14121897 openalex:W4282921014
+    resolution: 'legacy: openalex location'
