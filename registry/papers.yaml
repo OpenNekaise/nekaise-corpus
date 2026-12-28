@@ -214549,3 +214549,43 @@ sources:
     rights_verified_at: '2026-12-28T14:45:36Z'
     origin_ids: doi:10.3390/w14121897 openalex:W4282921014
     resolution: 'legacy: openalex location'
+  - id: ope-comparing-airborne-infectious-aerosol-exposure
+    title: Comparing airborne infectious aerosol exposures in sparsely occupied large
+      spaces utilizing large-diameter ceiling fans
+    url: https://scholarsphere.psu.edu/resources/ddad4870-671f-40e9-af03-d6d492acc789/downloads/22109
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2023-01-19'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.buildenv.2023.110022
+    license_evidence: no licence statement for this copy [copy https://scholarsphere.psu.edu/resources/ddad4870-671f-40e9-af03-d6d492acc789/downloads/22109;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-28'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.buildenv.2023.110022 openalex:W4317473797
+    resolution: 'legacy: openalex location'
+  - id: ope-comprehensive-evaluation-of-natural-ventilatio
+    title: Comprehensive evaluation of natural ventilation potential of buildings in
+      urban areas under the influence of multiple environment-related factors
+    url: https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12203700560002346/13203700550002346
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2024-04-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2024.109218
+    license_evidence: 'redirect: rights of requested copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12203700560002346/13203700550002346
+      do not transfer to https://eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1798481495382/Comprehensive%20evaluation%20of%20natural%20ventilation%20potential%20-%20AAM.pdf?AccessRightAllowDownload=true&Expires=1798481615&Signature=b4uDhNdq~oGcg8yZY0YEGXS90-ZYfHr6fDCYQ1khV2hQ-QZXw2gYDLQMvS9O4~Df~uWllkGxPcIHJ3h7YV7US6Uf2eNZ5nhKuz7fXNQabfSZUBL8kp5eV9mgvSIaWdDcacKxa-z9V2~2alzftEkPVu3cULzGIzH9MKAnQuT6YA7R2FbPsmF-1euLfd4VcZMuGLJxoH14pfefq-PSEcaPIm5VhJptZEspbxReK5ez8qBsN~ZJM9G5K6HvaWrpxtIBFxAM3RMen2Vsm4AlEVC63hJMwGGb-9~FWDHip7OaGPOhR2ZBUKIxf1tiyTNF~FaBvZgLSvTdjuEHYGT5wE22HQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=bb1cfae1fc3d56c8a9769bb17c380160704f07c656c87db27dabc5b855468cac;
+      original evidence: {"license": "cc-by-nc-nd", "license_evidence": "openalex.license=cc-by-nc-nd;
+      openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd [copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12203700560002346/13203700550002346;
+      version submittedVersion; rights restricted]", "rights_verified_at": "2026-12-28",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-28T18:11:36Z'
+    origin_ids: doi:10.1016/j.jobe.2024.109218 openalex:W4394611247
+    resolution: 'legacy: openalex location'
