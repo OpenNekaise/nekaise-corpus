@@ -214507,3 +214507,21 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-5281-zenodo-19509312-39296c11
+    title: 'Lume-Edu: A Deterministic Governance Substrate for Educational Systems'
+    url: https://zenodo.org/records/20074905/files/lume_edu_zenodo.pdf
+    source: openalex_ai
+    license: cc-by
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2026-04-11'
+    document_type: preprint
+    persistent_id: https://doi.org/10.5281/zenodo.19509312
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/20074905/files/lume_edu_zenodo.pdf; version unstated;
+      rights accepted]
+    rights_verified_at: '2026-12-28'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.19509312 openalex:W7153525924
+    resolution: 'ai1: openalex location; resolution retry'
