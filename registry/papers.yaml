@@ -214665,3 +214665,39 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W2580439663
     resolution: 'sim1: openalex location'
+  - id: ope-effect-of-blue-tinted-glazing-on-thermal-and-v
+    title: Effect of Blue-Tinted Glazing on Thermal and Visual Perception in Neutral
+      and Warm Thermal Conditions
+    url: https://repository.tudelft.nl/file/File_6d06d9ba-c2e5-42a3-9dde-ddd99d96e26a
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2024-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W7250146960
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_6d06d9ba-c2e5-42a3-9dde-ddd99d96e26a;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-29'
+    selected_version: submittedVersion
+    origin_ids: openalex:W7250146960
+    resolution: 'legacy: openalex location'
+  - id: ope-city-vision-and-master-plan-for-ett-4-solution
+    title: City Vision and Master Plan for ETT#4 Solutions – version 2 WP1, T1.6
+    url: https://zenodo.org/records/21244561/files/POCITYF%20864400_D1.12_City%20Vision%20and%20Master%20Plan%20for%20ETT%234%20Solutions-version%202-final.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2022-04-07'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.21244560
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/21244561/files/POCITYF%20864400_D1.12_City%20Vision%20and%20Master%20Plan%20for%20ETT%234%20Solutions-version%202-final.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-29'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.21244560 openalex:W7167636013
+    resolution: 'legacy: openalex location'
