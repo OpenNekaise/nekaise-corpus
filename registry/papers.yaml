@@ -207891,40 +207891,6 @@ sources:
     selected_version: unstated
     origin_ids: openalex:W3126299822
     resolution: 'sim1: openalex location'
-  - id: oas-w3174645903
-    title: '建築と庭園の結びつきの視点 : 森蘊と堀口捨己・西澤文隆の桂離宮意匠論'
-    url: https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2017-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W3174645903
-    license_evidence: no licence statement for this copy [copy https://kuins.repo.nii.ac.jp/record/652/files/19%E2%91%A3%E7%94%B0%E4%B8%AD.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-15'
-    selected_version: submittedVersion
-    origin_ids: openalex:W3174645903
-    resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-w596078562
-    title: '明治後期竣工の幼稚園舎二棟の建築と教育に見る地域力 : 愛珠幼稚園(大阪市)と旭東幼稚園(岡山市)'
-    url: https://serve.repo.nii.ac.jp/record/694/files/2151.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2008-03-01'
-    document_type: article
-    persistent_id: https://openalex.org/W596078562
-    license_evidence: no licence statement for this copy [copy https://serve.repo.nii.ac.jp/record/694/files/2151.pdf;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-15'
-    selected_version: submittedVersion
-    origin_ids: openalex:W596078562
-    resolution: 'sim1: openalex location; resolution retry'
   - id: oas-w3032223539
     title: 'みちくさ保険物語 画像に見る保険の歴史 034 : 近代建築史上の保険会社 (5) 第二世代の建築家_中山與資平'
     url: https://hit-u.repo.nii.ac.jp/record/2056315/files/0912001301.pdf
@@ -214650,3 +214616,61 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-nature-based-solutions-and-circularity-in-citi
+    title: Nature-Based Solutions and Circularity in Cities
+    url: http://bura.brunel.ac.uk/bitstream/2438/27781/1/FullText.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-03-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s43615-021-00024-1
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy http://bura.brunel.ac.uk/bitstream/2438/27781/1/FullText.pdf; version submittedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-29'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s43615-021-00024-1 openalex:W3137991106
+    resolution: 'legacy: openalex location'
+  - id: ope-a-review-of-grout-materials-in-geothermal-ener
+    title: A review of grout materials in geothermal energy applications
+    url: https://openaccess.city.ac.uk/id/eprint/25657/1/Grout%20-%20GE_IJTF%20-%20accepted%20manuscript.pdf
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-02-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ijft.2021.100070
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://openaccess.city.ac.uk/id/eprint/25657/1/Grout%20-%20GE_IJTF%20-%20accepted%20manuscript.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2026-12-29'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.ijft.2021.100070 openalex:W3132809927
+    resolution: 'legacy: openalex location'
+  - id: ope-high-resolution-impact-assessment-of-climate-c
+    title: High-resolution impact assessment of climate change on building energy performance
+      considering extreme weather events and microclimate – Investigating
+    url: https://infoscience.epfl.ch/bitstreams/8f014b45-fdaa-4f3a-bc4e-4a8f3287dfb9/download
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-12-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.scs.2021.103634
+    license_evidence: 'redirect: rights of requested copy https://infoscience.epfl.ch/bitstreams/8f014b45-fdaa-4f3a-bc4e-4a8f3287dfb9/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/86/74/55/8674553051126198540895293048554801820?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22High-resolution+impact+assessment+of+climate+change+on+building+energy+performance+considering+extreme+weather+events+and+microclimate++Investigating+variations+in+indoor+thermal+comfort+and+degree-days.pdf%22%3B+filename*%3DUTF-8%27%27High-resolution%2520impact%2520assessment%2520of%2520climate%2520change%2520on%2520building%2520energy%2520performance%2520considering%2520extreme%2520weather%2520events%2520and%2520microclimate%2520%25E2%2580%2593%2520Investigating%2520variations%2520in%2520indoor%2520thermal%2520comfort%2520and%2520degree-days.pdf&Expires=1798574667&Signature=Srf8XvC6okoVrNl8KvKHLHP7eNeA-L~W7FOu~LIkCoAo5aP3Q9vodXFj-BIjIwE-fBP0BFZz9YUqzrkfaxeCMEDiXI7FtMYgcl7mX~tIpVmmh6jywoZeTUiOvSeb~4S4lCycdxTE2YMi6ua-P5HmIFmo0VL0bBadgeOSKPDj-Dw6MWWzj3vWGbHaweBiS88YunikeVpIW1C7ScC355p875grbnfhyUKIJHYZ2XflrvcRiNl4JDnigCkyrKFPZfqsIs62zkfSErxf9cVl95jGb9iVuDIFIWcZRQ3M~9PuofJSJxBtTBswon-1DHqpX56AAAPuvrj5cyi26ZSS0z5Fbg__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=41695648a24100cb4f58b8eb62eb8bf8f30e60b051284131dc3774e23bffec5c;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://infoscience.epfl.ch/bitstreams/8f014b45-fdaa-4f3a-bc4e-4a8f3287dfb9/download;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-29",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-29T20:02:28Z'
+    origin_ids: doi:10.1016/j.scs.2021.103634 openalex:W4200499416
+    resolution: 'legacy: openalex location'
