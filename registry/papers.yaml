@@ -214660,3 +214660,20 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.34382/00008958 openalex:W7207699959
     resolution: 'sim1: openalex location'
+  - id: oas-w400456034
+    title: '633 地中海古代都市の研究(72) : パルテノン神殿の施工シミュレーション(その1)(建築歴史・意匠)'
+    url: https://kumadai.repo.nii.ac.jp/record/23368/files/110007024468.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: ja
+    published_at: '1994-03-01'
+    document_type: article
+    persistent_id: https://openalex.org/W400456034
+    license_evidence: no licence statement for this copy [copy https://kumadai.repo.nii.ac.jp/record/23368/files/110007024468.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-29'
+    selected_version: publishedVersion
+    origin_ids: openalex:W400456034
+    resolution: 'sim1: openalex location'
