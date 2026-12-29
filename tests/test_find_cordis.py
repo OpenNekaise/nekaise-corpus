@@ -113,7 +113,7 @@ def _setup(monkeypatch, tmp_path, answers, known=None):
         item = next(queue)
         if isinstance(item, Exception):
             raise item
-        if isinstance(item, SimpleNamespace):
+        if isinstance(item, (SimpleNamespace, requests.Response)):
             return item
         return SimpleNamespace(status_code=200, json=lambda item=item: _bindings(item))
 
@@ -249,6 +249,20 @@ def test_watch_cursor_waits_then_restarts_from_the_first_project(monkeypatch, tm
     find_cordis.main()
     assert "xsd:integer(?rcn) > 0" in calls[0]
     assert files["next"].read_text() == "p=13\n"
+
+
+@pytest.mark.parametrize("body", [b"<html><title>Sign in to CORDIS</title></html>", b""])
+def test_due_watch_holds_on_non_json_success(monkeypatch, tmp_path, body):
+    response = requests.Response()
+    response.status_code = 200
+    response._content = body
+    calls, appended, files = _setup(monkeypatch, tmp_path, [response])
+    due = datetime.now(timezone.utc).date() - timedelta(days=find_cordis.WATCH_DAYS)
+    monkeypatch.setattr(sys, "argv", ["find_cordis.py", "--cursor", f"watch:{due}", "--append"])
+    find_cordis.main()
+    assert len(calls) == 1 and "xsd:integer(?rcn) > 0" in calls[0]
+    assert not appended and files["hold"].exists()
+    assert not files["next"].exists() and not files["exhausted"].exists()
 
 
 @pytest.mark.parametrize("answer", [

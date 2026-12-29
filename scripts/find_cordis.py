@@ -8,8 +8,9 @@ the Commission's document module (ec.europa.eu/research/participants/documents/d
 which scripts/build_corpus.py already follows for the `eud-` rows of find_openaire). OpenAIRE,
 the old route, now points most deliverables at DOIs instead of that URL and refuses deep paging.
 
-Access: the public SPARQL endpoint https://cordis.europa.eu/datalab/sparql. CORDIS names it as
-the channel for automated access (https://cordis.europa.eu/llms.txt: "Preferred access for
+Discovery paused 2026-12-29. The public query now redirects to CORDIS sign-in.
+CORDIS previously recommended https://cordis.europa.eu/datalab/sparql for automated
+access (https://cordis.europa.eu/llms.txt: "Preferred access for
 agents: use the SPARQL endpoint or bulk datasets on data.europa.eu for large-scale or automated
 access"); robots.txt for `*` does not disallow /datalab/. This finder sends only light queries:
 one page of projects that list a deliverable, by ascending record number (keyset `rcn > N`,
