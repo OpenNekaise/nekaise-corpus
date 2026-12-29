@@ -207818,23 +207818,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.24546/81010847 openalex:W2978160755
     resolution: 'sim1: openalex location; resolution retry'
-  - id: oas-10-19002-an00257999-69-7-4cf5f941
-    title: 'プロー『田園建築』と『装飾農園』 : 庭園と農業の関係をめぐって'
-    url: https://wakayama-u.repo.nii.ac.jp/record/2003581/files/AN00257999.69.7.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: ja
-    published_at: '2019-02-01'
-    document_type: article
-    persistent_id: https://doi.org/10.19002/an00257999.69.7
-    license_evidence: no licence statement for this copy [copy https://wakayama-u.repo.nii.ac.jp/record/2003581/files/AN00257999.69.7.pdf;
-      version publishedVersion; rights unknown]
-    rights_verified_at: '2026-12-15'
-    selected_version: publishedVersion
-    origin_ids: doi:10.19002/an00257999.69.7 openalex:W3110931951
-    resolution: 'sim1: openalex location; resolution retry'
   - id: ope-social-interactions-for-autonomous-driving-a-r
     title: 'Social Interactions for Autonomous Driving: A Review and Perspectives'
     url: https://arxiv.org/pdf/2208.07541
