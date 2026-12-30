@@ -214494,24 +214494,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.finel.2021.103708 openalex:W3190740485
     resolution: 'legacy: openalex location'
-  - id: oas-w2580439663
-    title: Modeling of a Novel Low-Exergy System for Office Buildings with Modelica
-    url: https://vbn.aau.dk/files/233778812/paper_144.pdf
-    source: openalex_sim
-    license: unverified
-    topic: building_energy
-    format: pdf
-    language: en
-    published_at: '2016-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W2580439663
-    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
-      [copy https://vbn.aau.dk/files/233778812/paper_144.pdf; version publishedVersion;
-      rights unknown]
-    rights_verified_at: '2026-12-29'
-    selected_version: publishedVersion
-    origin_ids: openalex:W2580439663
-    resolution: 'sim1: openalex location'
   - id: ope-effect-of-blue-tinted-glazing-on-thermal-and-v
     title: Effect of Blue-Tinted Glazing on Thermal and Visual Perception in Neutral
       and Warm Thermal Conditions
@@ -214820,3 +214802,96 @@ sources:
       -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
       to arXiv only))'
     rights_verified_at: '2026-12-30'
+  - id: ope-solar-powered-tri-generation-system-integratin
+    title: Solar-powered tri-generation system integrating organic rankine cycle and
+      absorption chiller for passenger trains energy supply
+    url: https://vuir.vu.edu.au/50039/1/1-s2.0-S2666123325000479-main.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2025-05-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbenv.2025.05.009
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://vuir.vu.edu.au/50039/1/1-s2.0-S2666123325000479-main.pdf; version
+      acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-30'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.enbenv.2025.05.009 openalex:W4410524658
+    resolution: 'legacy: openalex location'
+  - id: ope-in-situ-thermal-properties-of-grouting-materia
+    title: In-situ thermal properties of grouting materials in borehole heat exchangers
+    url: https://publikationen.bibliothek.kit.edu/1000182950/162086826
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2025-05-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1186/s40517-025-00347-4
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://publikationen.bibliothek.kit.edu/1000182950/162086826; version publishedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1186/s40517-025-00347-4 openalex:W4410373222
+    resolution: 'legacy: openalex location'
+  - id: ope-environmental-impact-from-circular-and-self-su
+    title: Environmental impact from circular and self-sufficient neighbourhoods from
+      a life-cycle perspective
+    url: https://hig.diva-portal.org/smash/get/diva2:1943194/FULLTEXT01
+    source: openalex
+    license: unverified
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2025-02-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.spc.2025.02.019
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://hig.diva-portal.org/smash/get/diva2:1943194/FULLTEXT01; version
+      submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.spc.2025.02.019 openalex:W4407833905
+    resolution: 'legacy: openalex location'
+  - id: ope-gis-analysis-for-the-selection-of-optimal-site
+    title: 'GIS analysis for the selection of optimal sites for mine water geothermal
+      energy application: a case study of Scotland''s mining regions'
+    url: https://eprints.gla.ac.uk/326513/1/326513.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2024-07-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1144/qjegh2023-050
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.gla.ac.uk/326513/1/326513.pdf; version acceptedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-30'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1144/qjegh2023-050 openalex:W4398139218
+    resolution: 'legacy: openalex location'
+  - id: ope-savings-and-avoided-costs-of-living-carbon-neg
+    title: Savings and Avoided Costs of Living Carbon Negative
+    url: https://zenodo.org/records/11284390/files/The%20Savings%20of%20Living%20Carbon%20Negative%20v1.pdf
+    source: openalex
+    license: cc-by
+    topic: equipment_systems
+    format: pdf
+    language: en
+    published_at: '2024-05-27'
+    document_type: preprint
+    persistent_id: https://doi.org/10.31223/x57119
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/11284390/files/The%20Savings%20of%20Living%20Carbon%20Negative%20v1.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-30'
+    selected_version: unstated
+    origin_ids: doi:10.31223/x57119 openalex:W4399022225
+    resolution: 'legacy: openalex location'
