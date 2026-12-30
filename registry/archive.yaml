@@ -365914,15 +365914,120 @@ sources:
     license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
       date/year ['1849-10-20']
     rights_verified_at: '2026-12-29'
-  - id: arc-jstor-25567344-adbbffc1
-    title: Practical Carpentry, v. 1 (1879)
-    url: https://archive.org/download/jstor-25567344/25567344_djvu.txt
+  - id: arc-the-carpenter-1926-12-f837b7c2
+    title: The Carpenter, December 1926 (Vol. XLVI, No. 12), v. XLVI (1926)
+    url: https://archive.org/download/the-carpenter-1926-12/the-carpenter-1926-12_djvu.txt
     source: internet_archive
     license: public-domain
     topic: construction
     format: txt
     language: en
-    published_at: '1879'
-    license_evidence: 'Internet Archive item metadata date/year [''1879-01-01'']: published
-      in 1879, US copyright expired (publications up to 1928); the item states no licence'
+    published_at: '1926'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1926-12']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1926-11-976f421c
+    title: The Carpenter, November 1926 (Vol. XLVI, No. 11), v. XLVI (1926)
+    url: https://archive.org/download/the-carpenter-1926-11/the-carpenter-1926-11_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1926'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1926-11']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1927-01-44c5346a
+    title: The Carpenter, January 1927 (Vol. XLVII, No. 1), v. XLVII (1927)
+    url: https://archive.org/download/the-carpenter-1927-01/the-carpenter-1927-01_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1927'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1927-01']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1927-04-3cd8f195
+    title: The Carpenter, April 1927 (Vol. XLVII, No. 4), v. XLVII (1927)
+    url: https://archive.org/download/the-carpenter-1927-04/the-carpenter-1927-04_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1927'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1927-04']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1927-09-752499e2
+    title: The Carpenter, September 1927 (Vol. XLVII, No. 9), v. XLVII (1927)
+    url: https://archive.org/download/the-carpenter-1927-09/the-carpenter-1927-09_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1927'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1927-09']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1927-07-9dc7c3db
+    title: The Carpenter, July 1927 (Vol. XLVII, No. 7), v. XLVII (1927)
+    url: https://archive.org/download/the-carpenter-1927-07/the-carpenter-1927-07_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1927'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1927-07']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1928-01-d08849ad
+    title: The Carpenter, January 1928 (Vol. XLVIII, No. 1), v. XLVIII (1928)
+    url: https://archive.org/download/the-carpenter-1928-01/the-carpenter-1928-01_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1928'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1928-01']
+    rights_verified_at: '2026-12-30'
+  - id: arc-the-carpenter-1927-10-9084d19b
+    title: The Carpenter, October 1927 (Vol. XLVII, No. 10), v. XLVII (1927)
+    url: https://archive.org/download/the-carpenter-1927-10/the-carpenter-1927-10_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1927'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1927-10']
+    rights_verified_at: '2026-12-30'
+  - id: arc-estimatingbuildi0000barn-16b0aeb4
+    title: Estimating building costs and appraising buildings 1924 (1924)
+    url: https://archive.org/download/estimatingbuildi0000barn/estimatingbuildi0000barn_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1924'
+    license_evidence: 'Internet Archive item metadata date/year [''1924'', ''1924'']:
+      published in 1924, US copyright expired (publications up to 1928); the item states
+      no licence'
     rights_verified_at: '2026-12-30'
