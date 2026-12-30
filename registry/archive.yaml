@@ -366097,3 +366097,16 @@ sources:
     license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
       date/year ['1910']
     rights_verified_at: '2026-12-30'
+  - id: arc-adigestfactsrel00corfgoog-93b0977f
+    title: A digest of facts relating to the treatment and utilization of sewage (1871)
+    url: https://archive.org/download/adigestfactsrel00corfgoog/adigestfactsrel00corfgoog_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: infrastructure
+    format: txt
+    language: en
+    published_at: '1871'
+    license_evidence: 'Internet Archive item metadata rights [''NOT_IN_COPYRIGHT'']
+      date/year [''1871'', ''1871'']: published in 1871, US copyright expired (publications
+      up to 1928); the item states no licence'
+    rights_verified_at: '2026-12-30'
