@@ -365914,3 +365914,15 @@ sources:
     license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
       date/year ['1849-10-20']
     rights_verified_at: '2026-12-29'
+  - id: arc-jstor-25567344-adbbffc1
+    title: Practical Carpentry, v. 1 (1879)
+    url: https://archive.org/download/jstor-25567344/25567344_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: construction
+    format: txt
+    language: en
+    published_at: '1879'
+    license_evidence: 'Internet Archive item metadata date/year [''1879-01-01'']: published
+      in 1879, US copyright expired (publications up to 1928); the item states no licence'
+    rights_verified_at: '2026-12-30'
