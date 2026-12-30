@@ -366150,3 +366150,27 @@ sources:
     license_evidence: 'Internet Archive item metadata date/year [''1868'']: published
       in 1868, US copyright expired (publications up to 1928); the item states no licence'
     rights_verified_at: '2026-12-30'
+  - id: arc-townplanningconf0000vari-27f5a959
+    title: 'Town Planning Conference, London, 10–15 October, 1910: Transactions (1911)'
+    url: https://archive.org/download/townplanningconf0000vari/townplanningconf0000vari_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: urban
+    format: txt
+    published_at: '1911'
+    license_evidence: 'Internet Archive item metadata date/year [''1911'']: published
+      in 1911, US copyright expired (publications up to 1928); the item states no licence'
+    rights_verified_at: '2026-12-30'
+  - id: arc-thomas-adams-the-beginnings-of-town-plannin-d8aaefb3
+    title: Thomas Adams, The Beginnings of Town Planning in Canada, Pt. 2 (1916)
+    url: https://archive.org/download/thomas-adams-the-beginnings-of-town-planning-in-canada-2_202612/Thomas%20Adams%20-%20TheBeginningsofTownPlanning%202%201_djvu.txt
+    source: internet_archive
+    license: public-domain
+    topic: urban
+    format: txt
+    language: en
+    published_at: '1916'
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+    license_evidence: Internet Archive item metadata licenseurl ['https://creativecommons.org/publicdomain/mark/1.0/']
+      date/year ['1916-06-07']
+    rights_verified_at: '2026-12-30'
