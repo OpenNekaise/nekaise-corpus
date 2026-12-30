@@ -214882,23 +214882,6 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1016/j.spc.2025.02.006 openalex:W4407509800
     resolution: 'legacy: openalex location'
-  - id: oas-10-1184-r1-6720239-6265dbb8
-    title: Integrated Building Heating, Cooling and Ventilation Control
-    url: http://repository.cmu.edu/dissertations/4
-    source: openalex_sim
-    license: unverified
-    topic: controls_bas
-    format: pdf
-    language: en
-    published_at: '2010-01-01'
-    document_type: dissertation
-    persistent_id: https://doi.org/10.1184/r1/6720239
-    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-30'
-    selected_version: submittedVersion
-    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
-    resolution: 'sim1: openalex location; resolution retry'
   - id: ope-flow-stability-and-non-monotonic-contaminant-r
     title: Flow stability and non-monotonic contaminant removal in electronic cleanrooms
       with pulsating air supply
@@ -214954,4 +214937,66 @@ sources:
     rights_verified_at: '2026-12-30'
     selected_version: unstated
     origin_ids: doi:10.5281/zenodo.20606815 openalex:W7163996240
+    resolution: 'legacy: openalex location'
+  - id: ope-seasonal-variations-and-the-influence-of-venti
+    title: 'Seasonal variations and the influence of ventilation rates on IAQ: A case
+      study of five low-energy London apartments'
+    url: https://www.repository.cam.ac.uk/bitstreams/ca3935c9-d652-4053-a30f-3bc7f823d580/download
+    source: openalex
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-05-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/1420326x211017175
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.repository.cam.ac.uk/bitstreams/ca3935c9-d652-4053-a30f-3bc7f823d580/download;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1177/1420326x211017175 openalex:W3169972117
+    resolution: 'legacy: openalex location'
+  - id: ope-synergy-between-photovoltaic-panels-and-green-
+    title: Synergy between Photovoltaic Panels and Green Roofs
+    url: https://researchportal.scu.edu.au/view/delivery/61SCU_INST/12130488680002368/13130569100002368
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2023-07-05'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/en16135184
+    license_evidence: 'redirect: rights of requested copy https://researchportal.scu.edu.au/view/delivery/61SCU_INST/12130488680002368/13130569100002368
+      do not transfer to https://ap-st01.ext.exlibrisgroup.com/61SCU_INST/upload/1798653140925/energies-16-05184-1.pdf?AccessRightAllowDownload=true&Expires=1798653261&Signature=srdOqA4YXWH1ytJLc82WK87L716tt6gia2VShxwTBEihtCnto4uxB63g9MKJ-NvNlQTMT66H6xmX~WsWEpoUdblt9LYNCnxCZQ1ghsWlRcj81z2wXusXROeqIIX~ixkTelvGoxtMf3LUQ-6HSZGNxbRf1AHRFG6id6TNX3ICuZQ9QKFtQwDmjZ13~wzthfpTCJQ6oGjj0Bzi5qEoxVhVi~NcXb4Z7hLa3AkpS3dzSzSg2~~JrN7ZeeMAnhFtXj6Kad9vqv4AlAIf1BFzdbs0vSgl-weN8DJmwmGeMZ7xzjhzDwzpOAUnJ3e9VyT95NK8YL3Hgt4YQtGwYR-3xMOAxw__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=970fcc89f883659fe0002a0520f7376950f4ae66f2ca72f16e71cb8e37a4c7be;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://researchportal.scu.edu.au/view/delivery/61SCU_INST/12130488680002368/13130569100002368;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2026-12-30",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2026-12-30T17:52:23Z'
+    origin_ids: doi:10.3390/en16135184 openalex:W4383346214
+    resolution: 'legacy: openalex location'
+  - id: ope-the-use-of-primary-energy-factors-and-co2-inte
+    title: The use of primary energy factors and CO2 intensities for electricity in
+      the European context - A systematic methodological review and critical evalua
+    url: https://biblio.ugent.be/publication/8708207/file/8708994.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2021-05-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.rser.2021.111182
+    license_evidence: 'redirect: rights of requested copy https://biblio.ugent.be/publication/8708207/file/8708994.pdf
+      do not transfer to https://backoffice.biblio.ugent.be/download/8708207/8708994;
+      payload sha256=b34eafaae881d12965d777faaf7cc2500adea8e915d51987124fd1d211ec1c24;
+      original evidence: {"license": "unverified", "license_evidence": "openalex.license=other-oa;
+      openalex.license_id=https://openalex.org/licenses/other-oa [copy https://biblio.ugent.be/publication/8708207/file/8708994.pdf;
+      version publishedVersion; rights unknown]", "rights_verified_at": "2026-12-30",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-30T17:52:18Z'
+    origin_ids: doi:10.1016/j.rser.2021.111182 openalex:W3133907265
     resolution: 'legacy: openalex location'
