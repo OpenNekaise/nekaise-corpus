@@ -214895,3 +214895,20 @@ sources:
     selected_version: unstated
     origin_ids: doi:10.31223/x57119 openalex:W4399022225
     resolution: 'legacy: openalex location'
+  - id: ope-energy-recovery-from-organic-waste-section-ii
+    title: Energy recovery from organic waste - Section II
+    url: https://ageconsearch.umn.edu/record/284238/files/H048625.pdf
+    source: openalex
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2018-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.22004/ag.econ.284238
+    license_evidence: no licence statement for this copy [copy https://ageconsearch.umn.edu/record/284238/files/H048625.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-30'
+    selected_version: submittedVersion
+    origin_ids: doi:10.22004/ag.econ.284238 openalex:W2808203997
+    resolution: 'legacy: openalex location'
