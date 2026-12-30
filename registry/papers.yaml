@@ -215036,3 +215036,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-10-1016-j-enconman-2024-118807-cc3d2214
+    title: A novel liquid desiccant-based hybrid system of building integrated photovoltaic-thermal
+      system and ground heat exchanger for buildings in hot and hum
+    url: https://pure.ulster.ac.uk/ws/files/212182565/Manuscript-BIPVT_accepted_2_.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-07-31'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enconman.2024.118807
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa;
+      unpaywall.license=other-oa [copy https://pure.ulster.ac.uk/ws/files/212182565/Manuscript-BIPVT_accepted_2_.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enconman.2024.118807 openalex:W4401175971
+    resolution: 'sim1: openalex+unpaywall location'
