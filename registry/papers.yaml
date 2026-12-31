@@ -215246,3 +215246,117 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1109/tia.2025.3576745 openalex:W4411019896
     resolution: 'legacy: openalex location'
+  - id: ope-estimation-of-earthquake-input-energy-hysteret
+    title: Estimation of earthquake input energy, hysteretic energy and its distribution
+      in MDOF structures
+    url: https://surface.syr.edu/cgi/viewcontent.cgi?article=1228&context=etd
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2015-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W583078296
+    license_evidence: no licence statement for this copy [copy https://surface.syr.edu/cgi/viewcontent.cgi?article=1228&context=etd;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: submittedVersion
+    origin_ids: openalex:W583078296
+    resolution: 'legacy: openalex location'
+  - id: ope-study-on-ae-characteristics-of-concrete-with-d
+    title: Study on AE characteristics of concrete with different w/c ratio under uniaxial
+      compression
+    url: https://openaccess.city.ac.uk/id/eprint/31672/1/Manuscript-2023-08.13-city%20deposit.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-11-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.istruc.2023.105443
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://openaccess.city.ac.uk/id/eprint/31672/1/Manuscript-2023-08.13-city%20deposit.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-31'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.istruc.2023.105443 openalex:W4388483902
+    resolution: 'legacy: openalex location'
+  - id: ope-seismic-assessment-and-finite-element-modeling
+    title: Seismic assessment and finite element modeling of traditional vs innovative
+      point fixed glass facade systems (PFGFS)
+    url: https://repository.tudelft.nl/file/File_2f45b5b3-6cdd-4856-bd11-b964a37e44e2
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-01-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10518-023-01622-0
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_2f45b5b3-6cdd-4856-bd11-b964a37e44e2;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2026-12-31'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s10518-023-01622-0 openalex:W4317614430
+    resolution: 'legacy: openalex location'
+  - id: ope-experimental-and-analytical-study-on-shear-beh
+    title: Experimental and analytical study on shear behavior of strain‐hardening cementitious
+      composite beams reinforced with fiber‐reinforced polymer bars
+    url: https://repository.tudelft.nl/file/File_f31d889c-7a1e-444b-a0d5-66e76eeffb28
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2022-01-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1002/suco.202100544
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_f31d889c-7a1e-444b-a0d5-66e76eeffb28;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1002/suco.202100544 openalex:W4206103826
+    resolution: 'legacy: openalex location'
+  - id: ope-static-performance-of-square-cfdst-chord-to-st
+    title: Static performance of square CFDST chord to steel SHS brace T-joints
+    url: https://openaccess.city.ac.uk/id/eprint/26033/1/JCSRES-D-21-00008_City%20deposit.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-04-30'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jcsr.2021.106726
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://openaccess.city.ac.uk/id/eprint/26033/1/JCSRES-D-21-00008_City%20deposit.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-31'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.jcsr.2021.106726 openalex:W3157646112
+    resolution: 'legacy: openalex location'
+  - id: ope-machine-learning-based-prediction-of-compressi
+    title: Machine learning-based prediction of compressive strength in circular FRP-confined
+      concrete columns
+    url: https://www.frontiersin.org/articles/10.3389/fmats.2024.1408670/pdf?isPublishedV2=False
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-06-06'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fmats.2024.1408670
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fmats.2024.1408670/pdf?isPublishedV2=False
+      do not transfer to https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2024.1408670/pdf;
+      payload sha256=ed47ead56ab061e8a21f9427bf2022a0e4c05309d44fd9c99fa1bfe3c4cc597b;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fmats.2024.1408670/pdf?isPublishedV2=False;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-31",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2026-12-31T07:25:21Z'
+    origin_ids: doi:10.3389/fmats.2024.1408670 openalex:W4399524088
+    resolution: 'legacy: openalex location'
