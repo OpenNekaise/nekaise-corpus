@@ -215705,3 +215705,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.3389/fpubh.2025.1667502 openalex:W4416594297
     resolution: 'legacy: openalex location'
+  - id: ope-uncertainty-quantification-in-operational-moda
+    title: 'Uncertainty quantification in operational modal analysis with stochastic
+      subspace identification: Validation and applications'
+    url: https://lirias.kuleuven.be/retrieve/30365b3d-2c5a-4128-890b-c22a953e0edf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2015-05-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ymssp.2015.04.018
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/30365b3d-2c5a-4128-890b-c22a953e0edf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.ymssp.2015.04.018 openalex:W2191422206
+    resolution: 'legacy: openalex location'
