@@ -215227,24 +215227,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1109/tia.2025.3576745 openalex:W4411019896
     resolution: 'legacy: openalex location'
-  - id: ope-estimation-of-earthquake-input-energy-hysteret
-    title: Estimation of earthquake input energy, hysteretic energy and its distribution
-      in MDOF structures
-    url: https://surface.syr.edu/cgi/viewcontent.cgi?article=1228&context=etd
-    source: openalex
-    license: unverified
-    topic: structures_civil
-    format: pdf
-    language: en
-    published_at: '2015-01-01'
-    document_type: article
-    persistent_id: https://openalex.org/W583078296
-    license_evidence: no licence statement for this copy [copy https://surface.syr.edu/cgi/viewcontent.cgi?article=1228&context=etd;
-      version submittedVersion; rights unknown]
-    rights_verified_at: '2026-12-31'
-    selected_version: submittedVersion
-    origin_ids: openalex:W583078296
-    resolution: 'legacy: openalex location'
   - id: ope-study-on-ae-characteristics-of-concrete-with-d
     title: Study on AE characteristics of concrete with different w/c ratio under uniaxial
       compression
@@ -215649,3 +215631,22 @@ sources:
     rights_verified_at: '2026-12-31T14:55:35Z'
     origin_ids: doi:10.3389/fbuil.2023.1194121 openalex:W4377292929
     resolution: 'legacy: openalex location'
+  - id: oas-10-1016-j-jobe-2025-113218-b6598a61
+    title: Data-driven approach to generate test reference year weather files for building
+      energy simulations
+    url: https://purehost.bath.ac.uk/ws/files/369890386/Data-driven_approach.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-06-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jobe.2025.113218
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://purehost.bath.ac.uk/ws/files/369890386/Data-driven_approach.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-31'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.jobe.2025.113218 openalex:W4411401667
+    resolution: 'sim1: openalex+unpaywall location'
