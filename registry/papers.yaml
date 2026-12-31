@@ -215093,25 +215093,6 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.14455/isec.2022.9(1).aae-18 openalex:W4283021339
     resolution: 'sim1: openalex+unpaywall location'
-  - id: ope-understanding-china-s-past-and-future-energy-d
-    title: 'Understanding China’s past and future energy demand: An exergy efficiency
-      and decomposition analysis'
-    url: http://sro.sussex.ac.uk/id/eprint/57139/1/Brockway_et_al_2015_China_energy_efficiency_and_decomposition.pdf
-    source: openalex
-    license: cc-by
-    topic: standards_protocols
-    format: pdf
-    language: en
-    published_at: '2015-07-08'
-    document_type: article
-    persistent_id: https://doi.org/10.1016/j.apenergy.2015.05.082
-    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
-      [copy http://sro.sussex.ac.uk/id/eprint/57139/1/Brockway_et_al_2015_China_energy_efficiency_and_decomposition.pdf;
-      version acceptedVersion; rights accepted]
-    rights_verified_at: '2026-12-31'
-    selected_version: acceptedVersion
-    origin_ids: doi:10.1016/j.apenergy.2015.05.082 openalex:W1723400169
-    resolution: 'legacy: openalex location'
   - id: ope-quantification-of-uncertainty-in-product-stage
     title: Quantification of uncertainty in product stage embodied carbon calculations
       for buildings

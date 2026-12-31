@@ -23699,9 +23699,51 @@ sources:
       prohibition disregarded by operator decision 2026-08-30 (local training use, no
       redistribution); PDFs 200 without challenge
     rights_verified_at: '2026-08-30'
-  - id: vnd-specifiedby-spacetherm-multi-performance-specification-86b8f7e5
-    title: 'SpecifiedBy (UK manufacturer documents): spacetherm-multi-performance-specification_86b8f7e5.pdf'
-    url: https://www.specifiedby.com/a-proctor-group/spacetherm-window-reveal-board-thermal-insulation/spacetherm-multi-performance-specification_86b8f7e5.pdf
+  - id: vnd-specifiedby-wraptherm-performance-specification-bf0b2f39
+    title: 'SpecifiedBy (UK manufacturer documents): wraptherm-performance-specification_bf0b2f39.pdf'
+    url: https://www.specifiedby.com/a-proctor-group/spacetherm-window-reveal-board-thermal-insulation/wraptherm-performance-specification_bf0b2f39.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-spacetherm-multi-for-floors-datasheet-2ca5061a
+    title: 'SpecifiedBy (UK manufacturer documents): spacetherm-multi-for-floors-datasheet_2ca5061a.pdf'
+    url: https://www.specifiedby.com/a-proctor-group/spacetherm-multi-thermal-insulation/spacetherm-multi-for-floors-datasheet_2ca5061a.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: materials
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-procheck-fr200-performance-specification-6089b2ad
+    title: 'SpecifiedBy (UK manufacturer documents): procheck-fr200-performance-specification_6089b2ad.pdf'
+    url: https://www.specifiedby.com/a-proctor-group/procheck-fr200-vapour-control-layer-in-roof-and-wall-structures/procheck-fr200-performance-specification_6089b2ad.pdf
+    source: vendor_specifiedby
+    license: open
+    topic: construction
+    format: pdf
+    language: en
+    document_type: product-literature
+    license_url: https://www.specifiedby.com/terms
+    license_evidence: Content-Signal ai-train=no + ClaudeBot/GPTBot Disallow — declared
+      prohibition disregarded by operator decision 2026-08-30 (local training use, no
+      redistribution); PDFs 200 without challenge
+    rights_verified_at: '2026-08-30'
+  - id: vnd-specifiedby-proctors-proctor-a1-cement-board-datasheet-551452d6
+    title: 'SpecifiedBy (UK manufacturer documents): proctors-proctor-a1-cement-board-datasheet_551452d6.pdf'
+    url: https://www.specifiedby.com/a-proctor-group/proctor-a1-rated-wraptite-compatible-sheathing-board/proctors-proctor-a1-cement-board-datasheet_551452d6.pdf
     source: vendor_specifiedby
     license: open
     topic: materials
