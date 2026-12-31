@@ -215395,3 +215395,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
     resolution: 'sim1: openalex location; resolution retry'
+  - id: oas-w2589911143
+    title: Application of high-resolution domestic electricity load profiles in network
+      modelling:A case study of low voltage grid in Denmark
+    url: https://vbn.aau.dk/files/233817797/paper_415.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2016-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2589911143
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://vbn.aau.dk/files/233817797/paper_415.pdf; version publishedVersion;
+      rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: publishedVersion
+    origin_ids: openalex:W2589911143
+    resolution: 'sim1: openalex location'
