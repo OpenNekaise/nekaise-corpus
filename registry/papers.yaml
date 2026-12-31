@@ -215414,3 +215414,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W2589911143
     resolution: 'sim1: openalex location'
+  - id: oas-10-1016-j-enpol-2014-02-001-8e79fb8f
+    title: Development of surrogate models using artificial neural network for building
+      shell energy labelling
+    url: https://pure.tue.nl/ws/files/3939425/888784751784003.pdf
+    source: openalex_sim
+    license: unverified
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2014-02-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enpol.2014.02.001
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa;
+      unpaywall.license=other-oa [copy https://pure.tue.nl/ws/files/3939425/888784751784003.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enpol.2014.02.001 openalex:W2084412545
+    resolution: 'sim1: openalex+unpaywall location'
