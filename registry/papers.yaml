@@ -215092,3 +215092,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.3389/fbuil.2025.1753356 openalex:W7125957637
     resolution: 'legacy: openalex location'
+  - id: oas-10-1680-jener-24-00027-468703d4
+    title: Predicting the impact of climate change on building energy consumption by
+      using data-driven approaches
+    url: https://pure-oai.bham.ac.uk/ws/files/268488095/Manuscript_002_.pdf
+    source: openalex_sim
+    license: cc-by-nc
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2024-12-27'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/jener.24.00027
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc;
+      unpaywall.license=cc-by-nc [copy https://pure-oai.bham.ac.uk/ws/files/268488095/Manuscript_002_.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2026-12-30'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1680/jener.24.00027 openalex:W4405834798
+    resolution: 'sim1: openalex+unpaywall location'
