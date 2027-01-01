@@ -216428,3 +216428,40 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.ijhydene.2013.06.060 openalex:W1977045346
     resolution: 'legacy: openalex location'
+  - id: ope-development-of-3d-printable-alkali-activated-u
+    title: Development of 3D-printable alkali-activated UHPC for additive construction
+    url: https://eprints.whiterose.ac.uk/id/eprint/246438/1/main.pdf
+    source: openalex
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-07-22'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.dibe.2026.100993
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://eprints.whiterose.ac.uk/id/eprint/246438/1/main.pdf; version acceptedVersion;
+      rights accepted]
+    rights_verified_at: '2027-01-01'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.dibe.2026.100993 openalex:W4414954191
+    resolution: 'legacy: openalex location'
+  - id: ope-flexural-behavior-of-precast-concrete-sandwich
+    title: Flexural behavior of precast concrete sandwich floor with innovative hybrid
+      slab joint connections
+    url: https://www.pure.ed.ac.uk/ws/files/619923850/Structures_paper_1_manuscript.pdf
+    source: openalex
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2025-11-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.istruc.2025.110658
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://www.pure.ed.ac.uk/ws/files/619923850/Structures_paper_1_manuscript.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2027-01-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.istruc.2025.110658 openalex:W4416194975
+    resolution: 'legacy: openalex location'
