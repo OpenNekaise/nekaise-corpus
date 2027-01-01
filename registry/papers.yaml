@@ -216222,3 +216222,116 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.3390/polym16182651 openalex:W4402687285
     resolution: 'legacy: openalex location'
+  - id: ope-assessment-of-barriers-to-the-adoption-of-sust
+    title: Assessment of barriers to the adoption of sustainable building materials
+      (SBM) in the construction industry of a developing country
+    url: https://westminsterresearch.westminster.ac.uk/id/eprint/30692/1/10-1108_FEBE-07-2022-0029.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-02-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1108/febe-07-2022-0029
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://westminsterresearch.westminster.ac.uk/id/eprint/30692/1/10-1108_FEBE-07-2022-0029.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2027-01-01'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1108/febe-07-2022-0029 openalex:W4321132687
+    resolution: 'legacy: openalex location'
+  - id: ope-exploiting-carbon-nanotube-networks-for-damage
+    title: Exploiting carbon nanotube networks for damage assessment of fiber reinforced
+      composites
+    url: https://www.pure.ed.ac.uk/ws/files/19521693/Baltopoulos_ndt.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2015-02-26'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.compositesb.2015.02.022
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://www.pure.ed.ac.uk/ws/files/19521693/Baltopoulos_ndt.pdf; version
+      publishedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.compositesb.2015.02.022 openalex:W2072745937
+    resolution: 'legacy: openalex location'
+  - id: ope-experimental-load-rating-of-aged-railway-concr
+    title: Experimental load rating of aged railway concrete sleepers
+    url: https://pure-oai.bham.ac.uk/ws/files/24249790/Remennikov_Kaewunruen_Experimental_Load_Rating_Engineering_Structures_2014.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2014-07-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engstruct.2014.06.032
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://pure-oai.bham.ac.uk/ws/files/24249790/Remennikov_Kaewunruen_Experimental_Load_Rating_Engineering_Structures_2014.pdf;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.engstruct.2014.06.032 openalex:W2011601126
+    resolution: 'legacy: openalex location'
+  - id: ope-the-potential-to-reduce-the-risks-posed-by-tai
+    title: The potential to reduce the risks posed by tailings dams using satellite-based
+      information
+    url: https://ora.ox.ac.uk/objects/uuid:26c9743c-4ab1-4345-bb3d-4bdd770733fb/files/skw52j823d
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-06-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ijdrr.2019.101209
+    license_evidence: no licence statement for this copy [copy https://ora.ox.ac.uk/objects/uuid:26c9743c-4ab1-4345-bb3d-4bdd770733fb/files/skw52j823d;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.ijdrr.2019.101209 openalex:W2951540036
+    resolution: 'legacy: openalex location'
+  - id: oas-10-1184-r1-6720239-6265dbb8
+    title: Integrated Building Heating, Cooling and Ventilation Control
+    url: http://repository.cmu.edu/dissertations/4
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2010-01-01'
+    document_type: dissertation
+    persistent_id: https://doi.org/10.1184/r1/6720239
+    license_evidence: no licence statement for this copy [copy http://repository.cmu.edu/dissertations/4;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1184/r1/6720239 openalex:W6884719635
+    resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-utilizing-uav-and-3d-computer-vision-for-visua
+    title: Utilizing UAV and 3D Computer Vision for Visual Inspection of a Large Gravity
+      Dam
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2018.00031/pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2018-07-02'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2018.00031
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2018.00031/pdf
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2018.00031/pdf;
+      payload sha256=5ff4232ca49a10d1a46a66070f46df289f8ad9995ca6c854950bd5a0fcdf93d8;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2018.00031/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2027-01-01",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2027-01-01T10:14:11Z'
+    origin_ids: doi:10.3389/fbuil.2018.00031 openalex:W4234127492
+    resolution: 'legacy: openalex location'
