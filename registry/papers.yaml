@@ -215859,3 +215859,91 @@ sources:
     rights_verified_at: '2027-01-01T00:02:20Z'
     origin_ids: doi:10.3389/frwa.2021.713817 openalex:W2292159391
     resolution: 'legacy: openalex location'
+  - id: oas-10-2139-ssrn-5565107-6afb375d
+    title: 'Energy Demand Optimisation in Pv- and Ev-Integrated Buildings: A Supervisory
+      Controller Based on Mpc'
+    url: https://pure.tue.nl/ws/files/364783922/ssrn-5238682.pdf
+    source: openalex_sim
+    license: unverified
+    topic: controls_bas
+    format: pdf
+    language: en
+    published_at: '2025-01-01'
+    document_type: preprint
+    persistent_id: https://doi.org/10.2139/ssrn.5565107
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa;
+      unpaywall.license=other-oa [copy https://pure.tue.nl/ws/files/364783922/ssrn-5238682.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.2139/ssrn.5565107 openalex:W4409998405
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: arx-seismic-response-of-the-solar-atmosphere-to-ma
+    title: Seismic Response of the Solar Atmosphere to Magnetic Flux Emergence
+    url: https://arxiv.org/pdf/2612.46164v1
+    source: arxiv
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-12-29'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.46164
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.46164 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2027-01-01'
+    origin_ids: doi:10.1088/1674-4527/aecbcc
+  - id: arx-building-corner-and-facade-effects-on-medium-w
+    title: 'Building Corner and Facade Effects on Medium-Wave Magnetic Field Responses
+      near a High-Rise Building: Implications for Magnetic-Field-Based RF Energy '
+    url: https://arxiv.org/pdf/2612.46325v1
+    source: arxiv
+    license: arxiv-nonexclusive
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2026-12-29'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.46325
+    license_url: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.46325 (v1, the current
+      version and the copy this URL names): http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      -> arxiv-nonexclusive (arXiv non-exclusive distribution licence (grants distribution
+      to arXiv only))'
+    rights_verified_at: '2027-01-01'
+  - id: arx-which-sewer-samples-can-locate-a-neighbourhood
+    title: Which sewer samples can locate a neighbourhood outbreak? Identifiability
+      and design of wastewater sampling plans on a city network
+    url: https://arxiv.org/pdf/2612.47330v1
+    source: arxiv
+    license: cc-by
+    topic: infrastructure
+    format: pdf
+    language: en
+    published_at: '2026-12-17'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.47330
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.47330 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2027-01-01'
+  - id: arx-craneguard-a-geometric-interference-and-cleara
+    title: 'CraneGuard: A Geometric Interference and Clearance Analysis Tool for Multi-Crane
+      Operations on Constrained Construction Sites'
+    url: https://arxiv.org/pdf/2612.48267v1
+    source: arxiv
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2026-12-30'
+    document_type: preprint
+    persistent_id: doi:10.48550/arxiv.2612.48267
+    license_url: http://creativecommons.org/licenses/by/4.0/
+    license_evidence: 'arXiv OAI-PMH arXivRaw oai:arXiv.org:2612.48267 (v1, the current
+      version and the copy this URL names): http://creativecommons.org/licenses/by/4.0/
+      -> cc-by (canonical Creative Commons grant)'
+    rights_verified_at: '2027-01-01'
