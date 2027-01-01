@@ -216484,3 +216484,21 @@ sources:
     selected_version: publishedVersion
     origin_ids: openalex:W3083558659
     resolution: 'sim1: openalex location; resolution retry'
+  - id: ope-biogenic-carbon-in-buildings-a-critical-overvi
+    title: 'Biogenic carbon in buildings: a critical overview of LCA methods'
+    url: https://lirias.kuleuven.be/retrieve/d71b6eaa-1cdf-444d-80c6-4e410ecdda39
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2020-08-12'
+    document_type: article
+    persistent_id: https://doi.org/10.5334/bc.46
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/d71b6eaa-1cdf-444d-80c6-4e410ecdda39;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.5334/bc.46 openalex:W3048429202
+    resolution: 'legacy: openalex location'
