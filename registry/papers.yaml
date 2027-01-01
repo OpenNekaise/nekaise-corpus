@@ -215688,3 +215688,174 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.ymssp.2015.04.018 openalex:W2191422206
     resolution: 'legacy: openalex location'
+  - id: ope-climate-change-implications-for-engineering-ge
+    title: 'Climate change: implications for engineering geology practice'
+    url: https://nora.nerc.ac.uk/id/eprint/9308/1/Nathanail_and_Banks_ref_%26_ed-final_NORA.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2009-01-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1144/egsp22.5
+    license_evidence: no licence statement for this copy [copy https://nora.nerc.ac.uk/id/eprint/9308/1/Nathanail_and_Banks_ref_%26_ed-final_NORA.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1144/egsp22.5 openalex:W2162678003
+    resolution: 'legacy: openalex location'
+  - id: ope-phased-simulation-of-a-tunnel-boring-process-i
+    title: Phased Simulation of a Tunnel Boring process in Soft Soil
+    url: https://repository.tudelft.nl/file/File_e1f7588b-e3ef-445e-abe1-08e84cc2bf9b
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2002-01-01'
+    document_type: article
+    persistent_id: https://openalex.org/W2906473743
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repository.tudelft.nl/file/File_e1f7588b-e3ef-445e-abe1-08e84cc2bf9b;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: submittedVersion
+    origin_ids: openalex:W2906473743
+    resolution: 'legacy: openalex location'
+  - id: ope-active-digital-twins-via-active-inference
+    title: Active digital twins via active inference
+    url: https://zenodo.org/records/19350735/files/1-s2.0-S0952197626008006-main.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2026-03-23'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.engappai.2026.114519
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/19350735/files/1-s2.0-S0952197626008006-main.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-31'
+    selected_version: unstated
+    origin_ids: doi:10.1016/j.engappai.2026.114519 openalex:W4415311887
+    resolution: 'legacy: openalex location'
+  - id: ope-synergistic-biocementation-harnessing-comamona
+    title: 'Synergistic biocementation: harnessing Comamonas and Bacillus ureolytic
+      bacteria for enhanced sand stabilization'
+    url: https://centaur.reading.ac.uk/119667/1/s11274-024-04038-3.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2024-06-03'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s11274-024-04038-3
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://centaur.reading.ac.uk/119667/1/s11274-024-04038-3.pdf; version acceptedVersion;
+      rights accepted]
+    rights_verified_at: '2026-12-31'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1007/s11274-024-04038-3 openalex:W4399296735
+    resolution: 'legacy: openalex location'
+  - id: ope-mind-the-gap-an-experimental-study-on-the-need
+    title: Mind the gap – an experimental study on the need for grouting suction buckets
+      in sand under vertical cyclic loading
+    url: https://api.research-repository.uwa.edu.au/ws/files/250148362/2023_da_Silva_Pereira_etal_Geotechnique_Mind_the_gap_AMM.pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2023-04-05'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/jgeot.22.00174
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://api.research-repository.uwa.edu.au/ws/files/250148362/2023_da_Silva_Pereira_etal_Geotechnique_Mind_the_gap_AMM.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2026-12-31'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1680/jgeot.22.00174 openalex:W4362633292
+    resolution: 'legacy: openalex location'
+  - id: ope-dynamic-behavior-of-soil-foundation-structure-
+    title: Dynamic behavior of soil-foundation-structure systems subjected to scour
+    url: https://strathprints.strath.ac.uk/77802/1/Antonopoulos_etal_SDEE_2021_Dynamic_behaviour_of_soil_foundation_structure_systems.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-11-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.soildyn.2021.106969
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://strathprints.strath.ac.uk/77802/1/Antonopoulos_etal_SDEE_2021_Dynamic_behaviour_of_soil_foundation_structure_systems.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2026-12-31'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.soildyn.2021.106969 openalex:W3201551560
+    resolution: 'legacy: openalex location'
+  - id: ope-compliance-status-of-building-bylaws-and-codes
+    title: Compliance Status of Building Bylaws and Codes in High-rise Apartment Buildings
+      of Nepal
+    url: https://zenodo.org/record/4774677/files/6.%20Complaience%20of%20Building_Fullpaper.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-05-21'
+    document_type: article
+    persistent_id: https://doi.org/10.47992/ijaeml.2581.7000.0093
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/4774677/files/6.%20Complaience%20of%20Building_Fullpaper.pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2026-12-31'
+    selected_version: unstated
+    origin_ids: doi:10.47992/ijaeml.2581.7000.0093 openalex:W3164114059
+    resolution: 'legacy: openalex location'
+  - id: ope-the-application-of-a-three-surface-kinematic-h
+    title: The application of a three-surface kinematic hardening model to repeated
+      loading of thinly surfaced pavements
+    url: https://repository.nottingham.ac.uk/bitstreams/1cf0bd26-416a-48fc-802a-2cbc453b142a/download
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2005-03-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10035-005-0199-9
+    license_evidence: 'redirect: rights of requested copy https://repository.nottingham.ac.uk/bitstreams/1cf0bd26-416a-48fc-802a-2cbc453b142a/download
+      do not transfer to https://cf002.cdn.4science.cloud/4s-assetstore-prod--uon--repo/38/90/88/38908815165697780505400820696701397911?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22final_thesis_2.pdf%22%3B+filename*%3DUTF-8%27%27final_thesis_2.pdf&Expires=1798762638&Signature=o3qyUi7of2Dx~4dG0~V3DpHPuMSdQ-hRinctZ0pIr-CUxCPDnffKCx0bmpNYPMJ5gpmyYgMTUC7MSQsvOvVefgaB0mXklXjzP8zgVpjWpfFZyVf94tZQLzP9HUutRfxj0JHgvNTL0GE5IiOfIdeUZVi828aVo~LGEPU-Auw82tNuLP3RJqSL8TLBSXP1fEaTQqXlj95PQ~C2OfAwPFyqvju8uaDYlGDOGHNQoon0vgKT-Zh47H5RWfxloSli2tmA5eH3WS9PhNdguLFxOdr6~HBdy~pe3HRv1pHWQ~Myh05ENPj38sCIKTr9EpL1AnkzZV0xBCuf5dgEFX6WCbeGhw__&Key-Pair-Id=K20AKEP5FKG3TS;
+      payload sha256=fba5cfa3f378e7fec45a5607d34c90936277e6352eada35faeb06c49887c5213;
+      original evidence: {"license": "unverified", "license_evidence": "no licence statement
+      for this copy [copy https://repository.nottingham.ac.uk/bitstreams/1cf0bd26-416a-48fc-802a-2cbc453b142a/download;
+      version submittedVersion; rights unknown]", "rights_verified_at": "2026-12-31",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2027-01-01T00:02:19Z'
+    origin_ids: doi:10.1007/s10035-005-0199-9 openalex:W2027440814
+    resolution: 'legacy: openalex location'
+  - id: ope-testing-analysis-and-classification-of-no-dig-
+    title: Testing, Analysis and Classification of No-Dig Manhole Rehabilitation Materials
+    url: https://www.frontiersin.org/articles/10.3389/frwa.2021.713817/pdf
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-07-23'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/frwa.2021.713817
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/frwa.2021.713817/pdf
+      do not transfer to https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2021.713817/pdf;
+      payload sha256=2a89d2a90ccee95fcfa895278c7b80f32062d3c7392691c0f14c5afd55f078c8;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/frwa.2021.713817/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2026-12-31",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2027-01-01T00:02:20Z'
+    origin_ids: doi:10.3389/frwa.2021.713817 openalex:W2292159391
+    resolution: 'legacy: openalex location'
