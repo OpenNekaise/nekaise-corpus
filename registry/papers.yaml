@@ -215998,3 +215998,77 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.euromechsol.2022.104824 openalex:W4304004486
     resolution: 'legacy: openalex location'
+  - id: ope-beyond-hydrogeologic-evidence-challenging-the-
+    title: 'Beyond hydrogeologic evidence: challenging the current assumptions about
+      salinity processes in the Corangamite region, Australia'
+    url: https://researchonline.federation.edu.au/vital/access/services/Download/vital:219/SOURCE1
+    source: openalex
+    license: unverified
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2008-05-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s10040-008-0313-2
+    license_evidence: no licence statement for this copy [copy https://researchonline.federation.edu.au/vital/access/services/Download/vital:219/SOURCE1;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s10040-008-0313-2 openalex:W1623011319
+    resolution: 'legacy: openalex location'
+  - id: ope-autonomous-structural-health-monitoring-of-com
+    title: Autonomous structural health monitoring of composite wind turbine blades
+      using guided waves and machine learning
+    url: https://ueaeprints.uea.ac.uk/id/eprint/101433/1/proof_version.pdf
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2025-12-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.compstruct.2025.119955
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://ueaeprints.uea.ac.uk/id/eprint/101433/1/proof_version.pdf; version
+      acceptedVersion; rights accepted]
+    rights_verified_at: '2027-01-01'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.compstruct.2025.119955 openalex:W4417302682
+    resolution: 'legacy: openalex location'
+  - id: ope-positional-encoding-augmented-gan-for-the-asse
+    title: Positional Encoding Augmented GAN for the Assessment of Wind Flow for Pedestrian
+      Comfort in Urban Areas
+    url: https://arxiv.org/pdf/2112.08447
+    source: openalex
+    license: cc-by
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2021-12-15'
+    document_type: preprint
+    persistent_id: https://doi.org/10.48550/arxiv.2112.08447
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://arxiv.org/pdf/2112.08447; version submittedVersion; rights accepted]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.48550/arxiv.2112.08447 openalex:W4226163159
+    resolution: 'legacy: openalex location'
+  - id: ope-the-physical-simulation-of-a-transient-downbur
+    title: The physical simulation of a transient, downburst-like event – How complex
+      does it need to be?
+    url: https://pure-oai.bham.ac.uk/ws/files/59060399/No.70.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: structures_civil
+    format: pdf
+    language: en
+    published_at: '2019-04-04'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jweia.2019.03.021
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://pure-oai.bham.ac.uk/ws/files/59060399/No.70.pdf; version publishedVersion;
+      rights restricted]
+    rights_verified_at: '2027-01-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.jweia.2019.03.021 openalex:W2930362235
+    resolution: 'legacy: openalex location'
