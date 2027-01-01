@@ -216335,3 +216335,43 @@ sources:
     rights_verified_at: '2027-01-01T10:14:11Z'
     origin_ids: doi:10.3389/fbuil.2018.00031 openalex:W4234127492
     resolution: 'legacy: openalex location'
+  - id: ope-a-global-model-of-hourly-space-heating-and-coo
+    title: A global model of hourly space heating and cooling demand at multiple spatial
+      scales
+    url: https://repository.tudelft.nl/file/File_ee41715d-ef3f-4c09-bbe2-d692d4881ed0
+    source: openalex
+    license: cc-by
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2023-09-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1038/s41560-023-01341-5
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_ee41715d-ef3f-4c09-bbe2-d692d4881ed0;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1038/s41560-023-01341-5 openalex:W4386741356
+    resolution: 'legacy: openalex location'
+  - id: ope-utilizing-industry-4-0-on-the-construction-sit
+    title: 'Utilizing Industry 4.0 on the Construction Site: Challenges and Opportunities'
+    url: https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138958280002346/13140709550002346
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2020-06-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1109/tii.2020.3002197
+    license_evidence: 'redirect: rights of requested copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138958280002346/13140709550002346
+      do not transfer to https://eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1798811671912/Utilizing%20Industry%204.0%20on%20the%20Construction%20Site%20-%20AAM.pdf?AccessRightAllowDownload=true&Expires=1798811792&Signature=uVDL67N0TqyF7I6fEcsZvgVdMCqv1m-Cmwb9t~XRHEDlawVRyVXQ9hYaw2DKqRhsAQpN-dgw7ByjLMpMF2W-MT9YL09g-MGjy-o0m88QYphhYTiuVsAOSmJwr9bwWKbkoV1d5TIJGJVi-G4KrwKzDcIWFN3aXjXmSoEw5KQcEJa1PH4uoNscgBykaOcL69Y3rbgCz1McHf5Zos2t8yASMujFL~IlKEDEflCYNOAXUihaAi74LRmH-TL5o5o6wz4BKSLx5vchbWRC-h3MibSwsKGX3Xb-zrMnoSpmQOJJzlt6MQhlMstkfhE4U00GK-3MRgVx5BiJv96-GJ2y8BMLxQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=00b824cb2b298738c59bd5179494d78ec2c311c4b097c3a1008182a7ceb30339;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138958280002346/13140709550002346;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2027-01-01",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2027-01-01T13:54:32Z'
+    origin_ids: doi:10.1109/tii.2020.3002197 openalex:W3035300366
+    resolution: 'legacy: openalex location'
