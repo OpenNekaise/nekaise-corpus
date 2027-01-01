@@ -216338,3 +216338,93 @@ sources:
     rights_verified_at: '2027-01-01T13:54:32Z'
     origin_ids: doi:10.1109/tii.2020.3002197 openalex:W3035300366
     resolution: 'legacy: openalex location'
+  - id: ope-bim-enabled-semantic-web-for-automated-safety-
+    title: BIM-enabled semantic web for automated safety checks in subway construction
+    url: https://pure.tue.nl/ws/files/207368433/1_s2.0_S0926580522003272_main.pdf
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2022-06-29'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.autcon.2022.104454
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.tue.nl/ws/files/207368433/1_s2.0_S0926580522003272_main.pdf;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.autcon.2022.104454 openalex:W4283688549
+    resolution: 'legacy: openalex location'
+  - id: ope-overview-and-design-considerations-of-storm-su
+    title: Overview and Design Considerations of Storm Surge Barriers
+    url: https://repository.tudelft.nl/file/File_92dfe913-0ad0-46c8-b70a-39197f7e5e71
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2017-03-09'
+    document_type: article
+    persistent_id: https://doi.org/10.1061/(asce)ww.1943-5460.0000383
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://repository.tudelft.nl/file/File_92dfe913-0ad0-46c8-b70a-39197f7e5e71;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1061/(asce)ww.1943-5460.0000383 openalex:W2594108507
+    resolution: 'legacy: openalex location'
+  - id: ope-matter-in-or-out-of-place-bicycle-parking-stra
+    title: Matter in or out of place? Bicycle parking strategies and their effects on
+      people, practices and places
+    url: https://westminsterresearch.westminster.ac.uk/id/eprint/641/1/Aldred_Jungnickel_2013_final_author_version.pdf
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2013-05-13'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14649365.2013.790993
+    license_evidence: no licence statement for this copy [copy https://westminsterresearch.westminster.ac.uk/id/eprint/641/1/Aldred_Jungnickel_2013_final_author_version.pdf;
+      version acceptedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1080/14649365.2013.790993 openalex:W2032019789
+    resolution: 'legacy: openalex location'
+  - id: ope-estimating-loss-of-life-caused-by-dam-breaches
+    title: Estimating loss of life caused by dam breaches based on the simulation of
+      floods routing and evacuation potential of population at risk
+    url: https://repository.tudelft.nl/file/File_08732233-a3b5-4ffe-8416-3192740b2e65
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2022-06-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.jhydrol.2022.128059
+    license_evidence: no licence statement for this copy [copy https://repository.tudelft.nl/file/File_08732233-a3b5-4ffe-8416-3192740b2e65;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.jhydrol.2022.128059 openalex:W4282961939
+    resolution: 'legacy: openalex location'
+  - id: ope-hydrogen-safety-engineering-framework-and-elem
+    title: Hydrogen safety engineering framework and elementary design safety tools
+    url: https://pure.ulster.ac.uk/ws/files/11447059/Saffers.pdf
+    source: openalex
+    license: unverified
+    topic: construction
+    format: pdf
+    language: en
+    published_at: '2013-07-17'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.ijhydene.2013.06.060
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.ulster.ac.uk/ws/files/11447059/Saffers.pdf; version publishedVersion;
+      rights unknown]
+    rights_verified_at: '2027-01-01'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.ijhydene.2013.06.060 openalex:W1977045346
+    resolution: 'legacy: openalex location'
