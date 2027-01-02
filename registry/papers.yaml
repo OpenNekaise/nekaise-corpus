@@ -216736,3 +216736,78 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1617/s11527-022-02041-4 openalex:W4306253341
     resolution: 'legacy: openalex location'
+  - id: ope-do-different-chemical-and-rheological-properti
+    title: Do different chemical and rheological properties act as effective and critical
+      indicators for efficiency evaluation of rejuvenated bitumen?
+    url: https://repository.tudelft.nl/file/File_7a133d86-fb35-4e47-8270-09f22c958c4a
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-12-28'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2023.134774
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_7a133d86-fb35-4e47-8270-09f22c958c4a;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2023.134774 openalex:W4390384751
+    resolution: 'legacy: openalex location'
+  - id: ope-investigating-the-potential-of-high-density-po
+    title: Investigating the Potential of High-Density Polyethylene and Nano Clay Asphalt-Modified
+      Binders to Enhance the Rutting Resistance of Asphalt Mixture
+    url: https://researchonline.ljmu.ac.uk/id/eprint/21885/1/Investigating%20the%20Potential%20of%20High-Density%20Polyethylene.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-09-21'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/su151813992
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://researchonline.ljmu.ac.uk/id/eprint/21885/1/Investigating%20the%20Potential%20of%20High-Density%20Polyethylene.pdf;
+      version acceptedVersion; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.3390/su151813992 openalex:W4386933660
+    resolution: 'legacy: openalex location'
+  - id: ope-cement-and-fly-ash-treated-recycled-aggregate-
+    title: Cement and fly ash-treated recycled aggregate blends for backfilling trenches
+      in trafficable areas
+    url: https://vuir.vu.edu.au/46993/1/1-s2.0-S2214391223001642-main.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-08-20'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.trgeo.2023.101091
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://vuir.vu.edu.au/46993/1/1-s2.0-S2214391223001642-main.pdf; version
+      acceptedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.trgeo.2023.101091 openalex:W4386012820
+    resolution: 'legacy: openalex location'
+  - id: ope-effect-of-recycling-agents-on-rheological-prop
+    title: Effect of recycling agents on rheological properties of epoxy bitumen
+    url: https://repository.tudelft.nl/file/File_5c283562-5073-4325-83e3-2b90358c5780
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2021-10-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/14680629.2021.1986122
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://repository.tudelft.nl/file/File_5c283562-5073-4325-83e3-2b90358c5780;
+      version submittedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1080/14680629.2021.1986122 openalex:W3205053725
+    resolution: 'legacy: openalex location'
