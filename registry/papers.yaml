@@ -216962,3 +216962,40 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1080/14733315.2011.11683954 openalex:W1684182508
     resolution: 'sim1: openalex+unpaywall location'
+  - id: ope-the-design-coordination-role-at-the-pre-constr
+    title: The design coordination role at the pre-construction stage of construction
+      projects
+    url: https://publications.aston.ac.uk/id/eprint/43058/1/The_design_coordination_role_at_the_pre_construction_stage_of_construction_projects.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2021-09-07'
+    document_type: article
+    persistent_id: https://doi.org/10.1080/09613218.2021.1971061
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://publications.aston.ac.uk/id/eprint/43058/1/The_design_coordination_role_at_the_pre_construction_stage_of_construction_projects.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1080/09613218.2021.1971061 openalex:W3197371933
+    resolution: 'legacy: openalex location'
+  - id: ope-achieving-stress-constrained-topological-desig
+    title: Achieving stress-constrained topological design via length scale control
+    url: https://pure.manchester.ac.uk/ws/files/69680068/main_final.pdf
+    source: openalex
+    license: unverified
+    topic: architecture
+    format: pdf
+    language: en
+    published_at: '2018-06-08'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s00158-018-2019-y
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.manchester.ac.uk/ws/files/69680068/main_final.pdf; version
+      publishedVersion; rights unknown]
+    rights_verified_at: '2027-01-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1007/s00158-018-2019-y openalex:W2806605423
+    resolution: 'legacy: openalex location'
