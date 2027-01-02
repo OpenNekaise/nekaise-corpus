@@ -216811,3 +216811,22 @@ sources:
     selected_version: submittedVersion
     origin_ids: doi:10.1080/14680629.2021.1986122 openalex:W3205053725
     resolution: 'legacy: openalex location'
+  - id: ope-strength-and-ductility-improvement-of-recycled
+    title: Strength and ductility improvement of recycled aggregate concrete by polyester
+      FRP-PVC tube confinement
+    url: https://cris.brighton.ac.uk/ws/files/5388688/Strength_and_Ductility_Improvement_of_Recycled_Aggregate_Concrete.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2018-11-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.compositesb.2018.10.102
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://cris.brighton.ac.uk/ws/files/5388688/Strength_and_Ductility_Improvement_of_Recycled_Aggregate_Concrete.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.compositesb.2018.10.102 openalex:W2898960813
+    resolution: 'legacy: openalex location'
