@@ -216521,3 +216521,41 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1177/23998083251329398 openalex:W4408832574
     resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbenv-2025-05-007-28a3a44e
+    title: 'Personalised environmental Control Systems (PECS) usage thresholds: A dynamic
+      simulation approach to assess energy, cost, and emissions saving'
+    url: https://cris.brighton.ac.uk/ws/files/67503576/1-s2.0-S2666123325000455-main-3.pdf
+    source: openalex_sim
+    license: cc-by-nc-nd
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-05-21'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbenv.2025.05.007
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd;
+      unpaywall.license=cc-by-nc-nd [copy https://cris.brighton.ac.uk/ws/files/67503576/1-s2.0-S2666123325000455-main-3.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbenv.2025.05.007 openalex:W4410556160
+    resolution: 'sim1: openalex+unpaywall location'
+  - id: oas-10-1016-j-enbuild-2026-117126-3b05fdc9
+    title: Unlocking zero-cost flexibility in office buildings with adaptive comfort
+      heating strategy and thermal mass utilization
+    url: https://pure.tue.nl/ws/files/380970489/1-s2.0-S0378778826001866-main.pdf
+    source: openalex_sim
+    license: cc-by
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2026-02-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.enbuild.2026.117126
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://pure.tue.nl/ws/files/380970489/1-s2.0-S0378778826001866-main.pdf;
+      version publishedVersion; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.enbuild.2026.117126 openalex:W7128596409
+    resolution: 'sim1: openalex location'
