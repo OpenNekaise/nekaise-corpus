@@ -216680,3 +216680,59 @@ sources:
     rights_verified_at: '2027-01-02T02:50:41Z'
     origin_ids: doi:10.3389/fbuil.2021.632921 openalex:W3126286622
     resolution: 'legacy: openalex location'
+  - id: ope-valorisation-of-alum-sludge-to-produce-green-a
+    title: Valorisation of alum sludge to produce green and durable mortar
+    url: https://digital.library.adelaide.edu.au/server/api/core/bitstreams/127b8468-8415-498d-a0bc-2b804e44e64e/content
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2022-10-15'
+    document_type: article
+    persistent_id: https://doi.org/10.1007/s42768-022-00113-3
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://digital.library.adelaide.edu.au/server/api/core/bitstreams/127b8468-8415-498d-a0bc-2b804e44e64e/content;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1007/s42768-022-00113-3 openalex:W4306318488
+    resolution: 'legacy: openalex location'
+  - id: ope-a-study-of-partial-replacement-of-cement-with-
+    title: A Study Of Partial Replacement Of Cement With Palm Oil Fuel Ash In Concrete
+      Production
+    url: https://zenodo.org/record/192492/files/Oyejobi%2C%20D.%20O-POFA.pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2015-12-04'
+    document_type: article
+    persistent_id: https://doi.org/10.5281/zenodo.192492
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/record/192492/files/Oyejobi%2C%20D.%20O-POFA.pdf; version
+      unstated; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: unstated
+    origin_ids: doi:10.5281/zenodo.192492 openalex:W3208878362
+    resolution: 'legacy: openalex location'
+  - id: ope-carbonation-rate-of-alkali-activated-concretes
+    title: 'Carbonation rate of alkali-activated concretes and high-volume SCM concretes:
+      a literature data analysis by RILEM TC 281-CCC'
+    url: https://repository.tudelft.nl/file/File_e06108f2-1d50-4824-bc12-0b2cd000df53
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2022-10-14'
+    document_type: article
+    persistent_id: https://doi.org/10.1617/s11527-022-02041-4
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_e06108f2-1d50-4824-bc12-0b2cd000df53;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1617/s11527-022-02041-4 openalex:W4306253341
+    resolution: 'legacy: openalex location'
