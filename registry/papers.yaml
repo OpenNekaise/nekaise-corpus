@@ -216559,3 +216559,141 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.1016/j.enbuild.2026.117126 openalex:W7128596409
     resolution: 'sim1: openalex location'
+  - id: ope-in-situ-measurement-of-the-intrinsic-permeabil
+    title: In situ measurement of the intrinsic permeability of concrete
+    url: https://pure.coventry.ac.uk/ws/files/3982240/ClaisseGanjianAdham2003.pdf
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2003-04-01'
+    document_type: article
+    persistent_id: https://doi.org/10.1680/macr.2003.55.2.125
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://pure.coventry.ac.uk/ws/files/3982240/ClaisseGanjianAdham2003.pdf;
+      version submittedVersion; rights unknown]
+    rights_verified_at: '2027-01-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1680/macr.2003.55.2.125 openalex:W2047096483
+    resolution: 'legacy: openalex location'
+  - id: ope-ultra-high-performance-concrete-uhpc-in-bridge
+    title: 'Ultra-High-Performance Concrete (UHPC) in Bridge Rehabilitation: A Critical
+      Review of Global Practices, Performance, and Life-Cycle Economics'
+    url: https://zenodo.org/records/17403965/files/10%20WJERT%202988%20(Vol%209%20Issue%2012).pdf
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-12-31'
+    document_type: article
+    persistent_id: https://doi.org/10.30574/wjarr.2023.20.3.2596
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://zenodo.org/records/17403965/files/10%20WJERT%202988%20(Vol%209%20Issue%2012).pdf;
+      version unstated; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: unstated
+    origin_ids: doi:10.30574/wjarr.2023.20.3.2596 openalex:W4415605648
+    resolution: 'legacy: openalex location'
+  - id: ope-role-of-the-grain-size-on-the-hydration-charac
+    title: Role of the grain size on the hydration characteristics of slag in an aged
+      field concrete
+    url: https://repository.tudelft.nl/file/File_6803c327-7beb-48e2-a3a3-5327e6b50c19
+    source: openalex
+    license: cc-by
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2022-09-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cemconres.2022.106985
+    license_evidence: openalex.license=cc-by; openalex.license_id=https://openalex.org/licenses/cc-by
+      [copy https://repository.tudelft.nl/file/File_6803c327-7beb-48e2-a3a3-5327e6b50c19;
+      version submittedVersion; rights accepted]
+    rights_verified_at: '2027-01-02'
+    selected_version: submittedVersion
+    origin_ids: doi:10.1016/j.cemconres.2022.106985 openalex:W4296242363
+    resolution: 'legacy: openalex location'
+  - id: ope-treatment-with-nano-silica-and-bacteria-to-res
+    title: Treatment with nano-silica and bacteria to restore the reduced bond strength
+      between concrete and repair mortar caused by aggressive removal technique
+    url: https://lirias.kuleuven.be/retrieve/317666ad-80f0-43bc-86bc-1a4d391eb367
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2021-04-18'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.cemconcomp.2021.104064
+    license_evidence: openalex.license=other-oa; openalex.license_id=https://openalex.org/licenses/other-oa
+      [copy https://lirias.kuleuven.be/retrieve/317666ad-80f0-43bc-86bc-1a4d391eb367;
+      version publishedVersion; rights unknown]
+    rights_verified_at: '2027-01-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1016/j.cemconcomp.2021.104064 openalex:W3153244998
+    resolution: 'legacy: openalex location'
+  - id: ope-a-multi-phase-mesoscopic-simulation-model-for-
+    title: A multi-phase mesoscopic simulation model for the long-term chloride ingress
+      and electrochemical chloride extraction
+    url: https://openaccess.city.ac.uk/id/eprint/25303/1/CONBUILDMAT-D-20-07053-city-depoisit.pdf
+    source: openalex
+    license: cc-by-nc-nd
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2020-12-11'
+    document_type: article
+    persistent_id: https://doi.org/10.1016/j.conbuildmat.2020.121826
+    license_evidence: openalex.license=cc-by-nc-nd; openalex.license_id=https://openalex.org/licenses/cc-by-nc-nd
+      [copy https://openaccess.city.ac.uk/id/eprint/25303/1/CONBUILDMAT-D-20-07053-city-depoisit.pdf;
+      version acceptedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: acceptedVersion
+    origin_ids: doi:10.1016/j.conbuildmat.2020.121826 openalex:W3110371947
+    resolution: 'legacy: openalex location'
+  - id: ope-on-the-factors-that-determine-the-bond-behavio
+    title: 'On the Factors That Determine the Bond Behaviour of GFRP Bars to Concrete:
+      An Experimental Investigation'
+    url: https://research.usc.edu.au/view/delivery/61USC_INST/12268967670002621/13269002440002621
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2023-11-20'
+    document_type: article
+    persistent_id: https://doi.org/10.3390/buildings13112896
+    license_evidence: 'redirect: rights of requested copy https://research.usc.edu.au/view/delivery/61USC_INST/12268967670002621/13269002440002621
+      do not transfer to https://ap-st01.ext.exlibrisgroup.com/61USC_INST/upload/1798858241501/buildings-13-02896-v2.pdf?AccessRightAllowDownload=true&Expires=1798858362&Signature=gAkpEHLjRg16UhvA78ETOx-Wt9HLf9eFF-bfQk0E94taF6UHG-TrN3KcLQbOKcx1OL~ouX5KogDlPUfJdO5F-t~YN5kEI69torzcHtckUjOYaTPrk~6tJmVexToht0A4bIkbw6EQu43RqirT-iGWTpZNOkG51GA~oSZWMKv6eZ-ZNd~~Uy2wDdENVkWvq6P-1CxkiTWw2AstCwHq27GGTI~08tKhm2ZhU19S-3RY~IjIg62-9zNWa7tplX8w40RY~R-HoYeCgOQPTsBFBWIF3bsXTh1uY0N9FjdXCAG3u4hawVwSZx-wInuJX9j8MViWuJl4~u0ApsK9kutj4aEepQ__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA;
+      payload sha256=0ed8a021d9002f4e145dafa80ed5f25ea8d576f046c25b3aa236f935035137b4;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://research.usc.edu.au/view/delivery/61USC_INST/12268967670002621/13269002440002621;
+      version submittedVersion; rights accepted]", "rights_verified_at": "2027-01-02",
+      "selected_version": "submittedVersion"}'
+    rights_verified_at: '2027-01-02T02:50:44Z'
+    origin_ids: doi:10.3390/buildings13112896 openalex:W4388824043
+    resolution: 'legacy: openalex location'
+  - id: ope-on-the-applicability-of-a-precursor-derived-fr
+    title: On the Applicability of a Precursor Derived from Organic Waste Streams for
+      Bacteria-Based Self-Healing Concrete
+    url: https://www.frontiersin.org/articles/10.3389/fbuil.2021.632921/pdf
+    source: openalex
+    license: unverified
+    topic: materials
+    format: pdf
+    language: en
+    published_at: '2021-01-28'
+    document_type: article
+    persistent_id: https://doi.org/10.3389/fbuil.2021.632921
+    license_evidence: 'redirect: rights of requested copy https://www.frontiersin.org/articles/10.3389/fbuil.2021.632921/pdf
+      do not transfer to https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2021.632921/pdf;
+      payload sha256=82a80e19037a551739b6478e5417c6dcf19fa3fde929aaf483fe600a5a7abe17;
+      original evidence: {"license": "cc-by", "license_evidence": "openalex.license=cc-by;
+      openalex.license_id=https://openalex.org/licenses/cc-by [copy https://www.frontiersin.org/articles/10.3389/fbuil.2021.632921/pdf;
+      version publishedVersion; rights accepted]", "rights_verified_at": "2027-01-02",
+      "selected_version": "publishedVersion"}'
+    rights_verified_at: '2027-01-02T02:50:41Z'
+    origin_ids: doi:10.3389/fbuil.2021.632921 openalex:W3126286622
+    resolution: 'legacy: openalex location'
