@@ -216502,3 +216502,22 @@ sources:
     selected_version: publishedVersion
     origin_ids: doi:10.5334/bc.46 openalex:W3048429202
     resolution: 'legacy: openalex location'
+  - id: oas-10-1177-23998083251329398-49e464e4
+    title: 'Formalizing-modelling-utilizing ontology: A semantic framework for adaptive
+      stakeholder-specific urban digital twins in urban planning processes'
+    url: https://pure.tue.nl/ws/files/392041126/azadi-et-al-2025-formalizing-modelling-utilizing-ontology-a-semantic-framework-for-adaptive-stakeholder-specific-urban.pdf
+    source: openalex_sim
+    license: cc-by-nc
+    topic: building_energy
+    format: pdf
+    language: en
+    published_at: '2025-03-25'
+    document_type: article
+    persistent_id: https://doi.org/10.1177/23998083251329398
+    license_evidence: openalex.license=cc-by-nc; openalex.license_id=https://openalex.org/licenses/cc-by-nc;
+      unpaywall.license=cc-by-nc [copy https://pure.tue.nl/ws/files/392041126/azadi-et-al-2025-formalizing-modelling-utilizing-ontology-a-semantic-framework-for-adaptive-stakeholder-specific-urban.pdf;
+      version publishedVersion; rights restricted]
+    rights_verified_at: '2027-01-02'
+    selected_version: publishedVersion
+    origin_ids: doi:10.1177/23998083251329398 openalex:W4408832574
+    resolution: 'sim1: openalex+unpaywall location'
